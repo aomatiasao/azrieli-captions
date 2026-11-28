@@ -1,0 +1,540 @@
+1
+00:00:06,510 --> 00:00:13,510
+I would like to invite our second speaker, Dr. Camila Friedman, who is a senior at the School of Medicine in South Africa.
+
+2
+00:00:13,510 --> 00:00:19,510
+After she left for Israel and completed her studies in children's medicine at the Shari Tzedek Hospital,
+
+3
+00:00:19,510 --> 00:00:22,510
+she continued her studies in neurology and child development,
+
+4
+00:00:22,510 --> 00:00:25,510
+in collaboration with the Shari Tzedek School of Neurology and Child Development,
+
+5
+00:00:25,510 --> 00:00:28,510
+with the Children's Development Center of the National Hospital.
+
+6
+00:00:28,510 --> 00:00:35,510
+She will tell us today whether technology can help us identify this earlier.
+
+7
+00:00:36,510 --> 00:00:44,510
+Hello everyone, my name is Kamel Afridman, I am a child doctor at the Al Development and Development Center in the National University of Jerusalem.
+
+8
+00:00:44,510 --> 00:00:54,510
+Today I want to look at you a little more in depth about an experiment I did with Dr. Michal Begin with a diagnostic tool for early detection of autism.
+
+9
+00:00:54,510 --> 00:01:02,510
+We worked with this tool during the last year and we wanted to show you how it contributed to our daily work.
+
+10
+00:01:02,510 --> 00:01:08,510
+So today I'm going to tell you a little bit about what we did, what we saw, and how we used it.
+
+11
+00:01:08,510 --> 00:01:12,510
+So why is it relevant? Why is it relevant to families?
+
+12
+00:01:12,510 --> 00:01:16,510
+First of all, there is something here about parenting.
+
+13
+00:01:16,510 --> 00:01:19,510
+You have already gone through this path.
+
+14
+00:01:19,510 --> 00:01:25,510
+You know how much time has passed and how much uncertainty there is in the way of identification.
+
+15
+00:01:25,510 --> 00:01:35,510
+So if we have the opportunity to give another family a slightly shorter and slightly more pleasant way, I think it is worth it.
+
+16
+00:01:35,510 --> 00:01:42,510
+We also know that when the child is already diagnosed, the family still needs a doctor's appointment.
+
+17
+00:01:42,510 --> 00:01:53,510
+There is a need for guidance, recommendations, care, and sometimes also for attention, sleep problems, money and behavior.
+
+18
+00:01:53,510 --> 00:02:08,510
+Therefore, I think that if we have a tool that can help us identify and divide from the children who need to arrive earlier, I think it is worth it.
+
+19
+00:02:08,510 --> 00:02:16,510
+In the end, the queue that appears is a queue that can reach another child who does need it.
+
+20
+00:02:16,510 --> 00:02:22,510
+This is why we thought to check how the tool works in our machine.
+
+21
+00:02:22,510 --> 00:02:32,760
+I think that anyone who has worked or worked in child development knows this challenge.
+
+22
+00:02:32,760 --> 00:02:40,260
+There are many children who need the help, but the number of staff members and the time are limited.
+
+23
+00:02:40,260 --> 00:02:45,260
+In our country, in Jerusalem, delivery times are relatively short,
+
+24
+00:02:45,260 --> 00:02:51,760
+but it is still the delivery time of two to three months until the child comes to a developmental doctor.
+
+25
+00:02:51,760 --> 00:03:02,760
+In the Land of Israel, there is a double demand that every child should go to a developmental doctor and a psychologist before they are diagnosed with autism.
+
+26
+00:03:02,760 --> 00:03:13,070
+As we always say, in young children, time is important. Early diagnosis leads to early intervention.
+
+27
+00:03:13,070 --> 00:03:21,070
+We want to recognize the difficulties as early as possible so that we can start treatment and intervention as quickly as possible.
+
+28
+00:03:21,070 --> 00:03:28,070
+So we asked ourselves, is there a way to adapt the role of the children who are waiting for us?
+
+29
+00:03:28,070 --> 00:03:30,070
+And that's exactly where AI came in.
+
+30
+00:03:30,070 --> 00:03:36,880
+AI has already entered many fields in medicine.
+
+31
+00:03:36,880 --> 00:03:45,880
+The question was, can we use this tool with us to help and shorten our process?
+
+32
+00:03:45,880 --> 00:03:53,880
+With the help of the Ministry of Health, we received 30 signatures to participate in the event in our car.
+
+33
+00:03:53,880 --> 00:04:01,880
+The goal was to see how the tool is integrated into daily work and if it can help in the process.
+
+34
+00:04:01,880 --> 00:04:05,880
+So the next question is, how does this tool really work?
+
+35
+00:04:05,880 --> 00:04:17,240
+It is a digital tool based on AI, designed for children aged 1.5 to 72 months
+
+36
+00:04:17,240 --> 00:04:20,240
+when there is a need to change the autism spectrum.
+
+37
+00:04:20,240 --> 00:04:26,240
+In our unit, we made an experiment only with children up to the age of 48 months.
+
+38
+00:04:26,240 --> 00:04:31,240
+The system collects information, both from parents and from the clinic,
+
+39
+00:04:31,240 --> 00:04:37,240
+and integrates this information in order to assist in the prevention or prevention of autism.
+
+40
+00:04:37,240 --> 00:04:45,240
+It is important to emphasize that at this stage, it does not replace the clinical assessment.
+
+41
+00:04:45,240 --> 00:04:56,860
+We tried it as a tool, in addition to the usual test that we do for every child that comes to us in the car.
+
+42
+00:04:56,860 --> 00:04:59,860
+This is how the system works.
+
+43
+00:04:59,860 --> 00:05:04,860
+The parents ask a question and upload short videos of the child.
+
+44
+00:05:04,860 --> 00:05:09,860
+We ask for two videos of two to five minutes of free play,
+
+45
+00:05:09,860 --> 00:05:13,860
+while we see the child's face and hands.
+
+46
+00:05:13,860 --> 00:05:27,700
+In addition to this, the clinical test is full of self-questions after the test, anamnesis and family background.
+
+47
+00:05:27,700 --> 00:05:34,700
+The application integrates this information with AI and it gives us a result.
+
+48
+00:05:34,700 --> 00:05:40,700
+At the end we get one of three results, positive, negative or non-sensory.
+
+49
+00:05:40,700 --> 00:05:56,700
+The non-sensory ratio is divided into three levels, and according to the levels, the chance that the child will eventually get autism diagnosis is between 10 to 35 percent, depending on the level of the result.
+
+50
+00:05:56,700 --> 00:06:02,520
+So how did we choose children to participate in the system?
+
+51
+00:06:02,520 --> 00:06:07,520
+The children came to trial and application through two routes.
+
+52
+00:06:07,520 --> 00:06:12,380
+The first route was through the usual screening that we do in the car.
+
+53
+00:06:12,380 --> 00:06:19,680
+If from the first position it was clear that the child was subject to the criteria for assessment by a developmental doctor,
+
+54
+00:06:19,680 --> 00:06:27,520
+for example due to behavioral difficulties that involve autistic behavior or a significant language disorder,
+
+55
+00:06:27,520 --> 00:06:29,680
+we went to the family to participate.
+
+56
+00:06:29,680 --> 00:06:34,520
+The second route was after the assessment of the pararephary team.
+
+57
+00:06:34,520 --> 00:06:48,520
+For example, after the assessment, children who received a very low score or who were highly likely to be autistic with the assessment with the treatment of telecommunications doctors,
+
+58
+00:06:48,520 --> 00:06:59,520
+as well as children who showed behavioral or behavioral difficulties in the assessment framework of the occupational therapist, we decided for them to participate.
+
+59
+00:06:59,520 --> 00:07:10,520
+And the important point now is that at this stage it is not necessary for parents to consider that their child has autism in order to receive the certificate.
+
+60
+00:07:10,520 --> 00:07:19,520
+Only a description of behavioral or developmental difficulties is required that mentions autistic signs according to the team.
+
+61
+00:07:19,520 --> 00:07:26,520
+The goal was to check how the tool interacts within the regular population that we see in the car
+
+62
+00:07:26,520 --> 00:07:32,520
+with children with developmental disabilities that we meet on our day-to-day.
+
+63
+00:07:32,520 --> 00:07:39,270
+So how did we use the app?
+
+64
+00:07:39,270 --> 00:07:47,270
+Our interaction was during the last year between April 25-November 26.
+
+65
+00:07:47,270 --> 00:07:54,270
+A few days before the exam, the parents received an explanation on the process and the app on the phone and agreed to participate.
+
+66
+00:07:54,270 --> 00:07:59,270
+They downloaded the application, filled in the question and filled in the child's videos
+
+67
+00:07:59,270 --> 00:08:01,270
+at home.
+
+68
+00:08:01,270 --> 00:08:06,270
+At the same time, the child passed on to us the usual assessment that always passes
+
+69
+00:08:06,270 --> 00:08:07,270
+in the car.
+
+70
+00:08:07,270 --> 00:08:12,270
+In addition, at the end of the assessment, we, as nurses, filled in the child's question.
+
+71
+00:08:12,270 --> 00:08:21,680
+We developed the app so that families who do not have access to the Internet or technology
+
+72
+00:08:21,680 --> 00:08:27,680
+at home had the opportunity to fill in the question and videos in the car's tablet.
+
+73
+00:08:27,680 --> 00:08:39,180
+So who were the children? We chose 30 children to pass the assessment, children who were eligible to get a diagnosis from a developmental doctor in any case.
+
+74
+00:08:39,180 --> 00:08:45,180
+The ages were between a year and a half to four years, with an average age of three years.
+
+75
+00:08:45,180 --> 00:08:56,180
+In the following slides, we will look a little deeper at their developmental profile and how we chose them to use this tool.
+
+76
+00:08:56,180 --> 00:09:05,070
+In this slide, you can see briefly the developmental profiles of the children who participated.
+
+77
+00:09:05,070 --> 00:09:09,070
+As you can see, there was a big difference between the children.
+
+78
+00:09:09,070 --> 00:09:13,070
+There were children with correct language development and,
+
+79
+00:09:13,070 --> 00:09:16,070
+on the other hand, children with a significant change in language,
+
+80
+00:09:16,070 --> 00:09:19,070
+including children who were not allowed to express their language.
+
+81
+00:09:19,070 --> 00:09:24,070
+Also in terms of cognitive ability, there was a difference between the children.
+
+82
+00:09:24,070 --> 00:09:30,090
+Here begins, in my opinion, the most interesting part.
+
+83
+00:09:30,090 --> 00:09:35,090
+Out of 30 signatures, we received results of 28 children.
+
+84
+00:09:35,090 --> 00:09:39,090
+In other words, two families did not complete the date.
+
+85
+00:09:39,090 --> 00:09:45,090
+On this page, on the left side, we see the clinical level of the doctors.
+
+86
+00:09:45,090 --> 00:09:48,090
+Above, we see the app's list.
+
+87
+00:09:48,090 --> 00:09:53,090
+Here we can see where we were in the same direction and where we weren't.
+
+88
+00:09:53,090 --> 00:10:05,780
+or not. There are 12 children here who, both us and the app, did not participate in the
+
+89
+00:10:05,780 --> 00:10:11,780
+autism test. On the other hand, there were four children who, both us and the app, thought
+
+90
+00:10:11,780 --> 00:10:16,780
+that there was a high chance that the autism test would be for the children. In the middle
+
+91
+00:10:16,780 --> 00:10:26,850
+is the group of children who did not always agree with the app. So now let's take a
+
+92
+00:10:26,850 --> 00:10:30,050
+So now let's take a moment to talk about where we agreed and where we did not agree.
+
+93
+00:10:30,650 --> 00:10:35,550
+Out of 30 children, out of 12 children, the children we saw in the next slide,
+
+94
+00:10:36,050 --> 00:10:42,550
+which is 40% of the children, there was a full agreement, both ours and that of the app.
+
+95
+00:10:44,350 --> 00:10:48,850
+Even though we did not cheat, the app also gave a negative result.
+
+96
+00:10:49,350 --> 00:10:54,750
+Out of four children, we had a high cheating, which is 13%,
+
+97
+00:10:54,750 --> 00:11:04,310
+and there was also a high suspicion in the application that all these children received an insignificant result at a high level.
+
+98
+00:11:04,310 --> 00:11:12,390
+In total, 53% of the children had an agreement between us and the application.
+
+99
+00:11:12,390 --> 00:11:21,590
+Out of 12 additional children, which is 40% of the population, there was no full agreement.
+
+100
+00:11:21,590 --> 00:11:33,090
+Our data on intercourse are similar to the research of the application abroad.
+
+101
+00:11:33,090 --> 00:11:46,760
+So if this tool only recognizes less than 15 children, does it help us at all?
+
+102
+00:11:46,760 --> 00:11:51,760
+I think so, and there are a few important things here.
+
+103
+00:11:51,760 --> 00:12:01,760
+Children who do use the tool can receive a psychological or medical diagnosis instead of waiting in line for a long time.
+
+104
+00:12:01,760 --> 00:12:06,760
+On the other hand, there are children who do not have a significant disability.
+
+105
+00:12:06,760 --> 00:12:20,150
+In the State of Israel, these children can also receive services through the hospital or through the educational framework without waiting in line.
+
+106
+00:12:20,150 --> 00:12:32,150
+In this way, we can enrich some of the children in the regular route and provide opportunities for children that we think need to reach an earlier age.
+
+107
+00:12:32,150 --> 00:12:39,150
+The advantage is that it does not have to be once and for all.
+
+108
+00:12:39,150 --> 00:12:45,150
+It is possible to use the tool again, exactly at the age that there is an emergence of symptoms,
+
+109
+00:12:45,150 --> 00:12:52,150
+to identify children who were already anxious and did not understand proper diagnosis at this stage.
+
+110
+00:12:52,150 --> 00:12:57,230
+So what worked and what was hard?
+
+111
+00:12:57,230 --> 00:13:05,480
+What worked? In most cases, the parents acted and managed to answer the question and the videos without any difficulty.
+
+112
+00:13:05,480 --> 00:13:14,480
+It was also possible to make the videos in the car with our tablet, it was very useful for families and it was not very difficult.
+
+113
+00:13:14,480 --> 00:13:20,480
+On the other hand, we also had some challenges. The application itself is currently only in English,
+
+114
+00:13:20,480 --> 00:13:28,480
+so we had to use a translation into Hebrew or explain to parents the process in a clear way.
+
+115
+00:13:28,480 --> 00:13:37,480
+She also made videos and worked with several organizations, sometimes she was strict and sometimes she asked for more help from the team.
+
+116
+00:13:37,480 --> 00:13:51,480
+There were parents who were very disappointed with the idea, but there were parents who, after we explained to them politely that we think that maybe their child has an intention to break the communication,
+
+117
+00:13:51,480 --> 00:13:56,980
+They downloaded the app, opened it, and suddenly the app shouted at them,
+
+118
+00:13:56,980 --> 00:13:59,480
+Could it be that your child is autistic?
+
+119
+00:13:59,480 --> 00:14:02,480
+And this is something that really shocked them.
+
+120
+00:14:02,480 --> 00:14:07,480
+So for us, the tool itself is relatively simple to use,
+
+121
+00:14:07,480 --> 00:14:11,980
+but in order for it to work better in our classroom,
+
+122
+00:14:11,980 --> 00:14:21,770
+we need to think about the logistics and how we integrate it into our day-to-day life.
+
+123
+00:14:21,770 --> 00:14:27,770
+So where do we, to sum up, where do we see the application entering the future?
+
+124
+00:14:27,770 --> 00:14:33,770
+I think the simplest way to think about it is like a trial of child development.
+
+125
+00:14:33,770 --> 00:14:40,770
+Given that ten children come together, not all of them go to the doctor at the same time.
+
+126
+00:14:40,770 --> 00:14:47,770
+First they try to understand who needs treatment now, who can wait a little, and who can continue on a different path.
+
+127
+00:14:47,770 --> 00:14:56,770
+The triage does not diagnose them and does not treat them, it just helps us to do well in the class.
+
+128
+00:14:56,770 --> 00:15:07,930
+Today, with the development of the child, many children with different levels of anxiety can reach us in the same route.
+
+129
+00:15:07,930 --> 00:15:15,930
+If we can add another layer of information, already at the beginning, maybe we can do something else.
+
+130
+00:15:15,930 --> 00:15:22,530
+A child with autism will be more likely to receive an early diagnosis.
+
+131
+00:15:22,530 --> 00:15:30,130
+In other words, instead of asking if this child is autistic, we can ask a slightly different question.
+
+132
+00:15:30,130 --> 00:15:33,130
+How much pressure will this child get on us?
+
+133
+00:15:33,130 --> 00:15:39,530
+And this, in my opinion, is the place where the application can really be interesting.
+
+134
+00:15:39,530 --> 00:15:48,530
+not another test on the way to the test, but a way to start triage already at the beginning of the journey at a high level.
+
+135
+00:15:48,530 --> 00:15:50,530
+Thank you very much.
+

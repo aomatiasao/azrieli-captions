@@ -1,0 +1,1000 @@
+1
+00:00:06,450 --> 00:00:11,850
+Good morning to all those who have arrived at the conference.
+
+2
+00:00:11,850 --> 00:00:21,050
+I am happy to open our annual conference for the autism community in Israel.
+
+3
+00:00:21,050 --> 00:00:27,050
+As you can see, today's conference is about technology and AI.
+
+4
+00:00:27,050 --> 00:00:28,450
+We will talk about this later.
+
+5
+00:00:28,450 --> 00:00:36,250
+We will start with the blessings of the two bodies that support our center for many years.
+
+6
+00:00:36,250 --> 00:00:43,250
+we'll start, and I'm happy to invite Professor Razielimik,
+
+7
+00:00:43,250 --> 00:00:47,250
+Vice President of Research and Development at the University of New York,
+
+8
+00:00:47,250 --> 00:00:50,880
+to do some things.
+
+9
+00:00:50,880 --> 00:00:54,880
+Good morning everyone, I'm really happy to be here for a few reasons.
+
+10
+00:00:54,880 --> 00:00:58,880
+Someone here a few minutes ago said,
+
+11
+00:00:58,880 --> 00:01:10,380
+Autism and AI are two crazy buzzwords lately, and not only lately.
+
+12
+00:01:10,380 --> 00:01:18,880
+And just to hear about these two things is very interesting, especially when they are together.
+
+13
+00:01:18,880 --> 00:01:22,880
+So this is definitely a reason for a party.
+
+14
+00:01:22,880 --> 00:01:28,880
+Another reason for this is that the Autism Center, which we are very proud of,
+
+15
+00:01:28,880 --> 00:01:34,880
+is a prestigious, respected, interesting conference,
+
+16
+00:01:34,880 --> 00:01:41,880
+which strengthens and strengthens our visibility at the Ben-Gurion University,
+
+17
+00:01:41,880 --> 00:01:45,880
+in the scientific and medical community in Israel, which is very important.
+
+18
+00:01:45,880 --> 00:01:53,880
+The third reason is the fact that Professor Galia Karp is sitting here,
+
+19
+00:01:53,880 --> 00:02:03,880
+she is the director of Soroka Hospital, and in general this conference and the autism machine
+
+20
+00:02:03,880 --> 00:02:13,880
+symbolizes for us the desire and importance of cooperation between the university and the hospital.
+
+21
+00:02:13,880 --> 00:02:23,880
+in academic research based on medical practice that the lower row helps people.
+
+22
+00:02:23,880 --> 00:02:31,880
+So, for all these reasons, I am very happy to be here, and I am very happy to open this conference.
+
+23
+00:02:31,880 --> 00:02:37,880
+I hope and am sure that you will agree. Unfortunately, I will not be here in the presentations,
+
+24
+00:02:37,880 --> 00:02:41,880
+Even though I was having fun, they even gave me a little bit.
+
+25
+00:02:41,880 --> 00:02:43,880
+I'm a bit shy, by the way.
+
+26
+00:02:43,880 --> 00:02:45,880
+So, thank you.
+
+27
+00:02:45,880 --> 00:02:46,880
+Thank you, Idan.
+
+28
+00:02:46,880 --> 00:02:48,880
+Thank you, Dudu, for the organization.
+
+29
+00:02:48,880 --> 00:02:50,880
+And let's go.
+
+30
+00:02:50,880 --> 00:03:00,510
+Well, Raz has already mentioned our second partner,
+
+31
+00:03:00,510 --> 00:03:04,510
+our second partner's representative, Dr. Galia Karp,
+
+32
+00:03:04,510 --> 00:03:06,510
+Director-General of Soroka Hospital,
+
+33
+00:03:06,510 --> 00:03:09,510
+who also does things and blesses the Karta Knesset.
+
+34
+00:03:09,510 --> 00:03:18,370
+Well, it was worth coming for the academic promotion.
+
+35
+00:03:19,370 --> 00:03:26,370
+Good morning everyone. I am very happy to welcome you today on behalf of the Soroka Medical Center.
+
+36
+00:03:26,370 --> 00:03:32,370
+I am pleased to see here together parents, family members, patients, professionals, caregivers and researchers
+
+37
+00:03:32,370 --> 00:03:38,370
+in a meeting that has already become an important and significant tradition. I understand that this is the fifth meeting.
+
+38
+00:03:38,370 --> 00:03:43,370
+The National Center for Autism Studies, which is a partner of Soroka and Ben-Gurion University in Negev,
+
+39
+00:03:43,370 --> 00:03:49,370
+It is an excellent example of the power of partnership between clinical research and community.
+
+40
+00:03:49,370 --> 00:03:54,370
+At Soroka we see in medical innovation an inseparable part of our mission.
+
+41
+00:03:54,370 --> 00:03:57,370
+Our desire is not only to provide excellent medicine,
+
+42
+00:03:57,370 --> 00:04:01,370
+but also to lead the development of tomorrow's medicine, here in the Negev,
+
+43
+00:04:01,370 --> 00:04:04,370
+from the real needs of patients and families.
+
+44
+00:04:04,370 --> 00:04:08,370
+This year's conference deals with technology and the royal building,
+
+45
+00:04:08,370 --> 00:04:15,370
+new and exciting possibilities for us in the field of communication and improving quality of life.
+
+46
+00:04:15,370 --> 00:04:22,370
+But in addition to all the technological developments, it is important to remember that the real innovation is not only in the development of technology,
+
+47
+00:04:22,370 --> 00:04:26,370
+but in its ability to make significant changes in the lives of people.
+
+48
+00:04:26,370 --> 00:04:32,370
+And the more intelligent the technology becomes, the more important it is for us to ensure that medicine remains human,
+
+49
+00:04:32,370 --> 00:04:34,530
+suitable and suitable for everyone.
+
+50
+00:04:35,530 --> 00:04:38,010
+I would like to thank the entire organizing team,
+
+51
+00:04:40,410 --> 00:04:43,530
+the Autism and Neurodevelopment Research Center,
+
+52
+00:04:43,610 --> 00:04:45,170
+Dr. Gal Meiri, our dear,
+
+53
+00:04:45,250 --> 00:04:46,970
+the organizing committee members,
+
+54
+00:04:47,050 --> 00:04:49,450
+and all our partners at Ben-Gurion University
+
+55
+00:04:50,130 --> 00:04:52,850
+for the ongoing work and this important conference.
+
+56
+00:04:53,090 --> 00:04:56,090
+I wish us all a day of learning, meaningful meetings,
+
+57
+00:04:56,170 --> 00:04:58,490
+new ideas and, above all, cooperation
+
+58
+00:04:58,690 --> 00:05:00,690
+that will continue much beyond this day.
+
+59
+00:05:00,690 --> 00:05:02,690
+Thank you all very much and a successful conference.
+
+60
+00:05:02,690 --> 00:05:15,220
+Well, let's move on.
+
+61
+00:05:15,220 --> 00:05:20,220
+I was told that I didn't introduce myself, so I'm Dan Menashe,
+
+62
+00:05:20,220 --> 00:05:26,220
+I am now the national head of the National Center for the name of Azriel,
+
+63
+00:05:26,220 --> 00:05:28,220
+in the field of autism and neurodevelopment,
+
+64
+00:05:28,220 --> 00:05:37,220
+and I will now go and give you a brief summary of the activities of our center,
+
+65
+00:05:37,220 --> 00:05:40,220
+to introduce the Center and its activities over the years.
+
+66
+00:05:40,220 --> 00:05:46,220
+But I will start by saying a few words about this conference.
+
+67
+00:05:46,220 --> 00:05:50,220
+I'm sure you have noticed that every subject of the royal family
+
+68
+00:05:50,220 --> 00:05:53,220
+and the technology that surrounds our lives
+
+69
+00:05:53,220 --> 00:05:56,220
+is gradually taking over our lives,
+
+70
+00:05:56,220 --> 00:06:01,220
+and it is quite natural that this topic will be chosen this year
+
+71
+00:06:01,220 --> 00:06:03,220
+to lead our conference.
+
+72
+00:06:03,220 --> 00:06:08,060
+just a small anecdote from a week ago.
+
+73
+00:06:08,060 --> 00:06:13,520
+Actually, a month ago, there was a paper by Chach Gpt or Anthropik,
+
+74
+00:06:13,520 --> 00:06:17,820
+they solved a mathematical problem of hundreds of years in a few hours
+
+75
+00:06:17,820 --> 00:06:20,020
+that they gave the national university to solve.
+
+76
+00:06:20,020 --> 00:06:24,180
+And then many mathematicians were surprised, and the researchers said,
+
+77
+00:06:24,180 --> 00:06:25,420
+what are we going to do?
+
+78
+00:06:25,420 --> 00:06:28,460
+Is AI going to solve all the problems now?
+
+79
+00:06:28,460 --> 00:06:31,980
+A month later, actually a week ago, those companies published
+
+80
+00:06:31,980 --> 00:06:34,640
+who have managed to solve more than 700 mathematical problems
+
+81
+00:06:34,640 --> 00:06:36,640
+that they would not have been able to solve for decades.
+
+82
+00:06:36,640 --> 00:06:41,980
+So it just shows the unobstructed pace of this technology
+
+83
+00:06:41,980 --> 00:06:43,980
+that is going and dominating the world,
+
+84
+00:06:43,980 --> 00:06:47,980
+and in fact, if you can beat them, join them, they say.
+
+85
+00:06:47,980 --> 00:06:52,980
+Right, we have to know how to do it in the best way, for our own good,
+
+86
+00:06:52,980 --> 00:06:54,480
+and not to give up.
+
+87
+00:06:54,480 --> 00:06:56,980
+And this is mainly what I think will come to fruition.
+
+88
+00:06:56,980 --> 00:07:01,980
+We are using these technologies for the sake of promoting research
+
+89
+00:07:01,980 --> 00:07:04,780
+in this world of autism.
+
+90
+00:07:05,980 --> 00:07:07,980
+So this is the subject of the conference,
+
+91
+00:07:08,780 --> 00:07:13,780
+and I will start by thanking the supporters of this conference,
+
+92
+00:07:13,980 --> 00:07:15,780
+of the conference this year,
+
+93
+00:07:15,980 --> 00:07:18,780
+whose children could not attend the conference,
+
+94
+00:07:18,980 --> 00:07:22,780
+and thanks to them you are also eating the kibbutz that is so delicious outside,
+
+95
+00:07:22,980 --> 00:07:25,780
+and the very beautiful decoration that is here.
+
+96
+00:07:26,980 --> 00:07:30,780
+In addition, I would like to thank the members of the IGUI committee
+
+97
+00:07:30,780 --> 00:07:34,980
+who actually hosted the conference and designed and built its program.
+
+98
+00:07:35,540 --> 00:07:39,820
+Professor Gal Meiri, Dr. Michal Ilan, Dr. Gail Avan,
+
+99
+00:07:40,180 --> 00:07:42,380
+Adir Rodriguez-Barnea and Rimon Tubin.
+
+100
+00:07:45,180 --> 00:07:48,980
+And you will see what a brilliant and creative program they built.
+
+101
+00:07:49,380 --> 00:07:55,180
+I would also like to thank Dudu Zvida and Orit Cohen,
+
+102
+00:07:55,180 --> 00:08:06,180
+and Ruchis Cohen, who organized the Knesset in action and without them this Knesset would not have been able to take place.
+
+103
+00:08:06,180 --> 00:08:10,200
+Thank you very much.
+
+104
+00:08:10,200 --> 00:08:19,610
+And now we will talk a little bit about the description and the activities of autism and the adjustments of our center for the year.
+
+105
+00:08:19,610 --> 00:08:22,610
+So let's start with a little bit of history.
+
+106
+00:08:22,610 --> 00:08:36,610
+I actually came back to the university at the end of 2012, beginning of 2013 and actually came as, I did a post-doctorate in the genetics of cancer.
+
+107
+00:08:36,610 --> 00:08:44,610
+After that, I worked in a startup company in the United States that developed research centers for genetics, for autism.
+
+108
+00:08:44,610 --> 00:08:49,610
+And then I actually started to recognize this world of autism, a very complex world of autism.
+
+109
+00:08:49,610 --> 00:08:53,610
+When I came to Ben-Gurion University on the certificate of a cancer researcher,
+
+110
+00:08:53,610 --> 00:08:57,610
+immediately when I arrived, I said, cancer is less interesting to me,
+
+111
+00:08:57,610 --> 00:09:01,610
+not that it is not interesting, but I am less interested in this topic of genetics.
+
+112
+00:09:01,610 --> 00:09:04,610
+I said, I want to study autism.
+
+113
+00:09:04,610 --> 00:09:09,610
+And I started looking for someone in the university, or in the area there, in Soroka,
+
+114
+00:09:09,610 --> 00:09:11,610
+who deals with autism.
+
+115
+00:09:11,610 --> 00:09:15,610
+So I met Professor Gal Mehiri, a colleague and a friend,
+
+116
+00:09:15,610 --> 00:09:19,610
+and Professor Ilan Dinstein, from the Department of Psychology,
+
+117
+00:09:19,610 --> 00:09:24,330
+who came with me to the university, and we began to talk about how we were actually
+
+118
+00:09:24,410 --> 00:09:27,370
+promoting autism research here at the University of the South.
+
+119
+00:09:27,930 --> 00:09:36,410
+And in fact, in 2015, these talks were held to establish an regional center
+
+120
+00:09:37,290 --> 00:09:42,570
+that was initially based on our funds, which we collected from private research journals,
+
+121
+00:09:43,050 --> 00:09:45,450
+and we established the autism center in Negev.
+
+122
+00:09:45,450 --> 00:09:51,450
+And we began to collect data on children who came to Soroka with autism disorder.
+
+123
+00:09:51,450 --> 00:09:56,450
+We began to collect over the course of a few years, we collected hundreds of children's reports.
+
+124
+00:09:56,450 --> 00:10:10,450
+And then the Ministry of Science and Technology of the Ministry of Israel also thought about the fact that it should be established a National Center for Autism Research.
+
+125
+00:10:10,450 --> 00:10:16,450
+and took part in every call to submit proposals to establish such a center.
+
+126
+00:10:16,450 --> 00:10:22,450
+I can tell you that all the universities and research centers in the State of Israel submitted proposals,
+
+127
+00:10:22,450 --> 00:10:24,450
+and we remembered them.
+
+128
+00:10:24,450 --> 00:10:27,450
+Part of it is that there were no more, the only ones that were founded
+
+129
+00:10:27,450 --> 00:10:30,450
+and we really had a first-hand database.
+
+130
+00:10:30,450 --> 00:10:38,450
+And we remembered, and it helped us expand our activities and increase the database.
+
+131
+00:10:38,450 --> 00:10:52,450
+In 2021, we were blessed by the fact that Keren Azrieli decided to invest in our center and give us a very nice contribution of 40 million shekels
+
+132
+00:10:52,450 --> 00:11:01,450
+in order to expand our center and turn it into a center where we represent the entire State of Israel and enable extensive activities,
+
+133
+00:11:01,450 --> 00:11:07,450
+as you will soon see, of autism research in the State of Israel.
+
+134
+00:11:07,450 --> 00:11:16,450
+So basically today we celebrate 5 years since we received the contribution of an Israeli.
+
+135
+00:11:16,450 --> 00:11:20,450
+This is part of the idea that we also have a 5th birthday.
+
+136
+00:11:20,450 --> 00:11:27,450
+And soon you will see what we achieved during the 5 years, during the entire period we lived.
+
+137
+00:11:27,450 --> 00:11:32,450
+So basically, the main thing we are doing, you will see that this is not the only thing,
+
+138
+00:11:32,450 --> 00:11:37,410
+The main thing we deal with is the establishment of a national database for autism research.
+
+139
+00:11:37,490 --> 00:11:45,210
+This database includes today data from about 5,000 children,
+
+140
+00:11:45,290 --> 00:11:47,250
+not all of them are diagnosed with autism.
+
+141
+00:11:47,330 --> 00:11:50,450
+As I said, the children come with autism prejudice,
+
+142
+00:11:50,530 --> 00:11:55,490
+but about 4,000 of them, about 75-80% of them,
+
+143
+00:11:55,570 --> 00:12:00,490
+eventually get diagnosed with autism and all of them enter our database.
+
+144
+00:12:00,490 --> 00:12:07,210
+These children receive nine different medications for autism
+
+145
+00:12:07,290 --> 00:12:11,170
+that are available in almost every country in Israel.
+
+146
+00:12:11,250 --> 00:12:19,450
+And so our clinic is also a symbol of the population in Israel.
+
+147
+00:12:19,530 --> 00:12:22,970
+And this is one of the very strong things about our clinic.
+
+148
+00:12:23,050 --> 00:12:26,890
+You can see here the different clinics that the children come to
+
+149
+00:12:26,970 --> 00:12:29,770
+and in which we carry out our activities.
+
+150
+00:12:30,490 --> 00:12:34,850
+I told you that most of our activity is focused on data collection,
+
+151
+00:12:34,930 --> 00:12:38,650
+and here you can see the different types of data
+
+152
+00:12:38,730 --> 00:12:43,930
+that we collect from those children who come to these clinics,
+
+153
+00:12:44,010 --> 00:12:47,450
+and I can say that in all clinics, one of the things that unites us
+
+154
+00:12:47,530 --> 00:12:51,450
+is that in all clinics we collect those types of data.
+
+155
+00:12:51,530 --> 00:12:56,330
+Therefore, there is a single standard in which we collect the data,
+
+156
+00:12:56,330 --> 00:13:00,570
+we can get inspired by the types of information we collect,
+
+157
+00:13:00,650 --> 00:13:05,130
+and I'll also tell you what we do, more or less, of each type of information.
+
+158
+00:13:05,210 --> 00:13:08,410
+So you can see here that there are recordings, video and voice,
+
+159
+00:13:08,490 --> 00:13:12,530
+where we actually record some of the self-examination
+
+160
+00:13:12,610 --> 00:13:15,530
+that the children do, both in video and voice.
+
+161
+00:13:15,610 --> 00:13:19,730
+And here we can ask whether it is possible to use these recordings
+
+162
+00:13:19,810 --> 00:13:26,170
+to try to automatically identify symptoms or autistic symptoms.
+
+163
+00:13:26,170 --> 00:13:33,370
+You will hear some of today's lectures, which show that these symptoms can definitely be detected
+
+164
+00:13:33,370 --> 00:13:35,930
+from video and voice recordings.
+
+165
+00:13:37,930 --> 00:13:46,330
+We also collect information from milk bottles about the development and growth of these children.
+
+166
+00:13:46,970 --> 00:13:53,050
+And there, too, we ask if there is, in the information that is collected or in the reports made about milk bottles,
+
+167
+00:13:53,050 --> 00:13:56,050
+and if early signs of autism can be detected there,
+
+168
+00:13:56,130 --> 00:13:58,850
+and here I can tell you that we published some studies
+
+169
+00:13:58,930 --> 00:14:02,450
+that show that there are a few things in the uterus
+
+170
+00:14:02,530 --> 00:14:04,850
+that are done with a few drops of milk that can indicate
+
+171
+00:14:04,930 --> 00:14:07,530
+that the child will eventually be diagnosed with autism.
+
+172
+00:14:08,810 --> 00:14:12,250
+We also collect information on signatures and drugs,
+
+173
+00:14:12,330 --> 00:14:17,930
+and can ask questions about what kind of signatures
+
+174
+00:14:18,010 --> 00:14:21,090
+are given to children with autism, and which children receive signatures,
+
+175
+00:14:21,090 --> 00:14:24,890
+and maybe also what children, what characteristics of those children
+
+176
+00:14:24,970 --> 00:14:29,290
+can indicate that the medical treatment will be more effective
+
+177
+00:14:29,370 --> 00:14:32,850
+or that there will be a risk of side effects.
+
+178
+00:14:33,770 --> 00:14:37,650
+One of the things I like the most about GEBO is our genetic research,
+
+179
+00:14:38,770 --> 00:14:41,530
+where we actually do exome radiation
+
+180
+00:14:42,090 --> 00:14:45,850
+for families that are involved in this research, children and parents,
+
+181
+00:14:46,690 --> 00:14:49,690
+and we are a partner in one of the largest researches in the world
+
+182
+00:14:49,690 --> 00:14:52,690
+to the genetic sequence of autism.
+
+183
+00:14:53,690 --> 00:15:11,730
+We also look, go back, even to the
+
+184
+00:15:11,730 --> 00:15:14,730
+We have published several studies on this subject,
+
+185
+00:15:14,730 --> 00:15:19,730
+and we also have studies in which we follow up after children.
+
+186
+00:15:19,730 --> 00:15:24,730
+All children diagnosed with autism are invited to follow-ups every six months,
+
+187
+00:15:24,730 --> 00:15:27,730
+and we follow up after the development of those children.
+
+188
+00:15:27,730 --> 00:15:34,730
+And then we can ask, since we also have data on the education systems in which the children are located,
+
+189
+00:15:34,730 --> 00:15:38,730
+and also on the different interactions that these children receive,
+
+190
+00:15:38,730 --> 00:15:42,810
+we can ask whether these interventions, these educational platforms,
+
+191
+00:15:42,890 --> 00:15:45,490
+how do they influence the development of children?
+
+192
+00:15:45,570 --> 00:15:49,970
+Does the child advance thanks to them or not? And so on.
+
+193
+00:15:50,050 --> 00:15:54,170
+We have already published several studies there.
+
+194
+00:15:54,250 --> 00:15:58,450
+We can see that the information that is accumulated in our center
+
+195
+00:15:58,530 --> 00:16:02,050
+is very broad and enables many types of research,
+
+196
+00:16:02,130 --> 00:16:06,130
+and there is hardly any other center in the world
+
+197
+00:16:06,130 --> 00:16:09,730
+It is such a limited and representative knowledge of one country.
+
+198
+00:16:11,130 --> 00:16:16,730
+In addition to our research activity, we also do many other activities.
+
+199
+00:16:17,130 --> 00:16:18,930
+Today, for example, this is one example.
+
+200
+00:16:19,330 --> 00:16:22,730
+We have all kinds of conferences that we help in their organization
+
+201
+00:16:22,810 --> 00:16:24,530
+or organize them ourselves.
+
+202
+00:16:24,730 --> 00:16:30,730
+For example, two weeks ago, it was a conference, a month, excuse me,
+
+203
+00:16:30,810 --> 00:16:32,770
+not two weeks, time goes by quickly,
+
+204
+00:16:32,770 --> 00:16:38,770
+A conference on the subject of public policy regarding racism, which we organized together with the ZAO Center and was here at the University.
+
+205
+00:16:38,770 --> 00:16:49,770
+There is our annual scientific conference. In fact, we organize two large conferences this year for the community and another conference for the scientific community in the State of Israel.
+
+206
+00:16:49,770 --> 00:16:56,770
+So our annual conference will take place on the 22nd of February and will again take place here at the University of Ben-Gurion.
+
+207
+00:16:56,770 --> 00:17:02,770
+Anyone who wants to come is welcome to follow us and sign up for the conference and come and sign up for this conference.
+
+208
+00:17:02,770 --> 00:17:07,770
+We have other activities that we actually support in organizations, for example, in their organization,
+
+209
+00:17:07,770 --> 00:17:15,770
+such as the Film Festival, which is also held every year, organized by the Negev Friends Association,
+
+210
+00:17:15,770 --> 00:17:20,770
+and will take place next year in Cinema City.
+
+211
+00:17:20,770 --> 00:17:27,770
+You can see the flyer here, and someone is willing to come.
+
+212
+00:17:27,770 --> 00:17:31,770
+It's a very nice and interesting event.
+
+213
+00:17:31,770 --> 00:17:36,770
+In addition to events and events, we also do professional training.
+
+214
+00:17:36,770 --> 00:17:43,770
+We have a team that actually transmits training to a tool called EDOS,
+
+215
+00:17:43,770 --> 00:17:46,370
+which is the main standard tool
+
+216
+00:17:48,090 --> 00:17:52,770
+that can detect autistic symptoms in a standard way
+
+217
+00:17:52,850 --> 00:17:58,250
+and can help to identify children on the spectrum.
+
+218
+00:17:58,730 --> 00:18:03,970
+So far, we have passed, over the years, 10 different tests
+
+219
+00:18:04,050 --> 00:18:06,650
+and have managed to identify over 200 clinical people
+
+220
+00:18:07,530 --> 00:18:11,250
+using the EDOS tool.
+
+221
+00:18:11,250 --> 00:18:18,250
+And we still have a lot of activities, I will not go into all of them, the time is short and we want to get to the topic of the conference.
+
+222
+00:18:18,250 --> 00:18:26,250
+Only those who are interested in following up on all these activities of the Center, both the research and the community,
+
+223
+00:18:26,250 --> 00:18:32,250
+it is recommended to follow up on our website, there are instructions on the activities.
+
+224
+00:18:32,250 --> 00:18:40,250
+This is our website, you can also type in Google autism Israel and it will pop up for you in one of the first, or the first.
+
+225
+00:18:40,250 --> 00:18:45,250
+And we also have a very active Facebook page, where there are also updates regarding our activities.
+
+226
+00:18:45,250 --> 00:18:49,250
+You are invited to download this QR code and it will open the site for you.
+
+227
+00:18:49,250 --> 00:18:54,250
+And there you will also find many more activities.
+
+228
+00:18:54,250 --> 00:19:01,250
+And the last thing, I would like to thank all the people here.
+
+229
+00:19:01,250 --> 00:19:05,250
+As you can see in this picture, these are the people who are actually the framework,
+
+230
+00:19:05,250 --> 00:19:09,850
+the branch, the branch of our autism center,
+
+231
+00:19:09,930 --> 00:19:13,410
+of our autism center's management team,
+
+232
+00:19:13,490 --> 00:19:17,650
+which actually help and advance
+
+233
+00:19:17,730 --> 00:19:20,890
+all the activities that I have presented today.
+
+234
+00:19:21,850 --> 00:19:26,010
+That's it. I haven't gone too far.
+
+235
+00:19:26,090 --> 00:19:31,130
+I hope that we will all have a very interesting conference today,
+
+236
+00:19:31,210 --> 00:19:34,290
+and I'm sure it will be interesting, I hope it will be interesting too.
+
+237
+00:19:35,250 --> 00:19:38,810
+And I would like to invite Prof. Gal Mehiri,
+
+238
+00:19:39,850 --> 00:19:43,450
+who is the director of our center
+
+239
+00:19:44,250 --> 00:19:50,010
+and the director of the psychiatry unit for children and young people,
+
+240
+00:19:50,210 --> 00:19:51,890
+Children and Young People in Soroka,
+
+241
+00:19:52,490 --> 00:19:54,810
+a friend and partner in the establishment of our center,
+
+242
+00:19:54,890 --> 00:19:58,050
+to present the first session of the conference.
+
+243
+00:20:00,420 --> 00:20:05,500
+Good morning. Thank you very much, Idan, for the event
+
+244
+00:20:05,500 --> 00:20:09,500
+and thank you for the long-term cooperation.
+
+245
+00:20:09,500 --> 00:20:12,500
+It's really exciting to see you here, first of all,
+
+246
+00:20:12,500 --> 00:20:16,500
+but also to hear and see here on the screen
+
+247
+00:20:16,500 --> 00:20:21,500
+all the recent years and all the things we have done together.
+
+248
+00:20:21,500 --> 00:20:24,500
+And after all the advancements,
+
+249
+00:20:24,500 --> 00:20:28,500
+we are very happy to open the opening ceremony
+
+250
+00:20:28,500 --> 00:20:31,500
+and the scientific program of this day.
+

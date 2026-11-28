@@ -1,0 +1,740 @@
+1
+00:00:06,420 --> 00:00:11,420
+I would like to invite our next speaker, Adi Rodriguez-Barnea,
+
+2
+00:00:11,420 --> 00:00:17,420
+who has been a partner at the National Center for many years.
+
+3
+00:00:17,420 --> 00:00:19,420
+Adi is the mother of two children with autism.
+
+4
+00:00:19,420 --> 00:00:23,420
+She is a medical expert and a social activist.
+
+5
+00:00:23,420 --> 00:00:26,420
+She is the founder of Amutat Chavarim in the Negev.
+
+6
+00:00:26,420 --> 00:00:30,420
+And we saw earlier, and maybe you will tell us at the end,
+
+7
+00:00:30,420 --> 00:00:35,420
+about the film festival Amutat is holding in November.
+
+8
+00:00:35,420 --> 00:00:39,420
+Thank you very much for the words, Hamot.
+
+9
+00:00:39,420 --> 00:00:46,420
+We are still in a conference on autism and AI, but before I talk to you about algorithms and technology,
+
+10
+00:00:46,420 --> 00:00:50,420
+I want to start from the most human and physiological basis.
+
+11
+00:00:50,420 --> 00:00:58,420
+Our children, all the parents here in the audience, especially you, but not only, imagine that you feel pain,
+
+12
+00:00:58,420 --> 00:01:07,110
+but you don't have the words or the body language to tell it to someone.
+
+13
+00:01:07,110 --> 00:01:16,110
+Please note that your pain is expressed in self-harm or aggression against others because it is the only means of communication that invites you.
+
+14
+00:01:16,110 --> 00:01:24,110
+Think about yourselves, trying to spend a day at work with terrible headaches or after a week's rest.
+
+15
+00:01:24,110 --> 00:01:26,110
+Sounds impossible, right?
+
+16
+00:01:26,110 --> 00:01:31,110
+So this is the daily reality of many children with autism, too many.
+
+17
+00:01:31,110 --> 00:01:42,450
+So, your child doesn't react, doesn't react to the behavior of the challenge just like that, because he has autism.
+
+18
+00:01:42,450 --> 00:01:48,450
+His behavior, many times, with his only means of communication, is to say, it hurts me.
+
+19
+00:01:48,450 --> 00:01:53,450
+And in the next 15 minutes, we will understand together how the scientific research covers this,
+
+20
+00:01:53,450 --> 00:01:59,450
+and how AI can help us finally listen to children.
+
+21
+00:01:59,450 --> 00:02:06,450
+So my research is actually not a research with tests or something like that in contrast to what is shown here today.
+
+22
+00:02:06,450 --> 00:02:14,450
+It is a summary article that deals with these behaviors and, in fact, how we can really listen and understand what is behind the behaviors.
+
+23
+00:02:14,450 --> 00:02:17,450
+Later, if anyone wants, I will send him a link to the full article.
+
+24
+00:02:17,450 --> 00:02:19,450
+That's it, let's start.
+
+25
+00:02:19,450 --> 00:02:23,450
+So, let's start with where was it?
+
+26
+00:02:23,450 --> 00:02:30,450
+Dr. Leo Kanner, even though more than 70 years have passed since Dr. Leo Kanner published the article
+
+27
+00:02:30,450 --> 00:02:38,450
+his way through A-Sham in 1943, which first defined autism as a self-destructive disorder in children,
+
+28
+00:02:38,450 --> 00:02:45,450
+his influence on the world of research and the world of treatment for autism is still resonating to this day.
+
+29
+00:02:45,450 --> 00:02:52,450
+What do I mean? Eleven children in Kanner's research, their behavioral and external characteristics
+
+30
+00:02:52,450 --> 00:02:55,450
+and the external ones, are still at the forefront of the stage,
+
+31
+00:02:55,450 --> 00:03:00,450
+although Kanner is right to describe in detail the medical problems of each of them.
+
+32
+00:03:00,450 --> 00:03:04,450
+It is true that today, at least in Israel, there is still no reference to the medical error
+
+33
+00:03:04,450 --> 00:03:09,450
+of the diagnosis of autism and the level of diagnosis, and this is very disappointing to me,
+
+34
+00:03:09,450 --> 00:03:14,450
+and it raises the question, is it a behavioral disorder?
+
+35
+00:03:14,450 --> 00:03:16,450
+Is it a psychological disorder?
+
+36
+00:03:16,450 --> 00:03:23,450
+So I think that by 2026 we already know that the answer is no.
+
+37
+00:03:23,450 --> 00:03:29,450
+More and more academic publications and guides choose to describe autism
+
+38
+00:03:29,450 --> 00:03:32,450
+as a heterogeneous group of neurodevelopmental situations.
+
+39
+00:03:32,450 --> 00:03:39,450
+Even a new image was born, autism, and I mean the fact that children with autism
+
+40
+00:03:39,450 --> 00:03:46,450
+suffer from significantly higher levels of medical problems than the general population.
+
+41
+00:03:46,450 --> 00:03:51,450
+And I would like, as a mother, first of all, and also as a researcher and as a volunteer,
+
+42
+00:03:51,450 --> 00:03:57,450
+to really break this paradigm that frames autism in the field of psychiatry,
+
+43
+00:03:57,450 --> 00:04:00,450
+the field of Kanner's development, although it is already clear to everyone
+
+44
+00:04:00,450 --> 00:04:06,450
+that this is a complex medical situation that requires a wide range of clinical trials.
+
+45
+00:04:08,450 --> 00:04:10,450
+Oh, I'm sorry.
+
+46
+00:04:10,450 --> 00:04:12,450
+Now I figured out the question, I'm sorry.
+
+47
+00:04:12,450 --> 00:04:19,450
+So when was the last time you heard from a teacher or a doctor, or even from yourself, the sentence
+
+48
+00:04:19,450 --> 00:04:24,450
+Well, it's because of autism. The child doesn't sleep well and again he has a cold.
+
+49
+00:04:24,450 --> 00:04:28,450
+Oh, the head is stuck in the floor again. Well, it's autism.
+
+50
+00:04:28,450 --> 00:04:33,450
+This phenomenon is called diagnostic diagnosis, or in English, diagnostic overshadowing.
+
+51
+00:04:33,450 --> 00:04:38,450
+It refers to the phenomenon in which the diagnosis of autism or any other diagnosis
+
+52
+00:04:38,450 --> 00:04:42,950
+and the other way around, it creates a huge shadow over the other symptoms of the child with autism,
+
+53
+00:04:42,950 --> 00:04:47,950
+the physiological symptoms, and actually causes us to develop real medical problems.
+
+54
+00:04:47,950 --> 00:04:51,950
+This is a tendency that exists both among parents, both among professionals, and among doctors,
+
+55
+00:04:51,950 --> 00:04:57,950
+and the result is actually a continuous and terrible suffering of our children,
+
+56
+00:04:57,950 --> 00:05:00,950
+who are simply not suitable for proper medical treatment.
+
+57
+00:05:00,950 --> 00:05:06,450
+And the cognitive change that we have to make is to go from fighting behavior
+
+58
+00:05:06,450 --> 00:05:10,450
+to treat it as a clinical sign of pain.
+
+59
+00:05:10,450 --> 00:05:13,450
+So, two small examples, just to sort things out.
+
+60
+00:05:13,450 --> 00:05:17,450
+A child suffering, for example, from PANS, which is a neuro-immunological condition
+
+61
+00:05:17,450 --> 00:05:22,450
+that is expressed in a sudden appearance of psychiatric and behavioral symptoms.
+
+62
+00:05:22,450 --> 00:05:24,450
+Excuse me.
+
+63
+00:05:24,450 --> 00:05:29,450
+They may receive psychiatric pills and even get to the hospital
+
+64
+00:05:29,450 --> 00:05:31,450
+instead of antibiotic treatment.
+
+65
+00:05:31,450 --> 00:05:37,450
+It's very simple. Or children who have polycystic fibroids,
+
+66
+00:05:37,450 --> 00:05:40,450
+which is a very hot topic at the moment, so I said I have to bring this example.
+
+67
+00:05:40,450 --> 00:05:45,450
+They are likely to reach a state of non-sufficiency of polycystic fibroids for a long time.
+
+68
+00:05:45,450 --> 00:05:48,450
+Because of these fibroids, the polycystic fibroids do not reach the brain.
+
+69
+00:05:48,450 --> 00:05:53,450
+And over time, they can develop, because of this, epilepsy, which is a medicine for drugs.
+
+70
+00:05:53,450 --> 00:05:57,450
+All of this could have been prevented, if only they had received polycystic fibroids,
+
+71
+00:05:57,450 --> 00:06:00,450
+which is the active form of polycystic fibroids, in a suitable way.
+
+72
+00:06:00,450 --> 00:06:04,450
+What are those medical problems that I've been talking about for a few beautiful minutes?
+
+73
+00:06:04,450 --> 00:06:09,450
+We'll start with the most common problems, the problems with the digestive system, the so-called GI problems.
+
+74
+00:06:09,450 --> 00:06:12,450
+Up to 91% of children suffer from these problems.
+
+75
+00:06:12,450 --> 00:06:18,450
+Already in 2017, a professional panel of doctors, gastroenterologists, who work in children's medicine,
+
+76
+00:06:18,450 --> 00:06:23,450
+simply published guidelines on how to identify behaviors, how to identify disorders, sorry,
+
+77
+00:06:23,450 --> 00:06:28,450
+disorders in the digestive system of children with autism through all kinds of behaviors.
+
+78
+00:06:28,450 --> 00:06:35,450
+This is how they express their anxiety, stomach aches or any other illness related to digestive disorders.
+
+79
+00:06:35,450 --> 00:06:39,450
+The scale is really huge, you can see it on the screen here, I will not mention the list.
+
+80
+00:06:39,450 --> 00:06:43,450
+Later you can see the presentation on the website of the National Center.
+
+81
+00:06:43,450 --> 00:06:50,450
+In addition, children with autism suffer much more, in contrast to the general population, from migraines and headaches,
+
+82
+00:06:50,450 --> 00:06:58,450
+and emotional and communication problems are very, very important to identify these disorders.
+
+83
+00:06:58,450 --> 00:07:04,730
+In addition to epilepsy, which we all know how much of autism is affected,
+
+84
+00:07:04,730 --> 00:07:09,730
+between 8 and 30 percent of children suffer from autism as well, but not from epilepsy,
+
+85
+00:07:09,730 --> 00:07:12,730
+but from semi-epileptic attacks, which is called SED.
+
+86
+00:07:12,730 --> 00:07:16,730
+It is expressed as a severe disease in the space, lack of awareness, what is happening around,
+
+87
+00:07:16,730 --> 00:07:21,330
+around, crying attacks, or laughing and moaning that come from nowhere, or
+
+88
+00:07:21,330 --> 00:07:25,730
+repetitive behaviors, all these things usually lead to automatic autism,
+
+89
+00:07:25,730 --> 00:07:29,730
+because it's very suitable for everything we all have in our heads, but many times it's actually
+
+90
+00:07:29,730 --> 00:07:33,730
+attacks like these that can be treated, by the way.
+
+91
+00:07:33,730 --> 00:07:39,730
+It's hard to recover, it's hard to keep up with the sleep cycle, it's very, very common
+
+92
+00:07:39,730 --> 00:07:44,730
+among children with autism, everyone who has a child with autism here knows this,
+
+93
+00:07:44,730 --> 00:07:48,170
+And research shows that there is a link between the damage to the digestive system,
+
+94
+00:07:48,250 --> 00:07:50,970
+to the damage to the sleep system, and even to the substance of autism.
+
+95
+00:07:51,050 --> 00:07:52,810
+This is a crucial cycle.
+
+96
+00:07:52,890 --> 00:07:55,610
+The damage to the digestive system contributes to sleep disorders
+
+97
+00:07:55,690 --> 00:07:59,730
+that negatively affect behavior and the return of the fetus.
+
+98
+00:07:59,810 --> 00:08:04,250
+It won't stop until we start listening to the children's behavior
+
+99
+00:08:04,330 --> 00:08:07,530
+and really start to diagnose and treat.
+
+100
+00:08:07,610 --> 00:08:09,850
+There is no treatment without, first of all, diagnosis
+
+101
+00:08:09,930 --> 00:08:12,810
+and without this very important heart rate.
+
+102
+00:08:12,810 --> 00:08:17,810
+For example, PANS, which I talked about earlier, is a very, very widespread infection in the immune system,
+
+103
+00:08:17,810 --> 00:08:22,810
+which is much more common among children with autism than children without autism.
+
+104
+00:08:22,810 --> 00:08:40,810
+And it really fits with the data that at least 70% of children suffer from one or more psychiatric infections,
+
+105
+00:08:40,810 --> 00:08:48,810
+and it's a very shocking data, and it's impossible not to say how many of these children actually got sick in their pants and didn't wake up.
+
+106
+00:08:48,810 --> 00:08:51,810
+Because it's psychiatric, and it looks like part of autism.
+
+107
+00:08:51,810 --> 00:08:53,810
+Oh, five minutes, that's a lot.
+
+108
+00:08:53,810 --> 00:08:55,810
+Okay, so I'll try this really quickly.
+
+109
+00:08:55,810 --> 00:09:01,810
+The metabolism of creatinine, creatinine, polyethylene, and B12 is very, very common in autism.
+
+110
+00:09:01,810 --> 00:09:03,810
+Up to 80% of children suffer.
+
+111
+00:09:03,810 --> 00:09:05,810
+It looks less and less in these behaviors.
+
+112
+00:09:05,810 --> 00:09:07,810
+Here I will run a little faster.
+
+113
+00:09:07,810 --> 00:09:18,810
+So I will show you a small sample from the article about a list of behavioral behaviors and potential health problems related to them.
+
+114
+00:09:18,810 --> 00:09:21,810
+We are a bit slow because there is no time.
+
+115
+00:09:21,810 --> 00:09:27,810
+And the question that every professional doctor should ask himself is whether we are listening.
+
+116
+00:09:27,810 --> 00:09:30,810
+If behavioral behaviors are really a form of communication, are we listening?
+
+117
+00:09:30,810 --> 00:09:32,810
+So let's move on.
+
+118
+00:09:32,810 --> 00:09:38,810
+The parents, you see the behavior of these challenges every day, you are the scientists of your children's field,
+
+119
+00:09:38,810 --> 00:09:43,810
+but even we sometimes do not understand that behavior is not the problem, it is actually the means of communication,
+
+120
+00:09:43,810 --> 00:09:49,810
+and we are actually the ones who need to explain and understand what it means and what the child is really going through.
+
+121
+00:09:49,810 --> 00:09:56,810
+So if there is this knowledge, how is it that it is so difficult to receive treatment and diagnosis in reality, in the field, in the hospital, in the hospital?
+
+122
+00:09:56,810 --> 00:10:01,810
+So there are a few reasons, anyone who tries to bring a child to a blood test or even to a physiological test with the doctor,
+
+123
+00:10:01,810 --> 00:10:05,810
+In the case of doctors, children with autism, of course, it's very, very difficult to do that.
+
+124
+00:10:05,810 --> 00:10:08,810
+The child is objecting, there are problems with emotional development, there are problems with communication.
+
+125
+00:10:08,810 --> 00:10:13,810
+Children's doctors don't actually pass any Jewish training that teaches them how to identify
+
+126
+00:10:13,810 --> 00:10:18,810
+the non-typical symptoms in children with autism.
+
+127
+00:10:18,810 --> 00:10:21,810
+All kinds of medical problems arise, so there is a lack of awareness among doctors.
+
+128
+00:10:21,810 --> 00:10:25,810
+There is a problem with the technique to bring the child himself, and there is also a problem with time.
+
+129
+00:10:25,810 --> 00:10:29,810
+We go to the doctor, we have ten minutes to talk to him about the child.
+
+130
+00:10:29,810 --> 00:10:36,810
+the child, even if the parents regret all the frustration, the doctor does not have time to pass on all this information and really give some insights.
+
+131
+00:10:36,810 --> 00:10:47,970
+And this is exactly where the
+
+132
+00:10:47,970 --> 00:10:51,650
+who really come and join the community to help.
+
+133
+00:10:51,730 --> 00:10:54,290
+I won't dwell on all the examples here, because we don't have time.
+
+134
+00:10:54,370 --> 00:10:57,490
+I just want to say that these tools are really amazing,
+
+135
+00:10:57,570 --> 00:11:01,410
+but they focus more on the control of drugs and parenting,
+
+136
+00:11:01,490 --> 00:11:03,890
+and the lack of communication between parents' parents
+
+137
+00:11:03,970 --> 00:11:05,610
+to focus on clinical testing.
+
+138
+00:11:05,690 --> 00:11:10,610
+And on this topic, Otizmed, the tool that I intend to develop,
+
+139
+00:11:10,690 --> 00:11:12,810
+is actually going to talk about this topic.
+
+140
+00:11:12,890 --> 00:11:15,890
+Otizmed is a platform that has not yet been developed.
+
+141
+00:11:15,890 --> 00:11:19,130
+In the first stages of adoption, I will be happy to help you,
+
+142
+00:11:19,210 --> 00:11:22,050
+Regan will talk about it later, it is very, very simple.
+
+143
+00:11:22,130 --> 00:11:26,250
+I want to take the studies of parents, which is really a gold medal,
+
+144
+00:11:26,330 --> 00:11:29,450
+and turn it into medical knowledge for life.
+
+145
+00:11:29,530 --> 00:11:30,610
+So how does it work?
+
+146
+00:11:30,690 --> 00:11:33,370
+The parent studies the app in a simple and friendly way
+
+147
+00:11:33,450 --> 00:11:34,810
+about the child's behavior.
+
+148
+00:11:34,890 --> 00:11:36,610
+The system knows, with the help of AI,
+
+149
+00:11:36,690 --> 00:11:39,450
+to analyze the drawings, the deep designs,
+
+150
+00:11:39,530 --> 00:11:45,570
+and to divide between behaviors and potential medical problems,
+
+151
+00:11:45,570 --> 00:11:50,130
+and a short clinical report based on a specific scenario
+
+152
+00:11:50,210 --> 00:11:52,930
+that the parent can present to the children's doctor
+
+153
+00:11:53,010 --> 00:11:55,410
+so that they can immediately act accordingly
+
+154
+00:11:55,490 --> 00:11:59,730
+and decide whether to treat other experts and so on.
+
+155
+00:11:59,810 --> 00:12:02,770
+This is just a small visual example.
+
+156
+00:12:02,850 --> 00:12:06,730
+So here I am really going through the process.
+
+157
+00:12:06,810 --> 00:12:09,730
+I hope all the parents here in the audience
+
+158
+00:12:09,810 --> 00:12:12,450
+who have survived this day to this point will help you.
+
+159
+00:12:12,530 --> 00:12:15,530
+I hope you will join our pilots
+
+160
+00:12:15,570 --> 00:12:20,570
+your knowledge, your voice is really golden, from my point of view,
+
+161
+00:12:20,570 --> 00:12:23,570
+and it is very important for me that as many people as possible join,
+
+162
+00:12:23,570 --> 00:12:26,570
+so that we can characterize it in the best possible way.
+
+163
+00:12:26,570 --> 00:12:29,570
+The development is supposed to start in the coming months,
+
+164
+00:12:29,570 --> 00:12:33,570
+and your knowledge and your experience will help me a lot.
+
+165
+00:12:33,570 --> 00:12:40,570
+I entered QR code for the article, so anyone who wants to see the full article in Hebrew is welcome.
+
+166
+00:12:40,570 --> 00:12:42,570
+It was important for me to publish it in Hebrew.
+
+167
+00:12:42,570 --> 00:12:47,570
+I'll give you a moment to record this, and finally, I know I'm running out of time,
+
+168
+00:12:47,570 --> 00:12:52,570
+I just want to say that the message that is most important to me is that you go home from this lecture.
+
+169
+00:12:52,570 --> 00:12:57,570
+Don't assume that it's just because of autism. There's a reason for every behavior.
+
+170
+00:12:57,570 --> 00:12:59,570
+There's a reason for every behavior.
+
+171
+00:12:59,570 --> 00:13:03,570
+So this is really a brief summary of everything I've talked about,
+
+172
+00:13:03,570 --> 00:13:06,570
+about medical problems and behaviors.
+
+173
+00:13:06,570 --> 00:13:08,570
+That's all. Thank you very much.
+
+174
+00:13:08,570 --> 00:13:14,570
+Thank you very much. You are invited to make a connection with me for cooperation and everything else.
+
+175
+00:13:14,570 --> 00:13:18,570
+I am happy to invite all of you, and please watch this at your own time,
+
+176
+00:13:18,570 --> 00:13:22,570
+to the Colnua Film Festival in the order of the seventh in the number.
+
+177
+00:13:22,570 --> 00:13:27,570
+It will take place at Cinema City, Thursday, November 12, at 6 p.m.
+
+178
+00:13:27,570 --> 00:13:31,570
+I personally chose the films. They are all high-end awards.
+
+179
+00:13:31,570 --> 00:13:40,570
+There are 13 clips, one documentary, and one Shai Avivi that will talk to the viewers about the great film he is covering, an Israeli film, here we are.
+
+180
+00:13:40,570 --> 00:13:44,570
+All the details can be found on the website of the Negev Friends Association.
+
+181
+00:13:44,570 --> 00:13:50,570
+There is a QR code that you can download, I hope you succeed because it is a bit small, to sign up.
+
+182
+00:13:50,570 --> 00:13:53,570
+Or simply search for us on Google and sign up.
+
+183
+00:13:53,570 --> 00:13:57,570
+I will be very happy to see you all at the festival, it will be an unforgettable event.
+
+184
+00:13:57,570 --> 00:14:04,570
+Thank you to the National Center, who is a great partner in this project and has been with us hand in hand for many, many years.
+
+185
+00:14:04,570 --> 00:14:05,570
+Thank you very much.
+

@@ -1,0 +1,976 @@
+1
+00:00:06,420 --> 00:00:14,420
+I would like to invite our next speaker, Prof. Yaniv Zigel, who is a member of the Biorhefuit Division of Research,
+
+2
+00:00:14,420 --> 00:00:18,420
+Head of the Research Institute for the Loss of Physiological Odds, and what you did not know about him,
+
+3
+00:00:18,420 --> 00:00:26,420
+that he is also a musician, a singer, you can find some of his songs on Spotify, I really recommend. Yaniv?
+
+4
+00:00:26,420 --> 00:00:34,420
+So I am Yaniv, from the Biorhefuit Division of Research, and I have a research institute for the Loss of Biorhefuit Odds
+
+5
+00:00:34,420 --> 00:00:41,420
+in the field of biophysical medicine here, where we are actually studying and developing algorithms,
+
+6
+00:00:41,420 --> 00:00:50,420
+a program for the loss of physiological factors for a variety of issues in the field of biophysical medicine.
+
+7
+00:00:50,420 --> 00:00:57,420
+What are physiological factors? These are part of it, and today we will focus on speech,
+
+8
+00:00:57,420 --> 00:01:01,420
+and not just in speech, in autism in speech, right?
+
+9
+00:01:01,420 --> 00:01:05,420
+In addition to the study on autism,
+
+10
+00:01:05,420 --> 00:01:07,420
+it is more correct to mention the substance of autism
+
+11
+00:01:07,420 --> 00:01:08,420
+with the help of this speech,
+
+12
+00:01:08,420 --> 00:01:10,420
+we have a number of other studies
+
+13
+00:01:10,420 --> 00:01:11,420
+that we did in recent years
+
+14
+00:01:11,420 --> 00:01:14,420
+and I really don't have time to talk about them today.
+
+15
+00:01:14,420 --> 00:01:16,420
+So in our study,
+
+16
+00:01:16,420 --> 00:01:19,420
+we are interested in the collection of the substance of autism
+
+17
+00:01:19,420 --> 00:01:22,420
+with the help of children's speech recordings.
+
+18
+00:01:22,420 --> 00:01:24,420
+The idea is that we want to find
+
+19
+00:01:24,420 --> 00:01:28,420
+of autism that are present in the language of speech.
+
+20
+00:01:28,420 --> 00:01:33,420
+So I don't have to tell you in this conference what autism is,
+
+21
+00:01:33,420 --> 00:01:37,420
+but I have to remind you that there are usually two main areas.
+
+22
+00:01:37,420 --> 00:01:44,420
+This issue of social communication with the environment
+
+23
+00:01:44,420 --> 00:01:49,420
+and behavior and areas of interest that are repetitive and fragmented.
+
+24
+00:01:49,420 --> 00:01:53,420
+These things are likely to be encountered in speech itself.
+
+25
+00:01:53,420 --> 00:01:58,020
+Most children with autism speak in a different way than usual.
+
+26
+00:01:58,220 --> 00:02:01,420
+The spectrum is very broad and difficult to describe,
+
+27
+00:02:01,620 --> 00:02:05,420
+but it can range from no speech at all
+
+28
+00:02:05,620 --> 00:02:09,420
+to certain changes in intonation or prosodics,
+
+29
+00:02:09,620 --> 00:02:13,620
+such as the accentuation of certain tones,
+
+30
+00:02:13,820 --> 00:02:17,220
+and connections come out of the mouth, sometimes also returns to sentences,
+
+31
+00:02:17,420 --> 00:02:18,820
+which is called ecolalia.
+
+32
+00:02:18,820 --> 00:02:30,820
+So, the ADOS test has already been presented here, and we took recordings from the ADOS tests that were conducted here.
+
+33
+00:02:30,820 --> 00:02:36,820
+More correctly, in Soroka, there was a room there that I think has been torn down in the meantime.
+
+34
+00:02:36,820 --> 00:02:43,820
+And the ADOS test really is divided into two parts, the social effect, the social effect, the S.A.
+
+35
+00:02:43,820 --> 00:02:47,820
+I'll get to that later, also in the explanation of the speech,
+
+36
+00:02:47,820 --> 00:02:50,820
+and a poor and repetitive behavior.
+
+37
+00:02:50,820 --> 00:02:56,820
+Restrictive and repetitive behavior, RRB.
+
+38
+00:02:56,820 --> 00:02:59,820
+So, the ADDOS scale is between 0 and 30,
+
+39
+00:02:59,820 --> 00:03:04,820
+because 30 is very severe, and 0 is an aneurysm.
+
+40
+00:03:04,820 --> 00:03:09,820
+The range, if I'm not mistaken, is in the 8th area.
+
+41
+00:03:09,820 --> 00:03:14,820
+This was done with the help of LADOS test modules.
+
+42
+00:03:14,820 --> 00:03:16,820
+There are different modules.
+
+43
+00:03:16,820 --> 00:03:18,820
+This is an example of one of the modules,
+
+44
+00:03:18,820 --> 00:03:21,820
+which are tested by the nurse or the nurse
+
+45
+00:03:21,820 --> 00:03:24,820
+who performs this test in front of the child
+
+46
+00:03:24,820 --> 00:03:26,820
+for about 45 minutes,
+
+47
+00:03:26,820 --> 00:03:28,820
+which they play with the child.
+
+48
+00:03:28,820 --> 00:03:31,820
+And you can see that the speech
+
+49
+00:03:31,820 --> 00:03:34,820
+entered a lot of spheres here.
+
+50
+00:03:34,820 --> 00:03:36,820
+For example, the quality of the social response,
+
+51
+00:03:36,820 --> 00:03:40,820
+from the point of view of social media and so on.
+
+52
+00:03:40,820 --> 00:03:44,820
+There are things here that are related to speech that can definitely be recorded.
+
+53
+00:03:44,820 --> 00:03:49,820
+Here's an example of some kind of recording.
+
+54
+00:03:49,820 --> 00:03:53,820
+Here the business will start to be a little more technical,
+
+55
+00:03:53,820 --> 00:03:56,820
+I'm an engineer, I'm a salesman, I always sell on it,
+
+56
+00:03:56,820 --> 00:03:59,820
+even though I don't really need to sell.
+
+57
+00:03:59,820 --> 00:04:09,430
+Okay, up here you see the sound of the recording.
+
+58
+00:04:09,430 --> 00:04:13,430
+There is the clinical thinking, you know, if you know what I mean.
+
+59
+00:04:13,430 --> 00:04:18,430
+The child, again, you see here the speaker and the basic framework.
+
+60
+00:04:18,430 --> 00:04:25,430
+The speaker, that is, if we want to develop an algorithm that separates the speakers,
+
+61
+00:04:25,430 --> 00:04:29,430
+in this case the red is the child and the blue is the therapist,
+
+62
+00:04:29,430 --> 00:04:32,430
+it can be performed using algorithms to learn the same speech,
+
+63
+00:04:32,430 --> 00:04:36,430
+and also machine learning, what is now called AI.
+
+64
+00:04:36,430 --> 00:04:41,430
+The basic pattern is one of the most important acoustic features in speech,
+
+65
+00:04:41,430 --> 00:04:44,430
+the pattern of the vocal cords.
+
+66
+00:04:44,430 --> 00:04:47,430
+You can see in this case, the laser here is not working.
+
+67
+00:04:47,430 --> 00:04:54,430
+The child, the patterns, are fixed by the therapist.
+
+68
+00:04:54,430 --> 00:04:59,430
+In this case it is the 300th, and in the 200th it is something else.
+
+69
+00:04:59,430 --> 00:05:02,430
+It is quite characteristic, again, the spectrum is wide,
+
+70
+00:05:02,430 --> 00:05:06,590
+And we can take, if we focus on the child's voice,
+
+71
+00:05:06,670 --> 00:05:08,670
+find acoustic characteristics,
+
+72
+00:05:08,750 --> 00:05:11,430
+like, for example, a basic pitch.
+
+73
+00:05:11,510 --> 00:05:12,750
+By the way, there are a lot of pitches.
+
+74
+00:05:12,830 --> 00:05:14,830
+But the basic pitch is the melody,
+
+75
+00:05:14,910 --> 00:05:16,670
+the notes of the voice, their change.
+
+76
+00:05:16,750 --> 00:05:19,950
+You see, it changes with time, it's not a fixed pitch.
+
+77
+00:05:21,670 --> 00:05:24,750
+Additional acoustic characteristics, like, for example, the power.
+
+78
+00:05:24,830 --> 00:05:28,270
+How the power changes, changes over time, how it changes.
+
+79
+00:05:28,350 --> 00:05:31,310
+Can we take these acoustic characteristics
+
+80
+00:05:31,310 --> 00:05:36,950
+and build a system that will automatically leave a substance of autism.
+
+81
+00:05:37,070 --> 00:05:42,310
+This is what we want to do with the help of all kinds of projects that we have done in the past.
+
+82
+00:05:42,430 --> 00:05:47,110
+There are also studies from the past, and we have also seen that many times
+
+83
+00:05:47,230 --> 00:05:52,430
+we can see differences between neurotypicals and autistic children,
+
+84
+00:05:52,550 --> 00:05:55,750
+for example, in the speed of speech, again, a wide spectrum,
+
+85
+00:05:55,870 --> 00:05:59,390
+but it is lower for autistic children, longer, shorter sentences,
+
+86
+00:05:59,390 --> 00:06:04,990
+The power of speech is higher and the difference is higher among autistic children.
+
+87
+00:06:05,070 --> 00:06:07,070
+Ecolalia, the return to words or expressions.
+
+88
+00:06:07,150 --> 00:06:10,910
+And the basic standard is usually higher and the difference is higher.
+
+89
+00:06:10,990 --> 00:06:17,390
+And I'll add here that recently we also examined the issue of crying and yelling.
+
+90
+00:06:17,470 --> 00:06:19,550
+I hope I'll have time to show you.
+
+91
+00:06:19,630 --> 00:06:23,710
+We published an article about this about two or three weeks ago.
+
+92
+00:06:23,790 --> 00:06:28,590
+So, as an example, I say the word six.
+
+93
+00:06:28,590 --> 00:06:32,110
+In this case, if I zoom in, the whole transition is a bit different.
+
+94
+00:06:32,190 --> 00:06:33,870
+But there are two types of transitions.
+
+95
+00:06:33,950 --> 00:06:36,590
+Not all of them have a pitch, a basic order,
+
+96
+00:06:36,670 --> 00:06:38,750
+because not all of them have a pitch.
+
+97
+00:06:38,830 --> 00:06:43,150
+For example, S, S, or Samech, more correctly, Fonema, S.
+
+98
+00:06:43,230 --> 00:06:44,550
+It looks quite accurate.
+
+99
+00:06:44,630 --> 00:06:46,150
+The pitch of the voices isn't used here.
+
+100
+00:06:46,230 --> 00:06:47,790
+The pitch of the voices isn't heard.
+
+101
+00:06:47,870 --> 00:06:51,430
+And a transition like E, for example, which is a vocal transition,
+
+102
+00:06:51,510 --> 00:06:53,470
+then yes, the pitch of the voices is used here.
+
+103
+00:06:53,550 --> 00:06:55,070
+You can see that it's almost repetitive.
+
+104
+00:06:55,070 --> 00:07:02,070
+You can measure the time of the return, one by one, that's the pitch, that's the basic order,
+
+105
+00:07:02,070 --> 00:07:08,220
+what we call fundamental frequency, and usually measured in hertz.
+
+106
+00:07:08,220 --> 00:07:13,220
+A technical mistake, but I did my best.
+
+107
+00:07:13,220 --> 00:07:18,220
+You can take another example here, for example, if we take two types of children,
+
+108
+00:07:18,220 --> 00:07:24,220
+one with myelotism and one with sevirotism, and we will only cut the child's limbs,
+
+109
+00:07:24,220 --> 00:07:26,940
+we'll take out all the rest and we'll play together
+
+110
+00:07:26,940 --> 00:07:30,260
+you'll be able to hear some differences in the pitch and in the energy
+
+111
+00:07:30,260 --> 00:07:34,560
+this is addos 6
+
+112
+00:07:34,560 --> 00:07:40,720
+I don't have it
+
+113
+00:07:40,720 --> 00:07:43,840
+the age is very young, I don't remember in this case what the age was
+
+114
+00:07:43,840 --> 00:07:46,840
+wait
+
+115
+00:07:46,840 --> 00:07:48,840
+nice
+
+116
+00:07:48,840 --> 00:07:50,840
+not nice
+
+117
+00:07:50,840 --> 00:07:52,040
+I'll try to play it
+
+118
+00:07:52,040 --> 00:07:54,640
+and addos 19, relatively high
+
+119
+00:07:54,640 --> 00:08:05,050
+I think you can hear the difference
+
+120
+00:08:05,050 --> 00:08:14,050
+And they also hear more of a kind of crying and screaming, which is also found, which is the last thing we checked.
+
+121
+00:08:14,050 --> 00:08:22,050
+I don't have time to go over all these things here, but as we said, we developed all kinds of algorithms with the help of all kinds of students.
+
+122
+00:08:22,050 --> 00:08:31,050
+We developed acoustic characteristics, such as the basic order, such as power, and documents that are called formats in speech, and additional characteristics.
+
+123
+00:08:31,050 --> 00:08:35,050
+and our goal was to develop a system that captures the voices of speech,
+
+124
+00:08:35,050 --> 00:08:37,050
+finds unique speech characteristics,
+
+125
+00:08:37,050 --> 00:08:41,050
+and combines them with the substance of autism.
+
+126
+00:08:41,050 --> 00:08:44,050
+So, in order to do this, we had a successful cooperation,
+
+127
+00:08:44,050 --> 00:08:47,050
+from the side of the National Center,
+
+128
+00:08:47,050 --> 00:08:51,050
+especially Professor Ilan Dinstein,
+
+129
+00:08:51,050 --> 00:08:56,050
+and we built a system that is divided into several parts.
+
+130
+00:08:56,050 --> 00:09:00,050
+First of all, the voice itself is visible.
+
+131
+00:09:00,050 --> 00:09:07,050
+we are talking about microphones that it was impossible to put on the child's shirt,
+
+132
+00:09:07,050 --> 00:09:09,050
+because he would play with it.
+
+133
+00:09:09,050 --> 00:09:11,050
+And then the whole check went.
+
+134
+00:09:11,050 --> 00:09:16,050
+So the microphones need to be on the wall, hidden, so they won't see it,
+
+135
+00:09:16,050 --> 00:09:18,050
+so it becomes more challenging.
+
+136
+00:09:18,050 --> 00:09:21,050
+The moment the microphone is further away, a lot more anger enters,
+
+137
+00:09:21,050 --> 00:09:25,050
+and the complete, relevant sound of the child is also much weaker.
+
+138
+00:09:25,050 --> 00:09:28,050
+So all of this got into what is called anger analysis,
+
+139
+00:09:28,050 --> 00:09:30,050
+We took a number of algorithms for this.
+
+140
+00:09:30,050 --> 00:09:32,050
+After that, a statement of speech, the meaning,
+
+141
+00:09:32,050 --> 00:09:34,050
+diarization, who speaks when.
+
+142
+00:09:34,050 --> 00:09:36,050
+As you saw, sometimes the child,
+
+143
+00:09:36,050 --> 00:09:38,050
+and sometimes the therapist,
+
+144
+00:09:38,050 --> 00:09:40,050
+sometimes the parents interact.
+
+145
+00:09:40,050 --> 00:09:42,050
+It also happens, and sometimes
+
+146
+00:09:42,050 --> 00:09:44,050
+there are sections of all kinds of external stimuli.
+
+147
+00:09:44,050 --> 00:09:46,050
+And we want to focus
+
+148
+00:09:46,050 --> 00:09:48,050
+on the child, which by the way, in most cases,
+
+149
+00:09:48,050 --> 00:09:50,050
+he doesn't speak
+
+150
+00:09:50,050 --> 00:09:52,050
+that much. How much? Again,
+
+151
+00:09:52,050 --> 00:09:54,050
+the spectrum is wide.
+
+152
+00:09:54,050 --> 00:09:56,050
+So, diarization algorithms.
+
+153
+00:09:56,050 --> 00:10:02,050
+After we have this separation, we mainly went for the acoustic approach,
+
+154
+00:10:02,050 --> 00:10:07,050
+in order to produce characteristics such as pitch, energy, noise,
+
+155
+00:10:07,050 --> 00:10:11,050
+to share the autism component, and soon we will see a number of results.
+
+156
+00:10:11,050 --> 00:10:14,050
+There are other approaches that we thought of doing, and we did a test,
+
+157
+00:10:14,050 --> 00:10:17,050
+for example, a content approach. What was said?
+
+158
+00:10:17,050 --> 00:10:23,050
+The problem is that a number of years ago, speech disorders were not so good,
+
+159
+00:10:23,050 --> 00:10:29,050
+and certainly not with small children who speak Hebrew and are autistic.
+
+160
+00:10:29,050 --> 00:10:32,050
+The system produces complete confusion.
+
+161
+00:10:32,050 --> 00:10:36,050
+By the way, I encourage those who continue, where is Gai?
+
+162
+00:10:36,050 --> 00:10:41,050
+And definitely the issue of content, this is something we did not reach.
+
+163
+00:10:41,050 --> 00:10:52,050
+So we had eight microphones on the walls, a set of examples, more than 250 recordings of children.
+
+164
+00:10:52,050 --> 00:10:54,050
+We have reached, I think, much more than that.
+
+165
+00:10:54,050 --> 00:10:57,050
+Cases between 1 and 7 years old.
+
+166
+00:10:57,050 --> 00:11:03,050
+In terms of speech, it was usually from 18 months to 7 years old.
+
+167
+00:11:03,050 --> 00:11:05,050
+1 is more of a cry.
+
+168
+00:11:05,050 --> 00:11:09,050
+The ADOS samples were really released from 0 to 28.
+
+169
+00:11:09,050 --> 00:11:11,050
+The children had about 80%.
+
+170
+00:11:11,050 --> 00:11:13,050
+This is the statistics we had.
+
+171
+00:11:13,050 --> 00:11:18,050
+And I think that about 80% of the ASD tests were also accurate.
+
+172
+00:11:18,050 --> 00:11:30,580
+So, first of all, thank you to all the students who participated in the survey, I assume I don't have much time left, so I'll continue.
+
+173
+00:11:30,580 --> 00:11:42,580
+A summary of the speaking lessons, we also did it manually, it was a specific work, we really developed a graphical user interface that students from all walks of life listened to,
+
+174
+00:11:42,580 --> 00:11:45,580
+and thank you to you too, some of you are here, I saw some of you,
+
+175
+00:11:45,580 --> 00:11:49,580
+in order to guide the system and in order to check it,
+
+176
+00:11:49,580 --> 00:11:55,580
+so that it can identify when it is a child, when it is a therapist and so on.
+
+177
+00:11:55,580 --> 00:11:59,580
+I say in the sense of a child and a therapist, because usually it is the situation,
+
+178
+00:11:59,580 --> 00:12:02,580
+the child is a boy and the therapist is a girl.
+
+179
+00:12:02,580 --> 00:12:07,580
+And we developed the same algorithm, which is called homeratotism,
+
+180
+00:12:07,580 --> 00:12:19,580
+so that at the end of the day, the ADOS sample will remain between 0 and 30, and we will compare it to the sample made by clinicians and doctors.
+
+181
+00:12:19,580 --> 00:12:29,580
+So, yes, mainly with the help of our PhD, who has already graduated, Marina Eni, we used the child's samples,
+
+182
+00:12:29,580 --> 00:12:35,580
+we developed all kinds of systems, we examined it, published it in all sorts of places, and also in libraries.
+
+183
+00:12:35,580 --> 00:12:39,580
+The idea is that we started with 60 characteristics, such as basic order and strength,
+
+184
+00:12:39,580 --> 00:12:42,580
+length, speed, and other things.
+
+185
+00:12:42,580 --> 00:12:44,580
+We developed a learning algorithm.
+
+186
+00:12:44,580 --> 00:12:48,580
+I will not read about AI, please forgive me.
+
+187
+00:12:48,580 --> 00:12:52,580
+The algorithm learns and receives all kinds of examples,
+
+188
+00:12:52,580 --> 00:12:54,580
+that it recognizes in advance,
+
+189
+00:12:54,580 --> 00:12:58,580
+and is checked on a completely new set of children that it does not recognize.
+
+190
+00:12:58,580 --> 00:13:00,580
+That was the idea.
+
+191
+00:13:00,580 --> 00:13:03,580
+And from this we share the autism spectrum.
+
+192
+00:13:03,580 --> 00:13:08,300
+So one of the first articles we published in 2020,
+
+193
+00:13:08,380 --> 00:13:12,340
+by Tripoli Access, together with some of the people sitting here,
+
+194
+00:13:12,420 --> 00:13:16,580
+and thank you, Gal, Nidan, Michal, and so on.
+
+195
+00:13:16,660 --> 00:13:20,580
+So you see here an example of a graph of an ADOS sample against an ADOS simulation.
+
+196
+00:13:20,660 --> 00:13:24,140
+If everything was fixed, everything would be on the curved line.
+
+197
+00:13:24,220 --> 00:13:26,260
+But the sample was not bad.
+
+198
+00:13:26,340 --> 00:13:30,420
+In this example you see a correlation of 0.8,
+
+199
+00:13:30,420 --> 00:13:36,420
+When we did it, we started with 72 children and did a split to the data and we went back to it,
+
+200
+00:13:36,420 --> 00:13:40,420
+the result was a correlation of 0.7, which is not bad.
+
+201
+00:13:40,420 --> 00:13:53,420
+Later, when we had more children, we checked what happens to children who were tested twice
+
+202
+00:13:53,420 --> 00:13:55,420
+in the year-on-year test.
+
+203
+00:13:55,420 --> 00:13:59,420
+This is another statement published a year ago.
+
+204
+00:13:59,420 --> 00:14:06,700
+Here we also found an S.A. in front of an RRB and we got two interesting findings.
+
+205
+00:14:06,780 --> 00:14:08,140
+Yes, thank you.
+
+206
+00:14:08,220 --> 00:14:12,100
+One of them, with the help of acoustic speakers,
+
+207
+00:14:12,180 --> 00:14:17,580
+we can get information mainly on the source of the problems in the social media,
+
+208
+00:14:17,660 --> 00:14:20,500
+on the S.A., and less on the RRB.
+
+209
+00:14:20,580 --> 00:14:25,860
+Because again, we are not dealing with the content, but with acoustic speakers.
+
+210
+00:14:25,860 --> 00:14:31,860
+We did not consider, for example, E. coli, although we had the same project and we saw how difficult it is.
+
+211
+00:14:31,860 --> 00:14:34,860
+And I also recommend that someone look into it.
+
+212
+00:14:34,860 --> 00:14:39,860
+You see, for example, a fairly high correlation, this is the first time, this is the second time.
+
+213
+00:14:39,860 --> 00:14:44,860
+Relatively high correlation, but now it's more children, so it went down to 0.6.
+
+214
+00:14:44,860 --> 00:14:54,860
+And if we go to ASA, a small part of the correlation is his contribution, and in RRB, the recurrence behavior, the correlation is lower.
+
+215
+00:14:54,860 --> 00:15:01,860
+So that was one important estimate, at least in terms of acoustic speech parameters.
+
+216
+00:15:01,860 --> 00:15:09,860
+And the second finding is that the algorithm maintained the ability to significantly improve in an independent market and in two different points of time.
+
+217
+00:15:09,860 --> 00:15:13,860
+The same child, even after a year. You can see this graph here.
+
+218
+00:15:13,860 --> 00:15:18,860
+I will continue, because I want to get to the point of the cry.
+
+219
+00:15:18,860 --> 00:15:26,860
+It was published two or three weeks ago in IEEE Transaction on Computational Social Systems.
+
+220
+00:15:26,860 --> 00:15:29,860
+Here we wanted to check something a little different.
+
+221
+00:15:29,860 --> 00:15:37,860
+Can we identify and identify parts of a child's cry slash needs that come to the ISD examination?
+
+222
+00:15:37,860 --> 00:15:43,860
+It is more correct to make an indicator that separates between parts of a child's cry and needs versus speech.
+
+223
+00:15:43,860 --> 00:15:58,860
+So we already had 206 children here, and we developed a model of neural networks, and we came to the results of accuracy.
+
+224
+00:15:58,860 --> 00:16:07,860
+There are all kinds of measurements here, we examined all kinds of models, but the accuracy results are around 95%, which is not bad at all.
+
+225
+00:16:07,860 --> 00:16:11,860
+And so what? What can we do about it?
+
+226
+00:16:11,860 --> 00:16:14,860
+Okay, so here's a 95% cure for crying.
+
+227
+00:16:14,860 --> 00:16:19,860
+We wanted to see if we could find some kind of balance
+
+228
+00:16:19,860 --> 00:16:24,860
+between the probability of crying and yelling for autism.
+
+229
+00:16:24,860 --> 00:16:29,860
+That is, the relative probability of crying and yelling
+
+230
+00:16:29,860 --> 00:16:32,860
+against the number of speech intervals of that child.
+
+231
+00:16:32,860 --> 00:16:39,860
+that is, how many times, or what is the relative duration of the cry,
+
+232
+00:16:39,860 --> 00:16:44,860
+and we saw that we have, again, in the face of the S.A.,
+
+233
+00:16:44,860 --> 00:16:51,860
+a correlation of 0.5, only from the child's cry rate.
+
+234
+00:16:51,860 --> 00:16:55,860
+And when we went to the same module, to an item called E2,
+
+235
+00:16:55,860 --> 00:17:01,060
+Two, it is a component of the evaluation process that controls the material of blood clots,
+
+236
+00:17:01,060 --> 00:17:06,060
+aggression and negative behavior and disturbance, correct me if I'm wrong,
+
+237
+00:17:06,060 --> 00:17:13,060
+or something similar, we saw that the correlation is also above 0.56.
+
+238
+00:17:13,060 --> 00:17:19,260
+That is, there is definitely a place to include the severity of the cry
+
+239
+00:17:19,260 --> 00:17:22,260
+in the general pattern of the autism spectrum.
+
+240
+00:17:22,260 --> 00:17:31,670
+So, we think, and hope, that the objective and direct structure of the cryo-vacuum system
+
+241
+00:17:31,670 --> 00:17:39,670
+can be of value to clinicians and researchers in order to assess the behavior of the autism spectrum.
+
+242
+00:17:39,670 --> 00:17:45,670
+So, I thank everyone who has participated in the research in recent years,
+
+243
+00:17:45,670 --> 00:17:51,670
+to the students, to the researchers, and to the innovators.
+
+244
+00:17:52,670 --> 00:17:55,670
+Thank you very much, and if anyone has any questions, it's me.
+

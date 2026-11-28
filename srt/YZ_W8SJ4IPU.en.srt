@@ -1,0 +1,700 @@
+1
+00:00:01,070 --> 00:00:06,790
+Okay, and today I'm going to talk about motor behaviors in autistic individuals,
+
+2
+00:00:07,290 --> 00:00:12,290
+and this is a fruitful collaboration that I have with Professor Bacheva-Hadda at Haifa University.
+
+3
+00:00:12,290 --> 00:00:20,910
+And the idea that motor changes are part of the autism phenotype is something that is well-established and known,
+
+4
+00:00:21,050 --> 00:00:29,670
+and it was recognized even by pioneers in this field and by a later meta-analysis.
+
+5
+00:00:29,670 --> 00:00:38,710
+and only recently, however, the idea is that motor differences are kind of like a core
+
+6
+00:00:38,710 --> 00:00:43,310
+aspect of the autism phenotype and not just a secondary aspect of it.
+
+7
+00:00:43,670 --> 00:00:49,330
+Nevertheless, the mechanisms that mediate those changes are yet to be clear.
+
+8
+00:00:49,750 --> 00:00:56,230
+And in today's talk, I will try to propose two interrelated mechanisms that might give rise to
+
+9
+00:00:56,230 --> 00:00:57,430
+those motor alterations.
+
+10
+00:00:57,430 --> 00:01:01,330
+The first one, regards to reduce functional specialization.
+
+11
+00:01:01,870 --> 00:01:08,210
+Basically, the idea that process that typically become tuned for a specific task
+
+12
+00:01:08,210 --> 00:01:11,370
+remain more domain general in the autistic brain.
+
+13
+00:01:11,770 --> 00:01:15,470
+And the other idea is the fact that in autistic participants,
+
+14
+00:01:15,630 --> 00:01:18,350
+we might expect to find enhanced variability,
+
+15
+00:01:18,970 --> 00:01:21,650
+both at the within-subject level,
+
+16
+00:01:21,810 --> 00:01:24,230
+so less consistent movement pattern,
+
+17
+00:01:24,810 --> 00:01:27,030
+and at the between-subject level,
+
+18
+00:01:27,030 --> 00:01:30,410
+that is more idiosyncratic movement profile.
+
+19
+00:01:30,990 --> 00:01:34,470
+And I'm going to try and describe three different projects in 12 minutes,
+
+20
+00:01:34,590 --> 00:01:38,150
+so forgive me if I'm not going to get into the details of all the projects,
+
+21
+00:01:38,450 --> 00:01:40,470
+but I'm happy to answer any questions later.
+
+22
+00:01:40,990 --> 00:01:44,150
+So the first project that I'm going to describe
+
+23
+00:01:44,150 --> 00:01:48,410
+regards to probably the whole mark of specialization in the human brain,
+
+24
+00:01:48,690 --> 00:01:51,830
+which is the fact that most of humans are right-handed.
+
+25
+00:01:51,830 --> 00:01:56,750
+And it reflects this kind of idea of the left hemisphere
+
+26
+00:01:56,750 --> 00:01:59,370
+to be more specialized in visual motor control.
+
+27
+00:01:59,870 --> 00:02:03,810
+And there are some previous support that show that in autistic participants,
+
+28
+00:02:04,010 --> 00:02:10,350
+we have reduced prevalence of right-handedness.
+
+29
+00:02:10,350 --> 00:02:14,830
+But nevertheless, those studies were based on kind of like self-reports.
+
+30
+00:02:15,170 --> 00:02:20,170
+Here, we tried to establish this idea with more naturalistic task.
+
+31
+00:02:20,290 --> 00:02:25,690
+We recruited only participants that actually reported themselves to be right-handed.
+
+32
+00:02:25,690 --> 00:02:31,330
+And we created this table that allow participants to build Lego models.
+
+33
+00:02:31,830 --> 00:02:35,590
+And because we have this kind of like standard right space,
+
+34
+00:02:35,910 --> 00:02:40,010
+we can present exactly the same visual display to all participants.
+
+35
+00:02:40,610 --> 00:02:43,850
+And we can count the number of times that they use their left hand,
+
+36
+00:02:43,890 --> 00:02:45,370
+how many times they use their right hand,
+
+37
+00:02:45,630 --> 00:02:50,710
+whether they cross the body with the right hand to the left side of the table and vice versa.
+
+38
+00:02:51,390 --> 00:02:54,330
+And we had five models that were completed.
+
+39
+00:02:54,330 --> 00:02:58,390
+and then we evaluated the performance of the participants.
+
+40
+00:02:58,990 --> 00:03:02,030
+So the first finding that we had is that autistic participants
+
+41
+00:03:02,030 --> 00:03:04,950
+it took them longer to actually complete this task.
+
+42
+00:03:05,270 --> 00:03:06,590
+This is not very surprising.
+
+43
+00:03:06,790 --> 00:03:07,870
+What about handedness?
+
+44
+00:03:08,270 --> 00:03:12,670
+Even though our autistic participants were right-handed,
+
+45
+00:03:13,130 --> 00:03:17,090
+they tend to have a lower bias to use their right-hand
+
+46
+00:03:17,090 --> 00:03:19,350
+compared to the non-autistic participants.
+
+47
+00:03:19,350 --> 00:03:21,590
+So this is kind of like a first demonstration
+
+48
+00:03:21,590 --> 00:03:24,310
+for this reduced specialization of the right-hand.
+
+49
+00:03:24,330 --> 00:03:30,230
+right hand. It was also the case that autistic participants had this tendency to do less
+
+50
+00:03:30,230 --> 00:03:37,470
+contralateral movements. So they prefer to stay within the same side of the body, while in the
+
+51
+00:03:37,470 --> 00:03:42,150
+non-autistic participants, basically right-handed individuals would do everything in their
+
+52
+00:03:42,150 --> 00:03:47,130
+power in order to avoid using their left hand. So they would prefer to do, say it's kind of like
+
+53
+00:03:47,130 --> 00:03:53,490
+weird movement in order to avoid using their left hand. This is not the case in autistic participants.
+
+54
+00:03:54,330 --> 00:03:56,310
+So we have reduced specialization.
+
+55
+00:03:56,470 --> 00:03:57,470
+What about variability?
+
+56
+00:03:58,190 --> 00:04:02,290
+So because we have the same visual display presented to our participants,
+
+57
+00:04:02,450 --> 00:04:08,730
+we can also evaluate to what extent participants are moving in a similar fashion or in a different fashion.
+
+58
+00:04:08,730 --> 00:04:13,650
+So for example, if those two participants, this is the trajectory of those two participants,
+
+59
+00:04:13,830 --> 00:04:18,630
+we can actually measure the similarity and we can see that it's actually quite similar.
+
+60
+00:04:19,110 --> 00:04:24,310
+In contrast, the third participants is quite dissimilar, even though he picks the same.
+
+61
+00:04:24,330 --> 00:04:29,910
+same blocks, the order of the blocks and the location of the block is different.
+
+62
+00:04:29,910 --> 00:04:36,030
+And we can keep doing those comparisons across all pairwise comparison that we have.
+
+63
+00:04:36,030 --> 00:04:41,090
+So between all the participants, and then we have this similarity metrics, where participants
+
+64
+00:04:41,090 --> 00:04:47,650
+who are similar are represented by the blue colors, and participants who move in a different
+
+65
+00:04:47,650 --> 00:04:51,730
+way from other participants are colored in red.
+
+66
+00:04:51,730 --> 00:04:56,450
+And even just eyeballing this figure, it's quite clear that autistic participants are
+
+67
+00:04:56,450 --> 00:05:01,630
+more dissimilar from other autistic participants, and we can evaluate this.
+
+68
+00:05:01,630 --> 00:05:08,170
+This tells us that autistic participants are more idiosyncratic in the way they move,
+
+69
+00:05:08,170 --> 00:05:10,410
+and this is kind of like the end of the first project.
+
+70
+00:05:10,410 --> 00:05:18,050
+So what we found here is that autistic participants are less specialized for the right hand,
+
+71
+00:05:18,050 --> 00:05:23,430
+that they are more variable in the way they move in the environment.
+
+72
+00:05:23,430 --> 00:05:30,810
+I'm now shifting gear to the second project in which we look on a different type of specialization,
+
+73
+00:05:30,810 --> 00:05:35,750
+namely the dissociation between perception mediated by the ventral visual pathway and
+
+74
+00:05:35,750 --> 00:05:39,230
+action mediated by the dorsal visual pathway.
+
+75
+00:05:39,230 --> 00:05:44,230
+The idea is that the ventral visual pathway represents the object in a holistic fashion.
+
+76
+00:05:44,230 --> 00:05:48,030
+So we represent all aspects of the objects, while the dorsal pathway,
+
+77
+00:05:48,050 --> 00:05:49,630
+is more analytical in nature.
+
+78
+00:05:49,810 --> 00:05:52,230
+So we represent the relevant dimension
+
+79
+00:05:52,230 --> 00:05:53,130
+of the grasping.
+
+80
+00:05:53,430 --> 00:05:55,750
+And this is evident across different illusions.
+
+81
+00:05:55,910 --> 00:05:57,230
+For example, in this illusion,
+
+82
+00:05:57,730 --> 00:06:00,850
+most of you probably perceive the width of this body
+
+83
+00:06:00,850 --> 00:06:03,450
+of those two bodies to be similar.
+
+84
+00:06:04,010 --> 00:06:05,890
+Sorry, to be different.
+
+85
+00:06:06,610 --> 00:06:10,310
+So the taller body is perceived to be narrower.
+
+86
+00:06:10,610 --> 00:06:12,770
+This is the height width illusion,
+
+87
+00:06:13,090 --> 00:06:16,310
+even though those are actually exactly the same.
+
+88
+00:06:16,310 --> 00:06:22,010
+The reason that we perceive them differently is because we apply holistic processing.
+
+89
+00:06:22,470 --> 00:06:26,370
+We can't process one dimension and disregard the other dimension.
+
+90
+00:06:26,810 --> 00:06:31,890
+And we can translate this also to simple objects like those squares.
+
+91
+00:06:31,890 --> 00:06:39,590
+So even with rectangles like that, we have the tendency to perceive objects that are longer as being nowhere.
+
+92
+00:06:40,290 --> 00:06:45,230
+Okay, so this is holistic processing mediated by the ventral visual pathway.
+
+93
+00:06:45,230 --> 00:06:53,230
+And we can evaluate this in an experimental setting by asking participant to show us how wide is the object with their hands.
+
+94
+00:06:53,750 --> 00:06:58,870
+Or alternatively, if we want to test visual motor control, we can ask them to grasp the objects.
+
+95
+00:06:59,470 --> 00:07:05,790
+And we use motion tracking in order to estimate that, and we did it with autistic and non-autistic participants.
+
+96
+00:07:06,350 --> 00:07:15,190
+So what I'm plotting here on the y-axis is the effect of the illusion, first on the non-autistic participants on the perceptual task.
+
+97
+00:07:15,230 --> 00:07:18,350
+So you can see that the illusion modulates their perception.
+
+98
+00:07:18,870 --> 00:07:19,890
+What about their action?
+
+99
+00:07:20,350 --> 00:07:21,210
+There is no effect.
+
+100
+00:07:21,310 --> 00:07:26,130
+So this is a dissociation between perceptual representation and visual motor representation.
+
+101
+00:07:26,790 --> 00:07:28,110
+What about the autistic group?
+
+102
+00:07:28,110 --> 00:07:34,990
+So in the autistic group, we actually find effect of the illusion on both perception and action,
+
+103
+00:07:35,850 --> 00:07:42,510
+suggesting that they have a reduced specialization between perceptual representation and visual motor representation.
+
+104
+00:07:42,510 --> 00:07:50,050
+their visual motor representation seems to be more or relies on holistic representation.
+
+105
+00:07:51,090 --> 00:07:53,970
+Remember that we can also look on variability.
+
+106
+00:07:54,770 --> 00:07:58,330
+And the way that we do it here is actually at the within subject level.
+
+107
+00:07:58,810 --> 00:08:02,070
+So we can take the trajectory of the movement.
+
+108
+00:08:02,230 --> 00:08:04,090
+This is the aperture on the y-axis.
+
+109
+00:08:04,590 --> 00:08:09,090
+And those two apertures, again, within the same participants, are actually quite similar.
+
+110
+00:08:09,090 --> 00:08:13,910
+We are using an algorithm called dynamic time warping to compare between them.
+
+111
+00:08:14,310 --> 00:08:19,630
+If the values of these algorithms are low, it suggests that the movement profile is actually quite similar.
+
+112
+00:08:20,070 --> 00:08:23,850
+And this is a different grasping movement, which actually is quite different.
+
+113
+00:08:24,030 --> 00:08:28,750
+So here, the DTW is going to be quite large, actually.
+
+114
+00:08:29,130 --> 00:08:33,370
+And we can repeat this process over and over again across all the tries.
+
+115
+00:08:33,370 --> 00:08:39,070
+And I'm now just going to focus on the trials in which participants grasp exactly the same.
+
+116
+00:08:39,090 --> 00:08:44,430
+objects so here you can expect to have loaded W values because participants
+
+117
+00:08:44,430 --> 00:08:48,390
+supposed to do exactly the same thing and this is actually what we see in
+
+118
+00:08:48,390 --> 00:08:53,370
+non-autistic participants while in autistic participants we observe high
+
+119
+00:08:53,370 --> 00:09:00,090
+variability in the way they move so this is another project in in which we
+
+120
+00:09:00,090 --> 00:09:09,070
+show reduced specialization of the visual motor system and as well he enhanced
+
+121
+00:09:09,090 --> 00:09:12,450
+variability in the way participants are moving.
+
+122
+00:09:14,030 --> 00:09:20,130
+And the last third project that I'm going to describe today relates to visual motor behavior
+
+123
+00:09:20,130 --> 00:09:21,370
+in social context.
+
+124
+00:09:21,770 --> 00:09:27,230
+So humans are excellent in predicting what is going to be next, in action prediction, to
+
+125
+00:09:27,230 --> 00:09:29,790
+understand what the other person is going to do.
+
+126
+00:09:30,130 --> 00:09:38,190
+So in this movie, even though you have just a second or half a second to see this movie,
+
+127
+00:09:38,190 --> 00:09:42,150
+you can already predict what is going to happen next, right?
+
+128
+00:09:42,550 --> 00:09:43,550
+What's going to happen next?
+
+129
+00:09:44,110 --> 00:09:45,430
+Yeah, they're going to hug, right?
+
+130
+00:09:45,490 --> 00:09:45,890
+It's right.
+
+131
+00:09:45,950 --> 00:09:46,650
+It's like a anniversary.
+
+132
+00:09:46,830 --> 00:09:47,930
+I already mentioned this today.
+
+133
+00:09:49,030 --> 00:09:51,630
+So we are excellent in-action prediction.
+
+134
+00:09:53,210 --> 00:09:56,070
+So we wanted to test this in autistic participants.
+
+135
+00:09:56,310 --> 00:10:00,390
+To do that, we recruited diets of participants that play a game.
+
+136
+00:10:00,390 --> 00:10:03,070
+We had an attacker and we had the blocker.
+
+137
+00:10:03,610 --> 00:10:08,170
+And the attacker receives an instruction to move wrong.
+
+138
+00:10:08,190 --> 00:10:13,690
+right or left, and then the blocker needs to move to the same, to intersect with the movement
+
+139
+00:10:13,690 --> 00:10:19,850
+of the attacker, and participants become very engaged in this game. They really like it. We had
+
+140
+00:10:19,850 --> 00:10:25,890
+actually to make this screen a bit stronger, because they became quite competitive about that.
+
+141
+00:10:26,430 --> 00:10:34,490
+And we were able to recruit participants that are autistic and not autistic, and we paired them
+
+142
+00:10:34,490 --> 00:10:38,170
+in different types of diets. In today's talk, I'm not going to
+
+143
+00:10:38,190 --> 00:10:45,030
+discuss the differences between the identity of the blockers, the attacker, sorry, I'm only going
+
+144
+00:10:45,030 --> 00:10:52,190
+to focus mainly on the blocker. So what we found here. So the first thing that, and sorry, before,
+
+145
+00:10:52,190 --> 00:10:59,110
+what we are measuring here is the velocity of the finger when participants are moving, and the gap
+
+146
+00:10:59,110 --> 00:11:05,230
+between the attacker movements, the orange, and the blocker movements, is the finger reaction time.
+
+147
+00:11:05,230 --> 00:11:11,390
+So if I'm good in action prediction, my finger reaction time needs to be quite short.
+
+148
+00:11:11,890 --> 00:11:13,570
+And this is actually what we find.
+
+149
+00:11:13,690 --> 00:11:17,770
+Participants are really fast in this task, so around 200 milliseconds.
+
+150
+00:11:18,390 --> 00:11:25,990
+But interestingly enough, we find that autistic participants are slower in their ability to predict the action of the other person.
+
+151
+00:11:25,990 --> 00:11:33,630
+And in a different task, we validated this, that this is not just a mere effect of slower reaction time.
+
+152
+00:11:33,630 --> 00:11:39,630
+Not only that, the velocity throughout the movement is actually slower.
+
+153
+00:11:39,630 --> 00:11:41,630
+What about variability?
+
+154
+00:11:41,630 --> 00:11:45,630
+So once again, we use the dynamic time warping to estimate
+
+155
+00:11:45,630 --> 00:11:49,630
+or to measure the similarity of the movement across different trials
+
+156
+00:11:49,630 --> 00:11:52,630
+and across different participants.
+
+157
+00:11:52,630 --> 00:11:55,630
+Similar to the previous studies that I told you about today,
+
+158
+00:11:55,630 --> 00:11:59,630
+we find that autistic participants have enhanced variability
+
+159
+00:11:59,630 --> 00:12:02,630
+both at the within subject level
+
+160
+00:12:02,630 --> 00:12:06,510
+and between subject level.
+
+161
+00:12:06,510 --> 00:12:09,230
+So they are more idiosyncratic in the way they move,
+
+162
+00:12:09,230 --> 00:12:12,330
+and they are less consistent in the way they move.
+
+163
+00:12:12,330 --> 00:12:15,610
+So just to sum this up, we find that autistic participants
+
+164
+00:12:15,610 --> 00:12:20,490
+have reduced specialization in their ability
+
+165
+00:12:20,490 --> 00:12:22,470
+to predict the action of others,
+
+166
+00:12:22,470 --> 00:12:26,230
+and that they are more variable in the way they move.
+
+167
+00:12:26,230 --> 00:12:29,150
+And this sums up the three studies
+
+168
+00:12:29,150 --> 00:12:31,390
+that I wanted to describe today.
+
+169
+00:12:31,390 --> 00:12:32,610
+Overall, we do find really
+
+170
+00:12:32,630 --> 00:12:39,130
+functional specialization in autistic participants and enhanced variability in the way they move.
+
+171
+00:12:39,130 --> 00:12:46,130
+I would like to thank you for your attention to thanks my lab members who did all the work and the funding agencies.
+
+172
+00:12:46,130 --> 00:13:11,610
+So we do have some of the participants who completed some of the, like all of the tasks, so we can definitely look into that.
+
+173
+00:13:11,610 --> 00:13:17,110
+I have to be honest, this was done over six years now.
+
+174
+00:13:17,110 --> 00:13:22,750
+so it will be hard but so those are kind of like my summer vacations basically
+
+175
+00:13:22,750 --> 00:13:27,670
+so but it's definitely something that we should we should look at it's interesting
+

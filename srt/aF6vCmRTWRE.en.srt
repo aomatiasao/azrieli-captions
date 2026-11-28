@@ -1,0 +1,604 @@
+1
+00:00:01,140 --> 00:00:28,820
+Thank you very much. I'm a little nervous, so bear with me. I don't know if you could tell. Okay, so I'm going to be presenting, as Judah said, my Ph.D. work today on caregiver accommodation. Just a quick overview of what we'll be talking about today. First of all, what is accommodation? I know there was a little bit of a spoiler earlier, but we'll go into much more detail now. Why is this something that we should study? Why is this something that we care about?
+
+2
+00:00:28,820 --> 00:00:34,520
+accommodation, we're going to look at it in several different perspectives,
+
+3
+00:00:34,860 --> 00:00:39,200
+cross-sectionally, in context, in the home, and longitudinally.
+
+4
+00:00:40,320 --> 00:00:43,160
+So, first of all, what is accommodation?
+
+5
+00:00:44,000 --> 00:00:47,900
+Accommodation refers to the way that caregivers, most often parents or teachers,
+
+6
+00:00:48,380 --> 00:00:53,840
+change their own behaviors in order to help a child avoid or reduce distress stemming from
+
+7
+00:00:53,840 --> 00:00:54,580
+a psychopathology.
+
+8
+00:00:55,200 --> 00:00:58,720
+And before we move forward, I'd like to give a real-life example of a
+
+9
+00:00:58,820 --> 00:01:08,450
+A family goes on vacation in Italy, and at some point they run out of the cereal that their autistic child likes to eat.
+
+10
+00:01:08,450 --> 00:01:13,450
+So they go to the supermarket, but they can't find the specific brand that they're looking for.
+
+11
+00:01:13,450 --> 00:01:17,450
+And so they start going to another supermarket and another supermarket and another supermarket.
+
+12
+00:01:17,450 --> 00:01:22,450
+And they spend an entire day of their vacation looking for this cereal.
+
+13
+00:01:22,450 --> 00:01:29,450
+They made very clear changes to their own behaviors and their own routines in order to lessen their child's distress.
+
+14
+00:01:29,450 --> 00:01:34,510
+That example is limited to their time abroad, but keep in mind that there are multiple
+
+15
+00:01:34,510 --> 00:01:40,310
+examples of accommodation in the daily lives of these families.
+
+16
+00:01:40,310 --> 00:01:42,790
+Accommodation is not a new concept.
+
+17
+00:01:42,790 --> 00:01:47,930
+There's extensive previous research that shows that in anxiety and OCD, accommodation can
+
+18
+00:01:47,930 --> 00:01:53,850
+increase anxious behaviors and takes a toll on parental emotional well-being.
+
+19
+00:01:53,850 --> 00:01:59,230
+Space is a parent-mediated intervention that targets accommodation and anxiety and has proven
+
+20
+00:01:59,230 --> 00:02:04,750
+very successful at reducing accommodation, lessening symptomatology, and improving parental
+
+21
+00:02:04,750 --> 00:02:10,230
+quality of life. So if all this work on accommodation has already been done, why do we actually
+
+22
+00:02:10,230 --> 00:02:15,910
+need to study this in autism? The wrinkle in autistic kids is that we can't necessarily give
+
+23
+00:02:15,910 --> 00:02:23,110
+a one-size-fits-all solution, because we already know that RRBs are dynamic, variable, and potentially
+
+24
+00:02:23,110 --> 00:02:28,490
+serve an adaptive need for the child. We need to think critically about how we can identify
+
+25
+00:02:28,490 --> 00:02:31,490
+which are adaptive and which are maladaptive,
+
+26
+00:02:31,490 --> 00:02:33,490
+and therefore know which to accommodate.
+
+27
+00:02:33,490 --> 00:02:36,490
+And this will of course vary from child to child.
+
+28
+00:02:36,490 --> 00:02:38,490
+Just as an example,
+
+29
+00:02:38,490 --> 00:02:42,490
+here we have two autistic kids who both love trains.
+
+30
+00:02:42,490 --> 00:02:45,490
+For the little boy, trains help him to connect with others.
+
+31
+00:02:45,490 --> 00:02:48,490
+He plays trains with other children in his preschool,
+
+32
+00:02:48,490 --> 00:02:53,490
+and his children, his teachers use trains to help him learn how to count.
+
+33
+00:02:53,490 --> 00:02:57,490
+In his case, his RRB is adaptive.
+
+34
+00:02:57,490 --> 00:03:05,590
+The little girl also loves trains, but in her case, she needs to line them up in a very specific way every time she plays with them.
+
+35
+00:03:05,870 --> 00:03:12,130
+When other children try to join her play, she moves away because she doesn't want to expand her game beyond trains.
+
+36
+00:03:13,090 --> 00:03:19,210
+For her, this RRB is maladaptive and is impeding her ability to engage socially with others.
+
+37
+00:03:19,710 --> 00:03:24,950
+That's why this is tricky because RRBs vary from kid to kid and situation to situation.
+
+38
+00:03:24,950 --> 00:03:29,950
+The research in our lab tries to better understand what caregiver accommodation looks like
+
+39
+00:03:29,950 --> 00:03:34,870
+for families with an autistic child, what role it plays in the dynamics and interactions between
+
+40
+00:03:34,870 --> 00:03:39,670
+adults and children, and how we can support those families by addressing accommodations that
+
+41
+00:03:39,670 --> 00:03:40,590
+may be maladaptive.
+
+42
+00:03:41,930 --> 00:03:46,690
+The data for this set of studies was collected over the last several years in our lab, which is
+
+43
+00:03:46,690 --> 00:03:50,490
+part of the Asraeli National Center for Autism and Neurodevelopmental Research.
+
+44
+00:03:51,050 --> 00:03:54,930
+We have families coming in for an autism evaluation for kids ages 18.
+
+45
+00:03:54,950 --> 00:04:01,090
+months to four years old. When they come in, we collect a wide range of information using both
+
+46
+00:04:01,090 --> 00:04:06,050
+tools in the lab like the Ados, the Bailey, and the WIPSI, as well as parent and teacher-informed
+
+47
+00:04:06,050 --> 00:04:12,410
+questionnaires, including those on accommodation. Following the initial diagnosis, the families then fill
+
+48
+00:04:12,410 --> 00:04:17,630
+out the same questionnaires online six months later. One year after diagnosis, the families are
+
+49
+00:04:17,630 --> 00:04:21,730
+invited to come back to the lab for a follow-up assessment, where they again fill out the
+
+50
+00:04:21,730 --> 00:04:26,970
+questionnaires. So for many of our families, we have two or three time points of data over
+
+51
+00:04:26,970 --> 00:04:33,750
+the course of the first year following initial diagnosis. In my first study, we looked at accommodation
+
+52
+00:04:33,750 --> 00:04:39,670
+cross-sectionally to try and better understand its connections with RRBs and child adaptive functioning.
+
+53
+00:04:40,190 --> 00:04:45,810
+We found that maternal accommodation associated with more RRBs, specifically with sameness and
+
+54
+00:04:45,810 --> 00:04:51,490
+overall RRB scores, and with fewer adaptive skills when we controlled for age. This was specifically
+
+55
+00:04:51,490 --> 00:04:57,970
+true for mothers of male children. Paternal accommodation also associated with RRBs, but not with
+
+56
+00:04:57,970 --> 00:05:03,050
+child adaptive skills. There are several studies that have shown that mothers tend to be more involved
+
+57
+00:05:03,050 --> 00:05:08,530
+in daily living activities than fathers are, which may explain this discrepancy. We also found that
+
+58
+00:05:08,530 --> 00:05:14,850
+in a regression, accommodation did not independently predict adaptive functioning when RRB severity was
+
+59
+00:05:14,850 --> 00:05:21,010
+included in the model. However, the model overall did significantly predict adaptive functioning. And what
+
+60
+00:05:21,010 --> 00:05:28,010
+this tells us is that accommodation in and of itself is not necessarily a driver of change
+
+61
+00:05:28,010 --> 00:05:33,270
+in adaptive functioning, but instead is part of a larger picture of other child and potentially
+
+62
+00:05:33,270 --> 00:05:37,810
+parent behaviors and characteristics. And we'll come back to this in a moment when we talk about
+
+63
+00:05:37,810 --> 00:05:43,210
+our longitudinal study. In the meantime, I want to note that our cross-sectional study
+
+64
+00:05:43,210 --> 00:05:47,810
+also looked at kindergarten teacher accommodation, and while the rates of reported accommodation
+
+65
+00:05:47,810 --> 00:05:50,110
+were fairly similar between home and kindergarten.
+
+66
+00:05:50,550 --> 00:05:52,410
+That's basically where the similarities end.
+
+67
+00:05:52,850 --> 00:05:56,290
+We didn't find any associations between teacher accommodation
+
+68
+00:05:56,290 --> 00:05:58,370
+and any of the other measures we looked at.
+
+69
+00:05:58,810 --> 00:06:02,770
+We would have assumed that the child's RRBs and adaptive functioning
+
+70
+00:06:02,770 --> 00:06:05,410
+would look fairly similar at home and at school.
+
+71
+00:06:05,810 --> 00:06:08,470
+And therefore, the accommodation would also be similar,
+
+72
+00:06:08,870 --> 00:06:09,870
+regardless of the caregiver.
+
+73
+00:06:10,750 --> 00:06:13,490
+But it seems that the picture looks very different at school,
+
+74
+00:06:13,790 --> 00:06:15,350
+and we're about to start a new study
+
+75
+00:06:15,350 --> 00:06:17,790
+that we'll try to better understand what accommodation looks like,
+
+76
+00:06:17,810 --> 00:06:19,810
+in the kindergarten and classroom setting.
+
+77
+00:06:21,010 --> 00:06:22,730
+So once we'd gathered enough data,
+
+78
+00:06:22,970 --> 00:06:24,690
+we started looking at longitudinal data
+
+79
+00:06:24,690 --> 00:06:26,650
+with two time points, the first at diagnosis
+
+80
+00:06:26,650 --> 00:06:28,570
+and the second at follow-up one year later.
+
+81
+00:06:29,370 --> 00:06:31,190
+The first thing we wanted to know was,
+
+82
+00:06:31,630 --> 00:06:33,190
+given the significant associations
+
+83
+00:06:33,190 --> 00:06:36,150
+between accommodation, RRBs, and adaptive functioning,
+
+84
+00:06:36,590 --> 00:06:38,810
+is child behavior mediating the relationship
+
+85
+00:06:38,810 --> 00:06:40,770
+between accommodation and adaptive functioning?
+
+86
+00:06:41,390 --> 00:06:43,970
+We created separate models for the mothers and the fathers
+
+87
+00:06:43,970 --> 00:06:46,450
+so we could track them independently of one another.
+
+88
+00:06:46,450 --> 00:06:52,730
+Similarly to the first study, we saw associations between accommodation, RRBs, and adaptive
+
+89
+00:06:52,730 --> 00:06:57,850
+functioning. Interestingly, we did not see an association between maternal accommodation at time
+
+90
+00:06:57,850 --> 00:07:02,430
+one and kids' adaptive functioning at follow-up, but we did see that association with the
+
+91
+00:07:02,430 --> 00:07:07,230
+fathers, so we ran the mediation model only for the paternal accommodation. And what we found
+
+92
+00:07:07,230 --> 00:07:13,390
+is that all the legs of the model were significant. So paternal accommodation and RRBs at time
+
+93
+00:07:13,390 --> 00:07:19,030
+one, RRBs at time one in adaptive functioning at follow-up, and paternal accommodation at time
+
+94
+00:07:19,030 --> 00:07:23,950
+one and adaptive functioning at follow-up. However, the indirect effect was not significant,
+
+95
+00:07:24,770 --> 00:07:30,390
+meaning that the RRBs were not what was primarily mediating the relationship between accommodation
+
+96
+00:07:30,390 --> 00:07:35,850
+and adaptive functioning. So what we learned from this is that accommodation does not independently
+
+97
+00:07:35,850 --> 00:07:41,110
+predict future adaptive functioning. It's also worth noting this was a relatively small sample,
+
+98
+00:07:41,110 --> 00:07:44,670
+and these analyses may be worth revisiting when we have significantly more data.
+
+99
+00:07:46,050 --> 00:07:51,530
+For my third study, I started focusing on what we don't yet know about accommodation over time
+
+100
+00:07:51,530 --> 00:07:57,210
+in families with an autistic child. Considering that this year we're studying is probably filled with a lot of
+
+101
+00:07:57,210 --> 00:08:01,510
+changes families are getting this diagnosis, maybe the child is starting a new kindergarten
+
+102
+00:08:01,510 --> 00:08:06,230
+or starting to get new treatments, it's interesting to know what happens to family accommodation
+
+103
+00:08:06,230 --> 00:08:10,790
+in this context of potentially a lot of change. And what we found
+
+104
+00:08:10,790 --> 00:08:15,570
+is that accommodation stays fairly stable for both mothers and fathers over the course of this year.
+
+105
+00:08:16,110 --> 00:08:20,130
+This might be explained by the fact that there aren't any interventions currently targeting
+
+106
+00:08:20,130 --> 00:08:23,750
+accommodation and autism, and perhaps that's why it stays fairly stable.
+
+107
+00:08:24,530 --> 00:08:29,670
+It's important to point out that in our sample, RRBs also stayed fairly stable over the course of
+
+108
+00:08:29,670 --> 00:08:34,270
+that year, which makes sense given what we know so far about the close connection between
+
+109
+00:08:34,270 --> 00:08:39,710
+these two constructs. To examine stability, we used intraclass correlation, which measures
+
+110
+00:08:39,710 --> 00:08:44,170
+stability between measurements. And it's possible that with other kinds of tools, the stability
+
+111
+00:08:44,170 --> 00:08:49,950
+over time may look different. We also found that even over time, maternal and paternal
+
+112
+00:08:49,950 --> 00:08:55,530
+accommodation associated with RRB severity. Since the parents are accommodating these behaviors, it makes
+
+113
+00:08:55,530 --> 00:08:59,990
+sense that these two constructs would be closely linked. This also helps us understand the next
+
+114
+00:08:59,990 --> 00:09:05,170
+finding I'll be sharing, where we looked at family level analyses using regression models
+
+115
+00:09:05,170 --> 00:09:09,050
+to better understand what most contributes to adaptive functioning over time.
+
+116
+00:09:10,330 --> 00:09:13,370
+So when we only put accommodation into the regression model,
+
+117
+00:09:13,690 --> 00:09:19,130
+both maternal and paternal accommodation significantly predicted adaptive functioning a year later.
+
+118
+00:09:19,510 --> 00:09:23,790
+However, once we added in RRB severity and the child's developmental quotient,
+
+119
+00:09:23,930 --> 00:09:28,370
+as you can see here, we found that those were the significant predictors of adaptive functioning
+
+120
+00:09:28,370 --> 00:09:29,930
+and not parental accommodation.
+
+121
+00:09:30,650 --> 00:09:35,150
+This strengthens notion that accommodation and RRBs are closely linked.
+
+122
+00:09:35,170 --> 00:09:40,170
+to one another. It also highlights that accommodation is part of a broader context in the
+
+123
+00:09:40,170 --> 00:09:46,410
+family dynamic and not necessarily an independent factor in changes to adaptive functioning.
+
+124
+00:09:46,410 --> 00:09:50,710
+This echoes what we also saw in the cross-sectional study, where accommodation in and of itself
+
+125
+00:09:50,710 --> 00:09:57,630
+did not predict adaptive functioning when RRBs and age were also included in the model. However,
+
+126
+00:09:57,630 --> 00:10:01,830
+this does not mean that accommodation should not be further study. Because it's so closely
+
+127
+00:10:01,830 --> 00:10:05,150
+coupled with RRBs, it's very possible that by targeting certain
+
+128
+00:10:05,170 --> 00:10:09,730
+accommodations, we can impact RRBs and potentially also adaptive functioning.
+
+129
+00:10:10,770 --> 00:10:14,690
+So to sum up what I've presented, here are our main takeaways. First of all,
+
+130
+00:10:14,850 --> 00:10:20,530
+accommodation, RRBs, and adaptive functioning are all closely linked. Accommodation exists in multiple
+
+131
+00:10:20,530 --> 00:10:26,450
+contexts, but we know most about home life for now. The mediation model showed us that paternal
+
+132
+00:10:26,450 --> 00:10:31,930
+accommodation, RRBs, and adaptive functioning interact, but RRBs are not the mediating factor.
+
+133
+00:10:31,930 --> 00:10:37,330
+RRBs and accommodation remain fairly stable over the course of the first year following diagnosis.
+
+134
+00:10:38,110 --> 00:10:42,470
+Adaptive functioning is not predicted by maternal or paternal accommodation when other child
+
+135
+00:10:42,470 --> 00:10:47,670
+characteristics are in the picture, but the overall picture of the variables we included did explain
+
+136
+00:10:47,670 --> 00:10:49,230
+a significant amount of the variance.
+
+137
+00:10:50,190 --> 00:10:52,870
+So given what we know now, where do we go from here?
+
+138
+00:10:53,430 --> 00:10:56,410
+First of all, our lab is continuing to collect data from families.
+
+139
+00:10:56,650 --> 00:11:00,630
+As we get more data points about accommodation, we'll be able to run more powerful longitudinal
+
+140
+00:11:00,630 --> 00:11:05,610
+and trajectory analyses. As I mentioned earlier, we're starting to give more emphasis to the
+
+141
+00:11:05,610 --> 00:11:11,470
+possible role of accommodation in the classroom setting, and we'll be running a study in autism-specific
+
+142
+00:11:11,470 --> 00:11:17,210
+kindergartens to get a clearer picture of what accommodation looks like there. Finally, several of my
+
+143
+00:11:17,210 --> 00:11:21,570
+lab mates are working to build and run an intervention that uses what we've learned about
+
+144
+00:11:21,570 --> 00:11:26,930
+accommodation to help better support families with an autistic child. They've taken the accommodation
+
+145
+00:11:26,930 --> 00:11:32,010
+intervention that I mentioned earlier, space, and tailored it to maladaptive RRBs and the
+
+146
+00:11:32,010 --> 00:11:33,970
+experience of the families we see in our lab.
+
+147
+00:11:34,410 --> 00:11:36,510
+Stay tuned for their talks in upcoming conferences.
+
+148
+00:11:37,810 --> 00:11:41,930
+Speaking of my lab mates, a big thank you to them and to our lab's fearless leader, Dr.
+
+149
+00:11:42,010 --> 00:11:46,170
+Judah Kohler, Neta Asa helped immensely with the statistical analyses for these projects.
+
+150
+00:11:46,590 --> 00:11:50,650
+And of course, a big thank you to the families who come to our lab and participate in our studies,
+
+151
+00:11:50,650 --> 00:11:51,890
+and thank you all for listening.
+

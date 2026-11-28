@@ -1,0 +1,536 @@
+1
+00:00:00,000 --> 00:00:03,440
+I'm very happy to introduce Yale Goldfarb to present her work.
+
+2
+00:00:03,740 --> 00:00:05,500
+Moving up in the age range.
+
+3
+00:00:06,060 --> 00:00:06,720
+Yeah, exactly.
+
+4
+00:00:07,280 --> 00:00:09,700
+So thanks for everyone for sticking in.
+
+5
+00:00:09,900 --> 00:00:11,060
+It's been a long day.
+
+6
+00:00:11,860 --> 00:00:17,660
+I knew that I would be last, so I tried to present something, not with a lot of data,
+
+7
+00:00:17,660 --> 00:00:20,820
+but rather, I'm not simple, but a clear story.
+
+8
+00:00:21,700 --> 00:00:26,160
+All the people that visit your labs and your clinics, not all of them,
+
+9
+00:00:26,200 --> 00:00:29,980
+but many of them I meet when they want to enter the job.
+
+10
+00:00:30,000 --> 00:00:35,340
+market as adults. I'm a vocational psychologist and this research is part of a larger
+
+11
+00:00:35,340 --> 00:00:42,300
+project that my colleagues, Egnat Galle, having to do with work motivation and especially
+
+12
+00:00:42,300 --> 00:00:52,360
+the self-determination theory framework, which I will talk about a little bit. Yes. So as we all know,
+
+13
+00:00:52,360 --> 00:00:57,540
+we all work somehow, I think, I don't know if academia, maybe it doesn't pay much, but it's work.
+
+14
+00:00:57,540 --> 00:01:05,280
+and sometimes work is a source of enjoyment and identity and satisfaction,
+
+15
+00:01:05,620 --> 00:01:10,580
+but sometimes work is a source of struggle and difficulties.
+
+16
+00:01:11,160 --> 00:01:15,740
+And I really connected to what Judas said in the first that for autistic people,
+
+17
+00:01:15,840 --> 00:01:16,760
+the price is higher.
+
+18
+00:01:17,380 --> 00:01:23,400
+So for autistic people, especially when work is a source of distress, the price is very high.
+
+19
+00:01:23,400 --> 00:01:27,520
+So when we look at employment, we want to not just look at job satisfaction,
+
+20
+00:01:27,540 --> 00:01:32,540
+but also at well-being, psychological distress,
+
+21
+00:01:32,540 --> 00:01:36,540
+because we really want to keep a balance
+
+22
+00:01:36,540 --> 00:01:39,540
+with life and with well-being.
+
+23
+00:01:39,540 --> 00:01:42,540
+And employment doesn't automatically ensure well-being,
+
+24
+00:01:42,540 --> 00:01:45,540
+and the price of distress is higher.
+
+25
+00:01:45,540 --> 00:01:52,540
+It can lead to burnout and to many other mental health issues.
+
+26
+00:01:52,540 --> 00:01:56,540
+So the framework, as I said, is self-determination theory.
+
+27
+00:01:56,540 --> 00:02:02,500
+theory. In our previous work, we did a qualitative examination of self-determination theory
+
+28
+00:02:02,500 --> 00:02:08,000
+concepts of autistic adults. You can read about it in the paper. And basically, there are three
+
+29
+00:02:08,000 --> 00:02:14,680
+basic psychological needs that all people universally have, according to this theory. It's the need
+
+30
+00:02:14,680 --> 00:02:21,240
+to feel competent, to feel that I do what I do well. It's the need to be autonomous, to feel
+
+31
+00:02:21,240 --> 00:02:26,520
+that I choose, that I act from volition, and not from feeling that someone else is making me.
+
+32
+00:02:26,540 --> 00:02:31,520
+do the things I do and the feeling of social relatedness where social beings also
+
+33
+00:02:31,520 --> 00:02:36,080
+relates to many of the talks today and the need to feel that I care about people
+
+34
+00:02:36,080 --> 00:02:42,440
+that other people care about me maybe in a few decades ago some people thought
+
+35
+00:02:42,440 --> 00:02:47,540
+that it isn't relevant for autistic people who live in a bubble but I'm sure
+
+36
+00:02:47,540 --> 00:02:51,440
+that we all know now that it is very relevant and even more relevant for
+
+37
+00:02:51,440 --> 00:02:56,520
+autistic people who sometimes work is the main area in which they have
+
+38
+00:02:56,540 --> 00:03:03,040
+social relationship. So one variable we're looking at is basic psychological needs. I want to tell
+
+39
+00:03:03,040 --> 00:03:10,640
+you about, we'll call him Daniel, he's a person who participated in one of our programs, I work
+
+40
+00:03:10,640 --> 00:03:16,760
+in Gall College, and we have work integration programs, and he came to the program after
+
+41
+00:03:16,760 --> 00:03:26,180
+many years of rejection, of starting jobs and failing and quitting and being fired. And at the same time,
+
+42
+00:03:26,540 --> 00:03:33,240
+didn't want to join a group of autistic people. He had difficulties accepting that he is
+
+43
+00:03:33,240 --> 00:03:39,000
+autistic. He had difficulties being in one group with other autistic people, which were like
+
+44
+00:03:39,000 --> 00:03:45,840
+mirroring aspects that he maybe didn't want to see. And it really preoccupied every thought
+
+45
+00:03:45,840 --> 00:03:51,900
+and he couldn't enjoy the benefits of the program. So we'll keep Daniel in mind when I talk
+
+46
+00:03:51,900 --> 00:03:56,520
+about this variable, which we call autism-related self-acceptance. It's not a lot. It's not
+
+47
+00:03:56,540 --> 00:04:02,680
+necessarily autism identity or being proud or being a self-advocate, which is of course
+
+48
+00:04:02,680 --> 00:04:09,320
+very positive, but not all autistic people see themselves as self-advocates, but to the least,
+
+49
+00:04:09,680 --> 00:04:15,600
+not being self-critical of the autism, not feeling like it stops me from attaining
+
+50
+00:04:15,600 --> 00:04:21,240
+goals in life, and being at peace with the fact that I'm autistic, it has advantages,
+
+51
+00:04:21,500 --> 00:04:25,680
+it had its difficulties and disadvantages, but being at peace with it.
+
+52
+00:04:26,540 --> 00:04:35,280
+And so the proposed model that I'll present in this study is that basic psychological needs,
+
+53
+00:04:35,280 --> 00:04:45,340
+which is work-based need satisfaction, is related to psychological distress in a way that the more satisfaction of the need,
+
+54
+00:04:45,480 --> 00:04:47,540
+the lower the psychological distress.
+
+55
+00:04:47,740 --> 00:04:53,420
+This is very, very well documented in a lot of research on self-determination theory.
+
+56
+00:04:53,420 --> 00:05:00,600
+but we wanted to check if autism self-acceptance can be a moderator,
+
+57
+00:05:01,140 --> 00:05:07,560
+meaning that it affects the relationship between the need satisfaction and psychological distress.
+
+58
+00:05:08,160 --> 00:05:10,540
+I'll go straight to the, not straight to the results.
+
+59
+00:05:10,780 --> 00:05:14,680
+This is the, this is the, that's nice, juggling.
+
+60
+00:05:16,140 --> 00:05:20,060
+44 participated in the cross-sectional survey.
+
+61
+00:05:20,060 --> 00:05:33,400
+We measured workplace satisfaction, which is three different variables, autonomy, competence, and relatedness, autism-related self-acceptance and psychological distress.
+
+62
+00:05:33,400 --> 00:05:40,520
+And we did moderation analysis for each of the basic psychological needs.
+
+63
+00:05:40,520 --> 00:05:53,100
+and we found that for competence the self-acceptance did moderate the relationship between the
+
+64
+00:05:53,100 --> 00:06:00,220
+need for the satisfaction of the need for competence and psychological distress and it showed exactly
+
+65
+00:06:00,220 --> 00:06:07,280
+what we met in our practice in the clinic in the program that if you have low self-acceptance
+
+66
+00:06:07,280 --> 00:06:12,800
+then you can't enjoy the benefits of the satisfaction of the need for competence.
+
+67
+00:06:13,440 --> 00:06:19,060
+It's like if the basic needs are nutrients, then you can't absorb those nutrients,
+
+68
+00:06:19,060 --> 00:06:22,900
+and it doesn't lead to less psychological distress.
+
+69
+00:06:23,360 --> 00:06:26,900
+The same trend was found for autonomy.
+
+70
+00:06:28,260 --> 00:06:29,060
+It's okay.
+
+71
+00:06:29,360 --> 00:06:33,960
+Even if you have medium self-acceptance, it's still okay.
+
+72
+00:06:34,300 --> 00:06:37,260
+But if you have low self-acceptance, that it prevents you.
+
+73
+00:06:37,280 --> 00:06:41,640
+you from enjoying the benefits of the satisfaction of basic needs.
+
+74
+00:06:42,020 --> 00:06:47,080
+What I like about self-determination theory is that it doesn't look only at the person,
+
+75
+00:06:47,520 --> 00:06:48,960
+but also at the environment.
+
+76
+00:06:49,560 --> 00:06:55,800
+So if we can change the environment, if we can nurture the employees with giving them
+
+77
+00:06:55,800 --> 00:07:01,320
+a positive feedback to elevate competence or giving them choice to elevate autonomy
+
+78
+00:07:01,320 --> 00:07:06,660
+with the people that have low self-acceptance, it's really hard to change.
+
+79
+00:07:06,660 --> 00:07:11,300
+and it's hard to work, and it's hard to change the environment in order for them to benefit.
+
+80
+00:07:12,480 --> 00:07:16,240
+But we didn't find the same results for the need for relatedness.
+
+81
+00:07:16,540 --> 00:07:19,560
+There was a connection between relatedness and lower self-dustress,
+
+82
+00:07:19,560 --> 00:07:24,540
+but it wasn't moderated by self-acceptance.
+
+83
+00:07:25,800 --> 00:07:33,820
+So, to summarize, competence and autonomy were linked to lower psychological distress,
+
+84
+00:07:33,820 --> 00:07:38,620
+but their benefits depend on autism-related self-acceptance,
+
+85
+00:07:38,680 --> 00:07:41,560
+meaning that we have to deal with self-acceptance
+
+86
+00:07:41,560 --> 00:07:44,780
+before we can work on the environment.
+
+87
+00:07:45,180 --> 00:07:47,700
+But relatedness seems to operate differently.
+
+88
+00:07:48,320 --> 00:07:49,980
+I can also see it in the program.
+
+89
+00:07:50,120 --> 00:07:51,200
+Sometimes people join.
+
+90
+00:07:51,720 --> 00:07:52,460
+They are unsure.
+
+91
+00:07:52,840 --> 00:07:55,920
+They ask it for high-functioning, who are the participants?
+
+92
+00:07:56,220 --> 00:07:59,620
+But if they find friends and if they can relate to people,
+
+93
+00:07:59,620 --> 00:08:01,820
+then you can see them more engaged.
+
+94
+00:08:01,820 --> 00:08:04,620
+So it's different for relatedness.
+
+95
+00:08:06,060 --> 00:08:11,680
+It's important to look at the limitations, the small sample side, cross-sectional survey.
+
+96
+00:08:11,880 --> 00:08:15,780
+We can't talk about causality, so it's very preliminary.
+
+97
+00:08:16,860 --> 00:08:25,820
+And in applications, we have to address this aspect in our clinics, in vocational programs,
+
+98
+00:08:26,400 --> 00:08:30,780
+because it's like a barrier that we can't go around if we don't deal with.
+
+99
+00:08:30,780 --> 00:08:40,260
+And back to Daniel, I would have liked to say that he accepted himself and everything was fine and happy ending, but that would be a lie.
+
+100
+00:08:41,060 --> 00:08:50,680
+And I really think that from our practice, I can't back this up with data, it's really the most difficult thing to deal with.
+
+101
+00:08:50,680 --> 00:09:00,760
+When someone is so busy with not accepting himself and not being part of this group, then he's really not open to benefit.
+
+102
+00:09:00,780 --> 00:09:03,700
+fitting for many things and it really keeps him stuck.
+
+103
+00:09:04,020 --> 00:09:11,000
+So I don't have the answers, but I hope that the experience and these results that complement
+
+104
+00:09:11,000 --> 00:09:19,040
+this experience can give us some ideas about interventions to promote self-acceptance
+
+105
+00:09:19,040 --> 00:09:23,340
+and about how to help people feel more at peace with who they are.
+
+106
+00:09:23,940 --> 00:09:27,780
+And again, I'll circle back to Judas' talk.
+
+107
+00:09:27,780 --> 00:09:34,740
+I think it's something that should be taken into account in development.
+
+108
+00:09:35,780 --> 00:09:40,020
+We meet so many people that don't know about their diagnosis.
+
+109
+00:09:40,220 --> 00:09:45,080
+They are diagnosed very young, but their parents don't tell them about the diagnosis.
+
+110
+00:09:45,320 --> 00:09:49,600
+So I'm not judging and everybody does the best they can, but it leaves its mark.
+
+111
+00:09:49,600 --> 00:09:57,720
+And when people enter adulthood, then it's very difficult to take things back and change things.
+
+112
+00:09:57,780 --> 00:10:07,960
+So I would love to talk later about thinking about how we can look into these variables from young age,
+
+113
+00:10:08,080 --> 00:10:14,080
+about how we can incorporate them into interventions and how we can help also society.
+
+114
+00:10:14,080 --> 00:10:23,720
+Because a lot of this critical thoughts about themselves also come from critical stigma from societies.
+
+115
+00:10:23,720 --> 00:10:29,620
+So it's not a promising change, but it's a start.
+
+116
+00:10:30,160 --> 00:10:37,840
+And I hope that in next conferences, we can look more into that and present some more optimistic findings.
+
+117
+00:10:38,900 --> 00:10:39,220
+That's it.
+
+118
+00:10:44,100 --> 00:10:44,660
+Questions?
+
+119
+00:10:51,610 --> 00:10:52,350
+What's different?
+
+120
+00:10:52,590 --> 00:10:54,470
+The relationship?
+
+121
+00:10:56,070 --> 00:10:59,970
+Again, I think it could be the same.
+
+122
+00:11:00,970 --> 00:11:03,970
+I think the price is higher for autistic adults.
+
+123
+00:11:03,990 --> 00:11:14,850
+And I think that low self-acceptance is more prevalent because of the stigma, because of the wanting to be neurotypical.
+
+124
+00:11:15,090 --> 00:11:20,970
+I didn't mention masking, which is also something that goes along with these feelings.
+
+125
+00:11:21,170 --> 00:11:22,010
+It takes its toll.
+
+126
+00:11:22,510 --> 00:11:25,330
+And I think that autistic people pay a higher price.
+
+127
+00:11:25,930 --> 00:11:32,790
+I also tell them when I talk with them, we all, it's self-acceptance is a life challenge for all of us.
+
+128
+00:11:32,790 --> 00:11:40,130
+But for them, it's more important because it's a barrier that we can't go around.
+
+129
+00:11:40,130 --> 00:11:53,010
+I'll talk to you later about the intervention that I did work for the group of kids and it's not working at all with a different group.
+
+130
+00:11:53,010 --> 00:12:01,290
+Regarding the specific work, I wanted to ask all the specific characteristics of the work.
+
+131
+00:12:01,290 --> 00:12:20,050
+to some work is specifically catered to autistic people with some support that the employers know that they're autistic and some employers have different opinions of autism and they're not even aware that they're employees are autistic so I wanted to know if you look into that and how it affects self-exceptors?
+
+132
+00:12:20,410 --> 00:12:31,270
+Yeah, so they work in many different settings. It's not like a specific project where they work in a specific company. We do have data about disclosure if the employer. If the employer,
+
+133
+00:12:31,290 --> 00:12:35,670
+lawyer knows and if colleagues know we didn't look into a relationship it's an
+
+134
+00:12:35,670 --> 00:12:41,290
+interesting direction to to look at um yeah thanks
+

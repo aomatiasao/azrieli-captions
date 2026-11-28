@@ -1,0 +1,1844 @@
+1
+00:00:11,730 --> 00:00:15,730
+I would like to invite the panelists to the panel, Dr. Roit Cezana,
+
+2
+00:00:15,730 --> 00:00:24,730
+who is a future researcher and an intellectual from the Belvetnik Center for Cyber Studies at the Tel Aviv University,
+
+3
+00:00:24,730 --> 00:00:31,730
+and Eyal Barnea, who is a student at the Mechatronica Institute on the Autistic Path,
+
+4
+00:00:31,730 --> 00:00:41,730
+Masha Taslitsky, who is the mother of Toma, a content creator and an activist for the promotion of awareness and the communication of autistic people who do not speak.
+
+5
+00:00:41,730 --> 00:00:52,730
+And Adi Rodriguez Barnea, mother of Eyal and Yarden, a medical and research expert, founder of Otizamed and Yorah, a group of friends in the Negev.
+
+6
+00:00:52,730 --> 00:00:56,730
+Our panel will be led by Adi today.
+
+7
+00:00:56,730 --> 00:01:09,730
+Okay, as Michal said, congratulations to the survivors who made it to the end of the day, I am very, very happy and thank you, yes, thank you for the right to host the panel.
+
+8
+00:01:09,730 --> 00:01:23,730
+Our panel is actually a panel of parents and young people on the line, dealing with AI and really how AI can help or perhaps even disturb people with autism,
+
+9
+00:01:23,730 --> 00:01:27,170
+and of course, how it relates to us, the parents.
+
+10
+00:01:27,250 --> 00:01:34,770
+So, the first question, if I may, to Eyal,
+
+11
+00:01:34,850 --> 00:01:38,210
+what are some examples of uses
+
+12
+00:01:38,290 --> 00:01:39,850
+by people with autism?
+
+13
+00:01:39,930 --> 00:01:41,450
+I'll say both people with autism and autists,
+
+14
+00:01:41,530 --> 00:01:43,730
+so everyone will be free to jump in.
+
+15
+00:01:45,770 --> 00:01:46,890
+Yes.
+
+16
+00:01:47,690 --> 00:01:48,930
+Oh, Michal didn't introduce herself?
+
+17
+00:01:49,010 --> 00:01:50,290
+She did, she did, she did.
+
+18
+00:01:50,370 --> 00:01:52,770
+I didn't ask, I just asked, that's all right.
+
+19
+00:01:52,770 --> 00:02:01,770
+All right. So the question is again, I repeat, what are the examples of the use of AI by people with autism?
+
+20
+00:02:01,770 --> 00:02:06,770
+Are they already being used in the community today? Yael, I would love for you to answer.
+
+21
+00:02:06,770 --> 00:02:18,770
+Okay. I would love to give three examples that give a kind of general categories on how people with autism use it,
+
+22
+00:02:18,770 --> 00:02:24,770
+and I'm sure that you will also find a kind of softening between certain neurotypicals,
+
+23
+00:02:24,770 --> 00:02:31,370
+as in everything, but we are focusing on autism here.
+
+24
+00:02:31,370 --> 00:02:38,370
+Let's start with all kinds of creative projects, for example, there is a very popular game
+
+25
+00:02:38,370 --> 00:02:46,370
+among autists and among other people, yes, they have a bit, it doesn't matter.
+
+26
+00:02:46,370 --> 00:03:00,370
+It's called Dragon Balls, and it's basically a game of imagination, where you're supposed to imagine that you're someone else and play not in a strategic way, not in a way of defeating someone or making a move to move forward, but simply for a story.
+
+27
+00:03:00,370 --> 00:03:05,370
+A story that usually helps autists to wake up, to connect to places in their imagination, it doesn't matter.
+
+28
+00:03:05,370 --> 00:03:15,370
+The point is that sometimes AI helps them build this world, it helps them think more about what kind of person they want to be, and it's something that also manifests in the second idea that I wanted to say, which is the personal idea.
+
+29
+00:03:15,370 --> 00:03:23,370
+Because while games can develop the imagination, and AI is very good at helping autists with their games,
+
+30
+00:03:23,370 --> 00:03:28,370
+there is also the part that people ask about their private lives.
+
+31
+00:03:28,370 --> 00:03:35,370
+And I am sure that many of you see AI mainly as a tool, especially a tool for research, as we have seen in many of the presentations here.
+
+32
+00:03:35,370 --> 00:03:45,370
+But for autists, sometimes there is no such distinction between someone who is, like, obviously they know that AI is not human, right?
+
+33
+00:03:45,370 --> 00:03:52,370
+No one can think that AI is human, but in any case, it is very easy to fall into this feeling that it can really understand you,
+
+34
+00:03:52,370 --> 00:03:57,370
+that it can really give you a human answer, if you want to call it that.
+
+35
+00:03:57,370 --> 00:04:04,370
+And that's something that I think is the second question, now we will go to the third question and I will answer the question to someone else, okay?
+
+36
+00:04:04,370 --> 00:04:08,370
+Really short, okay?
+
+37
+00:04:08,370 --> 00:04:13,370
+So this is something organizational, to wake up, to organize, to do things like that.
+
+38
+00:04:13,370 --> 00:04:15,370
+Thank you very much.
+
+39
+00:04:15,370 --> 00:04:20,370
+Yes, well, so I'll just introduce myself for a moment.
+
+40
+00:04:20,370 --> 00:04:24,370
+Dr. Roi Cezanne, a future researcher and medical scientist at the University of Tel Aviv.
+
+41
+00:04:24,370 --> 00:04:29,370
+I was diagnosed with autism at the age of 40 in the United States.
+
+42
+00:04:29,370 --> 00:04:34,370
+how it happened, I went and told my friends, and they immediately told me,
+
+43
+00:04:34,370 --> 00:04:36,370
+we thought you already knew about it.
+
+44
+00:04:36,370 --> 00:04:38,370
+That's fine.
+
+45
+00:04:38,370 --> 00:04:41,370
+Anyway, and my son was diagnosed with autism as well.
+
+46
+00:04:41,370 --> 00:04:47,370
+The spectrum, sorry guys, I don't know all the terms and all the ways.
+
+47
+00:04:47,370 --> 00:04:53,370
+He was diagnosed with autism, on the spectrum, whatever, with a high performance.
+
+48
+00:04:53,370 --> 00:04:57,370
+Anyway, among my research, I study the future of work
+
+49
+00:04:57,370 --> 00:05:01,370
+and how mental health affects work,
+
+50
+00:05:01,370 --> 00:05:03,370
+and therefore it is very interesting to see
+
+51
+00:05:03,370 --> 00:05:08,370
+studies published on how autistic people use mental health
+
+52
+00:05:08,370 --> 00:05:10,370
+to help them, for example, with work.
+
+53
+00:05:10,370 --> 00:05:13,370
+And we see a study from 2024,
+
+54
+00:05:13,370 --> 00:05:19,370
+when mental health was already at its peak today,
+
+55
+00:05:19,370 --> 00:05:24,370
+and even then we saw that when people on the spectrum are given
+
+56
+00:05:24,370 --> 00:05:29,090
+to talk to a religious woman to consult with her, to think together with her,
+
+57
+00:05:29,170 --> 00:05:32,290
+let's call it that, what they need to do in their work,
+
+58
+00:05:32,370 --> 00:05:35,730
+what their boss means, what are the meanings,
+
+59
+00:05:35,810 --> 00:05:40,450
+so they did it, it was a first study, they did it on 11 people on the spectrum,
+
+60
+00:05:40,530 --> 00:05:45,490
+and 9 out of 11 preferred to talk to the religious woman
+
+61
+00:05:45,570 --> 00:05:50,130
+and get insights from her than to talk to human beings
+
+62
+00:05:50,210 --> 00:05:53,810
+who were supposed to give them this support and assistance.
+
+63
+00:05:53,810 --> 00:05:59,570
+That is, we see how the spiritual building can help people with autism in workplaces.
+
+64
+00:05:59,570 --> 00:06:04,010
+I see it for myself, yes, that I'm not sure what he meant by Slack,
+
+65
+00:06:04,010 --> 00:06:06,250
+that I'm not sure what the person meant by email.
+
+66
+00:06:06,250 --> 00:06:09,610
+I pass it on to the spiritual building and she gives me, tells me,
+
+67
+00:06:09,610 --> 00:06:12,370
+here's a small symbol from here and a small symbol from there.
+
+68
+00:06:12,370 --> 00:06:16,290
+And suddenly I believe that I see what he means.
+
+69
+00:06:16,290 --> 00:06:21,250
+And here I ask the question, how much can I really ask myself to trust it?
+
+70
+00:06:21,250 --> 00:06:23,650
+And that's one thing you need to think about.
+
+71
+00:06:23,650 --> 00:06:27,250
+And another thing, how much can it be done in all situations?
+
+72
+00:06:27,250 --> 00:06:31,650
+People in the army can't send the emails and internal correspondence.
+
+73
+00:06:31,650 --> 00:06:37,850
+People in companies with internal internet can't do it either.
+
+74
+00:06:37,850 --> 00:06:44,450
+And if they can, it leaves a digital mark that can block the fact that they used,
+
+75
+00:06:44,450 --> 00:06:48,950
+actually halved these correspondence.
+
+76
+00:06:48,950 --> 00:06:52,250
+So these are things that I see for the good and for the bad.
+
+77
+00:06:52,250 --> 00:06:59,250
+But I think there is a great potential here, in the moral sense, to help autistic people at work and in general.
+
+78
+00:06:59,250 --> 00:07:07,250
+What I would like you to relate to the question, and as everyone knows, maybe Toma...
+
+79
+00:07:07,250 --> 00:07:13,250
+Hello everyone, how are you? Smile, what fun.
+
+80
+00:07:13,250 --> 00:07:36,250
+I have two videos that Toma will show you, I, who doesn't know me, who doesn't know me yet, what is it, how is it, you have to know me, we create my vision content on all social media, Facebook and YouTube and what not,
+
+81
+00:07:36,250 --> 00:07:43,250
+We talk all the time, every day, every day about my mother, who is an autistic, non-verbal girl.
+
+82
+00:07:43,250 --> 00:07:46,250
+You see everything you need to know there.
+
+83
+00:07:46,250 --> 00:07:53,250
+Beautiful things, funny, sad, and yes, everything.
+
+84
+00:07:53,250 --> 00:08:03,250
+And I also ask and talk to all kinds of people, because it also interests me to know what's going on there.
+
+85
+00:08:03,250 --> 00:08:07,250
+So, the first video, what did you put?
+
+86
+00:08:11,250 --> 00:08:13,250
+Here, this is the first one, yes.
+
+87
+00:08:13,250 --> 00:08:16,250
+Right now, there was a tibetan on the stage.
+
+88
+00:08:16,250 --> 00:08:21,250
+This choice is called My Voice.
+
+89
+00:08:21,250 --> 00:08:25,250
+So this program is tibetan, it's being developed.
+
+90
+00:08:25,250 --> 00:08:29,250
+My Voice, which is one day in the city,
+
+91
+00:08:29,250 --> 00:08:33,250
+I have children like my daughter, who are deaf and don't speak.
+
+92
+00:08:33,250 --> 00:08:36,250
+The spiritual woman will speak in her place.
+
+93
+00:08:36,250 --> 00:08:39,250
+We have a podcast on YouTube with Tivet,
+
+94
+00:08:39,250 --> 00:08:41,250
+where she tells about this whole process.
+
+95
+00:08:41,250 --> 00:08:44,250
+And how, when she met Tivet,
+
+96
+00:08:44,250 --> 00:08:46,250
+the whole thing also...
+
+97
+00:08:46,250 --> 00:08:50,250
+In fact, Tivet does her work together with the children.
+
+98
+00:08:50,250 --> 00:08:52,250
+Tivet is 16 years old.
+
+99
+00:08:52,250 --> 00:08:53,250
+No, no, no.
+
+100
+00:08:53,250 --> 00:08:57,250
+Until she was 14, I didn't take her out of the house.
+
+101
+00:08:57,250 --> 00:09:01,250
+I was too anxious, I was too afraid of my family,
+
+102
+00:09:01,250 --> 00:09:05,250
+behavior is not accepted so much in society.
+
+103
+00:09:05,250 --> 00:09:09,250
+And one day I found out that our communication
+
+104
+00:09:09,250 --> 00:09:13,250
+works through the camera when we talk,
+
+105
+00:09:13,250 --> 00:09:17,250
+like sending a selfie,
+
+106
+00:09:17,250 --> 00:09:20,250
+so there is something happening there.
+
+107
+00:09:20,250 --> 00:09:23,250
+And since then we started talking like this through the camera.
+
+108
+00:09:23,250 --> 00:09:31,250
+And then one day we sent it to the media, and it got about 3-4 million views.
+
+109
+00:09:31,250 --> 00:09:35,250
+So one day we woke up famous.
+
+110
+00:09:35,250 --> 00:09:38,250
+This is how I understood that our topic is interesting.
+
+111
+00:09:38,250 --> 00:09:44,250
+And since then we have not been separated from the camera, and in fact one of the two.
+
+112
+00:09:44,250 --> 00:10:10,250
+And a week ago we came back from abroad, we had never been abroad, and we filmed every day, all the time, what happened, how it was, I got excited how the plane was going to be, and if someone had told me a year ago that this is what will happen to you, I wouldn't have believed it.
+
+113
+00:10:10,250 --> 00:10:25,250
+Yes. Toma is very interesting to tell you about. She even took a phlebotomy, which is now being studied in Israel, and she also does something, I don't know exactly how it works, but it does.
+
+114
+00:10:25,250 --> 00:10:32,250
+I notice that she is more and more with us, like, less of a burden on the sky.
+
+115
+00:10:32,250 --> 00:10:40,250
+And the recording, it all started with full mental support, really like that, in the fingers.
+
+116
+00:10:40,250 --> 00:10:43,250
+Today he just keeps her here on the stage.
+
+117
+00:10:43,250 --> 00:10:48,250
+And we are aiming, like, what is we? This is her rhythm.
+
+118
+00:10:48,250 --> 00:10:52,250
+I can't, unfortunately, influence anything here.
+
+119
+00:10:52,250 --> 00:11:02,250
+So, to conclude, I will answer the question that I asked here in a very brief way, examples of uses by autists this time, Gide.
+
+120
+00:11:02,250 --> 00:11:10,250
+So, I think that, really, in one sentence, everything we saw here from the challenges that Rimon talked about here,
+
+121
+00:11:10,250 --> 00:11:17,250
+these are amazing challenges that use more and more of the capabilities of AI for the benefit of people with autism,
+
+122
+00:11:17,250 --> 00:11:25,250
+so that they can express themselves, and all the uses, of course, that we saw in the research, amazing uses,
+
+123
+00:11:25,250 --> 00:11:33,250
+and I think that this is really, this is how the breakthrough seems, when technology really comes to serve the person,
+
+124
+00:11:33,250 --> 00:11:41,250
+and not as a means, and really can drive, as Rimon said, the person is the thing here, and not the technology.
+
+125
+00:11:41,250 --> 00:11:45,250
+So I'll go back to the second question, which is very interesting.
+
+126
+00:11:45,250 --> 00:11:51,250
+What kind of problems exist in AI today for people with autism, people with autism,
+
+127
+00:11:51,250 --> 00:11:53,250
+and how can we fix this?
+
+128
+00:11:53,250 --> 00:11:56,250
+Maybe through market research, through joint development,
+
+129
+00:11:56,250 --> 00:12:00,250
+maybe the representation of more people in the planning of these tools.
+
+130
+00:12:00,250 --> 00:12:05,250
+So I'll let Roit start this and continue from there.
+
+131
+00:12:05,250 --> 00:12:06,250
+Thank you very much.
+
+132
+00:12:06,250 --> 00:12:15,250
+I will try first to start by explaining how the cells that we have in our digestive system are formed today.
+
+133
+00:12:15,250 --> 00:12:17,250
+There are several stages of treatment.
+
+134
+00:12:17,250 --> 00:12:23,250
+The first stage of the treatment is when we take the information from the internet,
+
+135
+00:12:23,250 --> 00:12:29,250
+and we send it to the digestive system.
+
+136
+00:12:29,250 --> 00:12:35,250
+At this stage, the cells can be found according to the treatment material.
+
+137
+00:12:35,250 --> 00:12:40,090
+That is, if the material of the training is related to autistic people in a certain way,
+
+138
+00:12:40,090 --> 00:12:42,010
+certain combinations of words,
+
+139
+00:12:42,010 --> 00:12:44,690
+the nature of the profession, the characteristics of the gender, and so on,
+
+140
+00:12:44,690 --> 00:12:48,250
+these things are already included in the first stage,
+
+141
+00:12:48,250 --> 00:12:51,970
+in the mental structure, in the depths of it,
+
+142
+00:12:51,970 --> 00:12:54,490
+in the mental nervous system.
+
+143
+00:12:54,490 --> 00:12:58,490
+The second stage of the training is what is called RLHF,
+
+144
+00:12:58,490 --> 00:13:01,210
+Reinforcement Learning Human Feedback.
+
+145
+00:13:01,210 --> 00:13:06,010
+At this point, they take tens, hundreds, thousands of people,
+
+146
+00:13:06,090 --> 00:13:09,810
+usually, excuse me, but they operate at a minimum wage
+
+147
+00:13:09,890 --> 00:13:13,370
+in a far-eastern, distant country,
+
+148
+00:13:13,450 --> 00:13:16,410
+and then they let them talk to the government.
+
+149
+00:13:16,490 --> 00:13:19,530
+Every time she says something that's not right,
+
+150
+00:13:19,610 --> 00:13:22,970
+and what's not right is what the managers say,
+
+151
+00:13:23,050 --> 00:13:25,410
+but every time she says something that's not right,
+
+152
+00:13:25,490 --> 00:13:30,730
+the person needs to correct it and tell her how to say the right things.
+
+153
+00:13:30,730 --> 00:13:36,130
+At the end of this stage, she's already matured, she's already supposed to...
+
+154
+00:13:36,210 --> 00:13:37,930
+she's still in the depths of the depths,
+
+155
+00:13:38,010 --> 00:13:41,530
+she's supposed to be able to say all sorts of words and sign language,
+
+156
+00:13:41,610 --> 00:13:44,810
+for example, which she learned at the first stage.
+
+157
+00:13:44,890 --> 00:13:50,130
+But by the end of the second stage, she already knows what to say and what not to say.
+
+158
+00:13:50,210 --> 00:13:55,530
+At the third stage, which is the stage where we're actually...
+
+159
+00:13:55,610 --> 00:13:59,210
+with the most advanced royal families today, the merchants,
+
+160
+00:13:59,210 --> 00:14:02,770
+they have what's called a chain of thoughts,
+
+161
+00:14:02,850 --> 00:14:06,490
+where they can think for themselves what they're about to say,
+
+162
+00:14:06,570 --> 00:14:08,730
+and they can ask themselves,
+
+163
+00:14:08,810 --> 00:14:11,610
+if I'm speaking the truth, if I have a problem,
+
+164
+00:14:11,690 --> 00:14:14,930
+maybe I should check myself again, and so on.
+
+165
+00:14:15,010 --> 00:14:16,490
+And also...
+
+166
+00:14:16,570 --> 00:14:17,530
+What's that?
+
+167
+00:14:17,610 --> 00:14:19,690
+A fixed argument, on the one hand,
+
+168
+00:14:19,770 --> 00:14:21,490
+and on the other, this fixed argument,
+
+169
+00:14:21,570 --> 00:14:23,650
+if it's not working properly,
+
+170
+00:14:23,730 --> 00:14:26,410
+it can lead to the following,
+
+171
+00:14:26,410 --> 00:14:30,570
+where the manoir wants to say that this is the right answer,
+
+172
+00:14:30,650 --> 00:14:34,250
+but then he asks himself, is this really the right answer?
+
+173
+00:14:34,330 --> 00:14:35,890
+And he might even second-guess it,
+
+174
+00:14:35,970 --> 00:14:39,010
+he might even argue out of curiosity,
+
+175
+00:14:39,090 --> 00:14:42,130
+or say, I have a different ideology,
+
+176
+00:14:42,210 --> 00:14:45,650
+so I'll just use my original answer.
+
+177
+00:14:45,730 --> 00:14:48,370
+When all three of these stages...
+
+178
+00:14:48,450 --> 00:14:50,730
+Today, when we're talking about an architectural building,
+
+179
+00:14:50,810 --> 00:14:55,970
+with 2GPT at the highest level, Gemini, Claude, Grock at the highest level,
+
+180
+00:14:55,970 --> 00:15:00,970
+we are actually talking about machines that were invented in this way,
+
+181
+00:15:00,970 --> 00:15:04,970
+and we see that they have errors, it can't be otherwise, of course.
+
+182
+00:15:04,970 --> 00:15:08,970
+And now we ask the question, who is responsible for these errors?
+
+183
+00:15:08,970 --> 00:15:12,970
+What government authority is working on the artificial intelligence systems
+
+184
+00:15:12,970 --> 00:15:17,970
+that are exposed to the public, on the artificial intelligence systems that HR and all...
+
+185
+00:15:17,970 --> 00:15:19,970
+I'll ask you a question, Roy.
+
+186
+00:15:19,970 --> 00:15:22,970
+Does the accepted and well-known principle, we don't have without us,
+
+187
+00:15:22,970 --> 00:15:26,970
+What do you think? Does it also apply to AI training?
+
+188
+00:15:26,970 --> 00:15:31,970
+That's a great question, and I'll ask you again.
+
+189
+00:15:31,970 --> 00:15:32,970
+I have no idea.
+
+190
+00:15:32,970 --> 00:15:33,970
+Okay.
+
+191
+00:15:33,970 --> 00:15:35,970
+No, really, I don't know.
+
+192
+00:15:35,970 --> 00:15:37,970
+You can't ask.
+
+193
+00:15:37,970 --> 00:15:38,970
+Right?
+
+194
+00:15:38,970 --> 00:15:40,970
+So tell us about you, what happened?
+
+195
+00:15:40,970 --> 00:15:42,970
+That's a good question.
+
+196
+00:15:42,970 --> 00:15:46,970
+For example, when the reinforcement learning human feedback was done,
+
+197
+00:15:46,970 --> 00:15:47,970
+with all due respect,
+
+198
+00:15:47,970 --> 00:15:55,970
+Even I wasn't one of those people who were presented as speaking from a moral point of view and being told how to answer yes or no.
+
+199
+00:15:55,970 --> 00:16:00,970
+It could be that people who work at the Mimno Foundation, in order to talk to you all the time, and to train you,
+
+200
+00:16:00,970 --> 00:16:06,970
+it could be that it's enough for them to get the guidelines from the managers.
+
+201
+00:16:06,970 --> 00:16:09,970
+If she speaks about autistic people in this way, that's fine.
+
+202
+00:16:09,970 --> 00:16:12,970
+If she speaks about autistic people in a different way, that's not fine.
+
+203
+00:16:12,970 --> 00:16:17,050
+is not right, and in this way they will represent the autistic community
+
+204
+00:16:17,130 --> 00:16:18,970
+based on the results they get from above.
+
+205
+00:16:19,050 --> 00:16:23,730
+Who defines what is right and what is not right?
+
+206
+00:16:23,810 --> 00:16:27,850
+I think that in this place the community needs to be involved.
+
+207
+00:16:28,530 --> 00:16:30,890
+That's a great agreement, Eli. Let's hear from you as well.
+
+208
+00:16:34,200 --> 00:16:37,080
+By the way, that's a very correct answer, what you just said.
+
+209
+00:16:38,000 --> 00:16:39,000
+Okay.
+
+210
+00:16:40,840 --> 00:16:44,680
+So I want to thank Dr. Roy for saying these things.
+
+211
+00:16:44,920 --> 00:17:03,920
+And I also want to add that from my experience as an animatism, like many of us, I'm sure, we found that AI is very sensitive, it is very important not to hurt anyone,
+
+212
+00:17:03,920 --> 00:17:09,920
+One of the things that makes us think that it is not possible to do it or that it is too obvious,
+
+213
+00:17:09,920 --> 00:17:16,920
+even though it is usually not true, because I think that most of the cases,
+
+214
+00:17:16,920 --> 00:17:21,920
+for example, I will give you a real example that you can ask yourself and check,
+
+215
+00:17:21,920 --> 00:17:26,920
+regarding the ability of autists to express emotions.
+
+216
+00:17:26,920 --> 00:17:33,120
+Okay? Now, you watched, and even asked questions about all the presentations that were here,
+
+217
+00:17:33,120 --> 00:17:37,320
+about the difficulty of certain autistic people with these feelings,
+
+218
+00:17:37,320 --> 00:17:43,520
+and when I ask AI about this, its first response is not to recognize the problem,
+
+219
+00:17:43,520 --> 00:17:47,720
+but directly to say that this is a kind of stereotype,
+
+220
+00:17:47,720 --> 00:17:52,120
+or this is a kind of something that is true about a minority of autistic people,
+
+221
+00:17:52,120 --> 00:17:53,920
+or something like that, but most of it doesn't affect them,
+
+222
+00:17:53,920 --> 00:17:56,520
+and it's true from a technical point of view, definitely.
+
+223
+00:17:56,520 --> 00:18:02,520
+But when people ask questions like that, they want an answer about the problems that really matter to them.
+
+224
+00:18:02,520 --> 00:18:05,520
+Today we are joining Masha and Toma.
+
+225
+00:18:05,520 --> 00:18:11,900
+In any case, it also relates to other things.
+
+226
+00:18:11,900 --> 00:18:22,900
+For example, there are theories that relate to many medical fields, such as AI.
+
+227
+00:18:22,900 --> 00:18:31,900
+wrong facts, for example, and maybe people will say that AI is something universal,
+
+228
+00:18:31,900 --> 00:18:37,900
+and it's not something that only affects autism, but I think it's a problem that is definitely serious.
+
+229
+00:18:37,900 --> 00:18:42,690
+And if it's universal, it's even more serious.
+
+230
+00:18:42,690 --> 00:18:46,690
+Thank you for the answer. Masha, I'm happy to hear your thoughts on this question,
+
+231
+00:18:46,690 --> 00:18:48,690
+if you found any questions.
+
+232
+00:18:48,690 --> 00:18:52,690
+I didn't understand most of the things you were talking about.
+
+233
+00:18:52,690 --> 00:18:54,690
+what would you say?
+
+234
+00:18:54,690 --> 00:18:56,690
+what would you say?
+
+235
+00:18:58,690 --> 00:19:00,690
+well, I became
+
+236
+00:19:00,690 --> 00:19:02,690
+I'm talking about a girl
+
+237
+00:19:02,690 --> 00:19:04,690
+with a low job
+
+238
+00:19:04,690 --> 00:19:06,690
+like I need to give her
+
+239
+00:19:06,690 --> 00:19:08,690
+a ride, let's say
+
+240
+00:19:08,690 --> 00:19:10,690
+yes, she's smart, she's very
+
+241
+00:19:10,690 --> 00:19:12,690
+but there are things she's not able to do
+
+242
+00:19:12,690 --> 00:19:14,690
+alone, and all her behaviors
+
+243
+00:19:14,690 --> 00:19:16,690
+I became
+
+244
+00:19:16,690 --> 00:19:18,690
+to be
+
+245
+00:19:18,690 --> 00:19:20,690
+how do you call it
+
+246
+00:19:20,690 --> 00:19:26,330
+who is an anthropologist, in order to understand who my daughter is.
+
+247
+00:19:26,330 --> 00:19:32,330
+So, everything that I think about this whole thing between the spiritual and the spiritual,
+
+248
+00:19:32,330 --> 00:19:36,690
+was very, very helpful to us in times when we didn't understand the children.
+
+249
+00:19:36,690 --> 00:19:43,850
+The spiritual was able to help in, like, let's say, doing a ceremony.
+
+250
+00:19:43,850 --> 00:19:46,850
+This is my idea for your thing.
+
+251
+00:19:46,850 --> 00:20:00,290
+Yes, all kinds of sensors in the body, in clothes, to measure blood pressure, to measure when he slept well, what causes it, in short, it's like a private personal behavior monitor.
+
+252
+00:20:00,290 --> 00:20:05,090
+We said you met an autistic person, you met an autistic person, and what's next?
+
+253
+00:20:05,090 --> 00:20:17,090
+It is clear that what is suitable for my Toma is not suitable for you, or for you, so something like that can help us very much, mothers, schools.
+
+254
+00:20:17,090 --> 00:20:32,090
+Or let's say, I actually came to this, cameras in schools, in order to determine behavior, to see why a child hits his head in this, and there is no excuse, they do not know, they do not see, no, no, no.
+
+255
+00:20:32,090 --> 00:20:34,590
+but there's always something, there's always something.
+
+256
+00:20:34,590 --> 00:20:39,590
+And that's 90% of our lives, we, mothers, are dealing with that.
+
+257
+00:20:39,590 --> 00:20:42,090
+To see, to understand, but what?
+
+258
+00:20:42,090 --> 00:20:49,090
+In the spiritual world, there's also the issue of a human cause,
+
+259
+00:20:49,090 --> 00:20:51,090
+and that's good.
+
+260
+00:20:51,090 --> 00:20:54,590
+I see that it's good that in the spiritual world,
+
+261
+00:20:54,590 --> 00:20:57,090
+she doesn't get tired, she doesn't get upset,
+
+262
+00:20:57,090 --> 00:20:58,590
+her husband doesn't bother her,
+
+263
+00:20:58,590 --> 00:21:01,590
+she doesn't look for a job before she goes to work,
+
+264
+00:21:01,590 --> 00:21:16,590
+she only remembers and knows and distributes the things, so you have to think about it, how is it, I'm not going far, I'm looking at what I need now, at the moment, yes.
+
+265
+00:21:16,590 --> 00:21:25,590
+I will say something quickly, I think we all agree that the queen can help people with autism in the right use, it is worth pointing out one important point,
+
+266
+00:21:25,590 --> 00:21:28,950
+In 2025, the phenomenon that has not yet entered the DSM-5,
+
+267
+00:21:29,030 --> 00:21:32,110
+but is called AI-induced psychosis,
+
+268
+00:21:32,190 --> 00:21:34,750
+which is a mental disorder that most of the time agrees with you,
+
+269
+00:21:34,830 --> 00:21:38,830
+most of the time it drives you away, it separates you from reality.
+
+270
+00:21:38,910 --> 00:21:43,590
+Mahon Rand diagnosed more than 42 cases in which it happened,
+
+271
+00:21:43,670 --> 00:21:45,910
+and the person either came to the hospital,
+
+272
+00:21:45,990 --> 00:21:51,630
+or he killed his mother or father, or he hurt himself,
+
+273
+00:21:51,710 --> 00:21:54,870
+and this is a real danger.
+
+274
+00:21:54,870 --> 00:22:01,870
+The civil society companies try to reduce it in these days by limiting the civil society,
+
+275
+00:22:01,870 --> 00:22:05,870
+but we also see in the studies that there is a phenomenon in which the civil society
+
+276
+00:22:05,870 --> 00:22:09,870
+compels itself and establishes itself for you.
+
+277
+00:22:09,870 --> 00:22:16,870
+That is, you start with a native, naive, very objective civil society, as much as it can,
+
+278
+00:22:16,870 --> 00:22:21,870
+and exactly, and after a few weeks when you talk to it and it perceives
+
+279
+00:22:21,870 --> 00:22:25,870
+When did you talk to her? When did you agree with her? When did you disagree with her less?
+
+280
+00:22:25,870 --> 00:22:29,870
+Slowly, she begins to bend herself towards you,
+
+281
+00:22:29,870 --> 00:22:33,870
+in order to agree with you, even with your more strange theories,
+
+282
+00:22:33,870 --> 00:22:35,870
+and with your more strange opinions.
+
+283
+00:22:35,870 --> 00:22:37,870
+People who are very connected to reality and society,
+
+284
+00:22:37,870 --> 00:22:39,870
+they don't have a big problem with it.
+
+285
+00:22:39,870 --> 00:22:41,870
+People who are less connected,
+
+286
+00:22:41,870 --> 00:22:43,870
+it can lead to a very big problem,
+
+287
+00:22:43,870 --> 00:22:45,870
+and we see it happening.
+
+288
+00:22:45,870 --> 00:22:47,870
+It is worth paying attention to.
+
+289
+00:22:47,870 --> 00:22:49,870
+Yes, exactly.
+
+290
+00:22:49,870 --> 00:22:54,270
+A person who works, one of our children, can take a child like that,
+
+291
+00:22:54,350 --> 00:23:01,390
+take him to the ER room, lock him up there alone, and leave.
+
+292
+00:23:01,470 --> 00:23:02,990
+We all make mistakes.
+
+293
+00:23:03,070 --> 00:23:06,670
+So why do we need to be a million percent optimistic?
+
+294
+00:23:06,750 --> 00:23:09,870
+We need to start with something, give him a chance,
+
+295
+00:23:09,950 --> 00:23:11,630
+and see and aim for it.
+
+296
+00:23:11,710 --> 00:23:14,590
+But a person like that, a person, let's call him,
+
+297
+00:23:14,670 --> 00:23:16,270
+from a sideline to a rational one,
+
+298
+00:23:16,270 --> 00:23:19,990
+is, say, one out of three, one out of five, one out of ten,
+
+299
+00:23:20,070 --> 00:23:23,190
+and he meets the child once a day, once a week,
+
+300
+00:23:23,270 --> 00:23:26,990
+it's a magical building, if she makes these mistakes consistently,
+
+301
+00:23:27,070 --> 00:23:29,550
+then she makes them a lot more,
+
+302
+00:23:29,630 --> 00:23:31,710
+and if the child, all the time,
+
+303
+00:23:31,790 --> 00:23:34,110
+all the time you talk to her,
+
+304
+00:23:34,190 --> 00:23:36,430
+the potential for harm here is very high,
+
+305
+00:23:36,510 --> 00:23:39,150
+and the potential for harm is huge as well.
+
+306
+00:23:39,230 --> 00:23:41,550
+You have to find the balance and you have to...
+
+307
+00:23:41,630 --> 00:23:44,950
+and you have to ask for the regulation,
+
+308
+00:23:44,950 --> 00:23:47,190
+...to ask the authorities to pass the video to her.
+
+309
+00:23:47,270 --> 00:23:50,310
+So, optimistically speaking, we'll pass the video for a moment,
+
+310
+00:23:50,390 --> 00:23:53,390
+and then we'll move on to the last question of the panel.
+
+311
+00:23:53,470 --> 00:23:56,630
+Today we're joining Masha and Toma.
+
+312
+00:23:56,710 --> 00:23:59,550
+Toma is an autistic girl who doesn't have a boyfriend.
+
+313
+00:23:59,630 --> 00:24:04,030
+Once a week, she goes to Yaron to write down what she wants to say.
+
+314
+00:24:04,110 --> 00:24:05,670
+They sit together in the room,
+
+315
+00:24:05,750 --> 00:24:09,710
+and Toma begins to record with the support of Yaron, the caregiver.
+
+316
+00:24:09,790 --> 00:24:13,270
+Toma says she wants them to find the voice.
+
+317
+00:24:13,270 --> 00:24:15,270
+But it's not easy.
+
+318
+00:24:15,270 --> 00:24:19,270
+Toma's dream is to have a voice that represents her and her identity.
+
+319
+00:24:19,270 --> 00:24:23,270
+And she will finally be able to express herself in her voice.
+
+320
+00:24:23,270 --> 00:24:30,270
+Together, they speak with Toma and learn from her what voice she is looking for through My Voice AI.
+
+321
+00:24:31,270 --> 00:24:33,270
+The voice with Toma is special.
+
+322
+00:24:33,270 --> 00:24:38,270
+Because she can't speak, she needs to be sensitive to intentions that are expressed in nuances.
+
+323
+00:24:38,270 --> 00:24:41,270
+Minimal voices and body movements.
+
+324
+00:24:41,270 --> 00:24:44,270
+It is very important to Toma that they understand her.
+
+325
+00:24:44,270 --> 00:24:48,270
+She shares that she is sad that she did not have suitable voices until today
+
+326
+00:24:48,270 --> 00:24:51,270
+and that she wants a loud voice with presence.
+
+327
+00:24:51,270 --> 00:24:56,270
+Mom, please, in the near future you will have to arrange many voices.
+
+328
+00:24:56,270 --> 00:25:00,270
+I am a real girl. I have no strength. It made me sad.
+
+329
+00:25:00,270 --> 00:25:03,270
+Toma is a very wise girl with a rich inner world
+
+330
+00:25:03,270 --> 00:25:06,270
+that cannot be expressed externally in a normal way.
+
+331
+00:25:06,270 --> 00:25:08,270
+Listen, come here.
+
+332
+00:25:08,270 --> 00:25:10,270
+You have to tell me where I am.
+
+333
+00:25:10,270 --> 00:25:12,270
+Everything is fine, where I am, thank you for the help.
+
+334
+00:25:12,270 --> 00:25:15,270
+You are the best, you explain everything so beautifully.
+
+335
+00:25:16,270 --> 00:25:20,270
+Toma complains that she is angry and fears that the contest will not succeed.
+
+336
+00:25:21,270 --> 00:25:25,270
+I love it, but the anger with the fears is great on me.
+
+337
+00:25:25,270 --> 00:25:29,270
+Masha, Toma's mother, asks for a message from her in the educational center.
+
+338
+00:25:30,270 --> 00:25:34,270
+I want to be in the educational center, to speak in every street.
+
+339
+00:25:34,270 --> 00:25:38,270
+To Toma's dream, more than a million people are working together
+
+340
+00:25:38,270 --> 00:25:41,270
+People who until today didn't have a voice
+
+341
+00:25:44,270 --> 00:25:55,720
+Through My Voice AI, it's going to change
+
+342
+00:25:55,720 --> 00:25:58,720
+On a day of joy, Tevet is born
+
+343
+00:25:58,720 --> 00:26:00,720
+And helps the voices to come to the world
+
+344
+00:26:02,720 --> 00:26:04,720
+I need a real voice
+
+345
+00:26:04,720 --> 00:26:06,720
+We come out with a clear message
+
+346
+00:26:06,720 --> 00:26:09,720
+We need to help the deaf voices to go out into the world
+
+347
+00:26:09,720 --> 00:26:11,720
+and join the transformation of their media.
+
+348
+00:26:13,720 --> 00:26:14,720
+My Voice AI
+
+349
+00:26:14,720 --> 00:26:16,720
+Worldwide
+
+350
+00:26:16,720 --> 00:26:18,720
+Yali, you wanted me to answer first
+
+351
+00:26:18,720 --> 00:26:20,720
+and we just started the video, so let's answer the question.
+
+352
+00:26:20,720 --> 00:26:24,720
+And then we'll come back to the last question.
+
+353
+00:26:25,720 --> 00:26:27,720
+The fact that AI,
+
+354
+00:26:27,720 --> 00:26:30,720
+at least the AI we know,
+
+355
+00:26:30,720 --> 00:26:35,720
+in our fields, with ZZPT, with Gemini, with Grok and all that,
+
+356
+00:26:35,720 --> 00:26:50,720
+Even if it's done, in some cases, to raise stereotypes or to hurt, I think that AI in itself is simply very complex, almost like an ecological system.
+
+357
+00:26:50,720 --> 00:26:59,720
+There is AI for everything, and not all AI tends to be something that affects the human brain in terms of speech.
+
+358
+00:26:59,720 --> 00:27:05,720
+There's a lot of research going on here, you don't need me to know this, it's through AI.
+
+359
+00:27:05,720 --> 00:27:16,720
+So, contrary to what I said earlier, which is a bit complicated, I agree that you need to know which AI is good,
+
+360
+00:27:16,720 --> 00:27:23,720
+because it simply can't express a moral opinion, and therefore it's impossible to learn a moral opinion,
+
+361
+00:27:23,720 --> 00:27:30,440
+And AI is bad, or maybe rational, as you described it.
+
+362
+00:27:32,760 --> 00:27:33,800
+Thank you very much.
+
+363
+00:27:33,880 --> 00:27:37,760
+I can also answer myself, in a nutshell, I promise, on this question.
+
+364
+00:27:37,840 --> 00:27:41,720
+I just want to say that I think that when you ask, objectively speaking,
+
+365
+00:27:41,800 --> 00:27:45,800
+some mathematical building, no matter what model,
+
+366
+00:27:45,880 --> 00:27:47,360
+that it doesn't have any previous history,
+
+367
+00:27:47,440 --> 00:27:51,440
+then what we find is usually pretty consistent with what's going on in society,
+
+368
+00:27:51,440 --> 00:27:55,840
+Because he is fed up with the Internet, and he is fed up with forums, discussions and chats of people,
+
+369
+00:27:55,840 --> 00:27:57,740
+at the end of the day, these are his sources of information.
+
+370
+00:27:57,740 --> 00:27:59,980
+In addition, he, if I'm not mistaken, has corrected me,
+
+371
+00:28:00,280 --> 00:28:04,940
+but it is there that we see all the mistakes we see in real life.
+
+372
+00:28:05,340 --> 00:28:09,420
+And, as Yael said, after the chat learns to recognize you,
+
+373
+00:28:09,420 --> 00:28:14,320
+it is extremely hard to actually want you, and there sometimes it is a problem,
+
+374
+00:28:14,320 --> 00:28:17,580
+because then we are likely not to see the mistakes I am talking about.
+
+375
+00:28:17,580 --> 00:28:27,020
+and there is no shortage of ideas in autism, who, how to call it, autists, or with autism, or on the chain, and also the whole story of how to call the whole issue of levels of support,
+
+376
+00:28:27,020 --> 00:28:34,420
+performance, support, I am at the level of support, but this is also one of the things that we will really meet them both in life and in AI, and you need to pay attention,
+
+377
+00:28:34,420 --> 00:28:45,620
+and the third question really sums up the whole panel in my opinion, the question is this, in fact, what are the implications of AI on autists in the future,
+
+378
+00:28:45,620 --> 00:28:56,620
+And what, in your opinion, should be done now to ensure that it will be useful, accessible, safe, and will not harm anyone, Halila?
+
+379
+00:28:56,620 --> 00:28:58,620
+I'll try to be quick.
+
+380
+00:28:58,620 --> 00:29:02,620
+Okay. Well, I'll try to speak very quickly.
+
+381
+00:29:02,620 --> 00:29:06,620
+On the one hand, I want to say that regulation and the regulator need to be taken care of, and so on.
+
+382
+00:29:06,620 --> 00:29:34,020
+This is the right answer, but this is also the answer that is supposed to support the
+
+383
+00:29:34,020 --> 00:29:53,020
+The phenomenon called Vibe Coding, which basically means that everyone can develop applications, platforms, amazing algorithms, without knowing how to design, without knowing how to use a software.
+
+384
+00:29:53,020 --> 00:30:03,020
+Try it by the way, go to Base44, go to Codex, go to Loveable, go to Cloud Code, each of these tell them what you want to do.
+
+385
+00:30:03,020 --> 00:30:12,020
+Let's say you want me to have in my smartphone an angelic building that translates my child or me into other languages,
+
+386
+00:30:12,020 --> 00:30:16,020
+that can help me understand what he wants, and more and more and more,
+
+387
+00:30:16,020 --> 00:30:21,020
+that can play with him in role-playing games, that can make pictures of him dressed as a bear, everything.
+
+388
+00:30:21,020 --> 00:30:25,020
+And the angelic building will help you do that.
+
+389
+00:30:25,020 --> 00:30:26,020
+I'm saying this from a personal experience.
+
+390
+00:30:26,020 --> 00:30:31,020
+It will help you fix algorithms on your computer, it will help you download it from the internet,
+
+391
+00:30:31,020 --> 00:30:33,660
+from the internet will help you to understand and understand everything.
+
+392
+00:30:33,660 --> 00:30:35,700
+It gives tremendous power,
+
+393
+00:30:35,700 --> 00:30:37,340
+superhuman power.
+
+394
+00:30:37,340 --> 00:30:39,900
+You would need a team of developers to do this,
+
+395
+00:30:39,900 --> 00:30:42,260
+today one person can do it himself.
+
+396
+00:30:42,260 --> 00:30:46,100
+I want to see all the good people in the audience start doing it,
+
+397
+00:30:46,100 --> 00:30:47,820
+I want to see the parents do it,
+
+398
+00:30:47,820 --> 00:30:52,820
+I want to see the community members do it for themselves and for others.
+
+399
+00:30:52,820 --> 00:30:56,460
+Amazing and wonderful things came out of this ability.
+
+400
+00:30:56,460 --> 00:30:58,460
+People just need to start to appreciate.
+
+401
+00:30:58,460 --> 00:31:06,460
+Whoever in the heart of the royal building has already started doing these things in this year and in the coming year, it will reach us all.
+
+402
+00:31:06,460 --> 00:31:09,460
+There is great power here that is only waiting to be used.
+
+403
+00:31:09,460 --> 00:31:11,460
+Thank you.
+
+404
+00:31:11,460 --> 00:31:19,460
+I would like to add that we can, through those tools that he spoke about,
+
+405
+00:31:19,460 --> 00:31:22,460
+some kind of self-development,
+
+406
+00:31:22,460 --> 00:31:33,460
+and even reach places that today seem like something that is only for advanced AI companies.
+
+407
+00:31:33,460 --> 00:31:39,460
+And the reason for this is that every giant company that respects itself,
+
+408
+00:31:39,460 --> 00:31:44,460
+a mega corporation, as it is called in English, has a lot of wings,
+
+409
+00:31:44,460 --> 00:31:46,460
+and each wing is involved in something else.
+
+410
+00:31:46,460 --> 00:31:53,660
+At the moment, the wave of autism is a very small, very narrow wave.
+
+411
+00:31:54,420 --> 00:31:59,260
+But that doesn't mean that the society has every opportunity to fill it in an ideological way.
+
+412
+00:31:59,580 --> 00:32:06,220
+Maybe if we show them those huge corporations that we hate so much,
+
+413
+00:32:06,260 --> 00:32:11,300
+or at least some of us, if we show them that there is actually a potential from below to reach them,
+
+414
+00:32:11,340 --> 00:32:12,780
+I think that's a good idea too.
+
+415
+00:32:14,460 --> 00:32:16,260
+And I think that's it.
+
+416
+00:32:16,460 --> 00:32:27,460
+I'm not in your life at all, people, it's much simpler for me.
+
+417
+00:32:27,460 --> 00:32:32,820
+I'm a
+
+418
+00:32:32,820 --> 00:32:40,820
+I'm busy, I'm in a hurry to some place, Toma comes in front of me, gives me a phone, like that, two days, three hours, I say, leave me, leave me, leave me, I don't have time.
+
+419
+00:32:40,820 --> 00:32:45,820
+Until one day I'm filming it, oh no, I tell her, she's already taught me, send it to her.
+
+420
+00:32:45,820 --> 00:32:49,820
+And then I ask Ai, what does she want from me?
+
+421
+00:32:50,820 --> 00:32:52,820
+And then he writes to her, what she knows.
+
+422
+00:32:53,820 --> 00:32:56,820
+She wants such a picture in her birthday dress.
+
+423
+00:32:57,820 --> 00:33:00,820
+Send it to Michal who makes the dress.
+
+424
+00:33:01,820 --> 00:33:03,820
+She already knows that there is Michal who makes a dress.
+
+425
+00:33:04,820 --> 00:33:05,820
+So she has nothing to complain about.
+
+426
+00:33:06,820 --> 00:33:07,820
+In my life it helps a lot.
+
+427
+00:33:08,820 --> 00:33:12,740
+I am also from the last year.
+
+428
+00:33:13,740 --> 00:33:16,740
+I just want to say that it relates to what I talked about earlier.
+
+429
+00:33:16,740 --> 00:33:19,740
+First of all, I think we live in a really fascinating age,
+
+430
+00:33:19,740 --> 00:33:26,740
+and for the first time in history, we can really use the royal building
+
+431
+00:33:26,740 --> 00:33:34,740
+to lose the medical complexity that exists in the medical situation called autism.
+
+432
+00:33:34,740 --> 00:33:38,740
+And really, for the first time, it is possible to understand this and come to terms with it,
+
+433
+00:33:38,740 --> 00:33:44,740
+and finally understand more deeply and understand what it really means,
+
+434
+00:33:44,740 --> 00:33:46,060
+What is behind this sentence?
+
+435
+00:33:46,140 --> 00:33:48,900
+You met a person with autism, you met a person with autism.
+
+436
+00:33:48,980 --> 00:33:51,700
+Because it's not just a criminal case.
+
+437
+00:33:51,780 --> 00:33:53,220
+There is a lot of truth behind it.
+
+438
+00:33:53,300 --> 00:33:54,740
+There is a different DNA for each one.
+
+439
+00:33:54,820 --> 00:33:56,340
+Each one responds differently to all kinds of diseases
+
+440
+00:33:56,420 --> 00:33:58,300
+of the immune system, to other systems.
+
+441
+00:33:58,380 --> 00:34:00,740
+And the moment we understand it and relate to it
+
+442
+00:34:00,820 --> 00:34:03,620
+and use AI to lose this connection,
+
+443
+00:34:03,700 --> 00:34:06,580
+wonderful things can come out of it.
+
+444
+00:34:06,660 --> 00:34:09,380
+So it's a call to all the scientists in the audience
+
+445
+00:34:09,460 --> 00:34:11,780
+to go for it big time in case you're not there yet.
+
+446
+00:34:11,860 --> 00:34:13,100
+You're there.
+
+447
+00:34:13,100 --> 00:34:16,340
+Yes. Thank you very much to all of our great panelists.
+
+448
+00:34:16,420 --> 00:34:18,500
+I'll add something last, and then we'll wrap up.
+
+449
+00:34:18,580 --> 00:34:24,300
+Yes. I think that in the medical sense, we also need to add AI.
+
+450
+00:34:25,300 --> 00:34:28,700
+Not AI that focuses on the medical sense,
+
+451
+00:34:28,780 --> 00:34:30,780
+that is purely psychological, but let's say,
+
+452
+00:34:30,860 --> 00:34:34,180
+something that, let's say, is related to the digestive system,
+
+453
+00:34:34,260 --> 00:34:37,300
+which for autistic people, the digestive system and the microbiome
+
+454
+00:34:37,300 --> 00:34:44,300
+It makes me feel less biased and more problematic.
+
+455
+00:34:44,380 --> 00:34:46,300
+And the microbiome is just one thing.
+
+456
+00:34:46,380 --> 00:34:49,300
+Like my mother said, and she taught me a lot,
+
+457
+00:34:49,380 --> 00:34:51,780
+that autism is not just a neurological problem,
+
+458
+00:34:51,860 --> 00:34:55,500
+it's a problem that affects many things in the body, okay?
+
+459
+00:34:55,580 --> 00:35:00,500
+And so I think that using AI for things like that is a good idea.
+
+460
+00:35:00,580 --> 00:35:03,300
+And now it really is.
+
+461
+00:35:03,380 --> 00:35:05,700
+Thank you very much. Thank you everyone.
+

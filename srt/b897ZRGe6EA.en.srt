@@ -1,0 +1,556 @@
+1
+00:00:00,000 --> 00:00:04,000
+Okay, so the last speaker of this session is Alon Tull-F.
+
+2
+00:00:04,000 --> 00:00:10,000
+He's going to talk about maternal white blood cell time during pregnancy and ASD in the Opsons.
+
+3
+00:00:10,000 --> 00:00:11,000
+Yes.
+
+4
+00:00:11,000 --> 00:00:18,000
+Hello, everyone. As mentioned, my name is Alon Toref, and I'm a medical student here at Ben-Gurion University.
+
+5
+00:00:18,000 --> 00:00:29,000
+And today I'm going to present my study about the association between maternal white blood cells levels during the pregnancy and autism spectrum disorder in the offspring.
+
+6
+00:00:29,000 --> 00:00:36,000
+This study was conducted alongside with Amid Dichter, Professor Galmeyri, and Idan Menashe.
+
+7
+00:00:36,000 --> 00:00:39,000
+Okay, so let's first talk about what we already know.
+
+8
+00:00:39,000 --> 00:00:44,000
+As mentioned here before, ASD etiology arises from a complex interplay
+
+9
+00:00:44,000 --> 00:00:49,000
+between both genetic predispositions and environmental factors.
+
+10
+00:00:49,000 --> 00:00:53,000
+And I want to focus today on the accumulating evidence from the last years
+
+11
+00:00:53,000 --> 00:00:57,000
+that there is a link between the maternal immune system during pregnancy
+
+12
+00:00:57,000 --> 00:00:59,260
+and ASD risk in the offsprings.
+
+13
+00:00:59,620 --> 00:01:05,100
+For example, some studies found a connection between maternal autoimmune disorders and diseases
+
+14
+00:01:05,100 --> 00:01:09,920
+during pregnancy and autism, as well as maternal infections during pregnancy and autism.
+
+15
+00:01:10,360 --> 00:01:15,920
+And also some other studies found an aberrant levels of inflammatory cytokines and chemokines
+
+16
+00:01:15,920 --> 00:01:21,720
+or other immunological markers like CRP interleukin-6 and ASD.
+
+17
+00:01:22,240 --> 00:01:26,680
+So from all the above, we can assume that there is a connection between the uterine environment,
+
+18
+00:01:27,000 --> 00:01:29,940
+which influences the fetal cognitive development.
+
+19
+00:01:30,700 --> 00:01:33,220
+And I want to talk today on the white blood cells,
+
+20
+00:01:33,220 --> 00:01:37,280
+which are an integral component of both the innate and adaptive immune system,
+
+21
+00:01:38,080 --> 00:01:41,800
+which is something that is measured in an obstetric setting
+
+22
+00:01:41,800 --> 00:01:45,460
+as a part of the standard recommended screening tests in pregnancy.
+
+23
+00:01:46,860 --> 00:01:52,940
+So I found that there was limited data linking directly the white blood cells counts
+
+24
+00:01:52,940 --> 00:01:56,980
+and ASD, because as I showed most research,
+
+25
+00:01:57,000 --> 00:02:02,500
+until now has focused on the secretory products of the white blood cells like the cytokines
+
+26
+00:02:02,500 --> 00:02:08,140
+or inflammatory related conditions rather than directing the cell counts themselves.
+
+27
+00:02:08,140 --> 00:02:12,140
+So what we wanted to do in this study, we wanted to examine the association between the
+
+28
+00:02:12,140 --> 00:02:18,700
+maternal white blood cells during pregnancy, the total white blood cells and its subpupulation
+
+29
+00:02:18,700 --> 00:02:21,800
+and the ASD risk.
+
+30
+00:02:21,800 --> 00:02:26,980
+So in order to do that, we utilized a big cohort of 330,000 sylentons.
+
+31
+00:02:27,000 --> 00:02:31,800
+live birth from which we excluded anyone who didn't have any blood
+
+32
+00:02:31,800 --> 00:02:37,320
+measurement during the pregnancy and in the final cohort we had approximately
+
+33
+00:02:37,320 --> 00:02:44,760
+8,000 it's not working but approximately 8,000 ASD patients which are it's
+
+34
+00:02:44,760 --> 00:02:48,840
+appropriate to the known prevalence in Israel and the others were
+
+35
+00:02:48,840 --> 00:02:53,080
+neurotypical and as you can see in the bottom we did another sub-analysis
+
+36
+00:02:53,080 --> 00:02:56,980
+of siblings that were discordant for ASD and I'll talk about
+
+37
+00:02:57,000 --> 00:03:02,380
+it in a minute. So let's see the methods that we used. We started with data cleaning
+
+38
+00:03:02,380 --> 00:03:08,280
+procedures and then we moved to define the study variables. The dependent variable
+
+39
+00:03:08,280 --> 00:03:14,280
+was an ASD diagnosis from ICD9 and the exposure variables where the maternal
+
+40
+00:03:14,280 --> 00:03:21,840
+both total and subpopulation white blood cells count from both first and second
+
+41
+00:03:21,840 --> 00:03:26,980
+trimester of pregnancy where we defined two exposure groups. One was high
+
+42
+00:03:27,000 --> 00:03:30,760
+high blood counts and low blood count.
+
+43
+00:03:30,760 --> 00:03:34,200
+And they were defined as the top and bottom, 2.5%
+
+44
+00:03:34,200 --> 00:03:37,080
+of the distribution, while the reference group
+
+45
+00:03:37,080 --> 00:03:40,600
+was the normal and middle 95%.
+
+46
+00:03:40,600 --> 00:03:44,620
+Then we moved to do some logistic regression models
+
+47
+00:03:44,620 --> 00:03:48,820
+where we adjusted the associations for socio-economic status,
+
+48
+00:03:48,820 --> 00:03:52,780
+maternal age, BMI, diabetes, hypertension,
+
+49
+00:03:52,780 --> 00:03:54,780
+and some more variables.
+
+50
+00:03:54,780 --> 00:03:56,980
+We repeated those models three times, one
+
+51
+00:03:57,000 --> 00:04:01,600
+for the first trimester exposure, one for the second trimester exposure, and the last one for
+
+52
+00:04:01,600 --> 00:04:07,780
+any exposure throughout the pregnancy. And as I mentioned before, we did another study, which was a sibling
+
+53
+00:04:07,780 --> 00:04:14,220
+matched analysis conducted by a conditional logistic regression, because we wanted to check for some
+
+54
+00:04:14,220 --> 00:04:20,840
+unmeasured and shared both genetic and environmental exposures. So let's view the results.
+
+55
+00:04:21,340 --> 00:04:26,980
+You can see on the left side and histogram of the distribution of the first trimester total white blood cells
+
+56
+00:04:27,000 --> 00:04:31,620
+count. And you can see that it's a normal distribution which further validates our study
+
+57
+00:04:31,620 --> 00:04:37,820
+design to use the extreme percentage as distinct exposure groups. And what we can see on
+
+58
+00:04:37,820 --> 00:04:42,760
+the right side is the correlation between the white blood cells measurement from the first
+
+59
+00:04:42,760 --> 00:04:48,000
+and second trimester. And we can see an high intertermester stability, which suggests
+
+60
+00:04:48,000 --> 00:04:53,600
+that the women exhibited a chronic immune status because we see a strong positive correlation.
+
+61
+00:04:53,600 --> 00:04:58,020
+Now, let's move to the main results of the main analysis.
+
+62
+00:04:58,720 --> 00:05:02,980
+You can see that we found the high maternal white blood cells,
+
+63
+00:05:03,280 --> 00:05:05,740
+which in medical terms we refer as loycotocytosis,
+
+64
+00:05:06,300 --> 00:05:10,920
+were associated with 59% increase in ASD risk,
+
+65
+00:05:11,420 --> 00:05:15,620
+while the strongest association was observed throughout the first semester.
+
+66
+00:05:16,540 --> 00:05:19,020
+And I should mention that low white blood cells,
+
+67
+00:05:19,720 --> 00:05:22,800
+which are loycopinia, showed no significant association.
+
+68
+00:05:23,600 --> 00:05:35,600
+Now let's move to the white-bossil sub-population, which revealed similar associations and elevated levels of all major sub-populations were linked to higher risk.
+
+69
+00:05:35,600 --> 00:05:43,600
+And what's interesting here is that the risk involves both cells from that represent of the innate and adaptive immune system,
+
+70
+00:05:43,600 --> 00:05:53,580
+which suggests that there is a systemic inflammatory state involving rather than a specific pathogen response that would probably be rising on
+
+71
+00:05:53,600 --> 00:05:59,480
+one row of cells. Another interesting thing that we found is that those
+
+72
+00:05:59,480 --> 00:06:07,640
+response relationship in the results. As I said, we found that high levels of
+
+73
+00:06:07,640 --> 00:06:12,680
+lymphocytes and monocytes were actually increasing the risk for ASD, but you
+
+74
+00:06:12,680 --> 00:06:16,580
+can see that we found that low levels of lymphocytes and monocytes are actually
+
+75
+00:06:16,580 --> 00:06:21,740
+protective. And another example for this relationship of those response is by
+
+76
+00:06:21,740 --> 00:06:27,120
+analyzing the NLR ratio which is the neutral lymphocytes ratio it's an
+
+77
+00:06:27,120 --> 00:06:34,280
+inflammatory marker and you can see that whenever the ratio rises the risk is
+
+78
+00:06:34,280 --> 00:06:42,200
+greater now let's move to the sibling analysis results which we conducted
+
+79
+00:06:42,200 --> 00:06:46,400
+because we wanted to control for sure genetic environmental and environmental
+
+80
+00:06:46,400 --> 00:06:51,720
+exposures and in this study the results are a little bit different you can see
+
+81
+00:06:51,740 --> 00:06:56,840
+that the first trimester loycod cytosis is still remained significant, but with a wider
+
+82
+00:06:56,840 --> 00:07:03,140
+confidence of interval. But other associations we found in the main cohort were attenuated.
+
+83
+00:07:03,140 --> 00:07:09,240
+But I do want to show that we found a strong correlation in the maternal white blood cells
+
+84
+00:07:09,240 --> 00:07:15,400
+accounts across different pregnancies. And this is the correlation graph between the pregnancy
+
+85
+00:07:15,400 --> 00:07:21,580
+with the neurotypical sibling and the ASD sibling. So it's another correlation.
+
+86
+00:07:21,740 --> 00:07:25,740
+Now let's discuss the main findings of our study.
+
+87
+00:07:25,740 --> 00:07:34,740
+First, we found that elevated maternal white blood cells levels during pregnancy were associated with an increased risk of ASD in offspring,
+
+88
+00:07:34,740 --> 00:07:40,740
+which is consisted with the maternal immune activation theory that is already being discussed.
+
+89
+00:07:40,740 --> 00:07:45,740
+But I think what's novel in our study is that we showed the same associations
+
+90
+00:07:45,740 --> 00:07:51,720
+but with a routine and widely available maternal white blood cells rather than measuring
+
+91
+00:07:51,740 --> 00:07:57,120
+cytokines or chemokines which is not happening today in the clinical field. Also, the
+
+92
+00:07:57,120 --> 00:08:04,200
+dose response pattern really strength the causality of our results. Now I want to talk about the
+
+93
+00:08:04,200 --> 00:08:09,680
+significant attenuation that we found in this sibling analysis model. It may suggest that there is
+
+94
+00:08:09,680 --> 00:08:14,760
+a presence of a shared familial confeder, something genetic that we can't measure or we
+
+95
+00:08:14,760 --> 00:08:21,720
+don't know to check today or any environmental exposure. However, another possible explanation is that
+
+96
+00:08:21,740 --> 00:08:28,480
+there is a chronic maternal immune activation rather than a one-time infection that underline the Observe Association.
+
+97
+00:08:29,160 --> 00:08:35,740
+And what supports that is that I show that we found both high interpregnancy association
+
+98
+00:08:35,740 --> 00:08:44,620
+and also intertrimester stability, which suggests that the mothers in this study exhibited a chronic maternal immune phenotype.
+
+99
+00:08:44,620 --> 00:09:01,140
+And a mother that has like a stable and high baseline, she will expose all of her offsprings to the same environment, which can the mass with the individual risk in the sibling match design.
+
+100
+00:09:02,060 --> 00:09:07,340
+But further analysis is needed and will do it in the future to determine between these two options.
+
+101
+00:09:09,140 --> 00:09:13,540
+The clinical applications from this study is first, it's scalability.
+
+102
+00:09:13,540 --> 00:09:23,600
+We used a really large cohort to validate the use of this routine, low-cost and widely available vital cells as an ASD risk marker.
+
+103
+00:09:24,260 --> 00:09:36,900
+And I know that elevated vital cells is not diagnostic for ASD, but we can use them as a red flag and can help us stratify pregnancies that might benefit in the future from a closer monitoring.
+
+104
+00:09:37,500 --> 00:09:43,520
+Also, our results show that the critical timing is the first trimester, which is the most sensitive.
+
+105
+00:09:43,540 --> 00:09:50,660
+window. The strengths and limitations of our study, so let's start with the strengths. We used a
+
+106
+00:09:50,660 --> 00:09:57,220
+large cohort and a real word data, and also we did a sibling design which helped us to control
+
+107
+00:09:57,220 --> 00:10:02,880
+for shared genetic and environmental exposures. On the limitation side, we did have some
+
+108
+00:10:02,880 --> 00:10:10,920
+unmeasured confounders like environmental exposures, diet, nutrition, and etc. And also the study was
+
+109
+00:10:10,920 --> 00:10:15,900
+restricted to the Jewish population because of we had some data issues, data
+
+110
+00:10:15,900 --> 00:10:19,860
+completeness issues in other ethnicities, which can be problematic when we want to
+
+111
+00:10:19,860 --> 00:10:25,740
+generalize our results to other ethnicities. But in conclusion, the findings of
+
+112
+00:10:25,740 --> 00:10:31,020
+our study indicate that persistently elevated white blood cells count, which may
+
+113
+00:10:31,020 --> 00:10:35,220
+reflect a chronic immune dysregulation, even when we are not talking about
+
+114
+00:10:35,220 --> 00:10:40,900
+a pathological levels, can influence fetal neurodevelopment through yeah,
+
+115
+00:10:40,920 --> 00:10:44,160
+throughout immune-mediated mechanism.
+
+116
+00:10:44,160 --> 00:10:47,820
+Thus, routine blood tests measurements could provide
+
+117
+00:10:47,820 --> 00:10:50,940
+as early signals of risk and potentially
+
+118
+00:10:50,940 --> 00:10:55,300
+can be used in the future for prenatal risk specification.
+
+119
+00:10:55,300 --> 00:10:57,580
+But further research is needed to underline
+
+120
+00:10:57,580 --> 00:11:00,360
+the exact biological mechanisms involved
+
+121
+00:11:00,360 --> 00:11:05,600
+and to evaluate the clinical implications for prenatal care.
+
+122
+00:11:05,600 --> 00:11:08,640
+Thank you very much everyone for listening to me.
+
+123
+00:11:08,640 --> 00:11:10,160
+I know I'm the last one before lunch,
+
+124
+00:11:10,160 --> 00:11:12,120
+But if anyone has any questions, I will be happy.
+
+125
+00:11:12,360 --> 00:11:12,860
+Yes, please.
+
+126
+00:11:17,340 --> 00:11:17,700
+Thank you.
+
+127
+00:11:17,700 --> 00:11:18,560
+Very big word.
+
+128
+00:11:19,160 --> 00:11:33,610
+And guys, just, you check why there was some bar of infection and the CRB statutes.
+
+129
+00:11:37,030 --> 00:11:46,390
+Yes, so the problem with this big cohort that we couldn't address the exact reason of each one arise in the blood count.
+
+130
+00:11:46,690 --> 00:11:52,290
+And I just want to mention that we used the tests that they are doing, like, in the regular screening,
+
+131
+00:11:52,290 --> 00:12:05,790
+like it can be possible that the woman came to the clinic and just drew some blood and that's something they saw and it wasn't connected to any infection or any other like you know yes please
+
+132
+00:12:05,790 --> 00:12:25,220
+so what when I addressed the literature that already exists I saw one study from Turkey that checked and saw a rise in the
+
+133
+00:12:25,240 --> 00:12:31,480
+children's white blood cells, children with autistic features, they had like higher
+
+134
+00:12:31,480 --> 00:12:38,740
+white blood cells counts. However, we wanted to look at pre-naddle exposure, so I
+
+135
+00:12:38,740 --> 00:12:39,740
+didn't check that.
+
+136
+00:12:39,740 --> 00:12:50,240
+Did you check the order for it? Because recurring abortions can be intervening.
+
+137
+00:12:50,240 --> 00:12:55,220
+The womb is not the same when the first pregnancy or second.
+
+138
+00:12:55,240 --> 00:13:04,060
+We haven't, like, checked exactly the order of birth, but I think, like, we checked the mother age in each birth.
+
+139
+00:13:04,340 --> 00:13:10,100
+So I guess it's a little bit in a correlation with the order of Beth, but I agree that we should, like, edit.
+
