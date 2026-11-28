@@ -1,0 +1,1028 @@
+1
+00:00:00,000 --> 00:00:03,440
+Next, we have Ilana Gosses from Philadelphia University,
+
+2
+00:00:03,760 --> 00:00:08,360
+and she is going to talk about sex-dependent modeling in AD-N-B syndrome.
+
+3
+00:00:09,580 --> 00:00:13,540
+And the next word on my title is microtubal function.
+
+4
+00:00:13,860 --> 00:00:16,680
+So I'm going from the brain to the single neuron,
+
+5
+00:00:16,680 --> 00:00:19,940
+and the neuron wouldn't function if it doesn't have microtubles.
+
+6
+00:00:20,060 --> 00:00:24,320
+You all know what microtubus are, and also the oligodendrocytes need microtubles.
+
+7
+00:00:24,400 --> 00:00:26,340
+This is something we found in 1979.
+
+8
+00:00:26,960 --> 00:00:29,600
+So you see, when microtubles are...
+
+9
+00:00:30,000 --> 00:00:32,840
+disrupted, you have tau, like Tel Aviv University,
+
+10
+00:00:32,840 --> 00:00:36,220
+but it's the protein tau that actually precipitates
+
+11
+00:00:36,220 --> 00:00:39,340
+in Alzheimer's disease brain and also in autism.
+
+12
+00:00:39,340 --> 00:00:41,800
+So this is what I'm going to speak about.
+
+13
+00:00:41,800 --> 00:00:49,040
+So we discovered, I don't know, I went maybe a little too fast.
+
+14
+00:00:49,040 --> 00:00:49,840
+Never mind.
+
+15
+00:00:49,840 --> 00:00:54,240
+We discovered ADNP, that's a new protein to science
+
+16
+00:00:54,240 --> 00:00:56,220
+was 25 years ago.
+
+17
+00:00:56,220 --> 00:00:58,420
+And we found it, and you heard about it
+
+18
+00:00:58,420 --> 00:00:59,980
+in several lectures already.
+
+19
+00:01:00,000 --> 00:01:04,440
+But what is very important, if you knock out completely ADNP, there is no brain.
+
+20
+00:01:05,020 --> 00:01:05,920
+So it's a no-brainer.
+
+21
+00:01:06,180 --> 00:01:08,520
+You need ADNP in order to live.
+
+22
+00:01:09,420 --> 00:01:14,400
+And heterozygous animals live, and they are in the autism realm.
+
+23
+00:01:14,540 --> 00:01:17,420
+But if they age, they actually have something like Alzheimer's disease.
+
+24
+00:01:17,420 --> 00:01:24,120
+And ADNP is both a transcription factor, but also goes to the cytoplasm where it regulates
+
+25
+00:01:24,120 --> 00:01:27,600
+microtubules and the cytoskeletal in general.
+
+26
+00:01:27,600 --> 00:01:30,640
+and it also regulates sex steroids.
+
+27
+00:01:31,040 --> 00:01:32,920
+So this is the sex specificity.
+
+28
+00:01:33,880 --> 00:01:39,200
+And it is interacting with many other autism-associated genes.
+
+29
+00:01:40,560 --> 00:01:47,340
+So there are mutations in AD&P truncating mutation that cause autism, denover mutation.
+
+30
+00:01:47,940 --> 00:01:52,660
+There are mutations in AD&P that are actually paralleling taopathy in Alzheimer's disease,
+
+31
+00:01:52,660 --> 00:01:57,580
+and we also discovered inherited protective mutation in ADNP.
+
+32
+00:01:57,600 --> 00:02:03,660
+So not only it is important for the brain formation,
+
+33
+00:02:03,660 --> 00:02:09,480
+but if it changes a little, then it makes a big change.
+
+34
+00:02:09,480 --> 00:02:13,180
+And these are the mutations in the children,
+
+35
+00:02:13,180 --> 00:02:16,380
+and these are mutations in adult somatic mutations
+
+36
+00:02:16,380 --> 00:02:19,680
+that accumulate in parallel without the position that
+
+37
+00:02:19,680 --> 00:02:22,500
+is associated with the decrease in cognition
+
+38
+00:02:22,500 --> 00:02:24,420
+in Alzheimer's patient.
+
+39
+00:02:24,420 --> 00:02:27,000
+And when we discovered AD&P, we actually discovered
+
+40
+00:02:27,000 --> 00:02:29,280
+a very small fragment of ADNP.
+
+41
+00:02:29,280 --> 00:02:33,360
+It's 1,108 amino acids, sorry.
+
+42
+00:02:33,360 --> 00:02:37,020
+And eight amino acids from ADNP actually
+
+43
+00:02:37,020 --> 00:02:39,460
+make a very small peptide that we call NAP
+
+44
+00:02:39,460 --> 00:02:40,620
+or the vunetide.
+
+45
+00:02:40,620 --> 00:02:43,020
+And this is an investigational drug.
+
+46
+00:02:43,020 --> 00:02:45,000
+And I'll speak about it shortly.
+
+47
+00:02:45,000 --> 00:02:47,800
+But what it does, it enhances tau binding
+
+48
+00:02:47,800 --> 00:02:48,720
+to the microtubule.
+
+49
+00:02:48,720 --> 00:02:52,440
+So it enhances microtubule dynamicity, axonal transport,
+
+50
+00:02:52,440 --> 00:02:55,060
+which is actually regulated sex specifically.
+
+51
+00:02:55,060 --> 00:02:58,840
+And then it is protective in neurodegeneration
+
+52
+00:02:58,840 --> 00:03:00,920
+and hopefully also in neurodevelopment.
+
+53
+00:03:00,920 --> 00:03:03,660
+We also discovered the mutation in ADNP
+
+54
+00:03:03,660 --> 00:03:05,980
+and the novel mutation in ADNP that is not
+
+55
+00:03:05,980 --> 00:03:10,220
+a truncating mutation, but it's just a mis-sumutation.
+
+56
+00:03:10,220 --> 00:03:13,420
+And the child has developmental problems
+
+57
+00:03:13,420 --> 00:03:17,680
+and remodeled the mutation is actually
+
+58
+00:03:17,680 --> 00:03:19,540
+in the NAP sequence.
+
+59
+00:03:19,540 --> 00:03:23,620
+It's in the last, adjacent to the last amino acid
+
+60
+00:03:23,620 --> 00:03:27,160
+And we modeled NAP, Davunetide, I said,
+
+61
+00:03:27,160 --> 00:03:29,500
+this is the etaminosid fragment of ADNP.
+
+62
+00:03:29,500 --> 00:03:32,860
+We modeled the interaction and the site on ADNP.
+
+63
+00:03:32,860 --> 00:03:37,940
+And what is the most important part, what happened now?
+
+64
+00:03:37,940 --> 00:03:43,790
+Sorry.
+
+65
+00:03:43,790 --> 00:03:44,690
+OK.
+
+66
+00:03:44,690 --> 00:03:47,930
+And what is the most important part is
+
+67
+00:03:47,930 --> 00:03:53,810
+that NAP enters cells by endocytosis.
+
+68
+00:03:53,810 --> 00:03:56,630
+And it binds to the microtubule and the binding
+
+69
+00:03:56,630 --> 00:04:00,290
+protein like key to the keyhole, which is very,
+
+70
+00:04:00,290 --> 00:04:03,570
+very important for the dynamicity of micotubus
+
+71
+00:04:03,570 --> 00:04:08,570
+for axonal transport and for synapse transformation.
+
+72
+00:04:08,570 --> 00:04:11,070
+And here you see that you don't see,
+
+73
+00:04:11,070 --> 00:04:15,750
+but the microtubal move faster when you have a nap or ADNP,
+
+74
+00:04:15,750 --> 00:04:17,850
+and they are slower when you don't.
+
+75
+00:04:17,850 --> 00:04:21,690
+And there is sex differences, sexual decotomy.
+
+76
+00:04:21,690 --> 00:04:25,530
+And what we also did is a post-mortem analysis
+
+77
+00:04:25,530 --> 00:04:29,710
+showed that there is taopathy in tau deposition,
+
+78
+00:04:29,710 --> 00:04:33,250
+like in Alzheimer's disease, that's the major pathology
+
+79
+00:04:33,250 --> 00:04:34,290
+of Alzheimer's disease.
+
+80
+00:04:34,290 --> 00:04:37,510
+We see it also in a seven-year-old boy who
+
+81
+00:04:37,510 --> 00:04:40,290
+died with ADNP syndrome.
+
+82
+00:04:40,290 --> 00:04:43,290
+So taopathy is not only in Alzheimer's disease,
+
+83
+00:04:43,290 --> 00:04:45,810
+not only in neurodegeneration, but also
+
+84
+00:04:45,810 --> 00:04:48,990
+in neurodevelopmental diseases and in autism.
+
+85
+00:04:48,990 --> 00:04:51,870
+And ADNP is not the only case.
+
+86
+00:04:51,870 --> 00:04:55,510
+And speaking about sex,
+
+87
+00:04:55,530 --> 00:05:00,070
+Testosterone protects against tau hyperphosphorylation,
+
+88
+00:05:00,070 --> 00:05:03,010
+which causes afterwards the precipitation.
+
+89
+00:05:03,010 --> 00:05:06,690
+And estrogen also stimulates microtubule dynamics.
+
+90
+00:05:06,690 --> 00:05:10,650
+So there are two-fold more women with Alzheimer's disease.
+
+91
+00:05:10,650 --> 00:05:12,370
+I didn't want to believe it for a long time,
+
+92
+00:05:12,370 --> 00:05:14,910
+but this is a fact.
+
+93
+00:05:14,910 --> 00:05:19,370
+And maybe this is associated with monopause and less testosterone
+
+94
+00:05:19,370 --> 00:05:21,910
+and also less estrogen with the menopause.
+
+95
+00:05:21,910 --> 00:05:23,550
+And men are more protected.
+
+96
+00:05:23,550 --> 00:05:25,470
+And then we have the other side that there
+
+97
+00:05:25,530 --> 00:05:29,130
+more boys with autism.
+
+98
+00:05:29,130 --> 00:05:32,310
+So this is also regulated by the hormonal steroids
+
+99
+00:05:32,310 --> 00:05:35,310
+and maybe also by the X chromosome.
+
+100
+00:05:35,310 --> 00:05:42,110
+So we developed about seven models, six models of AD&P,
+
+101
+00:05:42,110 --> 00:05:43,830
+and I will talk about it very fast.
+
+102
+00:05:43,830 --> 00:05:47,670
+So the first time that we developed it was in 2007.
+
+103
+00:05:47,670 --> 00:05:51,390
+And what we saw is that the animals didn't learn.
+
+104
+00:05:51,390 --> 00:05:53,970
+And we saw Alzheimer's like pathology.
+
+105
+00:05:53,970 --> 00:05:55,110
+And that was before the novel.
+
+106
+00:05:55,110 --> 00:05:59,190
+the novel mutation and the fact that ADNP is actually the novel mutated and then there is
+
+107
+00:05:59,190 --> 00:06:13,540
+on the autism syndrome and again I did something wrong I don't okay no now it went backwards
+
+108
+00:06:13,540 --> 00:06:19,460
+okay and this is just to show you that we can measure in mice axonal transport and it is
+
+109
+00:06:19,460 --> 00:06:25,140
+different between males and female and this is in the factory bulb this is to show you you saw all
+
+110
+00:06:25,140 --> 00:06:31,840
+these behaviors before in the previous lectures so we see then also in
+
+111
+00:06:31,860 --> 00:06:37,120
+in this particular mouse model, we see correction by NAP treatment,
+
+112
+00:06:37,280 --> 00:06:40,180
+by intranesal administration of NAP, the small peptide.
+
+113
+00:06:40,580 --> 00:06:44,100
+And we also see men, sorry, males, females differences,
+
+114
+00:06:44,620 --> 00:06:48,660
+especially in terms of motor strength.
+
+115
+00:06:49,460 --> 00:06:56,380
+And we see the genetic spine formation is inhibited in this mice
+
+116
+00:06:56,380 --> 00:06:58,640
+differently between males and females.
+
+117
+00:06:58,640 --> 00:07:06,720
+And there is actually two phenotypes in the ADNP syndrome because it's actually an epigenetic modulator,
+
+118
+00:07:06,920 --> 00:07:09,380
+and it depends where the mutation mutation is.
+
+119
+00:07:09,440 --> 00:07:17,180
+If it is in the area of the nuclear localization signal, it's one phenotype, and if it's in other areas, it's another phenotype.
+
+120
+00:07:17,720 --> 00:07:24,100
+And we modeled it in cells, and Maramgen, I mentioned talked about it last year, but we modeled it also in mice.
+
+121
+00:07:24,100 --> 00:07:28,800
+And what we see in this mouse with a mutation in the nuclear localization signal,
+
+122
+00:07:28,880 --> 00:07:33,820
+which is the most prevalent in the children, we see taopathy, mostly in the males,
+
+123
+00:07:34,360 --> 00:07:37,420
+not in the females, mostly in the males, we see some in the females,
+
+124
+00:07:37,720 --> 00:07:43,680
+and it is associated with visual evoked potential that is, this is in the visual cortex, actually,
+
+125
+00:07:44,100 --> 00:07:47,780
+that is inhibited in the males, and then we can, after two days,
+
+126
+00:07:47,820 --> 00:07:52,120
+we can actually stimulate it by the mutate treatment in the animal.
+
+127
+00:07:52,120 --> 00:08:05,080
+But one of the most exciting findings that we had last year is that when we did RNA sequencing of hippocampi for males and females from this model, we got day and night picture.
+
+128
+00:08:06,140 --> 00:08:09,140
+Namely, there was maybe one protein that was similar.
+
+129
+00:08:09,740 --> 00:08:19,240
+So gene regulation in the hippocampus, when you have ADNP mutation in the nuclear localization signal, is completely different in males and females.
+
+130
+00:08:19,240 --> 00:08:24,540
+And when we looked at the mechanism, I mean, at what proteins actually changed.
+
+131
+00:08:25,000 --> 00:08:32,660
+So we saw the unfolded protein response genes were dysregulated in the males
+
+132
+00:08:32,660 --> 00:08:36,200
+and the mitochondrial genes were dysregulated in the females.
+
+133
+00:08:36,340 --> 00:08:37,980
+Both were corrected by not treated.
+
+134
+00:08:38,180 --> 00:08:44,760
+And we also saw differences in neurogenesis, namely in the male mice.
+
+135
+00:08:45,100 --> 00:08:49,220
+There was more neurogenesis, which was dropped and then corrected by,
+
+136
+00:08:49,240 --> 00:08:50,280
+divunetide treatment.
+
+137
+00:08:51,160 --> 00:09:00,300
+So what we are thinking is that davenatide nap is the etamineal acid peptide is an actual treatment,
+
+138
+00:09:00,740 --> 00:09:03,620
+anti-taopathy treatment in a sex-dependent manner.
+
+139
+00:09:03,620 --> 00:09:11,000
+So then I went and actually we did, we analyzed previous clinical trials in three adult
+
+140
+00:09:11,000 --> 00:09:14,180
+indications that are associated with taopathy.
+
+141
+00:09:14,820 --> 00:09:18,540
+And this is like in the preview for a clinical trial in the ADNP children.
+
+142
+00:09:19,240 --> 00:09:26,500
+And so the first trial that we did was in amnestic mild cognitive impairment,
+
+143
+00:09:26,700 --> 00:09:28,760
+which is the precursor to Alzheimer's disease.
+
+144
+00:09:29,040 --> 00:09:30,660
+So the people already have taopathy.
+
+145
+00:09:30,960 --> 00:09:32,300
+They have problems in memory.
+
+146
+00:09:32,300 --> 00:09:33,740
+And we measured memory.
+
+147
+00:09:34,160 --> 00:09:37,580
+And what we saw, when we separated two males and females,
+
+148
+00:09:37,580 --> 00:09:46,460
+we saw that we are boosting the visual memory more with higher potency in men
+
+149
+00:09:46,460 --> 00:09:48,980
+and less potency in women.
+
+150
+00:09:49,240 --> 00:09:53,700
+and we are enhancing the verbal memory only in women.
+
+151
+00:09:54,260 --> 00:10:02,360
+So there is a striking difference between the way that the women and the men are reacting to the vunitite treatment.
+
+152
+00:10:02,700 --> 00:10:09,000
+And by the way, I didn't show it, but when we looked at postmortem hippocampus, in the males we saw more ADNP.
+
+153
+00:10:09,160 --> 00:10:10,480
+So this is like one study.
+
+154
+00:10:10,480 --> 00:10:18,900
+And also what we saw is also more anxiety in the women, which was corrected afterwards by the vunitin treatment.
+
+155
+00:10:19,240 --> 00:10:21,960
+And then we looked also in a pure taopathy.
+
+156
+00:10:22,100 --> 00:10:24,040
+So Alzheimer's disease is actually a mixed taopathy.
+
+157
+00:10:24,160 --> 00:10:25,840
+We have tau and we have amyloid beta.
+
+158
+00:10:26,320 --> 00:10:29,300
+We have a pure taopathy and that's progressive supranuclear palsy.
+
+159
+00:10:29,660 --> 00:10:32,560
+And in progressive supranuclear palsy, it's a year study.
+
+160
+00:10:32,560 --> 00:10:36,580
+What we saw is a difference in the neurodegeneration.
+
+161
+00:10:36,760 --> 00:10:42,500
+So in the males, when we looked at ventricular volume, there wasn't such a big increase.
+
+162
+00:10:42,640 --> 00:10:44,720
+So there was nothing to actually protect.
+
+163
+00:10:45,040 --> 00:10:49,220
+In the females, there was a big increase, which was a bigger increase, significantly.
+
+164
+00:10:49,240 --> 00:10:51,240
+bigger interest, which was protected by the
+
+165
+00:10:51,240 --> 00:10:53,300
+venetate treatment. And when
+
+166
+00:10:53,300 --> 00:10:55,380
+we looked at activities of daily living
+
+167
+00:10:55,380 --> 00:10:57,160
+in these ladies and also
+
+168
+00:10:57,160 --> 00:10:59,320
+some motor functions, like the ability to
+
+169
+00:10:59,320 --> 00:11:01,420
+speak and swallow, and
+
+170
+00:11:01,420 --> 00:11:03,320
+the fine motor movement,
+
+171
+00:11:03,660 --> 00:11:05,260
+we saw significant protection,
+
+172
+00:11:05,420 --> 00:11:07,400
+especially we saw significant protection in
+
+173
+00:11:07,400 --> 00:11:08,800
+the activities of daily living.
+
+174
+00:11:09,400 --> 00:11:11,280
+And this we are promoting. This was
+
+175
+00:11:11,280 --> 00:11:12,980
+actually a phase three study.
+
+176
+00:11:13,900 --> 00:11:15,380
+And then the last study
+
+177
+00:11:15,380 --> 00:11:17,160
+that we have analyzed is
+
+178
+00:11:17,160 --> 00:11:24,780
+the cardiac artery bypass graft surgery, which is a risk fact of orthopathy,
+
+179
+00:11:25,120 --> 00:11:28,980
+and which I actually underwent last year and couldn't participate in the meeting.
+
+180
+00:11:29,400 --> 00:11:30,840
+But I didn't take the wound at a time.
+
+181
+00:11:30,840 --> 00:11:35,120
+But anyways, we gave it to people during the surgery,
+
+182
+00:11:35,700 --> 00:11:40,480
+and what we saw, different metabolism of the drug in males and females.
+
+183
+00:11:40,600 --> 00:11:41,400
+You see it here.
+
+184
+00:11:41,780 --> 00:11:45,900
+So in the females, it's kind of dissipated from the plasma and in the males it still stayed.
+
+185
+00:11:45,900 --> 00:11:50,980
+We also looked at neuron-specific inolaz, which is associated with neuronal survival
+
+186
+00:11:50,980 --> 00:11:56,740
+to see how many neurons are actually surviving because it is a risk factor for taopathy
+
+187
+00:11:56,740 --> 00:11:58,560
+and for actually small strokes.
+
+188
+00:11:59,060 --> 00:12:00,360
+And we saw protection.
+
+189
+00:12:00,700 --> 00:12:03,240
+And in the males, we also saw protection of cognition.
+
+190
+00:12:03,440 --> 00:12:06,480
+In the women, we didn't see problems with cognition.
+
+191
+00:12:06,620 --> 00:12:11,540
+In the males, there was some problems with cognition and we protected against it and we brought
+
+192
+00:12:11,540 --> 00:12:15,880
+the men to the same level as the normal population.
+
+193
+00:12:15,900 --> 00:12:17,280
+population, the healthy population.
+
+194
+00:12:17,620 --> 00:12:20,780
+So now we are planning a clinical trial in the AD&P syndrome.
+
+195
+00:12:20,880 --> 00:12:22,120
+We are planning it for many years.
+
+196
+00:12:22,220 --> 00:12:24,980
+So I hope that it will be done when I'm still alive.
+
+197
+00:12:25,360 --> 00:12:29,900
+So this is the plan, and it's for 48 weeks.
+
+198
+00:12:30,740 --> 00:12:34,560
+And we have lots of FDA and EMA, actually.
+
+199
+00:12:34,560 --> 00:12:40,040
+So we have often drug designation, and we have pediatric disease designation, et cetera.
+
+200
+00:12:40,720 --> 00:12:45,880
+And we also are planning to use the Weinland III questionnaire, which actually
+
+201
+00:12:45,900 --> 00:12:51,660
+reminded me of what was spoken about this morning, which was wonderful with the iPad.
+
+202
+00:12:52,460 --> 00:13:00,780
+And we did wine, we looked with wine line throughout a cohort of 15 children, and we see
+
+203
+00:13:00,780 --> 00:13:05,540
+that they develop, but they develop very slowly, but they also kind of stopped developing
+
+204
+00:13:05,540 --> 00:13:08,560
+at one point and maybe actually deteriorating.
+
+205
+00:13:08,760 --> 00:13:11,540
+So we are also looking if there is like an early aging.
+
+206
+00:13:12,220 --> 00:13:15,780
+So by that, I will actually finish and say that.
+
+207
+00:13:15,900 --> 00:13:20,220
+I thank you for your attention, and I hope that I didn't take forever.
+
+208
+00:13:20,640 --> 00:13:22,420
+And I thank all the people that worked with me.
+
+209
+00:13:22,520 --> 00:13:23,280
+Thank you very much.
+
+210
+00:13:31,260 --> 00:13:33,140
+I told you that I never get questions.
+
+211
+00:13:33,400 --> 00:13:41,240
+Okay, so I'll ask that.
+
+212
+00:13:41,300 --> 00:13:42,220
+We can prove your mom.
+
+213
+00:13:42,980 --> 00:13:46,840
+So you mentioned the protectiveness of testosterone and regicesterone.
+
+214
+00:13:47,020 --> 00:13:47,400
+I was wondering.
+
+215
+00:13:48,320 --> 00:13:50,520
+A progesterone, I'm not so sure.
+
+216
+00:13:51,000 --> 00:13:53,200
+FSH is actually problematic.
+
+217
+00:13:53,960 --> 00:13:57,200
+So follicle stimulating hormone is actually problematic,
+
+218
+00:13:57,200 --> 00:13:59,900
+and maybe accumulates in Alzheimer's disease,
+
+219
+00:14:00,400 --> 00:14:02,420
+and it's kind of a model for menopause.
+
+220
+00:14:02,780 --> 00:14:08,000
+So changes in the hormonal milieu are going to change...
+
+221
+00:14:08,000 --> 00:14:09,600
+Actually, that's good for my question.
+
+222
+00:14:10,400 --> 00:14:16,980
+Pregnancy, does it have any protective or the opposite effect on the long term?
+
+223
+00:14:17,580 --> 00:14:21,220
+So we actually, I didn't show that because of the time,
+
+224
+00:14:21,480 --> 00:14:25,700
+actually, when we looked at ADNP in the accurate nucleus of the hypothalamus,
+
+225
+00:14:25,700 --> 00:14:27,740
+it changes with the estro cycle.
+
+226
+00:14:28,300 --> 00:14:34,740
+And you know, we have cell death during the ester cycle in the hypothalamus, in the accurate nucleus.
+
+227
+00:14:35,340 --> 00:14:42,140
+So there is a change, and there is actually also something that is called like pregnancy fog.
+
+228
+00:14:42,140 --> 00:14:45,500
+But on the other hand, estrogen is very protective.
+
+229
+00:14:45,900 --> 00:14:52,900
+And for example, like cardiac artery bypass graft surgery in women is usually much later than in men.
+
+230
+00:14:52,900 --> 00:15:07,260
+So there are very protective effects of the estrogen, but yes, the menstrual cycle probably has like benefits and not so many benefits, but testosterone can, it all depends on the dosing.
+
+231
+00:15:08,060 --> 00:15:16,260
+And also I read, so ADNP syndrome is not only within the autism spectrum of disorder, but it's also intellectual disability.
+
+232
+00:15:16,260 --> 00:15:21,020
+And the lecture this morning, he also said that it's difficult to kind of differentiate.
+
+233
+00:15:21,020 --> 00:15:29,900
+So in terms of intellectual disability and cognition, the maternal X chromosome is also very important.
+
+234
+00:15:29,900 --> 00:15:36,900
+And so, and for females, we have both the maternal and the paternal in the men, it's only
+
+235
+00:15:36,900 --> 00:15:44,520
+the maternal, but then it could be that, you know, if you look at brain development and
+
+236
+00:15:44,520 --> 00:15:50,780
+intelligence, it is different between males and females, and maybe that's part of the story.
+
+237
+00:15:51,020 --> 00:15:55,020
+So we need to understand maybe the sex chromosomes better also.
+
+238
+00:15:55,020 --> 00:15:57,020
+Any more questions?
+
+239
+00:15:57,020 --> 00:15:58,020
+Yes.
+
+240
+00:15:58,020 --> 00:15:59,020
+Thank you.
+
+241
+00:15:59,020 --> 00:16:00,020
+Thank you.
+
+242
+00:16:00,020 --> 00:16:12,270
+A wonderful question about the munichites and small molecules which causes the
+
+243
+00:16:12,270 --> 00:16:14,270
+primary barrier.
+
+244
+00:16:14,270 --> 00:16:21,270
+Assuming that we will change on the brian level or cellular level,
+
+245
+00:16:21,270 --> 00:16:27,270
+then we will leave rolling to live for life and to continue.
+
+246
+00:16:28,710 --> 00:16:31,050
+Probably, yes, yes.
+
+247
+00:16:31,510 --> 00:16:33,590
+And the half-life is not that long,
+
+248
+00:16:33,710 --> 00:16:36,070
+but the pharmacodynamic is like one day.
+
+249
+00:16:36,150 --> 00:16:38,770
+So you will have to give it throughout life.
+
+250
+00:16:39,250 --> 00:16:42,630
+But we do have studies where we have shown
+
+251
+00:16:42,630 --> 00:16:46,430
+that if you give it like early on, very early on,
+
+252
+00:16:46,630 --> 00:16:50,690
+during development in mice, like the first several weeks,
+
+253
+00:16:50,690 --> 00:16:57,690
+then there are effects that you can see even much later, like it will protect against head trauma later on.
+
+254
+00:16:57,990 --> 00:17:05,810
+So there are plasticity changes that occur very early on that may be protective even later.
+
+255
+00:17:06,490 --> 00:17:07,690
+So, yes.
+
+256
+00:17:08,990 --> 00:17:09,750
+I mean, yes and no.
+
+257
+00:17:10,130 --> 00:17:11,270
+Thank you.
+

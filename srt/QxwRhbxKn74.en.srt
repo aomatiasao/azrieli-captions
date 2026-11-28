@@ -1,0 +1,664 @@
+1
+00:00:00,000 --> 00:00:08,000
+I am very excited to be here and to end this session. I know you're probably all very hungry, so I will try to keep it short as possible.
+
+2
+00:00:08,000 --> 00:00:13,000
+My talk today would be on altered cross-modal correspondence in autism.
+
+3
+00:00:13,000 --> 00:00:20,000
+So what are altered cross-moder correspondence? Call smaller correspondents are systematic, non-arbitory association between magnitude,
+
+4
+00:00:20,000 --> 00:00:29,000
+between different features of sensory modalities. For example, we have a natural tendency to pitch, to pair together high pitch and smaller size and lower pitch and bigger size.
+
+5
+00:00:29,000 --> 00:00:33,980
+bigger size and these links can really shape our perception. This is probably what
+
+6
+00:00:33,980 --> 00:00:44,260
+happened to you when you hear this bark. Oh, so you were likely to predict that the
+
+7
+00:00:44,260 --> 00:00:49,120
+bark came from the smaller dog rather than the big dog. So it's higher in pitch.
+
+8
+00:00:49,120 --> 00:00:52,420
+I don't know if you heard all the bark, so it's more fitted with the smaller
+
+9
+00:00:52,420 --> 00:00:59,280
+dogs. So cross-model correspondence influenced many perceptual processes. For example,
+
+10
+00:00:59,280 --> 00:01:03,720
+multi-sensor integration, conceptual metaphors, and even note to affect temporal
+
+11
+00:01:03,720 --> 00:01:09,020
+binding corresponding like linking high-peached sounds and bright visuals help our brain to integrate
+
+12
+00:01:09,020 --> 00:01:15,460
+sensory input efficiently. In autism, temporal binding windows are known to be wider, integrating
+
+13
+00:01:15,460 --> 00:01:21,420
+stimulus over large duration of time. Altered cross-model correspondence can differ, and which
+
+14
+00:01:21,420 --> 00:01:27,300
+may contribute to the altered multisensory integration and sensory symptoms. For example, study
+
+15
+00:01:27,300 --> 00:01:32,600
+show differences in multi-sensory temporal functioning. The time window combining sites and sound can
+
+16
+00:01:32,600 --> 00:01:39,800
+shift and affect how event perceived is unified. So here, we tested three different
+
+17
+00:01:39,800 --> 00:01:44,600
+auditory visual correspondence. In the first study, we tested how pitch
+
+18
+00:01:44,600 --> 00:01:48,840
+affect the perception of size. In the second study, we tested how brightness
+
+19
+00:01:48,840 --> 00:01:52,200
+affect the perception of pitch. And lastly, we tested how the opposite
+
+20
+00:01:52,200 --> 00:01:57,850
+direction, whether pitch altered the perceived brightness of a stimuli. We first
+
+21
+00:01:57,850 --> 00:02:01,530
+looked at auditory visual correspondence considered to be based on environmental
+
+22
+00:02:01,530 --> 00:02:07,450
+statistic, like high pitch barked and the small dog from the previous example. However, in most
+
+23
+00:02:07,450 --> 00:02:12,310
+research, these correspondents are tested using reaction time, seeing how quickly people respond
+
+24
+00:02:12,310 --> 00:02:16,570
+when the sound and the image match versus when they don't. But that does not tell us whether
+
+25
+00:02:16,570 --> 00:02:23,870
+the association is actually affect what we perceived, how things changed. That's why it's important
+
+26
+00:02:23,870 --> 00:02:29,530
+to test not just the perceived side, the reaction time, but also the perceived size. But whether
+
+27
+00:02:29,530 --> 00:02:33,450
+the actual cross-moder correspondents affect the perception itself.
+
+28
+00:02:33,450 --> 00:02:38,470
+So we use psychophysical testing of both sensitivity and the perceived magnitude, first of the object
+
+29
+00:02:38,470 --> 00:02:43,850
+size, and then we also asked an autistic individual if, whether they formed the association
+
+30
+00:02:43,850 --> 00:02:50,830
+on the same statistical regularities as autistic participants, as non-autistic participants.
+
+31
+00:02:50,830 --> 00:02:55,150
+Participants completed two alternative force choice size discrimination task, whether a standard
+
+32
+00:02:55,150 --> 00:02:59,510
+disc four degree angle was larger or smaller than a comparison disc, the standard
+
+33
+00:02:59,530 --> 00:03:05,530
+disc was presented either alone or accompanied by tone, either low-pitched or high-pitched.
+
+34
+00:03:05,530 --> 00:03:09,530
+The sample included 18 autistic participants and 21 control participants.
+
+35
+00:03:09,530 --> 00:03:16,530
+For each participant, we fitted a response across different comparison sizes to estimate the perceived size of the standard disk.
+
+36
+00:03:16,530 --> 00:03:23,530
+Pitch size correspondence would be indicated when the pairing of the standard disc in a high-pitched tone would make it seem smaller than it really is.
+
+37
+00:03:23,530 --> 00:03:36,130
+So, do you see, so shifting it to the left, smaller than it really is.
+
+38
+00:03:36,210 --> 00:03:41,090
+So the psychometric function is all shifted towards the left, where comparison, when it's
+
+39
+00:03:41,090 --> 00:03:46,910
+make it bigger than it really was, compare with low pitch, it shifted to the right, like here.
+
+40
+00:03:50,760 --> 00:03:52,320
+So we asked two main questions.
+
+41
+00:03:52,500 --> 00:03:56,740
+First, does adding the tone change how the visual object appears, not just how?
+
+42
+00:03:56,760 --> 00:03:58,420
+how quickly people responds to it.
+
+43
+00:03:58,420 --> 00:04:01,920
+Second, do autistic individual formed this cross-model association
+
+44
+00:04:01,920 --> 00:04:03,520
+based on statistical irregularities
+
+45
+00:04:03,520 --> 00:04:06,660
+as the same way as nanotistic.
+
+46
+00:04:06,660 --> 00:04:08,980
+Control showed the clear cross-model correspondence.
+
+47
+00:04:08,980 --> 00:04:11,440
+The high-pitched tone made the circles appear smaller
+
+48
+00:04:11,440 --> 00:04:12,660
+than the baseline condition.
+
+49
+00:04:12,660 --> 00:04:15,400
+On the left, you can see the average psychometric function,
+
+50
+00:04:15,400 --> 00:04:18,160
+a cross-condition, across participants.
+
+51
+00:04:18,160 --> 00:04:21,480
+It's a logistic function fitted just for illustrative purposes.
+
+52
+00:04:21,480 --> 00:04:24,000
+And there is a small shift within the free condition.
+
+53
+00:04:24,000 --> 00:04:26,740
+It's really notable by the difference between the lines.
+
+54
+00:04:26,760 --> 00:04:30,760
+And on the right, you can see the difference score between the baseline condition.
+
+55
+00:04:30,760 --> 00:04:34,760
+And once again, there is a shift prevalent between the two conditions,
+
+56
+00:04:34,760 --> 00:04:38,760
+suggesting that control did show the effect on the perception of size.
+
+57
+00:04:38,760 --> 00:04:41,760
+An autistic participant in contract did not show the effect.
+
+58
+00:04:41,760 --> 00:04:43,760
+They showed much reduced size effect.
+
+59
+00:04:43,760 --> 00:04:45,760
+The shift in perceived size were small,
+
+60
+00:04:45,760 --> 00:04:47,760
+and there were no statistically significant differences
+
+61
+00:04:47,760 --> 00:04:50,760
+between the high ton, low ton and the baseline condition.
+
+62
+00:04:50,760 --> 00:04:55,760
+This suggests no evidence for ton-size correspondence.
+
+63
+00:04:55,760 --> 00:05:00,760
+This finding is also supported by group interaction.
+
+64
+00:05:00,760 --> 00:05:03,560
+We did not find group differences in sensitivity,
+
+65
+00:05:03,560 --> 00:05:07,320
+meaning the size was sensitivity similar to gross conditions and groups.
+
+66
+00:05:07,320 --> 00:05:09,520
+That's indicated the effect we saw in the perceived size.
+
+67
+00:05:09,520 --> 00:05:14,880
+We're not about basic acuity, but really about the perception of size.
+
+68
+00:05:14,880 --> 00:05:19,360
+The result of study one showed that our control group showed a clear cross-model correspondence.
+
+69
+00:05:19,360 --> 00:05:22,880
+The pitch of the tone systematically shifted how big the circle looked,
+
+70
+00:05:22,880 --> 00:05:25,740
+which fits neatly with the idea that these effects come from
+
+71
+00:05:25,760 --> 00:05:29,920
+long-term association. In contrast, autistic participants did not show the shift,
+
+72
+00:05:29,920 --> 00:05:34,720
+suggesting a weaker or less consistent ton-size links. In our next study, we tested
+
+73
+00:05:34,720 --> 00:05:39,360
+structural cross-moder correspondence. Cases were features from different senses are
+
+74
+00:05:39,360 --> 00:05:44,480
+directly much by magnitude, such as more in one sense, correspond to and more in another
+
+75
+00:05:44,480 --> 00:05:49,760
+sense. Here, the link is grounded by share intensity of scales,
+
+76
+00:05:49,760 --> 00:05:54,880
+specifically. We tested the visual brightness and the perception of pitch of 1,000-hertz
+
+77
+00:05:54,880 --> 00:05:59,920
+stone. Whether a bright square can make this tone seem higher and the dark square
+
+78
+00:05:59,920 --> 00:06:05,500
+make it seem lower than it really is. We also ask whether this magnitude matching
+
+79
+00:06:05,500 --> 00:06:08,980
+links appear in autism if autistic participants show weaker or absent
+
+80
+00:06:08,980 --> 00:06:13,180
+brightness pitch shifts that suggest the differences in how these associations
+
+81
+00:06:13,180 --> 00:06:18,160
+are eternalized across senses. Participants completed once again to alternative
+
+82
+00:06:18,160 --> 00:06:21,460
+for discrimination task on each trial they judge whether a thousand hear
+
+83
+00:06:21,460 --> 00:06:25,400
+Its tone, standard was higher in pitch than a comparison tone.
+
+84
+00:06:25,400 --> 00:06:29,600
+The standard tone could appear in one of the free condition, accompanied by bright visual
+
+85
+00:06:29,600 --> 00:06:34,600
+stimulus, accompanied by dark visual stimulus, or in a baseline with natural gray background.
+
+86
+00:06:34,600 --> 00:06:38,760
+For each participant, once again, we fitted the psychometric function.
+
+87
+00:06:38,760 --> 00:06:45,100
+We predicted that the dark square would shift the psychometric function to the left, make it
+
+88
+00:06:45,100 --> 00:06:49,300
+seem smaller than it really is, and the bright square was shifted to the right from the natural
+
+89
+00:06:49,300 --> 00:06:50,300
+gray baseline.
+
+90
+00:06:50,300 --> 00:06:52,980
+So once again, these are our shifts.
+
+91
+00:06:54,380 --> 00:06:58,500
+In the brightness speech task, control showed a clear, robust cross model.
+
+92
+00:06:58,800 --> 00:07:02,620
+On the left, once again, it's the average psychometric function shown a cross participant.
+
+93
+00:07:03,160 --> 00:07:05,520
+The bright condition causes a shift from the baseline.
+
+94
+00:07:05,900 --> 00:07:07,980
+On the right, there is a different score from the baseline.
+
+95
+00:07:08,160 --> 00:07:12,180
+The dark condition indicate the score between the dark condition and the baseline.
+
+96
+00:07:16,120 --> 00:07:20,000
+That one in the dark, I hope it's all clear.
+
+97
+00:07:20,000 --> 00:07:25,380
+and the bright condition indicate a different score between the bright condition and the natural gray background.
+
+98
+00:07:25,800 --> 00:07:27,240
+So we show a significant effect.
+
+99
+00:07:28,020 --> 00:07:33,340
+And now autistic participants showed a similar effect demonstrating of our structural cross-model correspondence.
+
+100
+00:07:35,060 --> 00:07:37,420
+Furthermore, we did not observe any group interaction.
+
+101
+00:07:38,720 --> 00:07:42,840
+In the non-autistic group, we saw a clear cross-model correspondence.
+
+102
+00:07:43,140 --> 00:07:46,560
+Brightness-biased pitch judgment and a bright square made a tonne seems higher
+
+103
+00:07:46,560 --> 00:07:48,960
+that's fit with the magnitude matching rule,
+
+104
+00:07:48,960 --> 00:07:50,960
+more in vision, map to more in addition.
+
+105
+00:07:50,960 --> 00:07:53,960
+Crucially, autistic group showed same biases,
+
+106
+00:07:53,960 --> 00:07:57,960
+indicating structural cross-moder correspondence are present here as well.
+
+107
+00:07:57,960 --> 00:07:59,960
+So unlike the pitch-size results,
+
+108
+00:07:59,960 --> 00:08:05,430
+this magnitude-matching correspondence appear similar across groups.
+
+109
+00:08:05,430 --> 00:08:08,430
+In study three, we ask whether they affect be symmetrical.
+
+110
+00:08:08,430 --> 00:08:12,430
+Would pitch affect brightness the same way that brightness affect pitch?
+
+111
+00:08:12,430 --> 00:08:15,430
+That this tells us whether cross-moder correspondence
+
+112
+00:08:15,430 --> 00:08:18,430
+reflect a shared magnitude representation bidirectional
+
+113
+00:08:18,430 --> 00:08:22,590
+or a task-specific link tied more to one sensory route.
+
+114
+00:08:25,030 --> 00:08:29,610
+Participants completed a brightness discrimination task.
+
+115
+00:08:29,730 --> 00:08:33,390
+This time, the standard square was present either alone or accompanied by tone,
+
+116
+00:08:33,590 --> 00:08:35,110
+either low-pitch or high-pitched.
+
+117
+00:08:36,170 --> 00:08:39,470
+There were no pitch effects on brightness seen in control.
+
+118
+00:08:39,470 --> 00:08:44,910
+The shift in perceived brightness were constant across-group and cross-conditions
+
+119
+00:08:44,910 --> 00:08:49,290
+and despite some variability between the participants themselves.
+
+120
+00:08:49,870 --> 00:08:54,430
+In contrast, autistic participants showed a clear cross-moder correspondence.
+
+121
+00:08:54,430 --> 00:08:57,470
+The low-pitched tone produces small positive shift in the PC
+
+122
+00:08:57,470 --> 00:09:00,110
+relatively to the baseline, while the high-pitched tone
+
+123
+00:09:00,110 --> 00:09:05,920
+produced the larger positive shift, consistent with the increased perceived brightness.
+
+124
+00:09:05,920 --> 00:09:10,880
+However, group interaction was only approaching significant.
+
+125
+00:09:10,880 --> 00:09:14,480
+Overall, the nanotistic group, the mapping was only in one way.
+
+126
+00:09:14,480 --> 00:09:18,080
+Brightness bias pitch, but pitch did not bias brightness.
+
+127
+00:09:18,080 --> 00:09:21,260
+So when we flip the task, neither high tone or low tone,
+
+128
+00:09:21,260 --> 00:09:23,080
+reliably shift the perceived brightness.
+
+129
+00:09:23,080 --> 00:09:25,200
+Autistic participants show the bi-direction
+
+130
+00:09:25,200 --> 00:09:27,440
+al-symmetrical effect, the same pattern in brightness
+
+131
+00:09:27,440 --> 00:09:30,380
+speech effect and the reverse speech brightness.
+
+132
+00:09:30,380 --> 00:09:33,680
+That's evidence for a structural cross-model correspondence
+
+133
+00:09:33,680 --> 00:09:35,180
+in autism.
+
+134
+00:09:35,180 --> 00:09:38,820
+In conclusion, cross-model effects can alter perception
+
+135
+00:09:38,820 --> 00:09:40,680
+in magneto-discrimination tasks.
+
+136
+00:09:40,680 --> 00:09:43,360
+An autistic display, a built-in stronger association
+
+137
+00:09:43,360 --> 00:09:45,600
+in structural tasks suggesting a unique,
+
+138
+00:09:45,600 --> 00:09:47,900
+altered cross-model processing in autism.
+
+139
+00:09:48,080 --> 00:09:52,080
+This could account for some of the evidence for wider binding windows in autism,
+
+140
+00:09:52,080 --> 00:09:56,080
+as cross-model correspondence are known to constrain those associations.
+
+141
+00:09:56,080 --> 00:09:59,080
+So how can we explain those differences?
+
+142
+00:09:59,080 --> 00:10:04,080
+So some research recently argued that alt-cross-model correspondence in autism
+
+143
+00:10:04,080 --> 00:10:06,080
+may reflect synesthesic-like sensory functioning,
+
+144
+00:10:06,080 --> 00:10:09,080
+synesthesia, where input in one modality, like the letter A,
+
+145
+00:10:09,080 --> 00:10:13,080
+elicit concurrent perception in another, such as the color red,
+
+146
+00:10:13,080 --> 00:10:15,080
+appears to be more prevalent in autism,
+
+147
+00:10:15,080 --> 00:10:18,060
+consistent with theories that structural cross-model correspondence are
+
+148
+00:10:18,080 --> 00:10:22,080
+in the line synesthesia and therefore may indicate shared mechanism.
+
+149
+00:10:22,080 --> 00:10:27,080
+However, pilot from the lab suggested participants with synesthesia exhibit distinct
+
+150
+00:10:27,080 --> 00:10:29,080
+patterns from autistic.
+
+151
+00:10:29,080 --> 00:10:33,080
+And more similar to the non-autistic group, here is the data for a pilot study of the
+
+152
+00:10:33,080 --> 00:10:37,080
+anesthesic subjects with auditory of graphem synesthesia in the free task.
+
+153
+00:10:37,080 --> 00:10:41,080
+And compared to the group, we can really see that in the pit-sized task,
+
+154
+00:10:41,080 --> 00:10:45,080
+they show us more similar patterns with the control participants.
+
+155
+00:10:45,080 --> 00:10:50,400
+And both in the brightness pitch, pitch brightness, they show once again similar,
+
+156
+00:10:50,400 --> 00:10:52,920
+sawing this reduced association.
+
+157
+00:10:52,920 --> 00:10:59,540
+So overall, they show patterns that is more fit neatly with the non-autistic group.
+
+158
+00:10:59,540 --> 00:11:03,860
+We would like to suggest a possible account for our findings related to reduce perceptual
+
+159
+00:11:03,860 --> 00:11:05,720
+narrowing claims in autism.
+
+160
+00:11:05,720 --> 00:11:10,240
+Classical developmental work showed that infant display a strong structural cross-model
+
+161
+00:11:10,240 --> 00:11:11,320
+correspondence.
+
+162
+00:11:11,320 --> 00:11:15,060
+They reliably much more and more across the senses as the system special
+
+163
+00:11:15,080 --> 00:11:19,400
+perception narrowing through these broad links, our interpretation is that reduced
+
+164
+00:11:19,400 --> 00:11:23,060
+narrowing in autism could allow for stronger, more by directional correspondence,
+
+165
+00:11:23,060 --> 00:11:27,620
+to persist into later development, which fits nicely with the idea of the symmetric
+
+166
+00:11:27,620 --> 00:11:30,460
+brightness pitch we observed. That's all and thank you very much.
+

@@ -1,0 +1,1900 @@
+1
+00:00:01,740 --> 00:00:06,740
+My name is Liora Komlili, I am a developmental psychologist and I am a PhD student at the Ilan Institute.
+
+2
+00:00:08,740 --> 00:00:15,740
+And today I will present my PhD thesis, which uses thought-provoking methods
+
+3
+00:00:16,740 --> 00:00:19,740
+to identify autism in video clips.
+
+4
+00:00:20,740 --> 00:00:23,740
+So I will start by talking a little bit about the information cycle of the Autism Research Center
+
+5
+00:00:24,740 --> 00:00:25,740
+and then I will present the projects.
+
+6
+00:00:25,740 --> 00:00:41,620
+Okay. So, the database of the National Center for the Study of Autism includes more than 4,500 tests.
+
+7
+00:00:41,620 --> 00:00:48,620
+Most of the children with autism and other developmental developmental disorders are associated with clinical centers throughout the country,
+
+8
+00:00:48,620 --> 00:00:53,980
+across the country, especially in hospitals, and also a group of children with
+
+9
+00:00:54,180 --> 00:01:00,140
+typical developmental disorders, who are especially associated with research from the community.
+
+10
+00:01:00,340 --> 00:01:05,460
+And the data collection is basically a result of research cooperation between
+
+11
+00:01:05,660 --> 00:01:11,180
+all kinds of centers, in which information is collected on the characteristics of children,
+
+12
+00:01:11,380 --> 00:01:19,670
+on the questions of parents, and additional clinical information that is in the background.
+
+13
+00:01:19,870 --> 00:01:26,110
+Another type of information that is added to the research framework is video recordings of the different diagnoses.
+
+14
+00:01:26,110 --> 00:01:34,750
+So there are more than 3,000 recordings of diagnoses of ADOS, cognitive diagnoses and language diagnoses in the lab.
+
+15
+00:01:34,750 --> 00:01:47,870
+And in fact, all the clinical meetings of the children as part of the diagnosis process of those who agree to participate in the study are filmed by three to five cameras located on the wall in the room.
+
+16
+00:01:47,870 --> 00:01:57,140
+So, a little bit about ADOS, because my research specifically looks at ADOS videos.
+
+17
+00:01:57,140 --> 00:02:06,140
+ADOS is considered the gold standard, the diagnosis that is the gold standard for autistic behavior.
+
+18
+00:02:06,140 --> 00:02:13,140
+It is a diagnosis of 40 to 60 minutes, during which the clinician sits in front of the child,
+
+19
+00:02:13,140 --> 00:02:19,140
+and they do all kinds of written activities, it is a semi-organized diagnosis.
+
+20
+00:02:19,140 --> 00:02:25,140
+And after that, the nurse sits down and notes down all sorts of things that she saw in the room.
+
+21
+00:02:25,140 --> 00:02:31,140
+So, for example, how the child's eye contact was, whether there were any social initiatives,
+
+22
+00:02:31,140 --> 00:02:35,140
+whether he looked very stereotypical, as if he was possessed.
+
+23
+00:02:35,140 --> 00:02:40,140
+And what the nurse notes down are only things that were done directly in the room.
+
+24
+00:02:40,140 --> 00:02:46,140
+That is, if the parent says, hello, this is how it is at home, or this is something he doesn't do,
+
+25
+00:02:46,140 --> 00:02:50,640
+it does not enter the examination, and in this sense, the identification of the EDOS
+
+26
+00:02:50,640 --> 00:02:51,640
+Hello
+
+27
+00:02:51,640 --> 00:02:57,640
+is a bit like a picture, like a photograph of the child's behavior at that time
+
+28
+00:02:57,640 --> 00:03:02,640
+and because of this, it is particularly interesting to look at what we are able to extract
+
+29
+00:03:02,640 --> 00:03:05,640
+through a thought process compared to the clinical trials
+
+30
+00:03:05,640 --> 00:03:10,640
+So, the EDOS has five modules
+
+31
+00:03:10,640 --> 00:03:19,640
+There are five modules, which are actually the sets of interactions that the nurse makes with the child.
+
+32
+00:03:19,640 --> 00:03:25,640
+The first module is done on the floor, and then there are the younger children,
+
+33
+00:03:25,640 --> 00:03:31,640
+they play ball, they spread their black balls, and there are modules two and three,
+
+34
+00:03:31,640 --> 00:03:35,640
+for children who already know how to talk, and then the diagnosis is done on the table,
+
+35
+00:03:35,640 --> 00:03:42,640
+and then they read a book together, talk, or play some kind of miniature games.
+
+36
+00:03:42,640 --> 00:03:49,360
+So, wait, I'll show you this here.
+
+37
+00:03:49,360 --> 00:03:53,360
+So this is an example of a photograph of Evechun Edos.
+
+38
+00:03:53,360 --> 00:03:56,360
+The nurse is sitting in front of the child.
+
+39
+00:03:56,360 --> 00:04:00,360
+While Evechun is writing the behaviors she sees,
+
+40
+00:04:00,360 --> 00:04:03,360
+the parent, in this case me, is sitting in the background,
+
+41
+00:04:03,360 --> 00:04:08,760
+and many times I also join a cleaning to clean up in order to do the cleaning together.
+
+42
+00:04:08,760 --> 00:04:19,680
+Ah, wait, important, let me see how I do it so that it starts again.
+
+43
+00:04:19,680 --> 00:04:27,080
+On the front of the video we see already part of the frame that I will show you in a moment that we are doing with the videos,
+
+44
+00:04:27,080 --> 00:04:34,480
+so there are actually two algorithms here, one is the bounding box, the box that we see around the people,
+
+45
+00:04:34,480 --> 00:04:37,840
+where she first sees where people are in the room,
+
+46
+00:04:37,920 --> 00:04:44,440
+and then there's a model that identifies the child from among the people,
+
+47
+00:04:44,520 --> 00:04:49,800
+so the number that appears above the child is the level of security of the child,
+
+48
+00:04:49,880 --> 00:04:53,520
+and there's also another model called open pose,
+
+49
+00:04:53,600 --> 00:04:57,000
+where he finds some points on the child's face
+
+50
+00:04:57,080 --> 00:05:00,560
+and represents the child's arms, legs, and body.
+
+51
+00:05:00,560 --> 00:05:12,460
+Okay, so after we got to know the lab and after we know what EDOS is, we'll move on to the project.
+
+52
+00:05:12,460 --> 00:05:16,460
+So, the first project we went through was to look at the facial features of children with autism,
+
+53
+00:05:16,460 --> 00:05:23,460
+and we went through it with the question of whether autistic children are less likely than neurotypical children.
+
+54
+00:05:23,460 --> 00:05:30,460
+And in this way, we went around with the ability of the automatic programs in general to identify facial features
+
+55
+00:05:30,460 --> 00:05:35,460
+and to agree with each other on the future that the child presents.
+
+56
+00:05:40,740 --> 00:05:43,240
+The facial expressions are a subject of great study in psychology.
+
+57
+00:05:43,240 --> 00:05:48,240
+They started in the research of Ekman in the 60s and 70s of the previous century,
+
+58
+00:05:48,240 --> 00:05:52,740
+and Ekman suggested that there are actually six categories of facial expressions,
+
+59
+00:05:52,740 --> 00:05:58,240
+fear, anger, sadness, joy, anger and surprise.
+
+60
+00:05:58,240 --> 00:06:16,240
+And in order to study them, he built a measurement tool called FACS, facial action coding system, which actually separates the whole face into components of muscle groups that compose it.
+
+61
+00:06:16,240 --> 00:06:26,240
+For example, a smile is composed of the rise of the limbs, the rise of the lips of the mouth and the separation of the lips.
+
+62
+00:06:26,240 --> 00:06:42,030
+And this is the time for me to emphasize that we deal with facial expressions, but facial expressions do not necessarily represent emotions, we do not know what the child feels, we only deal with the motor movement of his facial features.
+
+63
+00:06:42,030 --> 00:06:52,420
+So, one of the criteria for diagnosing autism is difficulty in non-verbal communication
+
+64
+00:06:52,420 --> 00:07:06,180
+and some of the criteria suggest that it can occur in the child's closed-eyed or difficulty in connecting the eyes with other forms of communication, such as eye contact or speech.
+
+65
+00:07:06,180 --> 00:07:16,640
+Most of the previous studies conducted on autism eyes were focused on eyes that were posed.
+
+66
+00:07:16,640 --> 00:07:32,240
+That is to say, the child reads from the side of the screen the message that he is supposed to present and then he presents it and someone looks at it and says, does this message look like the message that it should be or directs it in all kinds of scales?
+
+67
+00:07:32,240 --> 00:07:45,160
+So in such studies, they found that autistic people's facial expressions were less precise and more strange, but when they looked at facial expressions in the context of personal interaction, which is really more interesting there,
+
+68
+00:07:45,160 --> 00:07:53,160
+The results were mixed, some saw less smiles, but some saw the same amount of eyes.
+
+69
+00:07:53,160 --> 00:08:05,160
+Only a few studies have used automatic tools to detect facial expressions, and there are three such studies.
+
+70
+00:08:05,160 --> 00:08:10,160
+The results showed a change.
+
+71
+00:08:10,160 --> 00:08:14,160
+One showed less smiles, one showed more flat eyes,
+
+72
+00:08:14,160 --> 00:08:17,760
+and one looked at the similarity between the two,
+
+73
+00:08:17,840 --> 00:08:19,320
+between the child and the person sitting in front of him,
+
+74
+00:08:19,400 --> 00:08:21,840
+and found differences in the autistic group.
+
+75
+00:08:22,800 --> 00:08:25,360
+But these studies were conducted only in adults,
+
+76
+00:08:25,440 --> 00:08:28,960
+and in all the studies there are only a few participants,
+
+77
+00:08:29,360 --> 00:08:30,840
+around 30 children.
+
+78
+00:08:32,320 --> 00:08:36,120
+So we went out of the way when we wanted to find out what happens in children,
+
+79
+00:08:36,200 --> 00:08:39,200
+whether the automatic programs are successful
+
+80
+00:08:39,280 --> 00:08:41,640
+in recognizing their facial features,
+
+81
+00:08:41,640 --> 00:08:46,640
+and whether there is a difference between autistic children and typical children.
+
+82
+00:08:46,640 --> 00:08:51,640
+We used videos of ADOS indicators in modules 2 and 3,
+
+83
+00:08:51,640 --> 00:08:53,640
+which are the modules where the child sits at the table,
+
+84
+00:08:53,640 --> 00:08:56,640
+because then the camera focuses on his face,
+
+85
+00:08:56,640 --> 00:09:01,640
+and in this study 72 children participated in autism and 28 children in autism.
+
+86
+00:09:01,640 --> 00:09:08,640
+In order to identify their faces, we used three programs.
+
+87
+00:09:08,640 --> 00:09:15,640
+iMotions, PyFit and FaceReader, each of the programs receives a video clip
+
+88
+00:09:15,640 --> 00:09:21,640
+It recognizes the child's face and then for each frame in the video
+
+89
+00:09:21,640 --> 00:09:28,640
+It returns us a value of what is the risk that each of the six options we saw earlier was presented
+
+90
+00:09:28,640 --> 00:09:36,920
+So if the first task of these programs is to identify faces
+
+91
+00:09:36,920 --> 00:09:43,420
+Already here we see that there are all kinds of things that affect the program in this mission.
+
+92
+00:09:43,420 --> 00:09:49,480
+So, situations in which the faces are in a non-frontal angle to the camera,
+
+93
+00:09:49,480 --> 00:09:58,280
+in fact, the red dots show where the program thinks the faces are.
+
+94
+00:09:58,280 --> 00:10:03,960
+So, in such situations, the program can not give any indication of the future.
+
+95
+00:10:03,960 --> 00:10:10,360
+Sometimes there are commanders who hide their faces, and then this skeleton will fall to the side.
+
+96
+00:10:10,360 --> 00:10:17,760
+And sometimes when there are a few people in the room, it can move to someone else who is inside the bounding box.
+
+97
+00:10:17,760 --> 00:10:20,560
+We try to control these things as much as possible.
+
+98
+00:10:20,560 --> 00:10:23,660
+We put the bounding box very close to the children's faces.
+
+99
+00:10:23,660 --> 00:10:32,160
+We filter out frames in which the program was not safe to the extent of high security that it is a child.
+
+100
+00:10:32,160 --> 00:10:36,160
+and they are also studying very complex subjects.
+
+101
+00:10:36,160 --> 00:10:41,160
+But the programs are still able to identify children
+
+102
+00:10:41,160 --> 00:10:45,160
+in a not very high percentage of the frames.
+
+103
+00:10:45,160 --> 00:10:50,160
+iMotions is able to identify children in about 20% of the frames,
+
+104
+00:10:50,160 --> 00:10:53,160
+FaceReader and PyFit are successful in 30%.
+
+105
+00:10:53,160 --> 00:10:56,160
+And therefore, all the other analyses we do
+
+106
+00:10:56,160 --> 00:10:59,160
+look at the valid frames, which is the number of frames
+
+107
+00:10:59,160 --> 00:11:05,950
+that they had in mind as the baseline for how much they would perform in the future.
+
+108
+00:11:07,950 --> 00:11:13,950
+So the way to look at the feedback signal of the program,
+
+109
+00:11:14,950 --> 00:11:18,950
+in blue is the face reader, in orange is the emotions, and in green is the pie fit,
+
+110
+00:11:19,950 --> 00:11:26,950
+and it is a minute from the movie with the program's prediction about the appearance of a smile.
+
+111
+00:11:26,950 --> 00:11:34,950
+From this, we calculate the percentage of time in which there is a smile in a specific child's film.
+
+112
+00:11:34,950 --> 00:11:44,230
+So when we look at the accuracy of each of the six images in each of the three programs,
+
+113
+00:11:44,230 --> 00:11:50,230
+there is no difference between autistic children and autistic children in the accuracy of the different images.
+
+114
+00:11:50,230 --> 00:12:05,230
+And something else that is very interesting is that most of the images that the children see are smiles, but this is logical, because ADOS is really a very interactive and pleasant experiment, and it was designed to create a pleasant communication between the child and the interpreter.
+
+115
+00:12:05,230 --> 00:12:10,230
+So basically, all the other analyzes that I will show now will be done specifically with smiles.
+
+116
+00:12:10,230 --> 00:12:20,740
+Then the other way to look at these data, we see here the percentage of time that the child showed a smile from all the frames,
+
+117
+00:12:20,740 --> 00:12:25,740
+his valides, in the FaceRider, in the Emotions and in the PyFit.
+
+118
+00:12:25,740 --> 00:12:32,740
+We can see that the difference is very large, that is, there are children who show very little speech and there are children who show a lot of speech,
+
+119
+00:12:32,740 --> 00:12:34,740
+but there is no connection to their determination.
+
+120
+00:12:34,740 --> 00:12:50,770
+And then we wanted to see if we could rely on what the programs are showing us and if there is an agreement between the programs regarding who are the children who smile a lot.
+
+121
+00:12:50,770 --> 00:12:55,770
+Is it one program that says that a child smiles a lot? It means that it is also the child who smiles a lot according to the other program.
+
+122
+00:12:55,770 --> 00:13:09,770
+And overall, it seems that between iMotions and FaceReader there is a slightly higher agreement, but the agreement between each of them to PyFit is quite low.
+
+123
+00:13:09,770 --> 00:13:17,770
+And we expect that if there is or there is no next, then we will succeed, there will be some agreement between them about whether she is there or not.
+
+124
+00:13:17,770 --> 00:13:34,000
+So that's how we dealt with a lot of the question of why it happens, and the main reason is the models that these programs are based on.
+
+125
+00:13:34,000 --> 00:13:40,000
+So these models are usually based on data that is first of all not for children.
+
+126
+00:13:40,000 --> 00:13:49,000
+The second thing is for cameras that are frontally in front of the camera, and many times it is mainly for stills and not video.
+
+127
+00:13:49,000 --> 00:13:58,000
+video. And each of these things also affects what the program recognizes and succeeds in recognizing from our videos, which are really very challenging videos.
+
+128
+00:13:58,000 --> 00:14:09,000
+Because the children are usually less than six years old and most of them are autistic, so the amount of movement is very large.
+
+129
+00:14:09,000 --> 00:14:18,000
+And that's it, our second result regarding the fact that there is no difference in the number of faces that the children present.
+
+130
+00:14:18,000 --> 00:14:28,000
+So even though we saw that there is some lack of agreement between the programs and that we have questions about their ability to really identify faces in our situation in the wild,
+
+131
+00:14:28,000 --> 00:14:35,000
+still each of the programs consistently showed that there is no difference between the faces of the children.
+
+132
+00:14:35,000 --> 00:14:47,590
+Okay, so you can continue to look at the shape of the next faces, here is an action unit that we started and stopped by looking at the action unit,
+
+133
+00:14:47,590 --> 00:14:55,590
+these are actually the muscle groups that include the next one in order to make the smile, and we see that each line is the original smile of another child,
+
+134
+00:14:55,590 --> 00:15:04,590
+and you can see that there is a lot of variance, there is a lot of variability, but overall, as with the number of the next ones, there is no difference between the groups.
+
+135
+00:15:04,590 --> 00:15:12,590
+This is one direction, another direction, sorry, is to look at the interaction.
+
+136
+00:15:12,590 --> 00:15:19,590
+Do they smile when they play with themselves and knock on the table and there is some sensory noise that they enjoy,
+
+137
+00:15:19,590 --> 00:15:23,590
+or do they smile when they put their head in, for example, the clinic?
+
+138
+00:15:23,590 --> 00:15:31,220
+Okay, so my second project is to look at the head movements of children.
+
+139
+00:15:31,220 --> 00:15:38,620
+A head movement is another form of non-verbal communication.
+
+140
+00:15:38,620 --> 00:15:43,020
+It can be done by specific gestures,
+
+141
+00:15:43,020 --> 00:15:45,220
+like saying yes to someone and nodding their head,
+
+142
+00:15:45,220 --> 00:15:47,020
+or saying no and nodding their head,
+
+143
+00:15:47,020 --> 00:15:49,220
+or by more gentle movements.
+
+144
+00:15:49,220 --> 00:15:52,620
+When I'm listening, I have these little sounds,
+
+145
+00:15:52,620 --> 00:15:55,420
+and when I'm talking, in order to emphasize the words,
+
+146
+00:15:55,420 --> 00:15:56,820
+I also move my head.
+
+147
+00:15:56,820 --> 00:16:00,620
+So together with the next words and together with the speech,
+
+148
+00:16:00,620 --> 00:16:06,120
+The head movement is a part of our non-verbal language.
+
+149
+00:16:06,120 --> 00:16:19,320
+And another thing that is less deliberate, less obvious, but media-like,
+
+150
+00:16:19,320 --> 00:16:27,320
+that can be seen in the head movement is some kind of sign of emotional silence.
+
+151
+00:16:27,320 --> 00:16:32,320
+So there are two beautiful works that were made on head movements,
+
+152
+00:16:32,320 --> 00:16:35,320
+one on children who were filmed in a still face.
+
+153
+00:16:35,320 --> 00:16:40,320
+A still face is a paradigm in which a baby is filmed between 6 and 7 months old,
+
+154
+00:16:40,320 --> 00:16:45,320
+he sits in front of his mother, his mother plays with him, smiles, sings songs,
+
+155
+00:16:45,320 --> 00:16:49,320
+and then she turns around, and then she comes back, and the mother comes to the table.
+
+156
+00:16:49,320 --> 00:16:55,320
+Usually this creates very high stress for children, they see that their cortisol levels are rising,
+
+157
+00:16:55,320 --> 00:16:59,320
+what we find is that they also move their heads a lot more in some kind of silence.
+
+158
+00:17:01,320 --> 00:17:05,320
+The same work was done on couples who are in a conflict,
+
+159
+00:17:05,320 --> 00:17:09,320
+and it was shown that when they move their heads, they move their heads more.
+
+160
+00:17:16,750 --> 00:17:23,020
+So in the next project, we wanted to see if there is a difference
+
+161
+00:17:23,020 --> 00:17:27,020
+in the pattern of the movement of the head of autistic children and children with disabilities.
+
+162
+00:17:27,020 --> 00:17:34,020
+We did this on 273 children, 228 children with autism and 45 children with autism.
+
+163
+00:17:34,020 --> 00:17:38,020
+And here we also used modules 2 and 3.
+
+164
+00:17:38,020 --> 00:17:42,020
+These are the modules that sit next to the table and it is easier to grab their head.
+
+165
+00:17:42,020 --> 00:17:50,020
+When we want to see, first of all, if there are differences in speed or in the design of the head movement,
+
+166
+00:17:50,020 --> 00:17:57,020
+And also, are these movements related to the communication of the children, to the level of their mobility?
+
+167
+00:17:57,020 --> 00:18:02,020
+How can we explain what we see in this mobility?
+
+168
+00:18:06,270 --> 00:18:10,270
+So here we see the plot of the program.
+
+169
+00:18:10,270 --> 00:18:13,270
+In fact, the pie fit is one of the three programs I talked about earlier.
+
+170
+00:18:13,270 --> 00:18:22,270
+because regarding the angles of the head and the points on the face there is a very high agreement between the programs.
+
+171
+00:18:22,270 --> 00:18:28,270
+We decided to use PyFit for this study because it allows us to run on a large number of steps.
+
+172
+00:18:28,270 --> 00:18:34,270
+So on the left you can see the child and the bounding box that grabs his face.
+
+173
+00:18:34,270 --> 00:18:38,270
+On the right you can see a skeleton representation of the head
+
+174
+00:18:38,270 --> 00:18:43,270
+And then there is the pitch, roll and yosh, which are the circular movements of his head.
+
+175
+00:18:47,260 --> 00:18:58,260
+And then from this we calculated two measurements, one of his circular movement and one of his translation movement,
+
+176
+00:18:58,260 --> 00:19:01,260
+how much his head moved in the space and within the frame.
+
+177
+00:19:01,260 --> 00:19:07,260
+And we measure the distance between each of the two frames we follow,
+
+178
+00:19:07,260 --> 00:19:13,260
+if the child moves a lot, this number will be large, and if the child moves a little, this number will be small.
+
+179
+00:19:13,260 --> 00:19:24,630
+So the first thing we see is that children with autism significantly increase the mobility of the head,
+
+180
+00:19:24,630 --> 00:19:30,630
+as well as the mobility of the head.
+
+181
+00:19:30,630 --> 00:19:33,630
+And you can see that there is a very, very big difference.
+
+182
+00:19:33,630 --> 00:19:38,630
+Many of the children raise the same amount of movements as typical children,
+
+183
+00:19:38,630 --> 00:19:42,630
+but there is a group that moves the head more.
+
+184
+00:19:42,630 --> 00:19:48,610
+And then we actually ask, what is it about?
+
+185
+00:19:48,610 --> 00:19:52,610
+Who are the children who move the head a little, and who are the children who move the head a lot?
+
+186
+00:19:52,610 --> 00:19:56,610
+And here is the beautiful part of the information gallery,
+
+187
+00:19:56,610 --> 00:19:59,610
+where I can take the videos, and I can also see
+
+188
+00:19:59,610 --> 00:20:04,610
+what questions the students gave, what questions the parents raised.
+
+189
+00:20:04,610 --> 00:20:13,610
+The first thing we looked at is the connection to age, and overall there is no connection between the head movement and age.
+
+190
+00:20:13,610 --> 00:20:20,610
+Then we looked at the quality of social media, as the clerk described it in ADOS.
+
+191
+00:20:20,610 --> 00:20:31,610
+And here, too, it seems that there is no connection between the quality of communication and head movements.
+
+192
+00:20:31,610 --> 00:20:40,610
+But we do see a connection between the head movements to the level of overactivity that the child presents in the diagnosis.
+
+193
+00:20:40,610 --> 00:20:47,610
+So one of the items of the EDOS is called E1, it is not part of the algorithm, but it is another measure that the clinician marks.
+
+194
+00:20:47,610 --> 00:20:52,610
+When E0 it means that the child sits and relaxes and manages to concentrate on what is needed.
+
+195
+00:20:52,610 --> 00:20:56,610
+E1 is the child moves a lot, but it does not interfere with the course of the diagnosis.
+
+196
+00:20:56,610 --> 00:21:03,210
+two and three, the algorithm turns them into a single figure.
+
+197
+00:21:03,210 --> 00:21:06,410
+This means that the child did so much that it was hard to pass the test.
+
+198
+00:21:06,410 --> 00:21:13,610
+So yes, there is a connection between the head movements and the level of self-discipline of the nurse.
+
+199
+00:21:13,610 --> 00:21:24,710
+So if we link this to the possibilities of what is possible with the head movements that I presented at the beginning,
+
+200
+00:21:24,710 --> 00:21:32,070
+So it seems that there is less connection to the quality of social media, or the head movement that their mind is connected to,
+
+201
+00:21:32,070 --> 00:21:38,310
+and maybe more to some kind of silence that the child is in, and we have a measure here that can be adjusted.
+
+202
+00:21:38,310 --> 00:21:45,190
+In further research, we can check if this movement of the head is stereotypical,
+
+203
+00:21:45,190 --> 00:21:53,030
+that is, if the movement is repetitive, it goes back and forth, or to try to adjust the gestures of the head,
+
+204
+00:21:53,030 --> 00:21:57,030
+and see if they are, for example, related to the head movement of the kidneys.
+
+205
+00:22:03,720 --> 00:22:07,720
+So, my third point is to look at the stereotypical movement in children with autism.
+
+206
+00:22:07,720 --> 00:22:15,000
+We are in time.
+
+207
+00:22:17,000 --> 00:22:21,000
+Stereotypical movements and what is their relationship to behavioral measurements.
+
+208
+00:22:22,000 --> 00:22:24,000
+So, RRBs,
+
+209
+00:22:24,000 --> 00:22:26,000
+wait a second, second left,
+
+210
+00:22:26,000 --> 00:22:29,000
+DSM determines autism on two sides,
+
+211
+00:22:29,000 --> 00:22:32,000
+when the first line is a difficult line in social media,
+
+212
+00:22:32,000 --> 00:22:39,000
+and the second line is the existence of behaviors that are repetitive and repetitive,
+
+213
+00:22:39,000 --> 00:22:42,000
+which is Restricted Repetitive Behaviors,
+
+214
+00:22:42,000 --> 00:22:49,000
+that one of them can be the presence of the child's stereotypical behavior,
+
+215
+00:22:49,000 --> 00:22:56,000
+which is mostly the movement of the hands or of the entire body,
+
+216
+00:22:56,000 --> 00:23:08,000
+which is kind of repetitive and recurrent, and it is very common in autistic children and between 50 to 90% of children show it.
+
+217
+00:23:08,000 --> 00:23:18,000
+It is a behavior that is almost impossible to measure, almost impossible to study, especially because it is difficult to measure it.
+
+218
+00:23:18,000 --> 00:23:26,250
+And there is a question in literature about the meaning of these movements.
+
+219
+00:23:26,250 --> 00:23:32,250
+So, sometimes it is thought that they are insignificant or that they even bother the child to communicate or to study.
+
+220
+00:23:32,250 --> 00:23:36,250
+But research in recent years, especially those that study people with autism,
+
+221
+00:23:36,250 --> 00:23:41,250
+point out that people with autism say that the recurring movements
+
+222
+00:23:41,250 --> 00:23:49,250
+and helps them to expand in situations of emotional or emotional distress.
+
+223
+00:23:49,250 --> 00:23:55,250
+In any case, no matter if they are disabled or not, and what they are doing,
+
+224
+00:23:55,250 --> 00:23:59,250
+to identify them and identify them will help us to learn about them and explore them.
+
+225
+00:23:59,250 --> 00:24:11,250
+So what I researched in the third project is the connection of these behaviors with other symptoms of autism.
+
+226
+00:24:11,250 --> 00:24:16,890
+but before that I will tell you a little bit about the tool I used, called ASD Motion.
+
+227
+00:24:16,890 --> 00:24:24,890
+It is a tool that was developed in our lab by Tal Barami and Ilan Dinstein and it takes video clips and
+
+228
+00:24:24,890 --> 00:24:38,610
+manages to identify stereotypes from the clips. This tool is based on 7,300 clips of movements that were marked by
+
+229
+00:24:38,610 --> 00:24:47,610
+students from within three hundred and twenty videos of about two hundred and forty children.
+
+230
+00:24:47,610 --> 00:24:55,610
+Then, over the course of two years, there were students and children's stereotypical movements,
+
+231
+00:24:55,610 --> 00:24:59,610
+and created some kind of database of the movements.
+
+232
+00:24:59,610 --> 00:25:03,610
+You can see that there are all kinds of movements, it can be
+
+233
+00:25:03,610 --> 00:25:11,610
+The movement of the hands, walking on the toes, jumping, very different movements of different objects in the body.
+
+234
+00:25:11,610 --> 00:25:18,610
+And the most common movement was actually the Adder, because the movements can be very idiosyncratic.
+
+235
+00:25:18,610 --> 00:25:26,610
+And every child, also many children find themselves with their own unique movements, a different way of playing with the head.
+
+236
+00:25:26,610 --> 00:25:30,610
+Here, I always give the example of the child who turns his head.
+
+237
+00:25:30,610 --> 00:25:38,610
+And each child can perform a few movements, that is, it is not that everyone has their own movement.
+
+238
+00:25:38,610 --> 00:25:48,610
+And then we shared this information to 220 children who entered the training, the model's training,
+
+239
+00:25:48,610 --> 00:25:52,610
+and we left 20 children outside in order to check their performance.
+
+240
+00:25:52,610 --> 00:25:58,190
+And the model actually receives the child's skeleton for six seconds,
+
+241
+00:25:58,190 --> 00:26:01,510
+which represents or does not represent a stereotypical movement.
+
+242
+00:26:01,510 --> 00:26:06,950
+And after the model has learned, we give it the remaining 20 frames
+
+243
+00:26:06,950 --> 00:26:12,230
+and we allow it to run every time on a six-second sliding window,
+
+244
+00:26:12,230 --> 00:26:16,630
+and it gives a description of how much the movement was stereotypical from 0 to 1.
+
+245
+00:26:16,630 --> 00:26:23,630
+Now the interesting part, how does it look?
+
+246
+00:26:23,630 --> 00:26:30,630
+So these are videos of children who were not in the training phase but were in the examination phase.
+
+247
+00:26:30,630 --> 00:26:36,630
+On the left you can see the video, on the right you can see the model's input, this is basically what he sees.
+
+248
+00:26:36,630 --> 00:26:41,630
+And what is here around the corner is the current movement that the child is presenting.
+
+249
+00:26:41,630 --> 00:26:52,730
+It can be seen that every time she makes a stereotypical move, the signal changes.
+
+250
+00:26:52,730 --> 00:27:16,630
+Another example, and a different one.
+
+251
+00:27:16,630 --> 00:27:28,900
+This is the third example.
+
+252
+00:27:28,900 --> 00:27:33,900
+We can see here the pressure and the movement of the tip of the fingers.
+
+253
+00:27:33,900 --> 00:27:44,210
+When we look at the model, we see that there is a good agreement between the manual calibration and the algorithm
+
+254
+00:27:44,210 --> 00:27:50,210
+about the amount of movement that this child made.
+
+255
+00:27:50,210 --> 00:27:54,210
+And now that I've convinced you that this algorithm works,
+
+256
+00:27:54,210 --> 00:27:58,210
+we'll move on to my project, which looks at the relationship
+
+257
+00:27:58,210 --> 00:28:01,210
+between the amount of movement that a child makes in the EDOS test
+
+258
+00:28:01,210 --> 00:28:04,210
+and its other symptoms.
+
+259
+00:28:04,210 --> 00:28:09,210
+So, previous studies that answered this question
+
+260
+00:28:09,210 --> 00:28:18,210
+They found a negative connection between the sensitivity of the SMAs to cognitive abilities and adaptive abilities
+
+261
+00:28:18,210 --> 00:28:22,210
+And there were mixed results regarding the relationship to age
+
+262
+00:28:22,210 --> 00:28:25,210
+As the child grows older, there are less stereotypical movements
+
+263
+00:28:25,210 --> 00:28:28,210
+Some showed that there are, some that there are not
+
+264
+00:28:28,210 --> 00:28:33,210
+And some showed that there are more movements as they grow older
+
+265
+00:28:33,210 --> 00:28:38,850
+And also regarding the social ability of the child, there are also many results.
+
+266
+00:28:38,850 --> 00:28:44,850
+So in this project we looked at 615 children, all with autism,
+
+267
+00:28:44,850 --> 00:28:50,210
+and here we looked at all the models of the adult, both those on the floor and those sitting at the table.
+
+268
+00:28:50,210 --> 00:29:00,210
+The children were 6 years old, and we wanted to first of all make another validation of the model
+
+269
+00:29:00,210 --> 00:29:04,210
+to see if there is an agreement between the results of the model and the activity of the children,
+
+270
+00:29:04,210 --> 00:29:09,210
+and also to check how these movements are related to behavior.
+
+271
+00:29:09,210 --> 00:29:13,210
+So, we started with two measurements.
+
+272
+00:29:13,210 --> 00:29:17,210
+One is accuracy, and the other is the percentage of the time the child performed a stereotypical movement.
+
+273
+00:29:17,210 --> 00:29:24,210
+You can see that on the Y-axis is the number of children who performed this amount of movements.
+
+274
+00:29:24,210 --> 00:29:26,210
+You can see that there is a huge difference.
+
+275
+00:29:26,210 --> 00:29:33,210
+some show few movements, in fact, most show relatively few movements, some show more.
+
+276
+00:29:33,210 --> 00:29:38,210
+And because the correlation between the two measurements was very high, we continued only with the alignment.
+
+277
+00:29:38,210 --> 00:29:46,200
+So here you can see the connection between the alignment of the stereotypical movements,
+
+278
+00:29:46,200 --> 00:29:52,200
+the accuracy of the lenses regarding the existence of such movements during the examination,
+
+279
+00:29:52,200 --> 00:29:55,200
+and the parents' interpretation from the EBC question.
+
+280
+00:29:55,200 --> 00:30:08,760
+And we can see that there is a mutual connection between me and the cliniates and the parents.
+
+281
+00:30:08,760 --> 00:30:13,330
+We did not find a connection to age.
+
+282
+00:30:13,330 --> 00:30:23,330
+And when we looked at the ADOS data, there is more connection with the RRB data, which is the second domain of the DSM.
+
+283
+00:30:23,330 --> 00:30:28,290
+There is some connection, even with social media,
+
+284
+00:30:28,370 --> 00:30:30,090
+but a weak connection,
+
+285
+00:30:30,170 --> 00:30:32,610
+relative to the fact that we have 615 children,
+
+286
+00:30:32,690 --> 00:30:36,450
+so we would... that's considered a weak connection.
+
+287
+00:30:39,570 --> 00:30:42,170
+When we looked at the connection to the child's abilities,
+
+288
+00:30:42,250 --> 00:30:44,690
+with the question of whether the serotypic signals
+
+289
+00:30:44,770 --> 00:30:47,650
+have an effect on its function,
+
+290
+00:30:47,730 --> 00:30:50,530
+we found that there is a connection
+
+291
+00:30:50,610 --> 00:30:53,570
+with both the Abbas Zionists and the Cognitive Zionists,
+
+292
+00:30:53,570 --> 00:30:56,010
+But here, too, the connection is not very strong.
+
+293
+00:31:01,890 --> 00:31:07,050
+So we actually did another validation of the model.
+
+294
+00:31:08,650 --> 00:31:13,450
+We saw that there is a connection between it and the children's functionalities,
+
+295
+00:31:13,530 --> 00:31:15,370
+the cognitive and the adaptive,
+
+296
+00:31:16,210 --> 00:31:18,210
+but it seems that these connections are not very strong
+
+297
+00:31:18,290 --> 00:31:22,130
+and it gives some kind of contrast to this statement
+
+298
+00:31:22,210 --> 00:31:25,770
+that the movements affect the children's function.
+
+299
+00:31:29,780 --> 00:31:34,280
+Okay, so I'll sum up a little bit of everything I said about him.
+
+300
+00:31:34,280 --> 00:31:42,280
+So we started by showing that there is no difference in the number of facial expressions that children show during the examination,
+
+301
+00:31:42,280 --> 00:31:57,780
+and there is no difference in the amount, but the more we see that the differences that the students experience are more in the timing of their facial expressions or in their social context,
+
+302
+00:31:57,780 --> 00:32:02,020
+we saw that children with autism show more mobility of the head
+
+303
+00:32:02,020 --> 00:32:08,220
+and that it seems to be more related to their level of awareness than to social factors
+
+304
+00:32:08,220 --> 00:32:19,020
+and we saw that ASDMotion is able to identify stereotypical movements in a direct way
+
+305
+00:32:19,020 --> 00:32:25,220
+and that there is a not very strong connection with cognitive disorders and adaptive behavior
+
+306
+00:32:25,220 --> 00:32:36,220
+And in general, it can be said that it is worth and interesting to use AI tools to identify autistic behaviors in video clips.
+
+307
+00:32:36,220 --> 00:32:52,900
+And that's it. In the future, I don't know if I will be able to do it, so it will be interesting to look at the behaviors over time.
+
+308
+00:32:52,900 --> 00:32:59,980
+For example, in stereotypical behavior, we looked at 600 children and we saw that there is no difference in age,
+
+309
+00:32:59,980 --> 00:33:04,380
+but maybe if we look at specific children when they come back once a year for re-examination,
+
+310
+00:33:04,380 --> 00:33:08,100
+then we will see some more interesting design.
+
+311
+00:33:11,100 --> 00:33:17,140
+There is a need for more precise and good models that are suitable for children who move a lot
+
+312
+00:33:17,140 --> 00:33:21,900
+and in a context that is not only frontal in front of the camera, as with facial expressions.
+
+313
+00:33:22,900 --> 00:33:31,900
+And it would also be very interesting to see what the neurological mechanisms related to these behaviors are.
+
+314
+00:33:31,900 --> 00:33:34,900
+For example, if when a child is doing a stereotypical move, he is excited,
+
+315
+00:33:34,900 --> 00:33:38,900
+we can see this in his brain activity or in the activity of his heart rate.
+
+316
+00:33:38,900 --> 00:33:45,900
+There is a beautiful project that shows that it lowers the heart rate after they do a stereotypical move.
+
+317
+00:33:45,900 --> 00:34:06,900
+So that's all. I would like to thank Ilan for the introduction, to Karmel Sofer, who taught us in the face-to-face project, to Tal Barami for all the algorithmics, and to the entire team at the center.
+
+318
+00:34:06,900 --> 00:34:22,980
+Research can be a very unique way, and I was lucky enough to have a lab and the people at the center who guided me along the way.
+
+319
+00:34:22,980 --> 00:34:31,870
+Any questions?
+
+320
+00:34:31,870 --> 00:34:34,870
+Thank you very much.
+
+321
+00:34:34,870 --> 00:34:36,870
+I have to tell you something else.
+
+322
+00:34:36,870 --> 00:34:51,870
+I'm standing under the screen here, but I want you to understand that the research and Yorah's presentation and the way he described all of this algorithmic stuff is really innovative and crazy.
+
+323
+00:34:51,870 --> 00:35:02,870
+No one in the world does this, and we're really one of those places that have the ability, thanks to the existence of information, with the browser to look at things like this.
+
+324
+00:35:02,870 --> 00:35:06,870
+And the scales that you see here, like Leora said, 615 children,
+
+325
+00:35:06,870 --> 00:35:08,870
+just don't exist.
+
+326
+00:35:08,870 --> 00:35:14,870
+You see, what exists in the literature is a great focus on 20-30 children
+
+327
+00:35:14,870 --> 00:35:22,870
+who do work that many times is manual and has all kinds of problems with it.
+
+328
+00:35:22,870 --> 00:35:24,870
+So the ability to focus...
+
+329
+00:35:24,870 --> 00:35:27,870
+And the reason why numerals are so important is because of this heterogeneity
+
+330
+00:35:27,870 --> 00:35:39,870
+I think you have noticed that everything that exists in me comes in all kinds of flavors and shapes, and they are very different between children.
+
+331
+00:35:39,870 --> 00:35:47,870
+And this awareness and the ability to look at masses and understand the differences between individuals requires these works and methods.
+
+332
+00:35:47,870 --> 00:35:54,870
+And you can see that I am excited about it and it is really an important story.
+
+333
+00:35:54,870 --> 00:35:56,870
+And rare in the world as well.
+
+334
+00:35:56,870 --> 00:35:58,870
+Yes.
+
+335
+00:35:58,870 --> 00:36:00,870
+We have one more question.
+
+336
+00:36:00,870 --> 00:36:02,870
+We have two questions now.
+
+337
+00:36:02,870 --> 00:36:04,870
+Sorry for the delay.
+
+338
+00:36:04,870 --> 00:36:06,870
+I also asked Tal about this,
+
+339
+00:36:06,870 --> 00:36:08,870
+maybe it's a question for you,
+
+340
+00:36:08,870 --> 00:36:10,870
+regarding the algorithm.
+
+341
+00:36:10,870 --> 00:36:12,870
+I wonder if you were able to
+
+342
+00:36:12,870 --> 00:36:14,870
+bring stereotypes
+
+343
+00:36:14,870 --> 00:36:16,870
+to the stereotypical movement.
+
+344
+00:36:16,870 --> 00:36:18,870
+Far from it.
+
+345
+00:36:18,870 --> 00:36:20,870
+It's true that in the minority,
+
+346
+00:36:20,870 --> 00:36:22,870
+there are at least some stereotypes,
+
+347
+00:36:22,870 --> 00:36:24,870
+and especially the most stereotypical ones,
+
+348
+00:36:24,950 --> 00:36:30,070
+of having or not having, but in older children there are also more stereotypical ones.
+
+349
+00:36:30,150 --> 00:36:34,630
+Like, they can be particles, which are smaller things,
+
+350
+00:36:34,710 --> 00:36:37,350
+which sometimes, even in a clinical eye,
+
+351
+00:36:37,430 --> 00:36:41,830
+it's a bit strange, you have to know what a particle is and what a stereotypical particle is.
+
+352
+00:36:41,910 --> 00:36:47,830
+I'm wondering if we can learn the algorithm and also do these separations.
+
+353
+00:36:47,910 --> 00:36:51,430
+I think that in the future, and with a lot of annotations, it will be possible.
+
+354
+00:36:51,430 --> 00:36:57,870
+At the moment we are at a stage where even when a child smiles and does not necessarily smile in an autistic way,
+
+355
+00:36:57,870 --> 00:37:02,790
+it is also the algorithm, as long as I consider it as stereotypical.
+
+356
+00:37:02,790 --> 00:37:10,870
+Any form of indifference between the sides of the algorithm does not really go into detail,
+
+357
+00:37:10,870 --> 00:37:19,790
+but I do, in the project of facial expressions, we started with the question of what is different in the facial expressions of autistic children and not,
+
+358
+00:37:19,790 --> 00:37:24,390
+And when we look at the shape of the next ones...
+
+359
+00:37:24,470 --> 00:37:28,810
+Excuse me, I'm talking to you in...
+
+360
+00:37:30,650 --> 00:37:33,050
+So these are groups of facial muscles,
+
+361
+00:37:33,130 --> 00:37:35,930
+and each line is the child's original smile,
+
+362
+00:37:36,010 --> 00:37:37,690
+so we expect it to work,
+
+363
+00:37:37,770 --> 00:37:41,490
+the movement of the lips or the mouth,
+
+364
+00:37:41,570 --> 00:37:45,210
+but you can see a lot of anger in autistic children,
+
+365
+00:37:45,290 --> 00:37:47,210
+but it seems that...
+
+366
+00:37:47,290 --> 00:37:49,130
+At the end I look at the child's original smile,
+
+367
+00:37:49,210 --> 00:37:51,210
+but maybe each smile is a little different,
+
+368
+00:37:51,210 --> 00:37:53,010
+and I expect there to be all kinds of tics,
+
+369
+00:37:53,090 --> 00:37:55,770
+because it's possible that part of what I imagined
+
+370
+00:37:55,850 --> 00:38:00,410
+of strange movements is on the tic level.
+
+371
+00:38:00,850 --> 00:38:01,770
+It can be.
+
+372
+00:38:01,850 --> 00:38:05,290
+Tics can be x-rayed in the eyes, in the face,
+
+373
+00:38:05,370 --> 00:38:08,330
+tics can be symmetrical,
+
+374
+00:38:08,970 --> 00:38:11,530
+in the legs sometimes it's not symmetrical,
+
+375
+00:38:11,610 --> 00:38:16,050
+and then one arm is stretched, or the other arm moves to one side,
+
+376
+00:38:16,130 --> 00:38:18,690
+and then it's a different view,
+
+377
+00:38:18,690 --> 00:38:32,690
+I assume that you need to think about the smell of the dog, but I assume it's vague, because ticim is a combination, there are vocal tics, and ticim can be a story in and of itself.
+
+378
+00:38:32,690 --> 00:38:33,690
+But...
+
+379
+00:38:33,770 --> 00:38:37,490
+Tics can be a twitch in the eye, a pinch,
+
+380
+00:38:37,570 --> 00:38:39,410
+it can be a shoulder stretch,
+
+381
+00:38:39,490 --> 00:38:41,330
+it can be a big smile,
+
+382
+00:38:41,410 --> 00:38:48,930
+and there's also the
+
+383
+00:38:53,890 --> 00:38:57,850
+In terms of lineage, Gal, do you think tics are like...
+
+384
+00:38:57,850 --> 00:39:02,650
+How do the autistic people react to stereotypical movements?
+
+385
+00:39:02,730 --> 00:39:04,450
+Is there a warning that scares them?
+
+386
+00:39:04,530 --> 00:39:07,690
+Exactly, because those who know how to act,
+
+387
+00:39:07,770 --> 00:39:12,130
+like most of the patients, they're not autistic.
+
+388
+00:39:12,210 --> 00:39:17,250
+Sometimes they don't play, sometimes they're alone,
+
+389
+00:39:17,330 --> 00:39:21,050
+sometimes they're going to a specific clinic,
+
+390
+00:39:21,130 --> 00:39:23,890
+but they react to pressure,
+
+391
+00:39:23,890 --> 00:39:30,890
+and to do something with the body, and there are some people who are not aware of this at all.
+
+392
+00:39:30,890 --> 00:39:34,890
+I remember a few days ago when he was really...
+
+393
+00:39:34,890 --> 00:39:38,890
+I asked him what he heard, and he said that he felt a little nervous,
+
+394
+00:39:38,890 --> 00:39:42,890
+because sometimes it's also a lot of anger or anger,
+
+395
+00:39:42,890 --> 00:39:44,890
+and he said, no, why are you asking?
+
+396
+00:39:44,890 --> 00:39:55,890
+So it's a movement in a different direction, that if the study is advanced at some point for large children,
+
+397
+00:39:55,890 --> 00:40:01,890
+then it's worth thinking about it, and maybe you can develop a well-thought-out museum.
+
+398
+00:40:01,890 --> 00:40:07,890
+Yes, it will require simply teaching experts how it looks and how it looks.
+
+399
+00:40:07,890 --> 00:40:13,890
+And the things that you also said over time in your thoughts and additional research,
+
+400
+00:40:13,890 --> 00:40:21,890
+which are also very important to me, is the fact that 1 to 6 years old, they see their full age.
+
+401
+00:40:21,890 --> 00:40:28,890
+A lot of children, I see, start going to the dentist at the age of two or three,
+
+402
+00:40:28,890 --> 00:40:30,890
+and at the age of five or six it happens to them.
+
+403
+00:40:30,890 --> 00:40:31,890
+Yes.
+
+404
+00:40:31,890 --> 00:40:35,890
+Or they get a lot of dandruff when they are young, and then over time it...
+
+405
+00:40:35,890 --> 00:40:40,890
+Yes, it could be that even with pills, I know that around the age of six or seven
+
+406
+00:40:40,890 --> 00:40:44,450
+in the management of the living areas that do this.
+
+407
+00:40:44,530 --> 00:40:48,250
+Pills in their base are between 5 and 11 years old,
+
+408
+00:40:48,330 --> 00:40:52,850
+so at the beginning of adulthood it's relatively relaxed.
+
+409
+00:40:52,930 --> 00:40:55,970
+Another thing that is really scary,
+
+410
+00:40:56,050 --> 00:41:01,130
+and I think at some point you said the word
+
+411
+00:41:01,210 --> 00:41:05,290
+causes or related to what you said about the pills
+
+412
+00:41:05,290 --> 00:41:10,890
+and the severity, or the degree of the egos,
+
+413
+00:41:10,970 --> 00:41:13,370
+so let's just... what's the point of the...
+
+414
+00:41:13,450 --> 00:41:14,490
+The direction.
+
+415
+00:41:14,570 --> 00:41:15,610
+The direction.
+
+416
+00:41:15,690 --> 00:41:19,130
+Are the movements disturbing the child's development,
+
+417
+00:41:19,210 --> 00:41:21,370
+or are the movements an expression of...
+
+418
+00:41:21,450 --> 00:41:25,370
+Or is there something third that causes them to...
+
+419
+00:41:25,450 --> 00:41:26,450
+Exactly.
+
+420
+00:41:26,530 --> 00:41:30,250
+Or something genetic or developmental that causes both.
+
+421
+00:41:30,330 --> 00:41:31,330
+Right.
+
+422
+00:41:31,410 --> 00:41:33,930
+In any case, the correlation is low,
+
+423
+00:41:33,930 --> 00:41:36,890
+is that the story is more complex.
+
+424
+00:41:36,970 --> 00:41:38,530
+Yes, that's right.
+
+425
+00:41:38,610 --> 00:41:40,090
+It's not just...
+
+426
+00:41:40,170 --> 00:41:44,170
+Of course, if it's more of a correlation to the RPG,
+
+427
+00:41:44,250 --> 00:41:45,450
+then it's...
+
+428
+00:41:45,530 --> 00:41:46,730
+It's logical, right?
+
+429
+00:41:46,810 --> 00:41:48,450
+Because we put the...
+
+430
+00:41:48,530 --> 00:41:50,810
+One of the characters writes it, and one of the characters reads it.
+
+431
+00:41:50,890 --> 00:41:51,890
+That's right.
+
+432
+00:41:52,570 --> 00:41:54,530
+I'd like to ask you a question.
+
+433
+00:41:54,610 --> 00:41:55,490
+Yes.
+
+434
+00:41:55,570 --> 00:42:02,490
+You said that the director is very aware of the RPGs,
+
+435
+00:42:02,490 --> 00:42:09,490
+but how did you manage to develop the algorithm?
+
+436
+00:42:10,130 --> 00:42:15,610
+Well, part of the issue was that the information that entered the algorithm
+
+437
+00:42:15,690 --> 00:42:19,210
+was specific, it was seen by specific movements,
+
+438
+00:42:19,290 --> 00:42:24,610
+which we also tried to say, the researchers also tried to say what they were,
+
+439
+00:42:24,690 --> 00:42:26,930
+but the algorithm's output surprised us
+
+440
+00:42:27,010 --> 00:42:30,170
+by the fact that it recognized things that are not stereotypical,
+
+441
+00:42:30,170 --> 00:42:34,170
+not that they look stereotypical, but that they really have the same retinue of the body,
+
+442
+00:42:34,170 --> 00:42:38,170
+which is such a time-consumer,
+
+443
+00:42:38,170 --> 00:42:43,850
+like, I don't know, the
+
+444
+00:42:43,850 --> 00:42:47,850
+but there were more gentle movements that he also recognized.
+
+445
+00:42:47,850 --> 00:42:51,850
+So we distanced ourselves from the definition.
+
+446
+00:42:51,850 --> 00:42:57,850
+The movements are basically something that the students are used to.
+
+447
+00:42:57,850 --> 00:43:04,850
+The movements of the children are what the students recorded.
+
+448
+00:43:04,850 --> 00:43:08,850
+The clinic, there is a clear indication of what the movements are.
+
+449
+00:43:08,850 --> 00:43:12,850
+Right, but then when the algorithm identifies...
+
+450
+00:43:12,850 --> 00:43:16,850
+All the movements, because I work with autistic children,
+
+451
+00:43:16,850 --> 00:43:20,850
+none of them have a movement similar to yours.
+
+452
+00:43:20,850 --> 00:43:24,850
+Right, so because the algorithm received a very wide range of movements,
+
+453
+00:43:24,850 --> 00:43:30,290
+I think she's wondering about a component that she doesn't know if it was Zaza,
+
+454
+00:43:30,370 --> 00:43:34,770
+but whether there are some sort of jumps or something like that,
+
+455
+00:43:34,850 --> 00:43:37,890
+and then he knows how to identify it, even in objects he hasn't seen.
+
+456
+00:43:37,970 --> 00:43:41,570
+...that you see here, that are being filmed, both these and these,
+
+457
+00:43:41,650 --> 00:43:44,850
+every child who sees them will say that it's a very stereotypical animal.
+
+458
+00:43:44,930 --> 00:43:47,570
+...a very stereotypical animal, and every child is right,
+
+459
+00:43:47,650 --> 00:43:51,650
+but the algorithm tells them that they have a certain number of animals.
+
+460
+00:43:51,650 --> 00:44:03,170
+The question is, can there be many different types of autism that can be identified and that are not considered as autism?
+
+461
+00:44:03,170 --> 00:44:07,250
+One significant and we are optimistic that...
+
+462
+00:44:07,250 --> 00:44:19,890
+That there are 815 children, there is still a very big difference, and you see one child, you see one child, as we always say.
+
+463
+00:44:19,890 --> 00:44:27,890
+But there are things that are quite self-reliant and have a lot to do with the concept.
+
+464
+00:44:27,890 --> 00:44:32,890
+The steps at the beginning, the movement of the hands, the movement of the fingers,
+
+465
+00:44:32,890 --> 00:44:36,890
+these things are very professional models.
+
+466
+00:44:36,890 --> 00:44:40,890
+You have to understand that these are days prior to all these algorithms.
+
+467
+00:44:40,890 --> 00:44:43,890
+They have limits. It's not the end result that matters here.
+
+468
+00:44:43,890 --> 00:44:46,890
+This is the first step in the direction.
+
+469
+00:44:46,890 --> 00:44:56,890
+But there is also the issue of the size of the children, the color of the skin, the appearance, and a million other things that affect the ability of the algorithm to identify good things.
+
+470
+00:44:56,890 --> 00:45:08,890
+And in order to get to the point where Google is focused on pictures and is able to identify pictures of you from the age of one that you are shocked that it understands that it is the same person as the pictures at the age of six,
+
+471
+00:45:08,890 --> 00:45:15,490
+It's thanks to the fact that he's a fan of billions and billions of copies.
+
+472
+00:45:15,570 --> 00:45:19,210
+But not there. There's still a long way to go.
+
+473
+00:45:19,290 --> 00:45:24,330
+I think we need to get to 6,000, and then to 60,000, that's all.
+
+474
+00:45:28,710 --> 00:45:29,830
+Okay.
+
+475
+00:45:30,950 --> 00:45:32,950
+Thank you.
+

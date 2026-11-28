@@ -1,0 +1,688 @@
+1
+00:00:01,300 --> 00:00:07,980
+Hi, everyone. Thank you for staying with us for this challenging post-lunch time slot.
+
+2
+00:00:09,620 --> 00:00:17,960
+So, like Judah said, my name is Einat Weizsbaud. I am a clinical psychologist and a postdoc here at the National Center.
+
+3
+00:00:19,160 --> 00:00:25,500
+And I will be showing you today a project that we've been working on for quite some time now.
+
+4
+00:00:25,500 --> 00:00:31,280
+So we've been looking at the level of agreement between different standardized measures for assessing course.
+
+5
+00:00:31,300 --> 00:00:36,820
+symptoms and specifically we wanted to see whether there is a sex difference
+
+6
+00:00:36,820 --> 00:00:42,580
+between boys and girls in how these different measures overlap within the same
+
+7
+00:00:42,580 --> 00:00:50,340
+child okay so autism is behaviorally defined through the presence of two
+
+8
+00:00:50,340 --> 00:00:56,640
+core symptom domains the first are cluster A the persistent deficits in social
+
+9
+00:00:56,640 --> 00:01:01,200
+communication and social interaction and cluster B are the restricted
+
+10
+00:01:01,200 --> 00:01:03,640
+repetitive patterns of behaviors interest
+
+11
+00:01:03,660 --> 00:01:06,660
+or activities.
+
+12
+00:01:06,660 --> 00:01:13,440
+And we know that these two symptom domains differ in their severity level, going from low
+
+13
+00:01:13,440 --> 00:01:19,580
+severity to high severity across different individuals on the spectrum.
+
+14
+00:01:19,580 --> 00:01:27,000
+So in order to assess the presence of autism symptoms in a person's behavior, different standardized
+
+15
+00:01:27,000 --> 00:01:31,720
+measures have been developed for symptom assessment.
+
+16
+00:01:31,720 --> 00:01:36,280
+I just want to very, very briefly go over some of these, which we used.
+
+17
+00:01:36,780 --> 00:01:39,740
+So the first one, I'm sure all of you know, is the ADOS.
+
+18
+00:01:39,740 --> 00:01:47,020
+The ADOS is a standardized measure for assessing autism symptoms, and it is based on clinical
+
+19
+00:01:47,020 --> 00:01:47,700
+observation.
+
+20
+00:01:48,240 --> 00:01:55,960
+So a clinician does about an one-hour-long assessment with the individual, which provides
+
+21
+00:01:55,960 --> 00:02:01,280
+like a naturalistic opportunity to observe symptoms in a person's behavior.
+
+22
+00:02:01,720 --> 00:02:06,720
+Another gold standard measure which we use in autism is the ADIR.
+
+23
+00:02:06,720 --> 00:02:14,720
+So this is a parent or caregiver interview which the clinician or the administrator does with the parents
+
+24
+00:02:14,720 --> 00:02:20,720
+to collect information about symptom presence in both current and past times.
+
+25
+00:02:20,720 --> 00:02:25,720
+And the third measure, which is very commonly used in research and clinical use,
+
+26
+00:02:25,720 --> 00:02:28,720
+is the SRS, the social responsiveness scale.
+
+27
+00:02:28,720 --> 00:02:36,720
+This has no clinical involvement, so it's a questionnaire filled out by parents and caregivers that looks at the two domains.
+
+28
+00:02:36,720 --> 00:02:40,720
+It's the social communication symptoms and the RRBs.
+
+29
+00:02:40,720 --> 00:02:49,720
+So different studies around the world, studies looking at symptom presentation and symptom development over time,
+
+30
+00:02:49,720 --> 00:02:56,720
+they use these different measures interchangeably, usually just based on what they have in their data set.
+
+31
+00:02:56,720 --> 00:03:03,460
+and they use them interchangeably under the assumption that all these different measures measure the same construct,
+
+32
+00:03:03,760 --> 00:03:05,980
+which is autism core symptoms.
+
+33
+00:03:06,680 --> 00:03:13,300
+And what we wanted to do was we wanted to investigate this question and see whether this is really the case.
+
+34
+00:03:13,960 --> 00:03:21,360
+So our question in the study was, what is the level of agreement across different standardized measures for assessing autism symptoms?
+
+35
+00:03:21,360 --> 00:03:26,700
+If we take these several different measures and we use them all in the same child,
+
+36
+00:03:26,720 --> 00:03:31,680
+will we actually get the same symptom severity levels based on each of the measures?
+
+37
+00:03:33,280 --> 00:03:39,920
+So the sample we used in this study, we had 3,038 children in our sample,
+
+38
+00:03:39,920 --> 00:03:48,160
+and these children were collected across two independent cohorts. So our first cohort on the left
+
+39
+00:03:48,160 --> 00:03:56,000
+is the Autism Phenome Project or the APP. This is a longitudinal study. It's collected at the University
+
+40
+00:03:56,000 --> 00:04:00,060
+of California Davis Mind Institute in California.
+
+41
+00:04:00,700 --> 00:04:05,540
+And this is a longitudinal study looking at the development of autistic children from early
+
+42
+00:04:05,540 --> 00:04:07,920
+childhood and all the way up to early adulthood.
+
+43
+00:04:08,840 --> 00:04:13,960
+We had 380 children from this sample and it's a longitudinal study.
+
+44
+00:04:13,960 --> 00:04:19,880
+So the first time point, the preschool time point, has 380 children.
+
+45
+00:04:20,120 --> 00:04:25,980
+And then the second time point is basically the same children for which for 170
+
+46
+00:04:26,000 --> 00:04:29,000
+we had an additional time point at school age.
+
+47
+00:04:29,000 --> 00:04:35,000
+And we had this nice number of about 30% of the sample being female.
+
+48
+00:04:35,000 --> 00:04:40,000
+And then our second cohort is the Simon Simplex collection, so the SSC.
+
+49
+00:04:40,000 --> 00:04:45,000
+This is a cross-sectional study done at the Simons Foundation,
+
+50
+00:04:45,000 --> 00:04:53,000
+looking at the development, looking at children diagnosed with autism from Simplex families,
+
+51
+00:04:53,000 --> 00:04:55,000
+so only one child diagnosed per family.
+
+52
+00:04:55,000 --> 00:05:00,820
+family collected at 12 sites across the US so you can see the red dots where
+
+53
+00:05:00,820 --> 00:05:05,920
+different children are collected and in this sample we had 331 preschool
+
+54
+00:05:05,920 --> 00:05:15,580
+children and 2,327 school-age children combined we had 2,658 children with a
+
+55
+00:05:15,580 --> 00:05:23,020
+lower ratio of females so about 13 to 14 to 14% females and together we
+
+56
+00:05:23,020 --> 00:05:32,600
+We had 3,038 children, age 2 to 18, and a total ratio of about 19% of our collected sample
+
+57
+00:05:32,600 --> 00:05:33,600
+was females.
+
+58
+00:05:35,980 --> 00:05:40,740
+Okay, so first, I want to show you the results for the entire sample combined.
+
+59
+00:05:41,360 --> 00:05:46,840
+And what you see here are correlations between children's symptom severity levels
+
+60
+00:05:46,840 --> 00:05:51,060
+assessed by these different measures within the same child.
+
+61
+00:05:51,060 --> 00:05:57,160
+So you can see the columns representing the different measures along with their subdomains.
+
+62
+00:05:57,680 --> 00:06:04,260
+So the first three columns are the ADOS total scores and then the ADOS social affect, the ADOS RRBs,
+
+63
+00:06:04,340 --> 00:06:09,600
+and then it goes into the ADI and subdomains, the SRS parent report.
+
+64
+00:06:09,600 --> 00:06:15,280
+We also use the RBS specifically to look at repetitive behaviors to look at the RRBs.
+
+65
+00:06:15,720 --> 00:06:21,040
+And then for the SSC sample, for the Simon's sample, we also had SRS-Bs,
+
+66
+00:06:21,060 --> 00:06:22,480
+based on teacher report.
+
+67
+00:06:22,480 --> 00:06:25,260
+And you can see on the left is the APP sample.
+
+68
+00:06:25,260 --> 00:06:27,300
+On the right is the SSC.
+
+69
+00:06:27,300 --> 00:06:29,700
+So when you look at these correlations,
+
+70
+00:06:29,700 --> 00:06:32,160
+the first thing that you see, I think,
+
+71
+00:06:32,160 --> 00:06:35,380
+at least that I see is that it's quite remarkable
+
+72
+00:06:35,380 --> 00:06:37,780
+that we have two independent samples
+
+73
+00:06:37,780 --> 00:06:42,720
+and we have pretty much the same results for both of them.
+
+74
+00:06:42,720 --> 00:06:45,400
+But when we look at the correlations themselves,
+
+75
+00:06:45,400 --> 00:06:47,860
+we see that they're not very high.
+
+76
+00:06:47,860 --> 00:06:50,940
+So these measures don't really do
+
+77
+00:06:50,940 --> 00:06:58,420
+Well, I don't want to say that they don't do a good job, but they're not really agreeing with each other about what they see within a specific child.
+
+78
+00:06:59,460 --> 00:07:14,500
+So measures that are all based on the same informant, or here it's the parents, the ADI, the SRS parent, and the RBS, they are showing moderate correlations for children's symptoms severity levels.
+
+79
+00:07:14,500 --> 00:07:20,920
+So for parent, it goes from about, for these measures, it goes from about 0.40,
+
+80
+00:07:20,940 --> 00:07:30,760
+to point 67 across the different domains and the different the different domains but
+
+81
+00:07:30,760 --> 00:07:36,360
+when we look at the ADOS and you can see it here in these relatively white
+
+82
+00:07:36,360 --> 00:07:41,980
+rectangles the ADOS which is the only measure based on clinical report it is
+
+83
+00:07:41,980 --> 00:07:46,980
+showing much lower agreement levels with the other measures so we're seeing kind
+
+84
+00:07:46,980 --> 00:07:50,920
+of poor agreement between measures based on parents and the measure based on
+
+85
+00:07:50,940 --> 00:07:53,880
+on clinical assessment.
+
+86
+00:07:53,880 --> 00:07:56,800
+So we all know that autism is characterized
+
+87
+00:07:56,800 --> 00:07:58,180
+by sex differences, right?
+
+88
+00:07:58,180 --> 00:08:01,440
+There are sex differences in different areas of development.
+
+89
+00:08:01,440 --> 00:08:03,740
+And we also know that there are sex differences
+
+90
+00:08:03,740 --> 00:08:06,220
+in core symptoms in autism.
+
+91
+00:08:06,220 --> 00:08:09,840
+So this is a study that looked at symptom presentation.
+
+92
+00:08:09,840 --> 00:08:13,020
+It looked at symptom presentation,
+
+93
+00:08:13,020 --> 00:08:16,620
+core symptom presentation, using items on the aid offs
+
+94
+00:08:16,620 --> 00:08:20,100
+for over 2,200 children, boys and girls.
+
+95
+00:08:20,100 --> 00:08:22,000
+And it found significant differences
+
+96
+00:08:22,000 --> 00:08:24,700
+between the levels of core symptoms
+
+97
+00:08:24,700 --> 00:08:27,220
+between boys and girls.
+
+98
+00:08:27,220 --> 00:08:29,560
+And the second study is actually a study
+
+99
+00:08:29,560 --> 00:08:33,600
+that we published last year using data from the APP.
+
+100
+00:08:33,600 --> 00:08:35,800
+We looked at trajectories of core symptoms.
+
+101
+00:08:35,800 --> 00:08:37,660
+We wanted to see whether there is a difference
+
+102
+00:08:37,660 --> 00:08:41,240
+between how symptoms develop between boys and girls
+
+103
+00:08:41,240 --> 00:08:42,600
+across childhood.
+
+104
+00:08:42,600 --> 00:08:45,140
+So what you see here are the trajectories
+
+105
+00:08:45,140 --> 00:08:47,400
+of the calibrated severity scores
+
+106
+00:08:47,400 --> 00:08:48,960
+from the ADOS for boys and girls.
+
+107
+00:08:48,960 --> 00:08:52,940
+and we found that girls have better trajectories.
+
+108
+00:08:52,940 --> 00:08:56,340
+So girls are decreasing significantly more than boys
+
+109
+00:08:56,340 --> 00:08:59,260
+in the trajectories of their autism symptoms.
+
+110
+00:08:59,260 --> 00:09:03,140
+So if we know the symptoms present differently
+
+111
+00:09:03,140 --> 00:09:05,320
+for boys and girls, and we also know
+
+112
+00:09:05,320 --> 00:09:08,620
+that symptoms develop differently for boys and girls,
+
+113
+00:09:08,620 --> 00:09:12,580
+it may also be the case that these different measures
+
+114
+00:09:12,580 --> 00:09:16,140
+for assessing core symptoms also function differently
+
+115
+00:09:16,140 --> 00:09:17,900
+between boys and girls.
+
+116
+00:09:17,900 --> 00:09:18,940
+So this is what we want.
+
+117
+00:09:18,960 --> 00:09:23,200
+wanted to look at next in this current project.
+
+118
+00:09:23,200 --> 00:09:28,360
+So we broke down the correlations into boys versus girls.
+
+119
+00:09:28,360 --> 00:09:32,020
+And what you see here in this very busy figure,
+
+120
+00:09:32,020 --> 00:09:34,200
+I'll walk you through it, are the correlations
+
+121
+00:09:34,200 --> 00:09:39,720
+for boys versus girls in our sample.
+
+122
+00:09:39,720 --> 00:09:44,100
+So in orange are the correlations for girls
+
+123
+00:09:44,100 --> 00:09:46,020
+between the different measures.
+
+124
+00:09:46,020 --> 00:09:48,940
+And in blue are the correlations for boys.
+
+125
+00:09:48,960 --> 00:09:53,200
+And these are our four study samples.
+
+126
+00:09:53,200 --> 00:09:54,760
+Okay, I'll speed it up.
+
+127
+00:09:54,760 --> 00:09:57,660
+These are our four study samples.
+
+128
+00:09:57,660 --> 00:09:59,860
+It says mine, but mine is APP.
+
+129
+00:09:59,860 --> 00:10:02,140
+It was collected at the Wine Institute.
+
+130
+00:10:02,140 --> 00:10:04,480
+So you can see in our four study samples
+
+131
+00:10:04,480 --> 00:10:08,980
+that the orange dots tend to be farther on the right
+
+132
+00:10:08,980 --> 00:10:11,860
+compared to the blue dots, meaning the correlations
+
+133
+00:10:11,860 --> 00:10:14,040
+tend to be stronger.
+
+134
+00:10:14,040 --> 00:10:17,100
+And this is another way of looking at the same thing.
+
+135
+00:10:17,100 --> 00:10:18,940
+So what you're seeing here are not the correlation,
+
+136
+00:10:18,960 --> 00:10:23,360
+but the ratios between correlations for boys and for girls.
+
+137
+00:10:23,360 --> 00:10:28,960
+So again, the four study samples, above is the APP and below is the SCC.
+
+138
+00:10:28,960 --> 00:10:35,960
+And the blue lines represent ratios where correlations for boys are stronger than they are for girls.
+
+139
+00:10:35,960 --> 00:10:41,960
+And the orange lines represent correlations which are stronger for girls than they are for boys.
+
+140
+00:10:41,960 --> 00:10:46,960
+And again, when you look at the four study samples, so this is descriptive data.
+
+141
+00:10:46,960 --> 00:10:49,700
+It's not statistically significant yet.
+
+142
+00:10:49,820 --> 00:10:53,980
+We're still looking at it, analyzing and trying to see also where the differences are coming from,
+
+143
+00:10:54,440 --> 00:10:56,940
+if it's a specific domain or whatnot.
+
+144
+00:10:57,240 --> 00:11:02,500
+But what you can see quite clearly is that the correlation tend to be stronger
+
+145
+00:11:02,500 --> 00:11:06,100
+across the four study samples for girls and they are for boys.
+
+146
+00:11:07,640 --> 00:11:11,160
+So what are the takeaways from today's talk?
+
+147
+00:11:11,880 --> 00:11:16,940
+First, we saw that standardized measures for autism symptoms tend to differ in their
+
+148
+00:11:16,960 --> 00:11:22,520
+assessment of symptom severity within the same child. We see that measures tend to be more
+
+149
+00:11:22,520 --> 00:11:29,320
+cohesive when they're based on the same informant. So in our case, the parents, but the ADOS, which is
+
+150
+00:11:29,320 --> 00:11:35,240
+the only measure based on clinical observation, tends to show much lower agreement level
+
+151
+00:11:35,240 --> 00:11:41,280
+with the other measures. And when we look at sex differences in level of agreement, we see that
+
+152
+00:11:41,280 --> 00:11:49,600
+different measures show higher agreement when it comes to girls compared to boys and we're
+
+153
+00:11:49,600 --> 00:11:56,580
+trying to understand what do these findings mean we're thinking about it if anyone has any
+
+154
+00:11:56,580 --> 00:12:02,200
+ideas I would love to hear about your thoughts about this matter I'll throw out like some
+
+155
+00:12:02,200 --> 00:12:06,340
+ideas that we're playing with about how to understand this so first we're thinking about
+
+156
+00:12:06,340 --> 00:12:11,260
+bias and reporters so it may be the case that either parents
+
+157
+00:12:11,280 --> 00:12:16,760
+are reporting better about their girls compared to their boys, or actually clinicians are
+
+158
+00:12:16,760 --> 00:12:24,760
+doing like a better, more consistent job in evaluating symptoms within the ADOS, like in the lab,
+
+159
+00:12:24,820 --> 00:12:26,920
+in the clinic, in girls compared to boys.
+
+160
+00:12:27,380 --> 00:12:31,200
+So this is a difference that is stemming from the reporters.
+
+161
+00:12:31,500 --> 00:12:32,320
+That's one idea.
+
+162
+00:12:33,040 --> 00:12:37,240
+The second thing that we're thinking about is that maybe it's not the reporter, it's the behavior
+
+163
+00:12:37,240 --> 00:12:43,140
+itself. So maybe girls are just presenting their symptoms in a more consistent manner across
+
+164
+00:12:43,140 --> 00:12:49,720
+different environments and contexts for which all these different measures are evaluating
+
+165
+00:12:49,720 --> 00:12:57,700
+and measuring. And the second and in the third thought or idea is that maybe this has
+
+166
+00:12:57,700 --> 00:13:04,220
+something to do with the specific female presentation of autism. Maybe there's something
+
+167
+00:13:04,220 --> 00:13:11,660
+unique about how autism symptoms present in girls compared to boys, that it is making it,
+
+168
+00:13:12,780 --> 00:13:17,500
+that it is making them present them differently across these different environments. And so
+
+169
+00:13:17,500 --> 00:13:24,860
+there is a higher level of agreement across measures. So that's it. I'll thank everyone.
+
+170
+00:13:24,860 --> 00:13:32,220
+I'll thank Ilan, my advisor in the postdoc, everyone at the Autism Center, at the Mind Institute,
+
+171
+00:13:32,220 --> 00:13:38,020
+funding agencies, and of course, the families and the children who participate in these studies.
+
+172
+00:13:40,410 --> 00:13:41,210
+Thank you.
+

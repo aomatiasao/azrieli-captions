@@ -1,0 +1,2988 @@
+1
+00:00:02,700 --> 00:00:07,300
+So just one word or a slide about what I do most of the time.
+
+2
+00:00:07,300 --> 00:00:09,900
+So my work is to study how the brain hears.
+
+3
+00:00:09,900 --> 00:00:16,900
+It tells us how we take sensory inputs that are auditory,
+
+4
+00:00:16,900 --> 00:00:20,700
+how we process the information, and how we give it meaning.
+
+5
+00:00:20,700 --> 00:00:23,100
+How do you understand what I'm saying?
+
+6
+00:00:23,100 --> 00:00:25,100
+That's the big question.
+
+7
+00:00:25,100 --> 00:00:29,600
+And it mainly tells us how it happens that each of us has a slightly different perception.
+
+8
+00:00:29,600 --> 00:00:33,560
+What does that mean? If we have two people who hear a sound,
+
+9
+00:00:33,640 --> 00:00:35,940
+their perception of the sound might be a little different.
+
+10
+00:00:36,020 --> 00:00:40,220
+One of us might feel a little stronger, weaker, longer, shorter,
+
+11
+00:00:40,300 --> 00:00:42,980
+and how the other person's perception of the sound is created.
+
+12
+00:00:43,060 --> 00:00:44,900
+So it could really be just genetic, right?
+
+13
+00:00:44,980 --> 00:00:46,680
+Each one of us has a slightly different genetic reaction,
+
+14
+00:00:46,760 --> 00:00:50,760
+and that affects our brain systems a lot,
+
+15
+00:00:50,840 --> 00:00:54,300
+and how we do sensory processing and how the perception is created.
+
+16
+00:00:54,400 --> 00:00:58,480
+But there are other things that also affect the perception's creation.
+
+17
+00:00:58,480 --> 00:01:01,480
+For example, the state that we are in,
+
+18
+00:01:01,560 --> 00:01:04,160
+just the fact that we want to or are standing in the same place,
+
+19
+00:01:04,240 --> 00:01:06,440
+it already changes the way we hear sounds.
+
+20
+00:01:06,520 --> 00:01:08,440
+It changes the way we see things.
+
+21
+00:01:08,520 --> 00:01:10,520
+It could be that if we learn something,
+
+22
+00:01:10,600 --> 00:01:13,360
+if we learn a connection between a sound and an action,
+
+23
+00:01:13,440 --> 00:01:16,840
+it already completely changes the way our brain takes the information
+
+24
+00:01:16,920 --> 00:01:18,920
+and we make decisions.
+
+25
+00:01:19,000 --> 00:01:21,440
+And there are other situations that are more internal,
+
+26
+00:01:21,520 --> 00:01:23,360
+for example, stress, depression, anxiety,
+
+27
+00:01:23,440 --> 00:01:26,200
+which also influence the way we build and see the world.
+
+28
+00:01:26,200 --> 00:01:29,720
+Sounds sound different when we're stressed than they are when we're not.
+
+29
+00:01:29,800 --> 00:01:33,880
+And my work is to study how each of the different states,
+
+30
+00:01:33,960 --> 00:01:37,080
+how it affects, let's say, the neurons, the networks,
+
+31
+00:01:37,160 --> 00:01:39,200
+and how we make different decisions.
+
+32
+00:01:40,200 --> 00:01:43,880
+And one of the things that I've been doing for a few years
+
+33
+00:01:43,960 --> 00:01:47,440
+is hypersensitivity, and it's an excess sensitivity to sounds.
+
+34
+00:01:47,520 --> 00:01:50,040
+So I went out 10-11 years ago
+
+35
+00:01:50,120 --> 00:01:52,520
+to meet a lot of people who have hyperacusis,
+
+36
+00:01:52,600 --> 00:01:55,560
+which is an excess sensitivity to sounds, it's really painful sounds.
+
+37
+00:01:55,560 --> 00:01:58,200
+Like, to hear a car, it's like a terrible suffering for them.
+
+38
+00:01:58,280 --> 00:02:01,200
+They're all around the day, only with counseling headphones.
+
+39
+00:02:01,280 --> 00:02:03,960
+Someone said that when he got on a plane,
+
+40
+00:02:04,040 --> 00:02:08,000
+the whole process made him feel like he was going to die from the pain.
+
+41
+00:02:08,080 --> 00:02:11,960
+And during my postdoc, I looked at hypersensitivity
+
+42
+00:02:12,040 --> 00:02:13,720
+more from the auditory system's perspective.
+
+43
+00:02:13,800 --> 00:02:17,640
+What happens when we expose very, very strong sounds,
+
+44
+00:02:17,720 --> 00:02:20,640
+when the hearing aid is damaged, and how do all these things
+
+45
+00:02:20,720 --> 00:02:22,680
+cause more sensitivity in the sounds,
+
+46
+00:02:22,760 --> 00:02:25,240
+and finally, hypersensitivity or hyperacusis.
+
+47
+00:02:25,560 --> 00:02:27,960
+And here, somehow, the connection with ASD
+
+48
+00:02:28,040 --> 00:02:31,480
+started to get more interesting for me,
+
+49
+00:02:31,560 --> 00:02:35,240
+because, really, feeling more for the eyes or feeling more for the skin
+
+50
+00:02:35,320 --> 00:02:39,560
+is one of the characteristics that start to be more prominent in ASD,
+
+51
+00:02:39,640 --> 00:02:42,680
+and there are a lot of articles that show this connection,
+
+52
+00:02:42,760 --> 00:02:45,120
+and this is one article by Miner Ravim and Bnei Adam
+
+53
+00:02:45,200 --> 00:02:48,600
+that shows how hypersensitivity
+
+54
+00:02:48,680 --> 00:02:51,960
+is related to, for example, repetitive behavior in ASD.
+
+55
+00:02:52,040 --> 00:02:55,040
+And there are a lot of articles that show that feeling more
+
+56
+00:02:55,040 --> 00:03:00,440
+to sound, to light, to touch, it's one of the ASD phenotypes.
+
+57
+00:03:01,720 --> 00:03:05,960
+And what I find even more interesting is that there is...
+
+58
+00:03:08,360 --> 00:03:12,520
+the typical sound processing or the typical perception is not one thing, right?
+
+59
+00:03:12,600 --> 00:03:17,360
+In ASD we find some kind of a range of expressions for sensory sensitivity.
+
+60
+00:03:17,440 --> 00:03:19,280
+There are children who are more sensitive, who are less sensitive,
+
+61
+00:03:19,360 --> 00:03:22,960
+there are children who generally have a feeling of what can be called regularity,
+
+62
+00:03:22,960 --> 00:03:27,200
+There's no difference. Some people find it hard to hear the sounds.
+
+63
+00:03:27,280 --> 00:03:29,280
+So it's a very, very large range.
+
+64
+00:03:29,360 --> 00:03:32,120
+And what I find even more interesting is that there are a lot of articles
+
+65
+00:03:32,200 --> 00:03:35,080
+that found that the voice comes from the ear.
+
+66
+00:03:35,160 --> 00:03:37,640
+What does that mean? We have the auditory system here,
+
+67
+00:03:37,720 --> 00:03:40,720
+we start from the ear, from the internal ear, which is the cochlea,
+
+68
+00:03:40,800 --> 00:03:45,880
+there we make the transition from the voice, which is a wave of voice,
+
+69
+00:03:45,960 --> 00:03:49,720
+to some electrical signal, and then it passes through the brain,
+
+70
+00:03:49,720 --> 00:03:52,960
+through the auditory nerve, and it goes up to the outer cortex.
+
+71
+00:03:53,040 --> 00:03:56,200
+And there are a lot of studies done in humans, and also in animals,
+
+72
+00:03:56,280 --> 00:03:57,720
+where the voice is in the ear,
+
+73
+00:03:57,800 --> 00:04:01,120
+whereas in models of ASD animals, and also in humans,
+
+74
+00:04:01,200 --> 00:04:03,280
+if they make a sound check, the voice is in the ear,
+
+75
+00:04:03,360 --> 00:04:05,720
+like, children and adults and so on,
+
+76
+00:04:05,800 --> 00:04:07,560
+the voice is in the ear with the way they hear.
+
+77
+00:04:07,640 --> 00:04:09,320
+There's just something that happens afterwards,
+
+78
+00:04:09,400 --> 00:04:11,320
+something that the brain does differently,
+
+79
+00:04:11,400 --> 00:04:16,160
+and it causes more or less sensitivity to the sounds.
+
+80
+00:04:16,240 --> 00:04:18,120
+And that's where Vishwili became very interesting,
+
+81
+00:04:18,120 --> 00:04:22,560
+Because we say, okay, there's a problem with the perception of sounds
+
+82
+00:04:22,640 --> 00:04:27,050
+that are not related to the ear, but are related to the brain.
+
+83
+00:04:27,130 --> 00:04:31,850
+And since then, there have been many articles that have really proven,
+
+84
+00:04:31,930 --> 00:04:34,850
+okay, the ear is fine, so let's see what happens to the brain,
+
+85
+00:04:34,930 --> 00:04:39,530
+what happens to the auditory cortex, which is the first auditory cortex,
+
+86
+00:04:39,610 --> 00:04:42,210
+and there are many articles in Bnei Adam that show, for example,
+
+87
+00:04:42,290 --> 00:04:45,810
+that there's more activity, if you do fMRI, when you hear sounds,
+
+88
+00:04:45,810 --> 00:04:49,970
+that there's some delay in the response,
+
+89
+00:04:50,050 --> 00:04:53,210
+that there's also some difficulty in the temporal processing,
+
+90
+00:04:53,290 --> 00:04:56,050
+which means that every sound has a delay,
+
+91
+00:04:56,130 --> 00:04:58,410
+and it's harder to follow this delay,
+
+92
+00:04:58,490 --> 00:05:01,170
+and there's more change in the response,
+
+93
+00:05:01,250 --> 00:05:02,850
+and this is also what Ilan said,
+
+94
+00:05:02,930 --> 00:05:07,090
+and we see a lot of things that are found to be different.
+
+95
+00:05:07,170 --> 00:05:08,050
+And to feel...
+
+96
+00:05:08,130 --> 00:05:09,530
+But not something structural.
+
+97
+00:05:09,610 --> 00:05:10,490
+Yes.
+
+98
+00:05:10,570 --> 00:05:12,210
+It was in the brain itself, they didn't find it.
+
+99
+00:05:12,290 --> 00:05:13,330
+Right.
+
+100
+00:05:13,410 --> 00:05:14,210
+Right.
+
+101
+00:05:14,210 --> 00:05:16,650
+something that sounds in the virtual space.
+
+102
+00:05:16,730 --> 00:05:18,890
+Right. Which is even more interesting for me,
+
+103
+00:05:18,970 --> 00:05:21,450
+which means it's not like anatomy,
+
+104
+00:05:21,530 --> 00:05:24,650
+it's that something in the network, in the neurons, works a little differently.
+
+105
+00:05:24,730 --> 00:05:27,530
+And the part that I started reading more about
+
+106
+00:05:27,610 --> 00:05:31,610
+is that each one takes other tests,
+
+107
+00:05:31,690 --> 00:05:35,770
+children, adults, adults, and finds, okay, this is different, this is different, this is different.
+
+108
+00:05:35,850 --> 00:05:38,930
+But it feels a bit like a list of sources
+
+109
+00:05:39,010 --> 00:05:42,250
+of things we find that are different, and in the end we ask the same question,
+
+110
+00:05:42,250 --> 00:05:44,570
+Okay, how do all these changes that we've found,
+
+111
+00:05:44,650 --> 00:05:47,730
+usually related to hypersensitivity or hyperactivity,
+
+112
+00:05:47,810 --> 00:05:50,570
+or less adaptation, that we find in ASD?
+
+113
+00:05:51,250 --> 00:05:53,610
+That's great, we've found all kinds of changes, and that's very important,
+
+114
+00:05:53,690 --> 00:05:57,770
+but how do we link everything to something that gives us meaning?
+
+115
+00:05:58,130 --> 00:06:00,930
+And another kind of question that's very interesting,
+
+116
+00:06:01,130 --> 00:06:03,410
+how does it happen that in the end we have all kinds of changes
+
+117
+00:06:03,490 --> 00:06:06,930
+that affect some people and not all of them, right?
+
+118
+00:06:07,010 --> 00:06:10,650
+How do some of the children and adults with ASD models
+
+119
+00:06:10,650 --> 00:06:12,650
+identify a phenotype and not all of them.
+
+120
+00:06:12,730 --> 00:06:14,890
+So what's the difference between what's happening in the brain?
+
+121
+00:06:14,970 --> 00:06:19,130
+And these are the two questions that started to interest me.
+
+122
+00:06:19,850 --> 00:06:22,650
+And then I found this experiment, which I think is very nice,
+
+123
+00:06:22,730 --> 00:06:25,850
+which shows models of possibilities,
+
+124
+00:06:25,930 --> 00:06:28,010
+what could be the process
+
+125
+00:06:28,090 --> 00:06:30,490
+that we get from some change in neurons
+
+126
+00:06:30,570 --> 00:06:33,850
+to some expression that is more behavioral and phenotypic.
+
+127
+00:06:33,930 --> 00:06:35,090
+So what do we have here?
+
+128
+00:06:35,170 --> 00:06:38,570
+We have, like, one, two, three, four, five layers,
+
+129
+00:06:38,570 --> 00:06:43,290
+of a process that the sensory processing goes through.
+
+130
+00:06:43,370 --> 00:06:47,490
+So we start with the first one, which is simply the characteristics of neurons.
+
+131
+00:06:47,570 --> 00:06:51,090
+Do neurons have more excitability, do they go through more or less excitation?
+
+132
+00:06:51,170 --> 00:06:53,170
+That's the basic characteristic of a neuron.
+
+133
+00:06:53,250 --> 00:06:57,450
+There's a sensory input, does it react or not react?
+
+134
+00:06:58,290 --> 00:07:00,690
+How much the neuron reacts can ultimately affect
+
+135
+00:07:00,770 --> 00:07:03,970
+our ability to differentiate between changes in stimulus.
+
+136
+00:07:04,050 --> 00:07:05,850
+Let's say I'm talking now, I don't know,
+
+137
+00:07:05,930 --> 00:07:08,450
+65 seconds, my voice is a bit high now,
+
+138
+00:07:08,450 --> 00:07:11,090
+So let's say I suddenly get to 70 decibels.
+
+139
+00:07:11,170 --> 00:07:15,130
+Can any of you tell the difference between 50 and 70 decibels?
+
+140
+00:07:15,210 --> 00:07:16,850
+That's the perception sensitivity.
+
+141
+00:07:16,930 --> 00:07:20,810
+Can we tell changes in our environment?
+
+142
+00:07:20,890 --> 00:07:25,050
+Let's say we can, and that will affect our physiological response,
+
+143
+00:07:25,130 --> 00:07:27,010
+which is more like physical reactions.
+
+144
+00:07:27,090 --> 00:07:30,890
+Will it increase my heart rate? Will my muscles expand?
+
+145
+00:07:30,970 --> 00:07:32,610
+These are all kinds of physiological reactions
+
+146
+00:07:32,690 --> 00:07:35,170
+that are the result of changes in our environment.
+
+147
+00:07:35,250 --> 00:07:37,410
+If we say it's also true, then okay,
+
+148
+00:07:37,410 --> 00:07:40,050
+This affects the response, which may be more emotional.
+
+149
+00:07:40,130 --> 00:07:42,730
+Does this change in the stimulus cause me to cry,
+
+150
+00:07:42,810 --> 00:07:45,170
+cause me to be happy, because it means something good is going to happen?
+
+151
+00:07:45,250 --> 00:07:47,250
+That's the next response, and finally,
+
+152
+00:07:47,330 --> 00:07:49,610
+it's all related to some response.
+
+153
+00:07:49,690 --> 00:07:53,410
+Do all these changes, for example, a change in the volume of the voice,
+
+154
+00:07:53,490 --> 00:07:55,730
+cause me to get up from the chair and say something?
+
+155
+00:07:55,810 --> 00:08:01,010
+So the first option is that everyone affects in their own way at the next stage,
+
+156
+00:08:01,090 --> 00:08:02,810
+and maybe, in my case as an ISD,
+
+157
+00:08:02,890 --> 00:08:05,090
+we can see some difference in one of them,
+
+158
+00:08:05,170 --> 00:08:06,930
+and that leads to some friction.
+
+159
+00:08:06,930 --> 00:08:09,210
+what this statement suggests is that there are a few more possibilities,
+
+160
+00:08:09,290 --> 00:08:12,330
+that it doesn't have to be all straight forward, like one after the other.
+
+161
+00:08:12,410 --> 00:08:15,530
+For example, in the option, let's take this one, which is easy,
+
+162
+00:08:15,610 --> 00:08:18,690
+we have some emotional response, which is big,
+
+163
+00:08:18,770 --> 00:08:22,530
+and it again affects our ability to differentiate changes in the environment.
+
+164
+00:08:22,610 --> 00:08:26,050
+Let's say we have a very strong reaction, we're really, really scared,
+
+165
+00:08:26,130 --> 00:08:28,730
+then it would be harder for us to differentiate with small changes,
+
+166
+00:08:28,810 --> 00:08:31,690
+because it would affect the perception sensitivity,
+
+167
+00:08:31,770 --> 00:08:34,570
+it would affect, and again, our mood would increase,
+
+168
+00:08:34,650 --> 00:08:36,570
+our sleep would expand, and so on,
+
+169
+00:08:36,570 --> 00:08:38,290
+we get to a certain level.
+
+170
+00:08:38,370 --> 00:08:41,890
+It could be that the emotional response
+
+171
+00:08:41,970 --> 00:08:43,290
+affects the sensitivity once again,
+
+172
+00:08:43,370 --> 00:08:45,410
+and it directly affects behavior,
+
+173
+00:08:45,490 --> 00:08:47,530
+and they also present an option
+
+174
+00:08:47,610 --> 00:08:51,770
+that the ability for us to change changes in the environment
+
+175
+00:08:51,850 --> 00:08:55,210
+is not at all related to the whole phenomenon of emotions.
+
+176
+00:08:55,290 --> 00:08:58,410
+So this example, I think, just shows us
+
+177
+00:08:58,490 --> 00:09:00,210
+that we don't know what affects what,
+
+178
+00:09:00,290 --> 00:09:02,130
+and we don't know at what stage there are changes,
+
+179
+00:09:02,210 --> 00:09:04,650
+and how the changes affect the whole system.
+
+180
+00:09:04,650 --> 00:09:08,370
+I have an example from yesterday, from a child on the spectrum,
+
+181
+00:09:08,450 --> 00:09:13,490
+who has auditory sensitivity in the definition,
+
+182
+00:09:13,570 --> 00:09:15,930
+and he's a child from the military,
+
+183
+00:09:16,290 --> 00:09:20,090
+and his mother told me, since the war,
+
+184
+00:09:20,650 --> 00:09:22,410
+it's harder for him in the classroom,
+
+185
+00:09:22,490 --> 00:09:25,610
+the same children, the same level of education, more or less,
+
+186
+00:09:25,690 --> 00:09:29,250
+but his auditory sensitivity has increased significantly,
+
+187
+00:09:29,330 --> 00:09:32,330
+and it's very hard for him to sit in the classroom.
+
+188
+00:09:32,410 --> 00:09:34,250
+So...
+
+189
+00:09:34,250 --> 00:09:37,570
+Yes, I think that our state, our inner state,
+
+190
+00:09:37,650 --> 00:09:39,410
+whether we're stressed or in a state of anxiety,
+
+191
+00:09:39,490 --> 00:09:41,850
+it doesn't affect us at all, not just children who have anxiety.
+
+192
+00:09:41,930 --> 00:09:45,690
+But when there's such a discussion, you also have to look at other things.
+
+193
+00:09:45,770 --> 00:09:46,690
+Yes.
+
+194
+00:09:46,770 --> 00:09:50,810
+It can be an anxiety due to a student's depression or other things,
+
+195
+00:09:50,890 --> 00:09:54,290
+but he specifically learns about anger, so that's...
+
+196
+00:09:54,370 --> 00:09:57,010
+Yes, and it can be that if we're here,
+
+197
+00:09:57,090 --> 00:09:59,690
+and there's an emotional response to what happened,
+
+198
+00:09:59,770 --> 00:10:04,130
+it affects the ability to act, and so on, and it causes some kind of confusion.
+
+199
+00:10:04,130 --> 00:10:08,210
+So it's a very interesting question, like, where do we see some change
+
+200
+00:10:08,290 --> 00:10:11,090
+and how does it affect all of these things?
+
+201
+00:10:11,730 --> 00:10:16,690
+Okay. So three years ago, after COVID,
+
+202
+00:10:16,770 --> 00:10:18,290
+I met Chava and we started talking,
+
+203
+00:10:18,370 --> 00:10:23,410
+and she told me more about her research on the MTHFR gene
+
+204
+00:10:23,490 --> 00:10:28,610
+and how polymorphism in the gene affects development and disorders,
+
+205
+00:10:28,690 --> 00:10:32,210
+and I think that one of the things Chava mentioned
+
+206
+00:10:32,210 --> 00:10:37,970
+that MTHFR, or its change, is a combination of genetics and the environment.
+
+207
+00:10:38,050 --> 00:10:40,170
+It's true that when we have a cold or a cold,
+
+208
+00:10:40,250 --> 00:10:42,250
+there can be a genetic damage to the gene,
+
+209
+00:10:42,330 --> 00:10:44,650
+but it also depends on the environment, which is the mother's breast,
+
+210
+00:10:44,730 --> 00:10:47,010
+so how much folate we eat and things like that,
+
+211
+00:10:47,090 --> 00:10:52,370
+and in the end, changes in MTHFR can lead to things like heart problems,
+
+212
+00:10:52,450 --> 00:10:59,170
+heart development, and a higher risk of schizophrenia and ASD.
+
+213
+00:10:59,170 --> 00:11:05,490
+What caught my attention in this story was the fact that most of them were models,
+
+214
+00:11:05,570 --> 00:11:09,650
+who had some kind of problem with the MTHFR genes,
+
+215
+00:11:09,730 --> 00:11:12,930
+and their brains had a change in ultrasonic vocalization,
+
+216
+00:11:13,010 --> 00:11:17,810
+which is the way brains talk, and she saw that they were really different.
+
+217
+00:11:17,890 --> 00:11:20,610
+And usually when there are changes in brain vocalization,
+
+218
+00:11:20,690 --> 00:11:25,810
+it means that there is some kind of problem in the auditory system,
+
+219
+00:11:25,890 --> 00:11:27,850
+and something is wrong with them.
+
+220
+00:11:27,850 --> 00:11:32,350
+So I thought, okay, we can ask an interesting question here,
+
+221
+00:11:32,350 --> 00:11:36,850
+is this genetic change pretty common?
+
+222
+00:11:36,850 --> 00:11:41,350
+Can it really begin to explain how we see changes or variability
+
+223
+00:11:41,350 --> 00:11:43,850
+in auditory processing?
+
+224
+00:11:43,850 --> 00:11:47,350
+And maybe this is the first side, and to ask a bigger question,
+
+225
+00:11:47,350 --> 00:11:50,850
+how are all changes in the auditory cortex or auditory pathway
+
+226
+00:11:50,850 --> 00:11:53,850
+ultimately related to hypersensitivity, hyperactivity,
+
+227
+00:11:53,850 --> 00:11:55,850
+and reduced adaptation in ASD?
+
+228
+00:11:55,850 --> 00:12:00,490
+So we started with that, and I think what Ilan said earlier,
+
+229
+00:12:00,570 --> 00:12:03,210
+is that what this slide shows a bit, is that in the end,
+
+230
+00:12:03,290 --> 00:12:07,290
+I personally think that experiences in life are very, very important,
+
+231
+00:12:07,370 --> 00:12:09,610
+because they do give us more information,
+
+232
+00:12:09,690 --> 00:12:13,090
+that in the end we can develop hypotheses and models,
+
+233
+00:12:13,170 --> 00:12:16,050
+and send them to humans, so we can build
+
+234
+00:12:16,130 --> 00:12:22,290
+either additional tests or a way to identify different symbols,
+
+235
+00:12:22,370 --> 00:12:24,890
+or even treatments for all kinds of different disorders,
+
+236
+00:12:24,890 --> 00:12:30,290
+If we can use brains, which, in terms of genetics as well,
+
+237
+00:12:30,370 --> 00:12:34,010
+give us the option of doing a lot of calculations in the brain's genetics,
+
+238
+00:12:34,090 --> 00:12:36,490
+but we also have a lot of very advanced tools
+
+239
+00:12:36,570 --> 00:12:38,690
+that we can use to see what's going on in the brain.
+
+240
+00:12:38,770 --> 00:12:42,130
+We can see one neuron, a thousand neurons, two thousand neurons,
+
+241
+00:12:42,210 --> 00:12:44,490
+and begin to understand what's going on.
+
+242
+00:12:45,370 --> 00:12:46,410
+Okay.
+
+243
+00:12:46,490 --> 00:12:49,770
+And another great advantage is that our auditory system
+
+244
+00:12:49,850 --> 00:12:53,570
+and the brain's auditory system are very, very similar.
+
+245
+00:12:53,570 --> 00:12:56,610
+So if we have here the cochlea, the ear,
+
+246
+00:12:56,690 --> 00:12:59,450
+we have here the spine, which goes up to the medulla,
+
+247
+00:12:59,530 --> 00:13:02,090
+the midbrain, the thalamus and the auditory cortex,
+
+248
+00:13:02,170 --> 00:13:03,810
+it's the same thing in the brain.
+
+249
+00:13:03,890 --> 00:13:06,410
+The cochlea does the same thing, we also have the medulla,
+
+250
+00:13:06,490 --> 00:13:08,410
+the inferior colliculus, which is the midbrain,
+
+251
+00:13:08,490 --> 00:13:09,730
+the thalamus and the cortex,
+
+252
+00:13:09,810 --> 00:13:11,170
+all the stages are the same thing,
+
+253
+00:13:11,250 --> 00:13:14,970
+everything works in a fairly similar way.
+
+254
+00:13:16,250 --> 00:13:17,090
+Okay.
+
+255
+00:13:17,170 --> 00:13:20,610
+And we're really interested in the changes in the auditory cortex.
+
+256
+00:13:21,170 --> 00:13:21,970
+Okay.
+
+257
+00:13:21,970 --> 00:13:26,050
+So we started with a project by Ila, who was a student-led master,
+
+258
+00:13:26,130 --> 00:13:28,970
+who finished with me, and then Neta took over the project,
+
+259
+00:13:29,050 --> 00:13:30,970
+and now she's doing a PhD with me.
+
+260
+00:13:31,050 --> 00:13:35,730
+And our idea in most projects is to see what happens
+
+261
+00:13:35,810 --> 00:13:38,410
+in changes that occur in the auditory cortex, in neurons,
+
+262
+00:13:38,490 --> 00:13:40,450
+and then to see how it affects perception.
+
+263
+00:13:40,530 --> 00:13:43,090
+And we study perception with behavior among the students,
+
+264
+00:13:43,170 --> 00:13:46,130
+because we can't ask them if they have a strong hearing or not,
+
+265
+00:13:46,210 --> 00:13:49,730
+so we use behavior to find out what they think.
+
+266
+00:13:49,730 --> 00:13:52,970
+Okay. So how do we check what's happening in the brain?
+
+267
+00:13:53,050 --> 00:13:55,370
+We use a method called two-photon imaging.
+
+268
+00:13:55,450 --> 00:13:58,130
+What we do is we take the brain's globe,
+
+269
+00:13:58,210 --> 00:14:01,170
+we replace it with a very small part of a microscope,
+
+270
+00:14:01,250 --> 00:14:03,730
+and the microscope allows us to do a microscope
+
+271
+00:14:03,810 --> 00:14:05,770
+and really see what's happening in the brain.
+
+272
+00:14:05,850 --> 00:14:07,770
+So here's a picture from the microscope
+
+273
+00:14:07,850 --> 00:14:11,250
+where we see the particles above the outer cortex of the brain,
+
+274
+00:14:11,330 --> 00:14:15,410
+and what's even better is that we can throw a virus
+
+275
+00:14:15,490 --> 00:14:18,050
+that has a calcium indicator in it,
+
+276
+00:14:18,050 --> 00:14:22,490
+that is, an indicator that changes its fluorescence when there is calcium,
+
+277
+00:14:22,570 --> 00:14:23,890
+and when we have calcium,
+
+278
+00:14:23,970 --> 00:14:25,970
+neurons, when they increase their potential for action,
+
+279
+00:14:26,050 --> 00:14:29,210
+have changes in calcium, which means we have changes in fluorescence.
+
+280
+00:14:29,290 --> 00:14:31,330
+So every time we have changes in fluorescence,
+
+281
+00:14:31,410 --> 00:14:34,770
+we know that a neuron had potential for action.
+
+282
+00:14:34,850 --> 00:14:38,570
+And in the end, it looks like something like this.
+
+283
+00:14:38,650 --> 00:14:41,130
+The green cells are the cells that have the virus,
+
+284
+00:14:41,210 --> 00:14:43,690
+and we can follow them,
+
+285
+00:14:43,770 --> 00:14:46,650
+and we can also use all kinds of cells' crosses,
+
+286
+00:14:46,650 --> 00:14:49,930
+which also allows us to mark red cells, in this case, minivitory cells,
+
+287
+00:14:51,130 --> 00:14:54,530
+for the recordings, because we can distinguish between excitatory cells and minivitory cells.
+
+288
+00:14:55,170 --> 00:14:56,010
+Okay.
+
+289
+00:14:56,090 --> 00:14:59,610
+Another thing we can do is map the responses,
+
+290
+00:14:59,690 --> 00:15:01,690
+so if you need to look here, this is the window,
+
+291
+00:15:01,770 --> 00:15:03,410
+it's like the same window you saw earlier,
+
+292
+00:15:03,490 --> 00:15:08,090
+and we measure sounds from 80 decibels to 30,
+
+293
+00:15:08,170 --> 00:15:11,090
+and different numbers, and we can see the responses in the brain.
+
+294
+00:15:11,170 --> 00:15:13,730
+We always get some kind of inverted triangle,
+
+295
+00:15:13,810 --> 00:15:16,490
+because the weaker the sound, the less the brain responds,
+
+296
+00:15:16,490 --> 00:15:19,730
+where the sound is louder, the brain responds more,
+
+297
+00:15:19,810 --> 00:15:21,290
+and that's how we can map
+
+298
+00:15:21,370 --> 00:15:23,690
+what types of auditory cortex respond.
+
+299
+00:15:24,610 --> 00:15:26,250
+Okay. So here's an experiment.
+
+300
+00:15:26,330 --> 00:15:29,170
+We inject the virus, do the dream surgery,
+
+301
+00:15:29,250 --> 00:15:30,650
+do the head surgery,
+
+302
+00:15:30,730 --> 00:15:32,530
+and then we get something like this.
+
+303
+00:15:32,610 --> 00:15:34,370
+So each one of these is a neuron,
+
+304
+00:15:34,450 --> 00:15:36,050
+and every time you see a flash of light,
+
+305
+00:15:36,130 --> 00:15:37,970
+it means it has potential for action.
+
+306
+00:15:38,050 --> 00:15:42,490
+So here we can get hundreds of neurons at the same time,
+
+307
+00:15:42,570 --> 00:15:45,370
+when we hear sounds or the brain is doing some action,
+
+308
+00:15:45,370 --> 00:15:47,130
+we can act according to the activity.
+
+309
+00:15:48,810 --> 00:15:53,450
+What we want to do is take all the images
+
+310
+00:15:53,530 --> 00:15:55,610
+and we can see the neurons
+
+311
+00:15:55,690 --> 00:15:57,730
+and take the activity of each one of them.
+
+312
+00:15:57,810 --> 00:16:00,170
+So here, in the example of the green bird,
+
+313
+00:16:00,250 --> 00:16:03,410
+we counted a white bird from 20 to 80,
+
+314
+00:16:03,490 --> 00:16:05,770
+and it's possible that 20 to 80 is very, very weak,
+
+315
+00:16:05,850 --> 00:16:06,970
+there's hardly any response,
+
+316
+00:16:07,050 --> 00:16:10,010
+but as long as we're active, we can see those peaks,
+
+317
+00:16:10,090 --> 00:16:14,850
+that's the potential for action, or the response of the neurons.
+
+318
+00:16:14,850 --> 00:16:18,290
+And so we can get a lot of information, which is like hundreds of neurons,
+
+319
+00:16:18,370 --> 00:16:21,610
+over a period of about two hours, we do two hours of recording,
+
+320
+00:16:21,690 --> 00:16:24,130
+and get the whole response.
+
+321
+00:16:24,210 --> 00:16:26,770
+Another really nice thing about the Tufoton
+
+322
+00:16:26,850 --> 00:16:30,170
+is that we can follow the same birds day after day.
+
+323
+00:16:30,250 --> 00:16:32,450
+So let's say we have this bird,
+
+324
+00:16:32,530 --> 00:16:35,090
+which can be here, here and here,
+
+325
+00:16:35,170 --> 00:16:37,250
+so we can make manipulations,
+
+326
+00:16:37,330 --> 00:16:40,330
+which can be something that will make a behavior,
+
+327
+00:16:40,410 --> 00:16:42,650
+stress or anything else,
+
+328
+00:16:42,650 --> 00:16:45,050
+and see how it specifically changes his behavior.
+
+329
+00:16:45,130 --> 00:16:46,130
+And not...
+
+330
+00:16:46,210 --> 00:16:50,090
+I just wanted to... I haven't done any research with you,
+
+331
+00:16:50,170 --> 00:16:55,650
+but how do you talk about this issue of recurrence measurements?
+
+332
+00:16:55,730 --> 00:16:59,650
+I understand that the doctor is involved with this issue
+
+333
+00:16:59,730 --> 00:17:00,890
+in his brain.
+
+334
+00:17:00,970 --> 00:17:01,730
+Yes.
+
+335
+00:17:01,810 --> 00:17:02,690
+And he continues his life.
+
+336
+00:17:02,770 --> 00:17:03,570
+Yes.
+
+337
+00:17:03,650 --> 00:17:06,370
+And then he gets recurrence measurements.
+
+338
+00:17:06,450 --> 00:17:11,290
+I know that when a child comes to a blood test once a year in Soroka,
+
+339
+00:17:11,290 --> 00:17:14,570
+he won't agree to come to the unit anymore.
+
+340
+00:17:14,650 --> 00:17:18,690
+That's why I'm trying to do research on the embryos.
+
+341
+00:17:18,770 --> 00:17:21,370
+Doesn't that affect the repetitiveness of the procedure?
+
+342
+00:17:21,450 --> 00:17:23,650
+No, they're actually getting used to it.
+
+343
+00:17:23,730 --> 00:17:26,450
+The repetitiveness is good, so we're doing an adaptation,
+
+344
+00:17:26,530 --> 00:17:28,930
+so they have a head shape, as you can see here,
+
+345
+00:17:29,010 --> 00:17:31,050
+so we're combining them with the head shape,
+
+346
+00:17:31,130 --> 00:17:33,930
+so it's not that there are too many options, but we're doing...
+
+347
+00:17:34,010 --> 00:17:35,810
+You're making us laugh.
+
+348
+00:17:35,890 --> 00:17:40,530
+No, but there are very well-arranged protocols on what's allowed and what's not,
+
+349
+00:17:40,530 --> 00:17:42,770
+But for example, the first time, we do it for five minutes,
+
+350
+00:17:42,850 --> 00:17:43,810
+so it gets used to the setup.
+
+351
+00:17:43,890 --> 00:17:45,010
+The next time, ten minutes.
+
+352
+00:17:45,090 --> 00:17:47,010
+The next time, ten minutes, plus gel,
+
+353
+00:17:47,090 --> 00:17:48,850
+which we put in the microscope.
+
+354
+00:17:48,930 --> 00:17:58,490
+So it's not
+
+355
+00:17:58,570 --> 00:18:04,890
+.
+
+356
+00:18:04,970 --> 00:18:08,010
+But in fact, the recovery is good for them,
+
+357
+00:18:08,010 --> 00:18:11,810
+Because we get used to the process and we're less afraid,
+
+358
+00:18:11,890 --> 00:18:14,730
+less afraid, or less stressed.
+
+359
+00:18:14,810 --> 00:18:17,970
+And we always apply the same brain to its baseline.
+
+360
+00:18:18,050 --> 00:18:21,850
+So if we do all the manipulation, we apply it to what it was before,
+
+361
+00:18:21,930 --> 00:18:25,050
+so if most brains... I'm sure there's some stress left,
+
+362
+00:18:25,130 --> 00:18:27,290
+because it's a small brain and a huge device,
+
+363
+00:18:27,370 --> 00:18:31,330
+but we apply its initial stress to the manipulation we did,
+
+364
+00:18:31,410 --> 00:18:33,090
+and what changes there.
+
+365
+00:18:33,930 --> 00:18:37,400
+Any more questions?
+
+366
+00:18:37,400 --> 00:18:41,280
+So this is how we can follow hundreds of cells, day after day,
+
+367
+00:18:41,360 --> 00:18:44,120
+and manipulate them to see what happens at the level of the neuron in the cell
+
+368
+00:18:44,200 --> 00:18:46,680
+and what happens at the level of the network.
+
+369
+00:18:46,760 --> 00:18:49,160
+So this is what we did with HAVA cells in MTHFR,
+
+370
+00:18:49,240 --> 00:18:52,560
+so here we have a cell, this is a picture of an MTHFR cell,
+
+371
+00:18:52,640 --> 00:18:53,760
+and each one of them is a neuron,
+
+372
+00:18:53,840 --> 00:18:56,840
+even the little ones that look like donuts are all neurons,
+
+373
+00:18:56,920 --> 00:18:58,680
+and we can hear sounds,
+
+374
+00:18:58,760 --> 00:19:03,400
+and here we have examples of responses from 20 to 30 decibels of white fever,
+
+375
+00:19:03,480 --> 00:19:06,600
+and we can see that there's always less response than that,
+
+376
+00:19:06,600 --> 00:19:09,200
+and it goes up, some of the responses are monotonous, like these ones,
+
+377
+00:19:09,280 --> 00:19:11,200
+the responses go up, some of them are non-monotonous,
+
+378
+00:19:11,280 --> 00:19:13,200
+the peak is not exactly at 80 degrees,
+
+379
+00:19:13,280 --> 00:19:17,800
+and we have neurons that respond in different ways to the sounds.
+
+380
+00:19:18,920 --> 00:19:19,400
+Yes?
+
+381
+00:19:19,480 --> 00:19:22,400
+Are the cells full knockout or deficient?
+
+382
+00:19:22,480 --> 00:19:23,200
+Because...
+
+383
+00:19:23,280 --> 00:19:24,080
+You...
+
+384
+00:19:24,160 --> 00:19:25,400
+In your case it's like this, in your case it's like that.
+
+385
+00:19:25,480 --> 00:19:26,400
+Excuse me, it's deficient.
+
+386
+00:19:26,480 --> 00:19:27,520
+In your case it's deficient.
+
+387
+00:19:27,600 --> 00:19:29,360
+They're not full, because they're not...
+
+388
+00:19:29,440 --> 00:19:30,880
+Because they can't function at all.
+
+389
+00:19:30,960 --> 00:19:31,240
+Yes.
+
+390
+00:19:31,320 --> 00:19:33,040
+That's why it was strange for me to write knockout.
+
+391
+00:19:33,120 --> 00:19:34,960
+No, excuse me, it's deficient, yes.
+
+392
+00:19:34,960 --> 00:19:37,760
+There are no cautions in the future.
+
+393
+00:19:37,840 --> 00:19:41,680
+Okay, so the first thing we did was look at the baseline activity,
+
+394
+00:19:41,760 --> 00:19:43,120
+which is like the spontaneous activity,
+
+395
+00:19:43,200 --> 00:19:47,360
+to see if there is any more excitability in the system in general.
+
+396
+00:19:47,440 --> 00:19:49,760
+So what we have here is each one of these cells,
+
+397
+00:19:49,840 --> 00:19:51,600
+and we have the initial activity,
+
+398
+00:19:51,680 --> 00:19:55,840
+and we saw that there is some small and significant increase
+
+399
+00:19:55,920 --> 00:19:59,680
+in MTHFR from the wild-type.
+
+400
+00:19:59,760 --> 00:20:01,520
+And the second question is, okay,
+
+401
+00:20:01,520 --> 00:20:04,880
+what percentage of the cells in the artery cortex respond to sounds.
+
+402
+00:20:04,960 --> 00:20:07,840
+Usually we get, depending on the sound,
+
+403
+00:20:07,920 --> 00:20:11,840
+about 20% of the cells in the artery cortex respond to a certain sound.
+
+404
+00:20:11,920 --> 00:20:14,000
+If the sound is more complex, it's more pleasant,
+
+405
+00:20:14,080 --> 00:20:16,240
+if it's simpler, it's less pleasant.
+
+406
+00:20:16,320 --> 00:20:20,320
+We looked at MTHFR, and here was a very significant difference,
+
+407
+00:20:20,400 --> 00:20:24,160
+that more of the cells responded to the white rash in this case
+
+408
+00:20:24,240 --> 00:20:26,720
+than the white rash on the cell.
+
+409
+00:20:27,280 --> 00:20:30,160
+We looked at it both per session and per mouse,
+
+410
+00:20:30,160 --> 00:20:32,920
+and we saw that it was very significant.
+
+411
+00:20:33,000 --> 00:20:37,560
+So we have almost three pairs of cells that respond to this,
+
+412
+00:20:37,640 --> 00:20:41,640
+which is already a significant change in its response to sound.
+
+413
+00:20:43,160 --> 00:20:45,840
+The second thing we looked at is, okay, we have more cells,
+
+414
+00:20:45,920 --> 00:20:47,480
+but what is the form they respond to?
+
+415
+00:20:47,560 --> 00:20:50,360
+Because as I said before, the form they respond to can be a little different.
+
+416
+00:20:50,440 --> 00:20:53,520
+For example, if we look at some kind of spiral of force,
+
+417
+00:20:53,600 --> 00:20:57,960
+we have cells that start slowly and then rise as soon as the force rises.
+
+418
+00:20:57,960 --> 00:21:02,280
+There are cells that are quite flat, and suddenly, when we get to strong forces, they start to rise.
+
+419
+00:21:02,280 --> 00:21:06,680
+And there are cells that are non-monotonous, that is, their peak is in the middle, say, 40-50 decibels,
+
+420
+00:21:06,680 --> 00:21:09,720
+and in something that is stronger, they react less.
+
+421
+00:21:09,720 --> 00:21:12,960
+And there are cells that go through suppression, which is a suppress, when they hear a sound.
+
+422
+00:21:12,960 --> 00:21:14,360
+That is, their activity goes down.
+
+423
+00:21:14,360 --> 00:21:19,200
+And, for example, you can be in wild type, for example, in saturating, where we have a slight response here,
+
+424
+00:21:19,200 --> 00:21:22,560
+and then they suddenly rise, and we have those that are high threshold,
+
+425
+00:21:22,560 --> 00:21:25,760
+we have a non-monotonic, and we have a suppress.
+
+426
+00:21:25,760 --> 00:21:27,320
+Why is this important?
+
+427
+00:21:27,400 --> 00:21:28,880
+Because the combination of these reactions
+
+428
+00:21:28,960 --> 00:21:31,920
+is what eventually allows us to differentiate between different cells.
+
+429
+00:21:32,000 --> 00:21:35,200
+Imagine that all our cells react like this today.
+
+430
+00:21:35,280 --> 00:21:38,720
+That means that 40 decibels, our brain wouldn't react at all.
+
+431
+00:21:38,800 --> 00:21:40,800
+So we need the combination of all of them together
+
+432
+00:21:40,880 --> 00:21:43,160
+so that we can react to something that is weaker
+
+433
+00:21:43,240 --> 00:21:46,520
+and something that is stronger, and we can know what the difference is.
+
+434
+00:21:46,600 --> 00:21:49,760
+So how do we see the MTHFR-deficient cells?
+
+435
+00:21:49,840 --> 00:21:51,560
+So at first we looked at the cells that are saturated
+
+436
+00:21:51,640 --> 00:21:55,720
+and we saw that there is a small difference, but not something very drastic.
+
+437
+00:21:55,760 --> 00:22:01,400
+Then we looked at the high threshold and we saw that yes, there is a kind of decrease that starts to be more significant.
+
+438
+00:22:01,400 --> 00:22:06,680
+The non-monotonic here was a much more extreme decrease, that is, like half or even less,
+
+439
+00:22:06,680 --> 00:22:11,840
+and what is very surprising is that we saw many, many more cells break through the suppression.
+
+440
+00:22:11,840 --> 00:22:18,040
+That is, we have fewer non-monotonic cells, fewer high threshold cells, but many more cells that are in suppression.
+
+441
+00:22:18,040 --> 00:22:21,920
+Now, what does this mean? It all depends on who is in these cells.
+
+442
+00:22:21,920 --> 00:22:24,960
+If we break the suppression, these are excitatory cells, right?
+
+443
+00:22:25,040 --> 00:22:26,520
+We'll get less response.
+
+444
+00:22:26,600 --> 00:22:28,920
+If we break the suppression, which are inhibitory cells,
+
+445
+00:22:29,000 --> 00:22:32,360
+we'll get less sensitivity and more response.
+
+446
+00:22:32,440 --> 00:22:33,760
+So, in the first stage, we'll look at,
+
+447
+00:22:33,840 --> 00:22:35,720
+okay, we have more suppressed cells,
+
+448
+00:22:35,800 --> 00:22:38,280
+we have less enhanced cells,
+
+449
+00:22:38,360 --> 00:22:40,400
+let's see what their responses are like.
+
+450
+00:22:41,440 --> 00:22:45,360
+So here we can see the response to the sound and the different levels,
+
+451
+00:22:45,440 --> 00:22:47,000
+and we can see that the NTHFR,
+
+452
+00:22:47,080 --> 00:22:50,640
+their responses are much stronger than the wild-type's.
+
+453
+00:22:50,640 --> 00:22:53,000
+if we look at the non-monotonic, it's smaller,
+
+454
+00:22:53,080 --> 00:22:55,680
+and there could also be a response,
+
+455
+00:22:55,760 --> 00:22:58,760
+and what happens to the supressed cells? They're more suppressed.
+
+456
+00:22:58,840 --> 00:23:01,200
+So all the responses were more extreme.
+
+457
+00:23:01,280 --> 00:23:04,760
+The person who responds more responds more,
+
+458
+00:23:04,840 --> 00:23:07,880
+and the person who responds less is more suppressed.
+
+459
+00:23:07,960 --> 00:23:09,000
+So we started thinking,
+
+460
+00:23:09,080 --> 00:23:11,840
+maybe it could be some kind of compensation mechanism.
+
+461
+00:23:11,920 --> 00:23:15,000
+If we have cells that really increase their activity,
+
+462
+00:23:15,080 --> 00:23:16,800
+it's logical that there are cells that reduce their activity
+
+463
+00:23:16,880 --> 00:23:19,320
+so that we can reach a certain medium that is the same medium.
+
+464
+00:23:19,320 --> 00:23:22,800
+But it was still very important to know who these cells were.
+
+465
+00:23:23,440 --> 00:23:28,520
+So what we did, Chava also has the same cells,
+
+466
+00:23:28,600 --> 00:23:30,440
+but she separated the cells,
+
+467
+00:23:30,520 --> 00:23:33,040
+because the inhibitor cells are marked in red.
+
+468
+00:23:33,120 --> 00:23:36,040
+For example, in the microscope, I can identify who the inhibitor cells are,
+
+469
+00:23:36,120 --> 00:23:38,960
+I just see them in red, like the example I gave earlier,
+
+470
+00:23:39,040 --> 00:23:42,760
+so we can identify the red cells
+
+471
+00:23:42,840 --> 00:23:46,520
+and say, okay, how many inhibitor cells, what happens to them?
+
+472
+00:23:46,520 --> 00:23:51,320
+So here we have the MTHFR in blue and two wild-type groups that we did,
+
+473
+00:23:51,400 --> 00:23:55,080
+and we saw that the inhibitory cells also see more.
+
+474
+00:23:55,160 --> 00:23:58,280
+Their activity is stronger when they hear sounds,
+
+475
+00:23:58,360 --> 00:24:01,600
+and when we looked at their percentage of inhibition,
+
+476
+00:24:01,680 --> 00:24:04,600
+we didn't see any significant difference.
+
+477
+00:24:04,680 --> 00:24:08,600
+So, in the end, we're assuming that there are cells that increase their activity,
+
+478
+00:24:08,680 --> 00:24:12,520
+there are cells that reduce their activity, but they're not inhibitory cells.
+
+479
+00:24:12,520 --> 00:24:15,720
+That is, we have excitatory cells that some fill the activity
+
+480
+00:24:15,800 --> 00:24:17,920
+and some decrease the activity.
+
+481
+00:24:18,000 --> 00:24:21,360
+And there are many more than those that decrease the activity.
+
+482
+00:24:21,440 --> 00:24:22,480
+How do I see it?
+
+483
+00:24:22,560 --> 00:24:26,120
+That the brain is really trying to make some kind of compensation
+
+484
+00:24:26,200 --> 00:24:30,120
+for the increase in the excitatory cells.
+
+485
+00:24:31,280 --> 00:24:36,280
+So we said, okay, if we see these changes in the activity,
+
+486
+00:24:36,360 --> 00:24:40,000
+will it affect our perception?
+
+487
+00:24:40,000 --> 00:24:45,000
+So what we did was take the activity of our cells
+
+488
+00:24:45,080 --> 00:24:46,240
+and made a decoder.
+
+489
+00:24:46,320 --> 00:24:48,560
+We wanted to see if we could detect
+
+490
+00:24:48,640 --> 00:24:50,440
+what sound was heard from the cell's activity.
+
+491
+00:24:50,520 --> 00:24:51,440
+What does that mean?
+
+492
+00:24:51,520 --> 00:24:54,000
+Let's say I heard 40 decibels.
+
+493
+00:24:54,080 --> 00:24:57,120
+I took all the activity of the cells that went through enhancement
+
+494
+00:24:57,200 --> 00:25:01,720
+and I can say, okay, what volume
+
+495
+00:25:01,800 --> 00:25:04,320
+do these cells think I heard?
+
+496
+00:25:04,400 --> 00:25:07,120
+If I get 40 decibels, that's good decoding,
+
+497
+00:25:07,120 --> 00:25:09,880
+and I will get a value that is high, right?
+
+498
+00:25:09,960 --> 00:25:11,720
+Because my decoder works well.
+
+499
+00:25:11,800 --> 00:25:14,960
+If I get something, say, 63,
+
+500
+00:25:15,040 --> 00:25:17,360
+it means that I have a part here
+
+501
+00:25:17,440 --> 00:25:20,440
+that my brain thinks I heard something much louder,
+
+502
+00:25:20,520 --> 00:25:22,560
+and here it's called hypersensitivity,
+
+503
+00:25:22,640 --> 00:25:25,920
+and I will get my decoder, it won't be that good, okay?
+
+504
+00:25:26,000 --> 00:25:27,920
+Is that clear? Okay.
+
+505
+00:25:28,000 --> 00:25:29,160
+So what do we get?
+
+506
+00:25:29,240 --> 00:25:30,800
+That's what we get in the wild type.
+
+507
+00:25:30,880 --> 00:25:33,760
+So let's say we hear 60 decibels,
+
+508
+00:25:33,840 --> 00:25:36,160
+and most of the time the cells detect that it's 60,
+
+509
+00:25:36,160 --> 00:25:38,720
+sometimes 50, sometimes 70,
+
+510
+00:25:38,800 --> 00:25:42,680
+but this is something that is close and logical to the auditory cortex,
+
+511
+00:25:42,760 --> 00:25:45,720
+which is influenced by other things, not just the stimulus itself.
+
+512
+00:25:45,800 --> 00:25:49,120
+So the question is, what happens now if we take the same information,
+
+513
+00:25:49,200 --> 00:25:53,680
+but compare the MTHFR activity to the WALT-F activity?
+
+514
+00:25:53,760 --> 00:25:55,400
+We get something like this.
+
+515
+00:25:55,480 --> 00:25:57,560
+So every time I heard 60,
+
+516
+00:25:57,640 --> 00:26:01,480
+the MTHFR cells thought it was 80.
+
+517
+00:26:01,560 --> 00:26:03,720
+And here there's even an even bigger caveat.
+
+518
+00:26:03,720 --> 00:26:06,280
+Because the loudest sound I heard was 80,
+
+519
+00:26:06,360 --> 00:26:10,080
+everything I received above that, we classified it as 80.
+
+520
+00:26:10,160 --> 00:26:12,920
+It could be that they thought it was even 90 or something louder,
+
+521
+00:26:13,000 --> 00:26:15,160
+we just had the data to look at it,
+
+522
+00:26:15,240 --> 00:26:17,280
+and it could be even louder.
+
+523
+00:26:17,360 --> 00:26:22,800
+So it means we get some kind of hypersensitivity,
+
+524
+00:26:22,880 --> 00:26:25,520
+we want to read it, but some kind of feeling,
+
+525
+00:26:25,600 --> 00:26:27,880
+the brain thinks it hears sounds that are much louder
+
+526
+00:26:27,960 --> 00:26:30,120
+than what it actually hears.
+
+527
+00:26:30,200 --> 00:26:33,440
+So we said, okay, the cells broke the enhancement,
+
+528
+00:26:33,440 --> 00:26:35,440
+but we also have proteins that have been suppressed.
+
+529
+00:26:35,440 --> 00:26:37,440
+Maybe that's the way for the brain to balance it.
+
+530
+00:26:37,440 --> 00:26:41,440
+If we add them to our decoder, we'll get something that's similar to this.
+
+531
+00:26:41,440 --> 00:26:45,440
+So that's what we did, we added the suppressors to the decoder as well,
+
+532
+00:26:45,440 --> 00:26:49,440
+and that's what we're getting from the wild type, which is pretty similar to what it was before.
+
+533
+00:26:49,440 --> 00:26:51,440
+And what did we get from the NTHFR?
+
+534
+00:26:51,440 --> 00:26:53,440
+We got something that's a bit better.
+
+535
+00:26:53,440 --> 00:26:58,440
+Yes, it's a bit less annoying, and here we're getting things that weren't there before,
+
+536
+00:26:58,440 --> 00:27:02,440
+so we think that the suppression's addition does improve the decoding a bit,
+
+537
+00:27:02,440 --> 00:27:05,480
+even if the hypersensitivity is a bit the same,
+
+538
+00:27:05,560 --> 00:27:11,240
+it won't be able to reach a 100% return to the wild type.
+
+539
+00:27:11,320 --> 00:27:12,400
+I have a question.
+
+540
+00:27:12,480 --> 00:27:17,760
+Do you practice life classification here, according to her data,
+
+541
+00:27:17,840 --> 00:27:20,600
+or do you do something according to the wild type
+
+542
+00:27:20,680 --> 00:27:22,960
+and then do a decoding for MTHFR?
+
+543
+00:27:23,040 --> 00:27:25,960
+Yes, that's what we do. We did a few tests for that.
+
+544
+00:27:26,040 --> 00:27:28,000
+We practice according to the wild type,
+
+545
+00:27:28,080 --> 00:27:30,280
+and then we ask what MTHFR thinks.
+
+546
+00:27:30,280 --> 00:27:32,440
+Because if we write... Okay.
+
+547
+00:27:32,520 --> 00:27:35,200
+Because if we write MTHFR to MTHFR,
+
+548
+00:27:35,280 --> 00:27:37,560
+we'll get something in the middle, because that's what it thinks.
+
+549
+00:27:37,640 --> 00:27:41,320
+But we don't write it as some kind of wild-type super-mouse.
+
+550
+00:27:41,400 --> 00:27:42,840
+And you make a wild-type script,
+
+551
+00:27:42,920 --> 00:27:47,680
+you separate the scripts and code them according to the others?
+
+552
+00:27:47,760 --> 00:27:50,840
+Yes, in order to do that.
+
+553
+00:27:50,920 --> 00:27:52,680
+So we make some kind of super-mouse,
+
+554
+00:27:52,760 --> 00:27:55,160
+we combine all the wild-type scripts,
+
+555
+00:27:55,240 --> 00:27:57,240
+and it gives us the basis.
+
+556
+00:27:57,320 --> 00:28:00,040
+For the wild-type, every time we write one out,
+
+557
+00:28:00,040 --> 00:28:05,160
+to do the calculation, and for the MTHFR we take all the wildcaps' cells,
+
+558
+00:28:05,240 --> 00:28:09,040
+each time we take one cell from the MTHFR and do the calculation.
+
+559
+00:28:10,360 --> 00:28:13,160
+Okay. Any other questions?
+
+560
+00:28:13,240 --> 00:28:14,880
+Is this about frequencies?
+
+561
+00:28:15,560 --> 00:28:18,640
+Yes, no. These questions are not, because we used frequencies,
+
+562
+00:28:18,720 --> 00:28:23,720
+but we did a lot of repetitions, but we can try.
+
+563
+00:28:23,800 --> 00:28:27,800
+We have some data. If you're interested, we can try to check.
+
+564
+00:28:27,800 --> 00:28:35,480
+And another thing we wanted to check is if we see something like this,
+
+565
+00:28:35,560 --> 00:28:38,840
+where every sound sounds like 70 dB or 80 dB,
+
+566
+00:28:38,920 --> 00:28:43,120
+we thought, okay, this will force the network to identify
+
+567
+00:28:43,200 --> 00:28:46,080
+when we're playing 70 dB and when we're playing 80 dB.
+
+568
+00:28:46,160 --> 00:28:49,120
+So we made a slightly different classifier, an SVM,
+
+569
+00:28:49,200 --> 00:28:50,680
+and we looked at what...
+
+570
+00:28:50,760 --> 00:28:55,200
+if we give the data of 50 dB versus 60 dB,
+
+571
+00:28:55,200 --> 00:29:00,160
+Can the network tell us when we're at 80-50 and when we're at 60?
+
+572
+00:29:00,240 --> 00:29:03,280
+And the wild-type recorder has the ability to do that.
+
+573
+00:29:03,360 --> 00:29:07,280
+The decoder is quite high, like 80%, sometimes even higher,
+
+574
+00:29:07,360 --> 00:29:10,280
+whereas the MTHFR decoder is relatively low,
+
+575
+00:29:10,360 --> 00:29:12,160
+it can't tell the difference between the sounds.
+
+576
+00:29:12,240 --> 00:29:15,440
+The same goes for, say, 60 versus 70,
+
+577
+00:29:15,520 --> 00:29:17,240
+and that's very, very low, which is logical,
+
+578
+00:29:17,320 --> 00:29:20,080
+because if the network thinks you're at 80 all the time,
+
+579
+00:29:20,160 --> 00:29:23,000
+they can't tell the difference between them.
+
+580
+00:29:23,080 --> 00:29:24,800
+Okay.
+
+581
+00:29:24,800 --> 00:29:28,320
+So in this project, this was our start,
+
+582
+00:29:28,400 --> 00:29:31,600
+and we really saw that the MTHFR deficiency
+
+583
+00:29:31,680 --> 00:29:35,200
+leads to an increase in sound evoked activity,
+
+584
+00:29:35,280 --> 00:29:39,360
+spontaneous activity, and there are changes in the distribution,
+
+585
+00:29:39,440 --> 00:29:41,640
+in the distribution of the forms of the response,
+
+586
+00:29:41,720 --> 00:29:44,240
+which I found very surprising and very interesting.
+
+587
+00:29:44,320 --> 00:29:46,760
+And I think that, apart from ASD,
+
+588
+00:29:46,840 --> 00:29:50,720
+I think it's an interesting point that something more or less effective
+
+589
+00:29:50,800 --> 00:29:54,680
+in some deficiency can cause not only very big problems,
+
+590
+00:29:54,680 --> 00:29:57,600
+like the development of the heart and schizophrenia, these are very big things,
+
+591
+00:29:57,680 --> 00:30:01,240
+and it could also affect small things, like the way we hear sounds
+
+592
+00:30:01,320 --> 00:30:04,120
+and the way we... our perception of things.
+
+593
+00:30:04,200 --> 00:30:05,680
+Excuse me.
+
+594
+00:30:05,760 --> 00:30:07,720
+Yes, excuse me, I talked too much.
+
+595
+00:30:07,800 --> 00:30:11,600
+No, I also wanted to ask you about the behavior of the experts
+
+596
+00:30:11,680 --> 00:30:13,960
+during the change of the different powers.
+
+597
+00:30:14,040 --> 00:30:15,560
+I mean, are the experts above,
+
+598
+00:30:15,640 --> 00:30:18,200
+and did they show any behavior of tolerance
+
+599
+00:30:18,280 --> 00:30:21,720
+from hearing these sounds, which then...
+
+600
+00:30:21,720 --> 00:30:24,960
+So... yes and no.
+
+601
+00:30:25,040 --> 00:30:26,520
+So in the beginning, according to the literature,
+
+602
+00:30:26,600 --> 00:30:31,560
+we saw that many workshops do things like a three-chamber test,
+
+603
+00:30:31,640 --> 00:30:35,400
+where you know if you need a chair and whether it's a friend or not,
+
+604
+00:30:35,480 --> 00:30:38,240
+we did that, we saw that workshops do open field,
+
+605
+00:30:38,320 --> 00:30:40,680
+where you put the chair and it moves and so on.
+
+606
+00:30:40,760 --> 00:30:46,320
+At least in our hands, these things are very complicated and not...
+
+607
+00:30:46,400 --> 00:30:48,640
+It doesn't work well.
+
+608
+00:30:48,720 --> 00:30:50,800
+After I did it, I just don't believe it,
+
+609
+00:30:50,800 --> 00:30:51,920
+And I don't think it works well.
+
+610
+00:30:52,000 --> 00:30:54,160
+What we did, we did see some strong correlations,
+
+611
+00:30:54,240 --> 00:30:55,240
+was the sleep.
+
+612
+00:30:55,320 --> 00:30:57,000
+We measured the sleep of the bones,
+
+613
+00:30:57,080 --> 00:30:58,760
+when they put in the cells and things like that,
+
+614
+00:30:58,840 --> 00:31:01,400
+and there's a correlation...
+
+615
+00:31:01,480 --> 00:31:04,280
+And we saw a correlation of the strength between the size of the sleep,
+
+616
+00:31:04,360 --> 00:31:06,480
+even the size of the intestine, when there's nothing,
+
+617
+00:31:06,560 --> 00:31:09,080
+maybe a little stress of the head,
+
+618
+00:31:09,160 --> 00:31:10,600
+for all these phenomena.
+
+619
+00:31:10,680 --> 00:31:12,280
+It's like, there's a beautiful correlation, and...
+
+620
+00:31:12,360 --> 00:31:15,680
+Interesting, if it's the same second, I don't know,
+
+621
+00:31:15,760 --> 00:31:18,000
+but in a conversation between a person in the area of 50-60,
+
+622
+00:31:18,000 --> 00:31:19,000
+Yes.
+
+623
+00:31:19,080 --> 00:31:21,000
+But if I'm already 50, 60 years old,
+
+624
+00:31:21,080 --> 00:31:24,080
+then after all that, my feeling is,
+
+625
+00:31:24,160 --> 00:31:26,800
+would they have listened less to those newspapers?
+
+626
+00:31:26,880 --> 00:31:29,520
+I think that's the difference.
+
+627
+00:31:29,600 --> 00:31:33,400
+I think they know their vocalization and all that.
+
+628
+00:31:33,480 --> 00:31:36,440
+Let me tell you, yes, we did sound tests.
+
+629
+00:31:36,520 --> 00:31:39,880
+When babies are born, we do auditory-dependent responses.
+
+630
+00:31:39,960 --> 00:31:42,320
+Yes, in hospitals and so on.
+
+631
+00:31:42,400 --> 00:31:44,520
+By the way, when my son was born, I asked the girl,
+
+632
+00:31:44,600 --> 00:31:46,720
+what did you hear? I was so excited.
+
+633
+00:31:46,720 --> 00:31:50,720
+And I say, I have no idea, I'm just pressing the button, and then...
+
+634
+00:31:50,720 --> 00:31:55,720
+So we gave them hearing aids, both for them and for hearing impaired people, and it's fixed.
+
+635
+00:31:55,720 --> 00:31:58,720
+Like, their hearing is completely fine, like, they don't have any, like, problems.
+
+636
+00:31:58,720 --> 00:32:02,720
+Although it's not an easy treatment, the hearing aids we gave the children.
+
+637
+00:32:02,720 --> 00:32:03,720
+Yes.
+
+638
+00:32:03,720 --> 00:32:06,720
+It's not just in the ear, it's only in the earlobe itself.
+
+639
+00:32:06,720 --> 00:32:11,720
+Yes, in the ear, but also in the ears. There's the DPoE that can, yes, exactly, yes.
+
+640
+00:32:11,720 --> 00:32:15,320
+You know, we talked about responsiveness, right?
+
+641
+00:32:15,400 --> 00:32:19,320
+The first thing, and I don't know what else to say, right?
+
+642
+00:32:19,400 --> 00:32:20,920
+Even though the reactivity of the voice...
+
+643
+00:32:21,000 --> 00:32:22,720
+Yes. So we tried to...
+
+644
+00:32:22,800 --> 00:32:25,080
+There are other ways to look at it, right?
+
+645
+00:32:25,160 --> 00:32:26,520
+Yes, but you have a good suggestion.
+
+646
+00:32:26,600 --> 00:32:28,560
+Everything we tried, I don't think it worked well enough.
+
+647
+00:32:28,640 --> 00:32:31,400
+We tried to put the voice in a big box,
+
+648
+00:32:31,480 --> 00:32:32,840
+which is very big for them,
+
+649
+00:32:32,920 --> 00:32:36,040
+to hear the sounds and see how fast they go to their voice.
+
+650
+00:32:36,120 --> 00:32:38,480
+So they sometimes do it, sometimes they don't.
+
+651
+00:32:38,480 --> 00:32:42,480
+Like, we didn't find anything that really worked, even in a wild-type room.
+
+652
+00:32:42,480 --> 00:32:43,480
+Let's move on.
+
+653
+00:32:43,480 --> 00:32:48,480
+We already have a heart rate, like, the rise of the heart rate, let's say, to a certain level.
+
+654
+00:32:48,480 --> 00:32:49,480
+Yes. We can do it.
+
+655
+00:32:49,480 --> 00:32:52,480
+My next technique is to think about a very small room.
+
+656
+00:32:52,480 --> 00:32:53,480
+I thought it was smaller.
+
+657
+00:32:53,480 --> 00:32:55,480
+It's something that's bigger.
+
+658
+00:32:55,480 --> 00:32:56,480
+Yes.
+
+659
+00:32:56,480 --> 00:32:57,480
+It has to be something that's bigger.
+
+660
+00:32:57,480 --> 00:33:01,480
+That's it. So we have our small room, which has a window, and it has a headrest, and it sits in it.
+
+661
+00:33:01,480 --> 00:33:02,480
+Yes.
+
+662
+00:33:02,480 --> 00:33:03,480
+And then...
+
+663
+00:33:03,480 --> 00:33:04,480
+It's already very clear to you what...
+
+664
+00:33:04,480 --> 00:33:05,480
+Yes.
+
+665
+00:33:05,480 --> 00:33:06,480
+It's already in your head.
+
+666
+00:33:06,480 --> 00:33:11,480
+So I can do it in the rooms, not in the photo studio,
+
+667
+00:33:11,560 --> 00:33:13,840
+but in their club or something more private.
+
+668
+00:33:13,920 --> 00:33:17,480
+You can make the sound and see what's going on.
+
+669
+00:33:17,560 --> 00:33:21,320
+You have to buy the right thing, you have to explain it to them.
+
+670
+00:33:21,400 --> 00:33:24,640
+You don't put pressure on the windows?
+
+671
+00:33:24,720 --> 00:33:27,120
+No. No, it's all like...
+
+672
+00:33:27,200 --> 00:33:30,560
+That's strange. But there are doors and everything is under the...
+
+673
+00:33:30,640 --> 00:33:35,000
+Yes, but there are a few... First of all, they're in a separate table.
+
+674
+00:33:35,000 --> 00:33:39,320
+So every change, the table is supposed to measure it, we can't see that they move.
+
+675
+00:33:39,400 --> 00:33:40,400
+And then...
+
+676
+00:33:40,480 --> 00:33:43,760
+What about the image? Can't you take additional shots to see...
+
+677
+00:33:43,840 --> 00:33:47,040
+Yes. With the white field, I see a blood clot.
+
+678
+00:33:47,120 --> 00:33:51,680
+In the cells, I'm deeper. I went through the blood vessels and I'm deeper in the brain.
+
+679
+00:33:51,760 --> 00:33:54,560
+There I don't see blood, I see this.
+
+680
+00:33:54,640 --> 00:33:58,320
+But in theory, in the white field, we see the upper part of the brain,
+
+681
+00:33:58,400 --> 00:34:01,640
+we do see blood and veins. We can do it.
+
+682
+00:34:01,640 --> 00:34:03,200
+If you look at it that way, you can do it.
+
+683
+00:34:03,280 --> 00:34:06,920
+I think it's interesting to see how much of this is a measure of the amount of production,
+
+684
+00:34:07,000 --> 00:34:09,640
+instead of the number of hours.
+
+685
+00:34:09,720 --> 00:34:11,080
+Is it really based on...
+
+686
+00:34:11,160 --> 00:34:15,800
+I'm pretty sure that Chava published this, and that it wasn't something I...
+
+687
+00:34:15,880 --> 00:34:20,960
+I have to look at her examples, but I think she published this.
+
+688
+00:34:21,040 --> 00:34:22,240
+Another question.
+
+689
+00:34:22,320 --> 00:34:22,640
+Yes.
+
+690
+00:34:22,720 --> 00:34:27,240
+Does Chava have a reference to the mechanism, the pathophysiology,
+
+691
+00:34:27,240 --> 00:34:33,440
+How does the lack of activity eventually manifest in this expression?
+
+692
+00:34:33,520 --> 00:34:38,480
+It's in something that... what changes in the neuron in terms of...
+
+693
+00:34:38,560 --> 00:34:40,600
+I'm sure you have a lot to say about this.
+
+694
+00:34:40,680 --> 00:34:43,280
+Personally, I don't have much to say.
+
+695
+00:34:43,360 --> 00:34:48,760
+I do think that the change in the FFR affects the development of neurons,
+
+696
+00:34:48,840 --> 00:34:51,440
+which in the end can be things like excitability,
+
+697
+00:34:51,520 --> 00:34:54,360
+which can affect all these things, which in the end we already see...
+
+698
+00:34:54,440 --> 00:34:56,840
+In this expression. Yes.
+
+699
+00:34:56,840 --> 00:34:57,840
+So...
+
+700
+00:34:59,080 --> 00:35:00,080
+Any more questions?
+
+701
+00:35:00,160 --> 00:35:01,160
+Yes.
+
+702
+00:35:01,480 --> 00:35:02,800
+No? You can ask me, it'll be fun.
+
+703
+00:35:02,880 --> 00:35:06,480
+Did you find anything interesting about Slim, not just his strength?
+
+704
+00:35:07,280 --> 00:35:08,280
+That's it.
+
+705
+00:35:08,360 --> 00:35:09,560
+Here I found him stronger.
+
+706
+00:35:09,640 --> 00:35:11,960
+We did hear different opinions.
+
+707
+00:35:12,840 --> 00:35:15,880
+I think he was less involved in the analysis.
+
+708
+00:35:16,120 --> 00:35:19,520
+But maybe I'll talk about that a bit later.
+
+709
+00:35:20,160 --> 00:35:24,600
+So we really expressed that at the beginning of the year with Chava.
+
+710
+00:35:24,600 --> 00:35:30,600
+For me, it's a kind of opening the door to see what we can do and what questions we can ask.
+
+711
+00:35:30,600 --> 00:35:36,600
+And one of the most interesting and significant things about ASD is the variance.
+
+712
+00:35:36,600 --> 00:35:40,600
+It's the huge range of genotypes and phenotypes that we see.
+
+713
+00:35:40,600 --> 00:35:44,600
+And I found this picture, which I thought was interesting, because sometimes we,
+
+714
+00:35:44,600 --> 00:35:48,600
+even when Nick and I talk about it, he thinks we're talking about more or less spectrum.
+
+715
+00:35:48,600 --> 00:35:51,600
+And then you can think of it differently.
+
+716
+00:35:51,600 --> 00:35:54,960
+where it's not just one spectrum, but many layers together,
+
+717
+00:35:55,040 --> 00:35:59,600
+which I think is very interesting and very challenging
+
+718
+00:35:59,680 --> 00:36:02,760
+when we want to find a common mechanism,
+
+719
+00:36:02,840 --> 00:36:07,240
+and it can turn out that we do have a different genetic aspect,
+
+720
+00:36:07,320 --> 00:36:12,000
+or that in the end it leads to a range of responses,
+
+721
+00:36:12,080 --> 00:36:13,800
+from hyper to hyper-responsiveness,
+
+722
+00:36:13,880 --> 00:36:17,320
+or aseverity, it also depends on where you fall in all this,
+
+723
+00:36:17,400 --> 00:36:20,120
+but sometimes we see a person,
+
+724
+00:36:20,120 --> 00:36:23,480
+or the brain has a phenotype, let's say it approaches sounds,
+
+725
+00:36:23,560 --> 00:36:27,600
+the neuronal basis may be different,
+
+726
+00:36:27,680 --> 00:36:31,560
+even if the expression of the phenotype looks a bit similar.
+
+727
+00:36:32,440 --> 00:36:35,120
+And there are many examples in humans
+
+728
+00:36:35,200 --> 00:36:37,560
+of different phenotypes,
+
+729
+00:36:37,640 --> 00:36:40,520
+such as FXS,
+
+730
+00:36:40,600 --> 00:36:42,200
+or autosensitivity,
+
+731
+00:36:42,280 --> 00:36:45,160
+and early cortical reactions,
+
+732
+00:36:45,240 --> 00:36:47,760
+and when there are problems with Shunk 3,
+
+733
+00:36:47,760 --> 00:36:51,760
+all sorts of issues with habituation and perhaps less suppression of sounds.
+
+734
+00:36:51,840 --> 00:36:55,360
+And, for example, when there are mutations in the gene of CNTNAP2,
+
+735
+00:36:56,520 --> 00:37:01,080
+a lot of articles show problems with speech and temporal processing.
+
+736
+00:37:01,160 --> 00:37:05,760
+So there are a lot of articles in Bnei Adam and also in Hayot that show changes.
+
+737
+00:37:05,840 --> 00:37:08,640
+And this is an example of the cells.
+
+738
+00:37:08,720 --> 00:37:11,440
+If they have some kind of stimulus amplitude that doesn't matter,
+
+739
+00:37:11,520 --> 00:37:14,000
+it's like in the cell's Whiskal, but it doesn't matter,
+
+740
+00:37:14,080 --> 00:37:17,440
+we can see that, for example, in the Shang-Bi, there are stronger responses.
+
+741
+00:37:17,440 --> 00:37:31,440
+So we say, okay, great, we have hyper-sensitivity, it's more responsive, now we have another article in the CNTNAP that even the knockout has fewer responses, so how do all these things end up together, and what is the mechanism?
+
+742
+00:37:32,440 --> 00:37:42,440
+So we really started working with Wildtype and NTHFR, as we already talked about the mouse model, and then a few years ago, I talked to you,
+
+743
+00:37:42,440 --> 00:37:53,440
+And then they sent me the list of what genes you have in the cell and then we said, okay, let's see what happens in other cells.
+
+744
+00:37:53,440 --> 00:38:04,440
+And then we chose the CNT-NAP, which is really some kind of gene damage that is very important for the activities of neurons, for the transfer of the signal.
+
+745
+00:38:04,440 --> 00:38:11,440
+And personally, it is also interesting, because in the model of the cells, they found that there is less vocalizations and more hyperactivity.
+
+746
+00:38:11,440 --> 00:38:18,440
+And we decided to look at FMR1, which is very, very rare, and they also have higher sensitivity.
+
+747
+00:38:18,440 --> 00:38:21,440
+They developed it in the cells for sensory stimulation.
+

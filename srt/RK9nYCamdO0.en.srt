@@ -1,0 +1,496 @@
+1
+00:00:00,340 --> 00:00:03,740
+Hi everyone, good afternoon.
+
+2
+00:00:03,740 --> 00:00:05,780
+My name is Afri, and I'm a master's student
+
+3
+00:00:05,780 --> 00:00:08,140
+at the Hebrew University of Jerusalem.
+
+4
+00:00:08,140 --> 00:00:11,200
+I'm happy to be here to share a part of my thesis research
+
+5
+00:00:11,200 --> 00:00:15,240
+conducted under the supervision of Dr. Yanatum.
+
+6
+00:00:15,240 --> 00:00:19,900
+The title of my research, oh, it's very high.
+
+7
+00:00:19,900 --> 00:00:22,360
+The title of my research is parental reports
+
+8
+00:00:22,360 --> 00:00:25,360
+on their autistic children's social communication
+
+9
+00:00:25,360 --> 00:00:29,700
+as a function of siblings' presence and status.
+
+10
+00:00:29,700 --> 00:00:31,560
+Before we dive into the research,
+
+11
+00:00:31,580 --> 00:00:36,960
+I'd like to invite you to imagine a parent assessing their child's social behavior.
+
+12
+00:00:41,310 --> 00:00:47,590
+What goes through a mother's mind when she assesses her child's social abilities?
+
+13
+00:00:48,190 --> 00:00:51,190
+If she watches an only child, she sees one picture.
+
+14
+00:00:52,530 --> 00:00:57,630
+But what happens when she watches her autistic child play alongside a non-autistic sibling
+
+15
+00:00:57,630 --> 00:00:59,410
+or perhaps another autistic sibling?
+
+16
+00:01:04,850 --> 00:01:09,130
+For example, consider item three from the second edition of the SRS,
+
+17
+00:01:09,130 --> 00:01:16,330
+which asks whether the child seems self-confident when interacting with others.
+
+18
+00:01:17,370 --> 00:01:20,730
+When a mother respond to this item, what guides her answer?
+
+19
+00:01:21,770 --> 00:01:25,770
+Is she evaluating this child on his own or in relation to another sibling?
+
+20
+00:01:28,560 --> 00:01:30,420
+Those questions motivated our study.
+
+21
+00:01:31,340 --> 00:01:34,420
+Our research grew out of an interest in the family context
+
+22
+00:01:34,420 --> 00:01:38,620
+and specifically in how family environment shapes not only child's behavior,
+
+23
+00:01:38,620 --> 00:01:45,620
+but also how parents observe, interpret and report their children's social communication abilities.
+
+24
+00:01:45,620 --> 00:01:58,030
+There is strong empirical support for the positive role of sibling in autistic children's social communication skills.
+
+25
+00:01:58,030 --> 00:02:04,030
+Those developmental benefits have been demonstrated primarily using objective clinical measures.
+
+26
+00:02:04,030 --> 00:02:10,030
+For example, research by Ben-Itschak and others analyzed clinical Edo's records
+
+27
+00:02:10,030 --> 00:02:14,590
+and found that the presence of sibling is associated with better social communication skills,
+
+28
+00:02:17,220 --> 00:02:20,820
+a finding that was also replicated in our lab previous work.
+
+29
+00:02:22,800 --> 00:02:26,800
+While objective clinical measures suggest developmental benefits of having siblings,
+
+30
+00:02:27,800 --> 00:02:33,380
+research by Roman colleagues indicates that parental reports may be shaped by internal comparative framework.
+
+31
+00:02:34,100 --> 00:02:36,460
+So in other words, parents did not report in a vacuum.
+
+32
+00:02:37,660 --> 00:02:42,520
+The family context itself may influence how social abilities are perceived and rated.
+
+33
+00:02:43,100 --> 00:02:49,280
+This suggests that the family contacts create a comparison that could potentially mask developmental
+
+34
+00:02:49,280 --> 00:02:55,990
+benefits when parents report their child adaptive functioning.
+
+35
+00:02:55,990 --> 00:02:59,170
+So this brings us to the importance of the current study.
+
+36
+00:02:59,170 --> 00:03:03,910
+Learning about how the presence of sibling impact parental reporting is important, as those
+
+37
+00:03:03,910 --> 00:03:13,420
+reports reflect parents' perception and can provide better understanding for assessment and support.
+
+38
+00:03:13,420 --> 00:03:17,020
+Now, think back to the example that we started with.
+
+39
+00:03:17,020 --> 00:03:22,180
+It is interesting to see how specific sibling constellations, including both the present
+
+40
+00:03:22,180 --> 00:03:28,460
+and their diagnostic status, might influence those reports.
+
+41
+00:03:28,460 --> 00:03:32,560
+By identifying those patterns, we can better understand the child unique developmental
+
+42
+00:03:32,560 --> 00:03:43,680
+ecosystem and how family structure might shape parental reporting on social communication.
+
+43
+00:03:43,680 --> 00:03:48,700
+So the aim of this study was to compare parent-reported social communication abilities in autistic
+
+44
+00:03:48,700 --> 00:03:51,420
+children across four sibling groups.
+
+45
+00:03:51,420 --> 00:03:54,960
+The first group was autistic children with no siblings.
+
+46
+00:03:54,960 --> 00:03:58,380
+The second was autistic children with non-autistic siblings.
+
+47
+00:03:58,380 --> 00:04:01,680
+The third group was autistic children with autistic siblings.
+
+48
+00:04:01,680 --> 00:04:07,200
+And the fourth group was autistic children's with both autistic and non-autistic siblings.
+
+49
+00:04:07,200 --> 00:04:12,000
+By comparing those groups, we thought to examine whether different sibling constellations
+
+50
+00:04:12,000 --> 00:04:20,610
+are associated with systematic differences in parental reports.
+
+51
+00:04:20,610 --> 00:04:25,570
+Our final analysis sample included 212 autistic children
+
+52
+00:04:25,570 --> 00:04:27,830
+selected from the Azraeli National Center
+
+53
+00:04:27,830 --> 00:04:30,870
+for Autism and neurodevelopment database.
+
+54
+00:04:30,870 --> 00:04:32,750
+As shown in the table, the sibling group
+
+55
+00:04:32,750 --> 00:04:35,950
+did not differ significantly in sex distribution
+
+56
+00:04:35,950 --> 00:04:37,530
+or cognitive level.
+
+57
+00:04:37,530 --> 00:04:41,270
+However, a significant difference in age was observed
+
+58
+00:04:41,270 --> 00:04:43,550
+between the groups.
+
+59
+00:04:43,550 --> 00:04:46,210
+For this reason, age was included as a covariant
+
+60
+00:04:46,210 --> 00:04:48,910
+in all analysis to ensure that group differences
+
+61
+00:04:48,910 --> 00:04:51,970
+were not driven by age.
+
+62
+00:04:51,970 --> 00:04:55,750
+Given the retrospective nature of the study,
+
+63
+00:04:55,750 --> 00:04:58,250
+the sample size was limited.
+
+64
+00:04:58,250 --> 00:05:01,750
+Group sizes were unequal with one particularly small group,
+
+65
+00:05:01,750 --> 00:05:07,400
+and this issue will be addressed in the limitation section.
+
+66
+00:05:07,400 --> 00:05:09,260
+After gathering and organizing the data
+
+67
+00:05:09,260 --> 00:05:13,200
+from the Azraeli National Center for TZ mineral development,
+
+68
+00:05:13,200 --> 00:05:15,920
+we conducted retrospective analysis.
+
+69
+00:05:15,920 --> 00:05:18,680
+The primary measure was the social communication index,
+
+70
+00:05:18,700 --> 00:05:23,700
+the SCI of the second edition of the SRS.
+
+71
+00:05:23,700 --> 00:05:26,700
+Group differences were examined using Concova,
+
+72
+00:05:26,700 --> 00:05:28,700
+comparing the four sibling group while controlling
+
+73
+00:05:28,700 --> 00:05:31,700
+for child's age, as we said,
+
+74
+00:05:31,700 --> 00:05:34,700
+allowing us to isolate association with sibling constellation.
+
+75
+00:05:34,700 --> 00:05:41,540
+The graph represent the association
+
+76
+00:05:41,540 --> 00:05:45,540
+between parent-reported social communication scores
+
+77
+00:05:45,540 --> 00:05:47,540
+and sibling constellation,
+
+78
+00:05:47,540 --> 00:05:50,540
+that is the four sibling group that we examined in our study.
+
+79
+00:05:50,540 --> 00:05:55,330
+We found that sibling group was significant
+
+80
+00:05:55,330 --> 00:06:03,570
+associate with parents reported social communication scores with a p-value of 0.016.
+
+81
+00:06:03,570 --> 00:06:11,250
+As shown in the graph, parents from the group of children with both autistic and non-autistic siblings
+
+82
+00:06:11,250 --> 00:06:17,250
+reported significantly higher symptoms severity compared to all other groups.
+
+83
+00:06:17,250 --> 00:06:25,250
+This might suggest that having both autistic and non-autistic siblings is associated with a distinct parental reporting framework.
+
+84
+00:06:25,250 --> 00:06:37,790
+framework. So how can we understand this pattern? We suggest that one possible explanation
+
+85
+00:06:37,790 --> 00:06:44,430
+is that siblings function as a reference point in parental reporting. In families with only
+
+86
+00:06:44,430 --> 00:06:49,590
+one child or in families where all children are autistic, parents relay on relatively uniform
+
+87
+00:06:49,590 --> 00:06:57,320
+developmental framework where autistic behavioral patterns are what they know. In families with
+
+88
+00:06:57,320 --> 00:07:02,680
+non-autistic siblings, we see a trend where parents report slightly poor social communication,
+
+89
+00:07:02,700 --> 00:07:06,700
+but this did not raise significance.
+
+90
+00:07:06,700 --> 00:07:10,700
+Those results contrast with earlier clinician reported findings
+
+91
+00:07:10,700 --> 00:07:20,880
+in which children in this group received better scores.
+
+92
+00:07:20,880 --> 00:07:22,880
+If we look at the last point on this slide,
+
+93
+00:07:22,880 --> 00:07:24,880
+the picture changes in the group of children
+
+94
+00:07:24,880 --> 00:07:27,880
+with both autistic and non-autistic siblings.
+
+95
+00:07:27,880 --> 00:07:30,880
+In contrast to all other families,
+
+96
+00:07:30,880 --> 00:07:33,880
+parents in those families are exposed on a daily basis
+
+97
+00:07:33,880 --> 00:07:37,880
+to both autistic and non-autistic behavioral patterns.
+
+98
+00:07:37,880 --> 00:07:42,880
+This comparison can make differences between autistic and non-autistic behaviors seem bigger.
+
+99
+00:07:42,880 --> 00:07:58,720
+So in conclusion, our study suggests that comparing an autistic child to both autistic and non-autistic siblings
+
+100
+00:07:58,720 --> 00:08:02,720
+may be associated with distinct patterns in parental reports.
+
+101
+00:08:02,720 --> 00:08:09,720
+We have seen that sibling serves as a reference point for parents' perception and reporting on social communication abilities.
+
+102
+00:08:09,720 --> 00:08:16,480
+While siblings provide important developmental benefits, the family contacts,
+
+103
+00:08:16,480 --> 00:08:23,480
+creates a comparative framework that should be considered when interpreting parents' reports.
+
+104
+00:08:23,480 --> 00:08:33,480
+Finally, those findings contribute to literature highlighting the role of sibling as a part of the autistic child's developmental ecosystem.
+
+105
+00:08:33,480 --> 00:08:38,480
+This research underscored the importance of sibling not only in the child development,
+
+106
+00:08:38,480 --> 00:08:43,480
+but also in how parents perceive and report on their child's social communication skills.
+
+107
+00:08:43,480 --> 00:08:53,510
+When looking at those results, it's also important to keep the study, context, and limitation in mind.
+
+108
+00:08:54,790 --> 00:09:01,670
+First, using an existing database limited our ability to account for all potentially influential factors,
+
+109
+00:09:02,070 --> 00:09:08,150
+such as sibling gender and birth order, which may shape parental reporting patterns and could be
+
+110
+00:09:08,150 --> 00:09:10,150
+interesting direction for future research.
+
+111
+00:09:11,590 --> 00:09:17,030
+Second, our artistic group, our artistic sibling group had a relatively small sample size,
+
+112
+00:09:17,990 --> 00:09:23,990
+And this along with the nature of the data may have limited the statistical power for some of our group comparisons.
+
+113
+00:09:25,990 --> 00:09:33,990
+Despite those limitations, it is important to highlight that the patterns observed in our study aligned with previous literature.
+
+114
+00:09:35,990 --> 00:09:44,990
+Our findings suggest that family contacts and particularly the presence of siblings play a role in how parents report on their child social abilities.
+
+115
+00:09:44,990 --> 00:09:51,990
+Those findings provide a starting point for future research and contribute to our understanding
+
+116
+00:09:51,990 --> 00:09:59,140
+of factors that might shape parental reports.
+
+117
+00:09:59,140 --> 00:10:04,320
+So to leave you with a final thought, our research suggests that we should not look at parental
+
+118
+00:10:04,320 --> 00:10:07,160
+reports in a vacuum.
+
+119
+00:10:07,160 --> 00:10:11,680
+The presence and diagnostic status of sibling appear to function as a reference point which
+
+120
+00:10:11,680 --> 00:10:17,320
+could shape a unique comparison framework through which parents perceive and report on their
+
+121
+00:10:17,320 --> 00:10:21,080
+child social communication abilities.
+
+122
+00:10:21,080 --> 00:10:26,440
+In the next date of my thesis, we will examine reporting patterns in the restricted and repetitive
+
+123
+00:10:26,440 --> 00:10:33,650
+behavior domain, and we will further explore discrepancies between parental and clinician reports.
+
+124
+00:10:33,650 --> 00:10:34,690
+Thank you very much.
+

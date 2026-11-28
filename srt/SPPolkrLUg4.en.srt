@@ -1,0 +1,704 @@
+1
+00:00:06,450 --> 00:00:13,450
+I would like to invite our next speaker, Dr. Rifat Bar, who is a communications engineer,
+
+2
+00:00:13,450 --> 00:00:17,450
+a lecturer in the Department of Communications and Director of the Language and Speech Clinic
+
+3
+00:00:17,450 --> 00:00:20,450
+at the Rav Tchumi Yerushalayim Academic Center.
+
+4
+00:00:20,450 --> 00:00:25,450
+She will tell us about the research she did in her doctoral program at the University of Bar-Ilan.
+
+5
+00:00:25,450 --> 00:00:28,920
+Hello everyone.
+
+6
+00:00:28,920 --> 00:00:34,920
+The research I presented was conducted by Prof. Ofer Golan and Prof. Sigal Eden
+
+7
+00:00:34,920 --> 00:00:35,920
+from the Bar-Ilan University.
+
+8
+00:00:35,920 --> 00:00:37,920
+and deals with emotional relationships,
+
+9
+00:00:37,920 --> 00:00:40,480
+a thought-provoking program to guide teachers
+
+10
+00:00:40,480 --> 00:00:43,480
+to develop emotional skills in autistic children.
+
+11
+00:00:45,390 --> 00:00:48,270
+When we are interacting with another person
+
+12
+00:00:48,270 --> 00:00:49,630
+beyond cognitive information,
+
+13
+00:00:49,630 --> 00:00:51,550
+he transmits to us non-cognitive information
+
+14
+00:00:51,550 --> 00:00:53,350
+about his emotional state.
+
+15
+00:00:53,350 --> 00:00:55,950
+In fact, these are some of the symbols of the components
+
+16
+00:00:55,950 --> 00:00:58,310
+that help us understand how the other person feels.
+
+17
+00:00:58,310 --> 00:01:00,750
+The first component is the sensory component.
+
+18
+00:01:00,750 --> 00:01:02,110
+When we interact with him,
+
+19
+00:01:02,110 --> 00:01:04,510
+he gives us information through non-cognitive symbols
+
+20
+00:01:04,510 --> 00:01:05,710
+in the facial expressions,
+
+21
+00:01:05,710 --> 00:01:08,270
+in the body language and changes in his voice.
+
+22
+00:01:08,710 --> 00:01:11,990
+The second component that helps us understand how another person feels
+
+23
+00:01:12,070 --> 00:01:13,710
+is the cognitive component.
+
+24
+00:01:13,790 --> 00:01:16,510
+In fact, even when we enter a situation,
+
+25
+00:01:16,590 --> 00:01:21,350
+we understand the emotional symbols from the social context,
+
+26
+00:01:21,430 --> 00:01:23,190
+even without seeing a person,
+
+27
+00:01:23,270 --> 00:01:27,350
+we can already relate to him some kind of mental state.
+
+28
+00:01:27,430 --> 00:01:32,270
+For example, if a child now enters a new classroom with children he doesn't know,
+
+29
+00:01:32,350 --> 00:01:35,190
+even without seeing his face or hearing his voice,
+
+30
+00:01:35,190 --> 00:01:38,190
+we will be able, from our personal experience and world knowledge,
+
+31
+00:01:38,190 --> 00:01:42,190
+to assume that he may be feeling nervous or not feeling comfortable.
+
+32
+00:01:42,190 --> 00:01:44,190
+So this is the cognitive information,
+
+33
+00:01:44,190 --> 00:01:48,190
+which we referred to as cognitive empathy.
+
+34
+00:01:48,190 --> 00:01:52,190
+These two components actually work together in harmony,
+
+35
+00:01:52,190 --> 00:01:54,190
+where part of the theory of impulses,
+
+36
+00:01:54,190 --> 00:01:58,190
+that there is a third component that connects these two components,
+
+37
+00:01:58,190 --> 00:02:01,190
+and this component is actually a positive language.
+
+38
+00:02:01,190 --> 00:02:04,190
+A positive language is a broad concept
+
+39
+00:02:04,190 --> 00:02:08,190
+which refers to the entire creation of emotional and mental words,
+
+40
+00:02:08,190 --> 00:02:11,190
+sometimes even to texts with emotional connotations.
+
+41
+00:02:11,190 --> 00:02:15,190
+One of the main theories in this field is the theory of constructed emotions
+
+42
+00:02:15,190 --> 00:02:17,190
+by Gendron and Feldman Barrett.
+
+43
+00:02:17,190 --> 00:02:22,190
+The researchers talk about how emotional language,
+
+44
+00:02:22,190 --> 00:02:25,190
+the emotional concepts that we have,
+
+45
+00:02:25,190 --> 00:02:28,190
+help us when we are in interaction,
+
+46
+00:02:28,190 --> 00:02:32,190
+first of all, to take the emotional information we have from the context,
+
+47
+00:02:32,190 --> 00:02:36,190
+to develop an idea about the emotional state of that person.
+
+48
+00:02:36,190 --> 00:02:39,190
+And we do this through our verbal abilities,
+
+49
+00:02:39,190 --> 00:02:43,190
+and then to apply it to what we see on the ground,
+
+50
+00:02:43,190 --> 00:02:48,190
+and to spread our awareness and develop our world knowledge.
+
+51
+00:02:49,190 --> 00:02:54,190
+So these three components are the main ones that we focused on in our program.
+
+52
+00:02:54,190 --> 00:02:59,190
+Research literature that examines autistic children in these areas
+
+53
+00:02:59,190 --> 00:03:03,990
+and points out flaws and challenges in the ability to identify emotions,
+
+54
+00:03:04,070 --> 00:03:06,310
+whether it is in each of the non-verbal channels
+
+55
+00:03:06,390 --> 00:03:08,870
+and whether it is in the interaction of the three channels,
+
+56
+00:03:08,950 --> 00:03:12,230
+and also in the ability to understand emotions from a social context.
+
+57
+00:03:12,310 --> 00:03:15,750
+When we talk about emotional language,
+
+58
+00:03:15,830 --> 00:03:19,590
+the studies in the field are more complex,
+
+59
+00:03:19,670 --> 00:03:22,230
+but together with that we talk about different patterns
+
+60
+00:03:22,310 --> 00:03:24,390
+in the process of creating emotional words,
+
+61
+00:03:24,470 --> 00:03:27,310
+with difficulty in the ability to define emotions
+
+62
+00:03:27,310 --> 00:03:29,350
+and to connect to personal experiences.
+
+63
+00:03:30,350 --> 00:03:31,710
+And from this,
+
+64
+00:03:31,790 --> 00:03:33,350
+interventional programs were developed
+
+65
+00:03:33,430 --> 00:03:35,350
+to promote emotional days
+
+66
+00:03:35,430 --> 00:03:37,750
+in different and defined formats.
+
+67
+00:03:37,830 --> 00:03:41,630
+I focused on how much they really relate to our program,
+
+68
+00:03:41,710 --> 00:03:43,830
+whether they are group interventional programs,
+
+69
+00:03:43,910 --> 00:03:46,670
+interventional programs that are integrated into educational programs,
+
+70
+00:03:46,750 --> 00:03:48,990
+or technological interventional programs.
+
+71
+00:03:49,070 --> 00:03:53,630
+For each format, there are different advantages and disadvantages.
+
+72
+00:03:53,630 --> 00:03:58,630
+In the last decade, it was emphasized on technological integration programs,
+
+73
+00:03:58,630 --> 00:04:04,630
+and technology has the ability to take the complex emotional social world,
+
+74
+00:04:04,630 --> 00:04:11,630
+to divide into units and units, to present it in a very leveled structure,
+
+75
+00:04:11,630 --> 00:04:15,630
+and to enable a lot of renewal.
+
+76
+00:04:15,630 --> 00:04:18,630
+And also, not only for autistic children,
+
+77
+00:04:18,630 --> 00:04:26,630
+is very much in line with the motivation of children in general to be interested and to learn through this system.
+
+78
+00:04:26,630 --> 00:04:34,630
+Along with that, technological integration programs are often given to a child in a partial training.
+
+79
+00:04:34,630 --> 00:04:40,630
+The child is in front of the computer. When we are talking about emotional or social movements,
+
+80
+00:04:40,630 --> 00:04:46,630
+we want to integrate them as much as possible in the natural social environment of the child.
+
+81
+00:04:46,630 --> 00:04:50,630
+The most significant social environment is with the schools,
+
+82
+00:04:50,630 --> 00:04:53,630
+and therefore, in our research, we wanted to take the program
+
+83
+00:04:53,630 --> 00:04:57,630
+and adapt it to the schools in a group way,
+
+84
+00:04:57,630 --> 00:05:01,630
+and we focused on a program called eMultiplay.
+
+85
+00:05:01,630 --> 00:05:05,630
+It is a technological program that has been tested in the past,
+
+86
+00:05:05,630 --> 00:05:07,630
+in a partial transfer in the children's home,
+
+87
+00:05:07,630 --> 00:05:10,630
+and it is found to be an advance in the ability to experience and understand emotions.
+
+88
+00:05:10,630 --> 00:05:14,630
+We adapted it to transfer to communication classes by teachers,
+
+89
+00:05:14,630 --> 00:05:19,630
+and the teachers, in the group transition of the entire class together.
+
+90
+00:05:19,630 --> 00:05:27,630
+So, the program with Multiplay, in fact, in the study, now it is already wider,
+
+91
+00:05:27,630 --> 00:05:30,630
+but in the study it reached seven feelings.
+
+92
+00:05:30,630 --> 00:05:35,630
+Joy, sadness, anger, fear, surprise, surprise and surprise.
+
+93
+00:05:35,630 --> 00:05:41,630
+The program included two lessons per week for 22 weeks.
+
+94
+00:05:41,630 --> 00:05:49,630
+In each emotion there were four lessons, a long lesson and then a lesson for each channel.
+
+95
+00:05:49,630 --> 00:05:57,630
+For example, joy, joy in facial expressions, joy in the voice and joy in the body language, in the body language.
+
+96
+00:05:57,630 --> 00:06:02,630
+The narrative that surrounds E-Multiplay, which is intended for children at school age,
+
+97
+00:06:02,630 --> 00:06:07,630
+is actually the professor, Professor Zinkman, who and Max, his assistant,
+
+98
+00:06:07,630 --> 00:06:11,630
+They invite the children to be their emotional researchers and camp.
+
+99
+00:06:11,630 --> 00:06:17,630
+We will see a small section that always starts each lesson and presents the subject of the lesson.
+
+100
+00:06:17,630 --> 00:06:24,630
+The characters are animation characters, but throughout the lesson there are actually videos of actors, human characters.
+
+101
+00:06:24,630 --> 00:06:29,010
+Hey! Welcome back!
+
+102
+00:06:29,010 --> 00:06:37,010
+Today I want us to look at symbols in the facial area that help us understand when people smile.
+
+103
+00:06:37,010 --> 00:06:44,010
+The corners of the lips are curved and create the familiar smile.
+
+104
+00:06:44,010 --> 00:06:49,010
+The eyelids curl and rise above the line of the lips.
+
+105
+00:06:49,010 --> 00:06:52,010
+The eyes will be more narrow.
+
+106
+00:06:52,010 --> 00:06:58,380
+And small dots appear on the edges.
+
+107
+00:06:58,380 --> 00:07:02,380
+Okay, so that was a small part of the joy in the next episodes.
+
+108
+00:07:02,380 --> 00:07:06,380
+The program continues with lessons that include
+
+109
+00:07:06,380 --> 00:07:09,140
+of the emotional symbols, the non-verbal ones,
+
+110
+00:07:09,220 --> 00:07:12,700
+and then the children practice in interactive classrooms.
+
+111
+00:07:12,780 --> 00:07:16,820
+Later on, they practice a personal exercise on themselves,
+
+112
+00:07:16,900 --> 00:07:20,220
+that is, we come out of the symbols that they learned for each emotion,
+
+113
+00:07:20,300 --> 00:07:25,340
+and then they study it on themselves in activities that the system implements,
+
+114
+00:07:25,420 --> 00:07:27,980
+but are carried out from a classroom experience.
+
+115
+00:07:28,060 --> 00:07:31,460
+It starts with a personal exercise, for example, taking a small spoon,
+
+116
+00:07:31,460 --> 00:07:34,580
+to look at each other's faces, to try to look at each other's faces,
+
+117
+00:07:34,660 --> 00:07:38,260
+to start talking to each other about the level of emotion,
+
+118
+00:07:38,340 --> 00:07:41,620
+whether it's a little happy or really happy.
+
+119
+00:07:42,620 --> 00:07:45,540
+It may seem very natural sometimes,
+
+120
+00:07:45,620 --> 00:07:50,660
+but only after you finish a class of children in grade B, A,
+
+121
+00:07:51,060 --> 00:07:53,700
+you see how significant it was to them,
+
+122
+00:07:53,780 --> 00:07:56,820
+they really looked at us and looked at themselves and checked,
+
+123
+00:07:56,900 --> 00:07:59,860
+this is what it looks like, this is what I look like when I'm really happy,
+
+124
+00:07:59,860 --> 00:08:03,540
+the teacher can pass between them, take pictures,
+
+125
+00:08:03,620 --> 00:08:06,940
+go up to the small section of the classroom,
+
+126
+00:08:07,020 --> 00:08:09,260
+the pictures, so they can also, in the next classes,
+
+127
+00:08:09,340 --> 00:08:13,180
+not only relate to the videos, but to their pictures and their friends.
+
+128
+00:08:13,260 --> 00:08:17,380
+Later, they practice group training in a game,
+
+129
+00:08:17,460 --> 00:08:20,260
+that is, we create some kind of, through the system,
+
+130
+00:08:20,340 --> 00:08:24,740
+we encourage the teacher to have a nice, group, social training
+
+131
+00:08:24,820 --> 00:08:26,380
+that works on emotion.
+
+132
+00:08:26,380 --> 00:08:33,380
+For example, here, with joy in their faces, they sit in a circle and try to make fun of each other
+
+133
+00:08:33,380 --> 00:08:37,380
+and see who is happy and who is sad.
+
+134
+00:08:37,380 --> 00:08:44,380
+And then they are trained through videos of social scenes, in which a certain social situation is presented,
+
+135
+00:08:44,380 --> 00:08:48,380
+which includes several participants, and the teacher actually manages a social debate,
+
+136
+00:08:48,380 --> 00:08:54,380
+where there are no correct or incorrect answers, but we try to get to what you saw in the situation,
+
+137
+00:08:54,380 --> 00:09:01,380
+what was the situation, what were the feelings, and why, what were the reasons that made you feel this emotional state,
+
+138
+00:09:01,380 --> 00:09:03,380
+and they just develop it with it.
+
+139
+00:09:03,380 --> 00:09:11,380
+In the study itself, 116 children from which 17 girls were involved in classes of B-to-D,
+
+140
+00:09:11,380 --> 00:09:14,380
+from 7 to 10 years old, in different levels of education.
+
+141
+00:09:14,380 --> 00:09:18,380
+There was a reading division between the classes.
+
+142
+00:09:18,380 --> 00:09:22,380
+We transferred tools of memory to all the children,
+
+143
+00:09:22,380 --> 00:09:25,380
+whether it is Waxler in terms of cognitive abilities,
+
+144
+00:09:25,380 --> 00:09:29,380
+ADOS to assess the diagnosis of all children and parents' questions.
+
+145
+00:09:29,380 --> 00:09:31,380
+Several studies have been conducted...
+
+146
+00:09:31,380 --> 00:09:33,380
+How many seconds do I have? Wow!
+
+147
+00:09:33,380 --> 00:09:37,380
+Several studies have been conducted to assess the children's performance,
+
+148
+00:09:37,380 --> 00:09:40,380
+whether it is by identifying emotions from non-verbal symbols,
+
+149
+00:09:40,380 --> 00:09:43,380
+understanding emotions from social symbols,
+
+150
+00:09:43,380 --> 00:09:46,380
+that is, those who do not see non-verbal symbols, but only from the situation,
+
+151
+00:09:46,380 --> 00:09:51,380
+and a study of the definition of emotions for the assessment of a positive language.
+
+152
+00:09:51,380 --> 00:10:02,380
+First, in terms of the integration of the program in the schools, we also wanted to get information from the teachers about the implementation of the program and its flow,
+
+153
+00:10:02,380 --> 00:10:07,380
+so we sent them questions and answered the questions at the end of the program.
+
+154
+00:10:07,380 --> 00:10:17,380
+The results were actually taken according to the structure of the classroom, and we saw that in three areas that the program focuses on,
+
+155
+00:10:17,380 --> 00:10:20,380
+which is to identify emotions from non-native channels,
+
+156
+00:10:20,380 --> 00:10:23,380
+through each of the channels and their integration.
+
+157
+00:10:23,380 --> 00:10:26,380
+Also in understanding emotions from the social context,
+
+158
+00:10:26,380 --> 00:10:29,380
+and also in emotional language, that is, in the ability to define emotions,
+
+159
+00:10:29,380 --> 00:10:33,380
+there was a significant improvement in the children who participated in the program,
+
+160
+00:10:33,380 --> 00:10:35,380
+in contrast to communication classes,
+
+161
+00:10:35,380 --> 00:10:40,380
+in the same schools that were in the regular learning program.
+
+162
+00:10:40,380 --> 00:10:46,380
+We wanted to check, I noted that there were seven emotions in the program,
+
+163
+00:10:46,380 --> 00:10:57,380
+but our assessment tools checked 12 feelings, we wanted to check if there was a improvement in the feelings that the teachers did not have enough to teach,
+
+164
+00:10:57,380 --> 00:11:06,380
+and we saw that the improvement was obvious only for the feelings in which the program was focused, that is, there was no regulation for feelings that were not normalized.
+
+165
+00:11:06,380 --> 00:11:12,380
+When we checked the students' grades regarding the regulation and the implementation of Multiplay, the grades were very high.
+
+166
+00:11:12,380 --> 00:11:21,380
+It is not easy to reach a group of teachers who are also so committed and full of plans and requests,
+
+167
+00:11:21,380 --> 00:11:28,380
+who really saw the advantage of the program, they were committed to the combination of the practical aspects.
+
+168
+00:11:28,380 --> 00:11:34,380
+Here, technology is very simple technology, so that each class, through connection to the Internet,
+
+169
+00:11:34,380 --> 00:11:42,380
+and will be able to pass it on. The program is aimed at teachers so that they do not have to undergo continuous and extensive training,
+
+170
+00:11:42,380 --> 00:11:48,380
+and it complies with the educational goals that the teachers set for their class.
+
+171
+00:11:48,380 --> 00:11:57,380
+So, to sum up, the technological innovations will be developed in the promotion of revolutionary beliefs among autistic children.
+
+172
+00:11:57,380 --> 00:12:03,380
+There is a plan for the integration of such programs in the educational system, and we need to continue and test the ability
+
+173
+00:12:03,380 --> 00:12:09,380
+to the general public, also for additional feelings and also for challenges that were learned in social connections.
+
+174
+00:12:09,380 --> 00:12:16,380
+And the last word, thank you very much, really, also to Compedia, which allows the implementation of this program
+
+175
+00:12:16,380 --> 00:12:22,380
+under the supervision of Noga Meir, and also to the participants, to their families, to the educational staff
+
+176
+00:12:22,380 --> 00:12:26,380
+and to the wonderful research team that helped us, and thank you for listening.
+
