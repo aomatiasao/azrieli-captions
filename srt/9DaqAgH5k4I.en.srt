@@ -1,0 +1,604 @@
+1
+00:00:06,540 --> 00:00:16,540
+I would like to invite our first speaker to the stage, Dr. Aryeh Taub, director of Eye Contact,
+
+2
+00:00:16,540 --> 00:00:22,540
+who has a PhD in psychology and electrical engineering, a former researcher at Weizman,
+
+3
+00:00:22,540 --> 00:00:29,540
+and is currently the director of Eye Contact, which is a software company that deals with autism prevention,
+
+4
+00:00:29,540 --> 00:00:34,540
+and Gai's cousin, who gave the name and inspiration to the company.
+
+5
+00:00:34,540 --> 00:00:40,540
+When I say thank you to the organizers and so on and so forth, I'll do it for a second,
+
+6
+00:00:40,540 --> 00:00:45,540
+take a few moments, go in, throw away the record, go in,
+
+7
+00:00:45,540 --> 00:00:50,540
+and each of you can choose a dot on the screen and send it to me.
+
+8
+00:00:50,540 --> 00:00:54,540
+Simple. There are no other options. Just choose a dot.
+
+9
+00:00:54,540 --> 00:00:56,540
+There is no right or wrong.
+
+10
+00:00:56,540 --> 00:01:00,540
+There was this thing in school where there was no right or wrong, but that's the situation.
+
+11
+00:01:00,540 --> 00:01:08,540
+And now that everyone is doing this, I would like to say first of all thank you to the organizers and the National Vehicle,
+
+12
+00:01:08,540 --> 00:01:19,540
+who first of all were invited, and secondly, for the invitation and the help, and they are always there to give advice and advice,
+
+13
+00:01:19,540 --> 00:01:26,540
+and we made clinical trials together, and we have known each other since the day before Eye Contact was established.
+
+14
+00:01:26,540 --> 00:01:32,540
+I would like to say that I am very, very, very excited to be standing here.
+
+15
+00:01:32,540 --> 00:01:41,540
+I have spoken in all sorts of places, in front of different people, but the place where I started is up here in the workshops.
+
+16
+00:01:41,540 --> 00:01:51,540
+In 2002-2003 I was here in the workshops up there, and for me it is like returning home, the same time I spoke at Ben Gurion University.
+
+17
+00:01:51,540 --> 00:01:53,540
+So thank you for the opportunity to do this.
+
+18
+00:01:53,540 --> 00:02:02,540
+Eye Contact began in 1986 when my uncles found Gai.
+
+19
+00:02:02,540 --> 00:02:10,540
+Fair warning, my father is a developmental doctor, one of the first in Israel, and what do you do when you bring a new child?
+
+20
+00:02:10,540 --> 00:02:12,540
+You bring him to the doctor for a check-up.
+
+21
+00:02:12,540 --> 00:02:18,540
+Half an hour into the check-up, my father leaves the room and tells my mother, Gai, on the phone.
+
+22
+00:02:18,540 --> 00:02:21,540
+He didn't even make eye contact for a moment.
+
+23
+00:02:21,540 --> 00:02:30,340
+Years have passed, Guy is really on the right track, he is one of my best friends, I am also his apotropos today.
+
+24
+00:02:30,340 --> 00:02:38,340
+But as a brain researcher at Weizmann and also before you, a very simple question was raised.
+
+25
+00:02:38,340 --> 00:02:47,340
+How can it be that my father, without drugs, entered the room, saw Guy, and at the age of 19 was able to say that Guy is on the right track
+
+26
+00:02:47,340 --> 00:02:54,340
+while the average age of autism, and by the way, he is high function, he works, he studies, he studies, he has already finished studying,
+
+27
+00:02:54,340 --> 00:03:02,340
+but he works in a full office, and he expands his knowledge, and he is a graduate of a university, and he does courses in camera obscura,
+
+28
+00:03:02,340 --> 00:03:10,340
+so he is high function in the definition, how can he recognize it in a few minutes, while the system,
+
+29
+00:03:10,340 --> 00:03:16,340
+especially the American system, which does not have the equipment that we have in Israel,
+
+30
+00:03:16,340 --> 00:03:19,340
+the milk bottles, and is mainly dedicated to children's doctors,
+
+31
+00:03:19,340 --> 00:03:25,340
+will try to allocate these children at the age of one and a half and two years
+
+32
+00:03:25,340 --> 00:03:28,340
+in the targeted tests for children's doctors,
+
+33
+00:03:28,340 --> 00:03:34,340
+because it is difficult, and most children will be between the ages of four and four and a half to eight.
+
+34
+00:03:34,340 --> 00:03:40,840
+What is missing for these doctors, mainly in the Arab countries,
+
+35
+00:03:40,840 --> 00:03:47,840
+who are supposed to treat autism, give them parents who are supposed to give them the tools to deal with the situation,
+
+36
+00:03:47,840 --> 00:03:56,840
+and they fail over and over again, the children fail, the doctor fails, the insurance company pays, and the whole system suffers.
+
+37
+00:03:56,840 --> 00:04:04,840
+And at Eye Contact we try to answer this question. What can be done to be the extra skeleton?
+
+38
+00:04:04,840 --> 00:04:21,840
+The fact that we will be able to empower the children's doctors will give them the ability to develop the knowledge early enough at the age of a year and a half so that the child will be able to receive services and will be able to enjoy and develop in a moderate way.
+
+39
+00:04:21,840 --> 00:04:33,510
+But before I talk about it, let's jump to the topic I gave you.
+
+40
+00:04:33,510 --> 00:04:37,510
+I see it didn't go through here, so I'll make it a little different.
+
+41
+00:04:37,510 --> 00:04:45,110
+This is a live map of what dozens of people put here in the audience.
+
+42
+00:04:45,110 --> 00:04:48,110
+Each one chose a point of interest and sent it.
+
+43
+00:04:48,110 --> 00:04:53,380
+Each one's eye was taken to a different place.
+
+44
+00:04:53,380 --> 00:04:56,380
+Each one has his own preferences.
+
+45
+00:04:56,380 --> 00:05:01,380
+And these preferences can give us the tools to recognize early.
+
+46
+00:05:01,380 --> 00:05:06,380
+A lot of things. We know that the eye is the window of the soul.
+
+47
+00:05:06,380 --> 00:05:12,380
+But I will say that the eye is the window to cognition, to the form of cognitive activity.
+
+48
+00:05:12,380 --> 00:05:15,380
+There is no better or worse cognitive activity here.
+
+49
+00:05:15,380 --> 00:05:20,380
+There is simply a difference in cognitive activity and how the brain processes the information,
+
+50
+00:05:20,380 --> 00:05:28,700
+and this gives us the ability to give a visual expression and use it to say something about brain activity.
+
+51
+00:05:28,700 --> 00:05:31,700
+And in fact, we are not even the first to argue about it.
+
+52
+00:05:31,700 --> 00:05:35,700
+And we are not even the first in this room to argue about it.
+
+53
+00:05:35,700 --> 00:05:44,700
+Studies, including studies conducted here at the National Laboratory, came and said, let's do a visual experiment.
+
+54
+00:05:44,700 --> 00:05:52,700
+We will follow, after the brain activity, not for a long time, not one point of time, but thousands of frames,
+
+55
+00:05:52,700 --> 00:05:57,700
+we will compare the activity, the movement of the eye, what the brain says to the eye that is interesting,
+
+56
+00:05:57,700 --> 00:06:04,700
+And on this basis, we will be able to detect the activity of the person sitting in front of the screen,
+
+57
+00:06:04,700 --> 00:06:07,700
+the person sitting in front of the camera that follows the movement of the eyes,
+
+58
+00:06:07,700 --> 00:06:11,700
+and by means of sensors that cost 10,000 to 30,000 dollars.
+
+59
+00:06:11,700 --> 00:06:17,700
+And so we can say something about the cognitive activity of that person.
+
+60
+00:06:17,700 --> 00:06:26,330
+And this was done in Israel, in the United States, and it was done in many, many research labs around the world.
+
+61
+00:06:26,330 --> 00:06:40,330
+The challenge when we come and try to say, wait a minute, I will give it to any doctor in the United States, so that when the child comes to him for surgery at the age of a year and a half, he can really use it.
+
+62
+00:06:40,330 --> 00:06:51,330
+A system that costs $30,000 or even $10,000 is not a relevant system. Right, it is very precise, it is infrared, it can say a lot of things in an example.
+
+63
+00:06:51,330 --> 00:06:58,330
+At the end of the day, there is a lot of information, but it is not accessible at the level of a simple treatment.
+
+64
+00:06:58,330 --> 00:07:05,330
+When there is a simple treatment for a primary child doctor, he must have something accessible to him.
+
+65
+00:07:05,330 --> 00:07:09,330
+He must have something that the parents can give the tablet to.
+
+66
+00:07:09,330 --> 00:07:13,330
+They will tell him to sit in the room when they are giving the doctor a massage.
+
+67
+00:07:13,330 --> 00:07:20,330
+While they are giving him a massage, let the child watch a video and very quickly we can say something.
+
+68
+00:07:20,330 --> 00:07:23,330
+And this is part of what Eye Contact does.
+
+69
+00:07:23,330 --> 00:07:26,330
+We took the idea that Eye Tracking can be done
+
+70
+00:07:26,330 --> 00:07:30,330
+by using one of the right eye patterns and factors.
+
+71
+00:07:30,330 --> 00:07:32,330
+We can say something about the cognition,
+
+72
+00:07:32,330 --> 00:07:36,330
+about the pattern of the human's cognitive activity.
+
+73
+00:07:36,330 --> 00:07:38,330
+We've compiled it.
+
+74
+00:07:38,330 --> 00:07:40,330
+We've brought it to a level, which I'll talk about in a moment,
+
+75
+00:07:40,330 --> 00:07:45,280
+which is less important.
+
+76
+00:07:45,280 --> 00:07:47,280
+But it's a simple tablet feature,
+
+77
+00:07:47,280 --> 00:07:51,280
+the same iPad that you can buy for $300 at the store.
+
+78
+00:07:51,280 --> 00:07:55,280
+It can be done without the parent being afraid.
+
+79
+00:07:55,280 --> 00:07:59,280
+The first time the father or mother entered the room, they saw it, and they already know what to do,
+
+80
+00:07:59,280 --> 00:08:04,280
+and the test will work well enough so that they can say something about the child's activity.
+
+81
+00:08:04,280 --> 00:08:10,280
+Of course, it has to be at a reasonable price, and it has to be in the relevant grades.
+
+82
+00:08:10,280 --> 00:08:15,280
+The relevant grades are, first of all, the tests that took place.
+
+83
+00:08:15,280 --> 00:08:20,280
+Today, in the United States, every child undergoes an autism test at the age of 18 months and 24 months.
+
+84
+00:08:20,280 --> 00:08:26,280
+Today, through parents' questions, which, as parents' questions, are very biased,
+
+85
+00:08:26,280 --> 00:08:31,280
+and we, in fact, we, not me, the nurses in the U.S. are trying to come to the parents and tell them,
+
+86
+00:08:31,280 --> 00:08:36,280
+you are now nurses, and you tell me how the child behaves and how he behaves.
+
+87
+00:08:36,280 --> 00:08:41,280
+This experience is good for the lab. In the past, from the lab to the field, it was lost.
+
+88
+00:08:41,280 --> 00:08:47,280
+We come in and say, the child is the same. When he waits for the doctor or the doctor to enter the room,
+
+89
+00:08:47,280 --> 00:08:50,280
+does he also see pictures on the tablet?
+
+90
+00:08:50,280 --> 00:08:52,280
+So give us our video.
+
+91
+00:08:52,280 --> 00:08:54,280
+The child sees our video in six minutes.
+
+92
+00:08:54,280 --> 00:08:56,280
+The parents operate the tablet alone.
+
+93
+00:08:56,280 --> 00:08:58,280
+It's a simple tablet from the store.
+
+94
+00:08:58,280 --> 00:09:01,280
+And we know how to tell each child
+
+95
+00:09:01,280 --> 00:09:04,280
+in about 16 months to 48 months
+
+96
+00:09:04,280 --> 00:09:06,280
+if they are on the autism spectrum or not.
+
+97
+00:09:06,280 --> 00:09:08,280
+And when I say we know how to say it,
+
+98
+00:09:08,280 --> 00:09:10,280
+I know how to support my claim.
+
+99
+00:09:10,280 --> 00:09:12,280
+I said, we started here,
+
+100
+00:09:12,280 --> 00:09:14,280
+we checked together, almost 200 children.
+
+101
+00:09:14,280 --> 00:09:21,280
+we continued to have a multi-center trial in the United States, and today we are at the trial level.
+
+102
+00:09:21,280 --> 00:09:27,280
+We have already passed 750 children who were tested officially, research groups, trial groups,
+
+103
+00:09:27,280 --> 00:09:34,280
+all kinds of things in the full range of tests, including clinical judgment and ADOS, and cognitive tests.
+
+104
+00:09:34,280 --> 00:09:40,280
+And today, our program is able to say, with a sensitivity of 90 and a few percent,
+
+105
+00:09:40,280 --> 00:09:45,280
+and a 95% certainty whether the child is on the autism spectrum or not,
+
+106
+00:09:45,280 --> 00:09:47,280
+and you can correct me if I'm wrong,
+
+107
+00:09:47,280 --> 00:09:56,280
+but the intensity between the judges of the autism test is slightly lower than that.
+
+108
+00:09:56,280 --> 00:09:59,280
+In other words, we have actually reached the point of the test,
+
+109
+00:09:59,280 --> 00:10:01,280
+because the human testers do not go beyond that.
+
+110
+00:10:01,280 --> 00:10:05,280
+I don't know, if they were better than that,
+
+111
+00:10:05,280 --> 00:10:08,280
+maybe we wouldn't have been able to stand by their abilities.
+
+112
+00:10:08,280 --> 00:10:13,260
+But that's what I'm describing right now.
+
+113
+00:10:13,260 --> 00:10:16,260
+So our mission is, first of all, to give the screening test in a way that is accessible,
+
+114
+00:10:16,260 --> 00:10:18,260
+and every child can come to the United States of America.
+
+115
+00:10:18,260 --> 00:10:21,260
+And I will share with you that already today, thousands of children have come to the United States of America.
+
+116
+00:10:21,260 --> 00:10:27,260
+Today's eye contact, when I reached out to you at the beginning of 2022,
+
+117
+00:10:27,260 --> 00:10:31,260
+it was a clear dream that we would be able to use a short video to say something about autism.
+
+118
+00:10:31,260 --> 00:10:35,260
+Today, dozens and hundreds of doctors in the United States of America are using it.
+
+119
+00:10:35,260 --> 00:10:44,410
+Children come to the doctor's office for a checkup, and the eye contact therapy is growing in the United States.
+
+120
+00:10:44,410 --> 00:10:50,410
+We continue, according to our regulatory framework, we are now in the process of approval, and we will continue to act according to an auditory aid.
+
+121
+00:10:50,410 --> 00:10:54,410
+I am not removing the human genome from the auditory part, but I will not elaborate on that right now.
+
+122
+00:10:54,410 --> 00:11:04,410
+But our goal is to do a few things. One is to find who the child needs to be implanted, find him at the right time, and assign him to the right genes.
+
+123
+00:11:04,410 --> 00:11:15,410
+And in this process, I have to say which child is likely to be diagnosed as autistic and which is not,
+
+124
+00:11:15,410 --> 00:11:19,410
+so that the score will not be determined by children who will not actually be diagnosed,
+
+125
+00:11:19,410 --> 00:11:22,410
+and can enjoy other treatments when they need other treatments.
+
+126
+00:11:22,410 --> 00:11:27,710
+And to guide the parents to the process.
+
+127
+00:11:27,710 --> 00:11:30,710
+When we deal with ourselves, we focus exactly on this.
+
+128
+00:11:30,710 --> 00:11:34,710
+First of all, is the early assessment of more relevant children
+
+129
+00:11:34,710 --> 00:11:40,110
+who can enjoy the advanced culture and reach a higher level of life in the future.
+
+130
+00:11:41,710 --> 00:11:43,910
+And to bring down the children who are irrelevant.
+
+131
+00:11:43,910 --> 00:11:48,310
+They may need to see someone else, but they don't need autism right now.
+
+132
+00:11:49,310 --> 00:11:52,710
+But beyond that, we also look at the family, and we ask,
+
+133
+00:11:52,710 --> 00:11:57,110
+did the family, when they received the news from the children's doctor that there is an issue with the child,
+
+134
+00:11:57,110 --> 00:11:58,910
+did they understand the situation?
+
+135
+00:11:58,910 --> 00:12:00,910
+Do they know what they need to do now?
+
+136
+00:12:00,910 --> 00:12:10,910
+And whether the time, from the moment they heard it from their pediatrician, until they arrived at the examination and started treatment, whether this time will be shortened or not,
+
+137
+00:12:10,910 --> 00:12:18,910
+these are the characteristics that we have put to ourselves in order to know whether we really, apart from the part of the game, are able to make a real impact in this world.
+
+138
+00:12:18,910 --> 00:12:23,900
+So, I will conclude.
+
+139
+00:12:23,900 --> 00:12:27,900
+The purpose of eye contact is to give a tool that can run.
+
+140
+00:12:27,900 --> 00:12:32,620
+to run to every child doctor, in a hospital, in a nursing home, in Nebraska,
+
+141
+00:12:33,340 --> 00:12:35,820
+to treat the children and find the right children,
+
+142
+00:12:35,980 --> 00:12:41,180
+today, as a tool that doesn't say if the child is diagnosed as on the chain,
+
+143
+00:12:41,260 --> 00:12:46,700
+but which child can benefit from the early intervention and early education,
+
+144
+00:12:48,340 --> 00:12:52,460
+and which child needs to talk to the parents for a few more minutes
+
+145
+00:12:52,540 --> 00:12:55,620
+so that we can understand the situation and how to communicate the situation to the parents,
+
+146
+00:12:55,620 --> 00:13:06,620
+In order to see if this process will be repeated, the child will pass from the first patient to diagnosis, treatment and a better future life.
+
+147
+00:13:06,620 --> 00:13:09,620
+With that, I will end. I would like to say thank you to my partners,
+
+148
+00:13:09,620 --> 00:13:12,620
+Beka, who is sitting here, the person who manages us in a general way,
+
+149
+00:13:12,620 --> 00:13:19,620
+and manages our clinical operations and the work with the clinics,
+
+150
+00:13:19,620 --> 00:13:30,620
+and of course my partner, Chovav, a mathematical genius, every moment beside him makes you smile, and he leads the way of our R&D.
+
+151
+00:13:30,620 --> 00:13:32,620
+Thank you.
+

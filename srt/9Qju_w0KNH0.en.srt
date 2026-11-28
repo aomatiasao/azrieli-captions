@@ -1,0 +1,2504 @@
+1
+00:00:00,000 --> 00:00:29,980
+Okay, awesome. So it's a great pleasure to introduce Professor Bishma Chakrabarti. He's a professor of neuroscience and mental health, and he's the research director of the Autism Center, sorry, at Reading University. Notice I said they're properly reading and not reading. Very proud of that. And over the years, Bishma has worked on many areas of autism. He actually even wrote one of the first papers.
+
+2
+00:00:30,000 --> 00:00:35,040
+on cannabinoid receptors, I remember that had a lot of influence on me and has worked with
+
+3
+00:00:35,040 --> 00:00:38,500
+neuroimaging and eye tracking and many different behavioral techniques.
+
+4
+00:00:40,840 --> 00:00:46,300
+And his more recent work, which I think is particularly beautiful, is taking the research from
+
+5
+00:00:46,300 --> 00:00:53,280
+the lab out into the community, in this case studying social reward and social cognition and
+
+6
+00:00:53,280 --> 00:00:54,840
+other aspects of importance.
+
+7
+00:00:55,080 --> 00:00:58,600
+So, Bishma, thank you so much for coming and come tell us about your work.
+
+8
+00:01:00,000 --> 00:01:13,340
+Thank you so much, Ilan, and good morning to all of you.
+
+9
+00:01:14,340 --> 00:01:16,520
+It's a real honor to be here.
+
+10
+00:01:16,660 --> 00:01:23,160
+I mean, this is a fantastic series that Ilan and the rest of you have started over the years.
+
+11
+00:01:23,160 --> 00:01:30,540
+And this is very much a kind of dream project to emulate when I work in India.
+
+12
+00:01:31,180 --> 00:01:36,960
+One of the groups that I'm associated with is a similar organization,
+
+13
+00:01:37,140 --> 00:01:38,500
+called the India Autism Center.
+
+14
+00:01:38,500 --> 00:01:44,220
+And one of the models for that enterprise
+
+15
+00:01:44,220 --> 00:01:46,720
+is essentially the Israeli Center.
+
+16
+00:01:46,720 --> 00:01:50,700
+So this is a real honor for me to be able to share
+
+17
+00:01:50,700 --> 00:01:57,560
+some of our work over the last decade or so in this space.
+
+18
+00:01:57,560 --> 00:02:02,920
+And while this is an academic talk,
+
+19
+00:02:02,920 --> 00:02:06,600
+it is not just the academic aspect of the journey
+
+20
+00:02:06,600 --> 00:02:07,900
+that I'm going to talk about.
+
+21
+00:02:07,900 --> 00:02:10,780
+It's also a personal journey for me.
+
+22
+00:02:10,780 --> 00:02:13,840
+So I'm going to talk about what the work is,
+
+23
+00:02:13,840 --> 00:02:17,360
+but also I'm going to talk about why did I do this work?
+
+24
+00:02:17,360 --> 00:02:20,720
+Or how did I come to do this work?
+
+25
+00:02:20,720 --> 00:02:22,300
+The talk has two parts.
+
+26
+00:02:22,300 --> 00:02:25,840
+The first part is going to focus on the work
+
+27
+00:02:25,840 --> 00:02:29,320
+that we have done primarily in the lab.
+
+28
+00:02:29,320 --> 00:02:34,020
+And the second part, as Ilan mentioned,
+
+29
+00:02:34,020 --> 00:02:36,580
+will be work that we have done outside
+
+30
+00:02:36,600 --> 00:02:46,920
+the lab, mostly in India. The first things first, this is the theoretical model from which we approach
+
+31
+00:02:46,920 --> 00:02:58,120
+autism. This is an autism expert audience. The model that we approach autism with is we view it
+
+32
+00:02:58,120 --> 00:03:06,360
+through a lens of overlapping continuous distributions of different phenotypic dimensions. So,
+
+33
+00:03:06,600 --> 00:03:15,680
+Rather than view it as two or multiple different categories with very strict boundaries,
+
+34
+00:03:15,680 --> 00:03:23,800
+we treat it as, so for simplicity, I've just drawn Gaussian curves here, simple bell-shaped curves,
+
+35
+00:03:24,480 --> 00:03:30,320
+one of which could capture the variability in social and communicative abilities.
+
+36
+00:03:30,320 --> 00:03:39,180
+the another similar distribution would be capturing the distribution in repetitive behavior and restricted range of interest,
+
+37
+00:03:39,360 --> 00:03:42,720
+then there would be similar curves for sensory and motor.
+
+38
+00:03:43,500 --> 00:03:52,080
+The principle or the assumption is that these abilities are distributed continuously through the general population,
+
+39
+00:03:52,640 --> 00:04:00,300
+and only if challenges in these abilities, day-to-day living challenges,
+
+40
+00:04:00,320 --> 00:04:08,580
+due to being in a specific section of this distribution becomes a problem, then people go and seek a diagnosis.
+
+41
+00:04:09,260 --> 00:04:21,000
+So what we call as the diagnosed end of the autism spectrum represents an extreme end of some of these overlapping distributions.
+
+42
+00:04:22,240 --> 00:04:30,040
+This is the theoretical model from which we approach it, and you would see this theory pervade.
+
+43
+00:04:30,320 --> 00:04:34,040
+across all the work that we are talking about.
+
+44
+00:04:34,200 --> 00:04:40,560
+We are always using this dimensional framework to look at, look at autism.
+
+45
+00:04:41,620 --> 00:04:49,320
+Now, the dimension of particular interest to me has always been the social communicative dimension.
+
+46
+00:04:50,320 --> 00:04:57,420
+Autism is particularly influenced by this dimension,
+
+47
+00:04:57,420 --> 00:05:08,620
+and one of the most clear hallmarks of autism has been some of the challenges that many autistic people face with regard to social and communicative behavior.
+
+48
+00:05:09,400 --> 00:05:26,100
+Now, at the point when I started this work, I had just finished my PhD looking at empathy, and that was kind of the primary model or the main model at that point.
+
+49
+00:05:26,100 --> 00:05:32,160
+The logic was quite simple that many autistic people have challenges in recognizing and
+
+50
+00:05:32,160 --> 00:05:38,100
+responding appropriately to emotions and other mental states, and that was due to the fact that
+
+51
+00:05:38,100 --> 00:05:42,260
+many autistic people had differences in empathy.
+
+52
+00:05:43,520 --> 00:05:50,640
+And that seemed pretty okay till it did not.
+
+53
+00:05:50,640 --> 00:06:07,660
+and then one of the things that came up in the early 2010s was a model which then became termed the
+
+54
+00:06:07,660 --> 00:06:13,920
+social motivation model and there was another version of it called social reward sensitivity
+
+55
+00:06:13,920 --> 00:06:20,620
+model but the logic went something like this that the empathy differences are really
+
+56
+00:06:20,640 --> 00:06:27,640
+a byproduct of differences in social reward sensitivity.
+
+57
+00:06:27,640 --> 00:06:34,640
+The logic is that if a child from very early on in life
+
+58
+00:06:34,640 --> 00:06:37,640
+has a reduced preference for social rewards,
+
+59
+00:06:37,640 --> 00:06:40,640
+they will not attend to social stimuli.
+
+60
+00:06:40,640 --> 00:06:42,640
+If they don't attend to social stimuli,
+
+61
+00:06:42,640 --> 00:06:45,640
+they will not learn from social cues,
+
+62
+00:06:45,640 --> 00:06:48,640
+and accordingly they will find it difficult to recognize
+
+63
+00:06:48,640 --> 00:06:50,800
+to recognize and respond appropriately
+
+64
+00:06:50,800 --> 00:06:52,960
+to other people's emotions and mental states.
+
+65
+00:06:52,960 --> 00:06:55,720
+So the empathy difference that we are talking about
+
+66
+00:06:55,720 --> 00:06:59,800
+were we were thinking that that was the primary source
+
+67
+00:06:59,800 --> 00:07:03,740
+of differences, primary source of the challenges
+
+68
+00:07:03,740 --> 00:07:05,600
+in social behavior.
+
+69
+00:07:05,600 --> 00:07:10,900
+That's really a byproduct of social reward sensitivity.
+
+70
+00:07:10,900 --> 00:07:17,740
+This model was popularized by Jerry Dawson and others.
+
+71
+00:07:17,740 --> 00:07:39,580
+But if we look back in the literature, John Richard and several others in late 70s have talked about this lack of social interest being the driving force for many autistic social behavioral issues.
+
+72
+00:07:39,580 --> 00:07:47,720
+Now, I became interested in this because I was fresh out of my PhD and I started thinking.
+
+73
+00:07:47,740 --> 00:07:51,400
+thinking that empathy is the answer to everything.
+
+74
+00:07:51,400 --> 00:07:54,720
+And then I realized, well, OK, if social reward
+
+75
+00:07:54,720 --> 00:07:58,480
+is the kind of real driving force behind the empathy
+
+76
+00:07:58,480 --> 00:08:02,020
+differences, then I should try and measure
+
+77
+00:08:02,020 --> 00:08:03,860
+social reward response.
+
+78
+00:08:03,860 --> 00:08:08,060
+At that point, the primary paradigm that was used,
+
+79
+00:08:08,060 --> 00:08:10,700
+and it's still kind of the ruling paradigm
+
+80
+00:08:10,700 --> 00:08:16,780
+for measuring social reward sensitivity, was a very simple,
+
+81
+00:08:16,780 --> 00:08:19,460
+preferential looking task.
+
+82
+00:08:19,460 --> 00:08:22,520
+A lot of this work was done by Karen Pierce and others.
+
+83
+00:08:22,520 --> 00:08:27,740
+Sorry, it's cutting out the names of the authors in the slides.
+
+84
+00:08:27,740 --> 00:08:33,400
+But Karen Pierce and others have shown that if you present
+
+85
+00:08:33,400 --> 00:08:38,200
+just one of these pairs, where a child is doing
+
+86
+00:08:38,200 --> 00:08:42,860
+some kind of yoga postures, or you have dynamic geometric images.
+
+87
+00:08:42,860 --> 00:08:46,280
+And if you present these videos side by side,
+
+88
+00:08:46,280 --> 00:08:50,720
+and present it to autistic children
+
+89
+00:08:50,720 --> 00:08:53,100
+and non-autistic children,
+
+90
+00:08:53,100 --> 00:08:55,860
+then autistic children generally tend
+
+91
+00:08:55,860 --> 00:08:59,960
+to look longer at these dynamic geometric images
+
+92
+00:08:59,960 --> 00:09:02,780
+than the humans.
+
+93
+00:09:02,780 --> 00:09:05,280
+And she had shown, and her group had shown,
+
+94
+00:09:05,280 --> 00:09:08,240
+that there are quite significant differences
+
+95
+00:09:08,240 --> 00:09:11,960
+between in looking time between autistic
+
+96
+00:09:11,960 --> 00:09:13,980
+and non-autistic groups.
+
+97
+00:09:13,980 --> 00:09:16,260
+But when we started looking,
+
+98
+00:09:16,280 --> 00:09:22,760
+into these videos ourselves, we realize that these videos do not just change, do not just
+
+99
+00:09:22,760 --> 00:09:28,940
+differ in the content. So it's not just that there is a human here and there is some dynamic
+
+100
+00:09:28,940 --> 00:09:41,140
+geometric images here. These differ in motion. These differ in contrast, in luminosity. So a lot
+
+101
+00:09:41,140 --> 00:09:46,260
+of visual parameters, simple stimulus parameters that are different.
+
+102
+00:09:46,280 --> 00:09:48,840
+between these images, these videos.
+
+103
+00:09:49,720 --> 00:09:56,120
+So we thought, well, maybe the differences, what if, for example,
+
+104
+00:09:56,280 --> 00:09:58,820
+I mean, just to kind of illustrate the point a bit more,
+
+105
+00:09:59,420 --> 00:10:04,820
+what if autistic children actually just like low-contrast images more than high-contrast
+
+106
+00:10:04,820 --> 00:10:05,160
+images?
+
+107
+00:10:05,800 --> 00:10:13,780
+So to rule out all of those kind of explanations based on low-level stimulus parameters,
+
+108
+00:10:13,780 --> 00:10:21,780
+we created a series of images of social and non-social rewards,
+
+109
+00:10:22,080 --> 00:10:27,480
+which were matched on all of these parameters.
+
+110
+00:10:28,100 --> 00:10:32,900
+So it was matched on global contrast, local contrast,
+
+111
+00:10:32,900 --> 00:10:37,380
+and something called the coxaliency,
+
+112
+00:10:37,640 --> 00:10:42,220
+which is based on 17 different low-level stimulus parameters,
+
+113
+00:10:42,220 --> 00:10:52,080
+all combined and we made image pairs based on matching all of these plus we matched self-rated
+
+114
+00:10:52,080 --> 00:10:59,540
+arousal and self-rated valence so these were all as well matched as possible just to just to be
+
+115
+00:10:59,540 --> 00:11:05,740
+kind of clear about this these are example images these are not from the real stimulus set so
+
+116
+00:11:05,740 --> 00:11:11,280
+this is just to illustrate that we have a social reward and a non-social reward side by side
+
+117
+00:11:11,280 --> 00:11:20,440
+And just even after matching these pairs of social and non-social rewards on all possible
+
+118
+00:11:20,440 --> 00:11:30,960
+low-level visual stimulus parameters, we then created a scrambled version of these same images,
+
+119
+00:11:31,360 --> 00:11:37,420
+the same pairs, just to make sure that the low-level stimulus parameters were not driving
+
+120
+00:11:37,420 --> 00:11:44,060
+any change that we observe, any difference that we observe between the groups. So the primary
+
+121
+00:11:44,060 --> 00:11:54,380
+aim of this work was really to test whether the reduced social reward sensitivity that's been
+
+122
+00:11:54,380 --> 00:12:02,840
+claimed from the video-based studies, whether that really holds true when you match the stimuli
+
+123
+00:12:02,840 --> 00:12:06,300
+for as many social, as many visual parameters as possible.
+
+124
+00:12:06,300 --> 00:12:10,980
+And the short answer is the difference still holds true.
+
+125
+00:12:11,100 --> 00:12:14,840
+This was done in autistic and non-autistic adults.
+
+126
+00:12:15,400 --> 00:12:18,480
+The autistic adults do not really discriminate.
+
+127
+00:12:19,060 --> 00:12:24,380
+There is no significant difference between social and non-social images in how much time they look at it.
+
+128
+00:12:24,460 --> 00:12:32,680
+This is measured using an eye tracker, whereas for non-autistic adults, they look longer at the social compared to the non-social image.
+
+129
+00:12:32,680 --> 00:12:54,640
+There is nothing particularly surprising, but reassuring that the differences that Karen Pierce's group observed in children with stimuli that are not matched for low-level stimulus parameters, that result still holds true once you account for all stimulus, at least as many stimulus parameters as possible.
+
+130
+00:12:54,640 --> 00:13:03,200
+And you do not see, I don't show that data here, but when you look at the pattern of data with scrambled images,
+
+131
+00:13:03,700 --> 00:13:13,560
+all of these bars are around the 50% mark, which basically means that people would look randomly at social and non-social stimuli if they're scrambled.
+
+132
+00:13:14,080 --> 00:13:17,520
+This group difference only comes when they're unscrambled.
+
+133
+00:13:18,120 --> 00:13:23,800
+There is another interesting insight that came from some of these studies.
+
+134
+00:13:23,800 --> 00:13:32,920
+which was that the group difference that we are talking about here,
+
+135
+00:13:33,560 --> 00:13:40,000
+that autistic adults are looking, preferring social stimuli,
+
+136
+00:13:40,440 --> 00:13:45,220
+not any more or less than non-social stimuli compared to the non-autistic adults.
+
+137
+00:13:45,220 --> 00:13:49,660
+This group difference is not there at all times.
+
+138
+00:13:50,460 --> 00:13:52,300
+This group difference emerges.
+
+139
+00:13:52,300 --> 00:13:59,000
+So here you see the same data now kind of as a continuum in time.
+
+140
+00:13:59,600 --> 00:14:05,000
+So time is on the x-axis, and you can see the bit which is on red here,
+
+141
+00:14:05,440 --> 00:14:08,300
+that is where the group difference becomes significant.
+
+142
+00:14:08,300 --> 00:14:11,960
+And now we have done it in three separate studies with three different cohorts.
+
+143
+00:14:12,140 --> 00:14:16,840
+It's always this, around the three-and-a-half second mark,
+
+144
+00:14:17,200 --> 00:14:19,900
+that's when the group difference starts becoming significant.
+
+145
+00:14:19,900 --> 00:14:36,820
+So initially, this is the autistic, on the y-axis, we are mapping proportion of gaze to social stimuli, and on the x-axis is time, and this is the autistic trace, this is the non-autistic trace.
+
+146
+00:14:37,360 --> 00:14:48,540
+Even though these traces look different, they are not significantly different, statistically significant, till around the three-and-a-half second mark, which is when they become statistically significant.
+
+147
+00:14:49,900 --> 00:14:58,320
+And we see that time and again that if one wants to measure social reward responsivity,
+
+148
+00:14:58,320 --> 00:15:04,680
+one can think about the mechanism of what exactly is driving this.
+
+149
+00:15:05,260 --> 00:15:10,560
+And there is an element of, when we think about reward processing,
+
+150
+00:15:10,780 --> 00:15:18,120
+there is an element of how much you like something and you tend to stick to looking at it
+
+151
+00:15:18,120 --> 00:15:20,400
+or sampling it even more.
+
+152
+00:15:20,840 --> 00:15:24,260
+It's that consummatory aspect of reward processing.
+
+153
+00:15:25,060 --> 00:15:29,480
+That seems to be different in autism.
+
+154
+00:15:30,140 --> 00:15:33,960
+The initial part, when you're just presented
+
+155
+00:15:33,960 --> 00:15:38,600
+with different rewarding stimuli to autistic or non-obstating individuals,
+
+156
+00:15:38,600 --> 00:15:40,700
+the initial part of dealing with stimuli
+
+157
+00:15:40,700 --> 00:15:46,340
+is often to deal with the early responses
+
+158
+00:15:46,340 --> 00:15:47,580
+to rewarding stimuli,
+
+159
+00:15:47,580 --> 00:15:52,060
+which might have an anticipatory component to it
+
+160
+00:15:52,060 --> 00:15:55,560
+and also just figuring out what is being presented.
+
+161
+00:15:55,680 --> 00:15:58,180
+But once you have figured out what is being presented,
+
+162
+00:15:58,700 --> 00:16:01,320
+whether you choose to stick to it
+
+163
+00:16:01,320 --> 00:16:03,360
+and keep going back to look at it,
+
+164
+00:16:03,700 --> 00:16:07,140
+that's where the difference seems to emerge.
+
+165
+00:16:08,800 --> 00:16:13,040
+Now, so one aspect, so there are two key messages
+
+166
+00:16:13,040 --> 00:16:14,180
+from this slide here.
+
+167
+00:16:14,180 --> 00:16:16,660
+One is that the difference,
+
+168
+00:16:17,580 --> 00:16:24,380
+difference that we see in social reward response is not explained by low-level stimulus
+
+169
+00:16:24,380 --> 00:16:31,180
+features, and the difference that we see in social reward response is not an instantaneous thing.
+
+170
+00:16:31,440 --> 00:16:38,580
+So, especially if we want to look at social reward responsivity paradigms, if you show these
+
+171
+00:16:38,580 --> 00:16:43,500
+pairs of images for less than three seconds, you are most likely going to conclude that
+
+172
+00:16:43,500 --> 00:16:47,540
+there is no difference in social reward response between autistic and non-autistic individuals.
+
+173
+00:16:47,580 --> 00:16:51,360
+So these are the two key messages from that first set of studies.
+
+174
+00:16:52,280 --> 00:16:58,900
+Again, the references are not visible here, but there are four papers now on this.
+
+175
+00:17:00,860 --> 00:17:06,100
+Then we took it one step further.
+
+176
+00:17:06,780 --> 00:17:12,200
+So so far, what we have been doing is what we called a preferential-looking paradigm,
+
+177
+00:17:12,200 --> 00:17:16,720
+where you present these images, pairs of images,
+
+178
+00:17:17,580 --> 00:17:23,520
+smiling face and chocolate, and you're asking people to look wherever they want to.
+
+179
+00:17:23,960 --> 00:17:25,020
+There is no task.
+
+180
+00:17:25,300 --> 00:17:30,640
+So it's literally keep looking wherever you want to, and we are recording how long they are
+
+181
+00:17:30,640 --> 00:17:31,940
+looking using an eye tracker.
+
+182
+00:17:33,040 --> 00:17:39,940
+But in this version of the paradigm, what we did was to ask people.
+
+183
+00:17:39,940 --> 00:17:46,920
+So so far, you could say that where people are looking is an indication of their
+
+184
+00:17:46,920 --> 00:17:53,820
+of their implicit preference, because we are not asking them to choose anything explicitly.
+
+185
+00:17:54,540 --> 00:18:02,760
+In this version, we added the explicit component. What we did was to say, well, okay, now you're
+
+186
+00:18:02,760 --> 00:18:09,580
+going to see these pairs of images coming up on screen, look wherever you want. After the trial
+
+187
+00:18:09,580 --> 00:18:16,800
+is over, then we asked them, which of the images did you like more? So we have just added one
+
+188
+00:18:16,800 --> 00:18:18,920
+explicit choice component to it.
+
+189
+00:18:20,240 --> 00:18:27,140
+And then we see whether the gaze-based preference, the implicit preference,
+
+190
+00:18:27,980 --> 00:18:32,800
+maps on to the explicit preference, which is what they say they like.
+
+191
+00:18:33,300 --> 00:18:36,900
+And that's where we see a very interesting decoupling.
+
+192
+00:18:37,980 --> 00:18:46,320
+Here, just focus on the red, actually, focus on the blue ones first.
+
+193
+00:18:46,800 --> 00:18:55,880
+the scrambled images. So what we see here, for the scrambled images, and what you see here
+
+194
+00:18:55,880 --> 00:19:06,520
+is autistic trait scores. This is binned by autistic trait scores. So people, so the bin that says
+
+195
+00:19:06,520 --> 00:19:13,720
+eight is the low autistic traits group. 17 is a slightly higher set of autistic traits and so
+
+196
+00:19:13,720 --> 00:19:19,780
+and so forth, and 45, most of the people in this bean also have a clinical diagnosis
+
+197
+00:19:19,780 --> 00:19:26,720
+of autism. But we wanted to see whether this decoupling that we are noticing, does it slowly
+
+198
+00:19:26,720 --> 00:19:34,820
+grow? And indeed, that's the interesting bit that comes in here. So if you focus on the blue
+
+199
+00:19:34,820 --> 00:19:39,820
+bits that's with just the scrambled images, so you can't tell which one is social or which one is
+
+200
+00:19:39,820 --> 00:19:47,520
+non-social. The blue curve, so on the y-axis, we have got gaze-based, sorry, the y-axis
+
+201
+00:19:47,520 --> 00:19:54,180
+is the probability of choosing social. That's the explicit choice. On the x-axis is the gaze-based
+
+202
+00:19:54,180 --> 00:20:00,240
+preference for the social stimuli. That's the implicit choice. Now, when we're talking about the
+
+203
+00:20:00,240 --> 00:20:04,900
+blue curve, which is where you can't really tell what is social and what is non-social, it's all
+
+204
+00:20:04,900 --> 00:20:08,880
+just hazy scrambled images, then the blue curve always goes through the blue curve, which is the blue curve,
+
+205
+00:20:08,880 --> 00:20:15,640
+goes through the origin, irrespective of the autistic trait group that the individuals
+
+206
+00:20:15,640 --> 00:20:24,080
+belong to, which means if the blue curve goes through the origin, it means that the gaze-based
+
+207
+00:20:24,080 --> 00:20:31,560
+preference and the explicit preference with the button press, they are tightly coupled.
+
+208
+00:20:32,000 --> 00:20:38,860
+So as you're increasing social preference from left to right, you choose social more and
+
+209
+00:20:38,880 --> 00:20:46,720
+more. But if you look at the red curve, the red curve, which is on the real images, where you can tell
+
+210
+00:20:46,720 --> 00:20:51,940
+social or non-social, the red curve for low autistic traits individuals, that goes through the
+
+211
+00:20:51,940 --> 00:20:59,020
+origin, which means that if you're low in autistic traits, if you choose, if you look longer at
+
+212
+00:20:59,020 --> 00:21:04,040
+the social images, you will choose the social image. That's a very tight coupling between
+
+213
+00:21:04,040 --> 00:21:07,200
+your implicit and your explicit preference.
+
+214
+00:21:07,200 --> 00:21:12,280
+Now keep looking as you go higher and higher in autistic rates.
+
+215
+00:21:12,640 --> 00:21:16,860
+You can see that the red curve is getting moving away from the origin
+
+216
+00:21:16,860 --> 00:21:23,760
+and it's getting more and more decoupled from the blue curve
+
+217
+00:21:23,760 --> 00:21:26,400
+and moving away from the origin,
+
+218
+00:21:26,400 --> 00:21:31,740
+which basically means that the proportional gaze,
+
+219
+00:21:31,920 --> 00:21:36,120
+so the implicit preference is no longer a very,
+
+220
+00:21:37,200 --> 00:21:43,900
+is not a direct predictor of the explicit choice anymore.
+
+221
+00:21:44,060 --> 00:21:47,000
+The explicit and implicit choices are more decoupled
+
+222
+00:21:47,000 --> 00:21:52,040
+as you move from low to high autistic crates.
+
+223
+00:21:53,060 --> 00:21:57,800
+So this is something that we have been thinking about a lot as well
+
+224
+00:21:57,800 --> 00:22:02,420
+because a lot of anecdotal reports from autistic individuals
+
+225
+00:22:02,420 --> 00:22:07,100
+would suggest that many of them are,
+
+226
+00:22:07,200 --> 00:22:13,380
+socially motivated. They would want the social connections. So how do we square that circle?
+
+227
+00:22:14,300 --> 00:22:21,980
+How do we make, I mean, you know, there are lots of these eye-tracking studies like the ones
+
+228
+00:22:21,980 --> 00:22:28,500
+that I just talked about, which show a clear difference between autistic and non-autistic
+
+229
+00:22:28,500 --> 00:22:36,220
+individuals in social preference. But when you ask people, they say, well, no, we are interested.
+
+230
+00:22:36,220 --> 00:22:45,100
+So this kind of data is kind of one way of one clue towards that,
+
+231
+00:22:45,180 --> 00:22:50,260
+that this decoupling between explicit preference and implicit preference
+
+232
+00:22:50,260 --> 00:22:56,220
+might, in that scene in autism and high autistic traits individuals,
+
+233
+00:22:56,920 --> 00:23:03,060
+might be driving some of this apparent discrepancy.
+
+234
+00:23:03,060 --> 00:23:06,200
+Now, so far, I've just been talking about,
+
+235
+00:23:06,220 --> 00:23:15,220
+studies where we have presented these social and non-social stimuli well above awareness.
+
+236
+00:23:15,220 --> 00:23:19,860
+These are presented for five, initially we were presenting them for six seconds, now we are
+
+237
+00:23:19,860 --> 00:23:24,220
+presenting them for five seconds because you get reliable group differences from around
+
+238
+00:23:24,220 --> 00:23:27,000
+the three, three and a half second mark.
+
+239
+00:23:27,000 --> 00:23:35,720
+But we took these same stimuli and now did something quite different.
+
+240
+00:23:35,720 --> 00:23:39,240
+We presented these stimuli below the level of awareness.
+
+241
+00:23:39,240 --> 00:23:43,280
+This is using a technique called continuous flash suppression.
+
+242
+00:23:43,280 --> 00:23:49,720
+Again, for those who might not be familiar with this technique, what it involves is presenting
+
+243
+00:23:49,720 --> 00:23:53,340
+stimuli to one eye.
+
+244
+00:23:53,340 --> 00:24:00,280
+So for example, to the right eye, you present to the right eye, say, a social stimulus
+
+245
+00:24:00,280 --> 00:24:05,700
+like this, and to the left eye simultaneously, you are presenting.
+
+246
+00:24:05,720 --> 00:24:11,720
+a pattern of flashing ellipses, high-contrast red,
+
+247
+00:24:12,220 --> 00:24:16,740
+high-contrast black-and-white ellipses flashing at about 10 herds.
+
+248
+00:24:17,300 --> 00:24:22,900
+The nature of the visual system is such that if you have a high-contrast pattern flashing
+
+249
+00:24:22,900 --> 00:24:27,680
+on one eye, then and a static image being displayed to the other eye,
+
+250
+00:24:28,160 --> 00:24:34,380
+then you will take some time to even register that something is presented to the right eye.
+
+251
+00:24:34,380 --> 00:24:40,460
+The visual system prioritizes this high-contrast flashing pattern.
+
+252
+00:24:41,560 --> 00:24:49,280
+And then after a point, after a little while of looking at it, you report, you start seeing something on the right eye,
+
+253
+00:24:49,520 --> 00:24:52,120
+and then you report saying that, yes, now I can see it.
+
+254
+00:24:52,860 --> 00:25:02,340
+So we did this paradigm with autistic and non-autistic adults, where we presented them with these flashing ellipses.
+
+255
+00:25:02,340 --> 00:25:06,900
+of course, we excluded individuals who had comorbid epilepsy,
+
+256
+00:25:07,520 --> 00:25:12,300
+but we presented to one eye, we had flashing ellipses,
+
+257
+00:25:12,400 --> 00:25:17,560
+to the other eye, we had a social or a non-social stimulus being displayed.
+
+258
+00:25:18,580 --> 00:25:24,240
+And people would have to indicate at what point do they detect something on the other eye.
+
+259
+00:25:24,720 --> 00:25:27,260
+Now, of course, this is all based on subjective report,
+
+260
+00:25:27,260 --> 00:25:31,160
+so one could say, well, okay, they might have just pressed.
+
+261
+00:25:31,160 --> 00:25:34,380
+people would just press the button to get through the experiment quicker.
+
+262
+00:25:34,880 --> 00:25:38,080
+So in order to make sure that that's not the case,
+
+263
+00:25:39,700 --> 00:25:44,200
+we always presented the stimulus in one of four quadrants.
+
+264
+00:25:44,580 --> 00:25:48,400
+So for here, it is presented on the top right.
+
+265
+00:25:49,020 --> 00:25:51,840
+So they would have to say, yes, I have detected something,
+
+266
+00:25:52,020 --> 00:25:55,940
+and then they'll have to report on where did you see it, which quadrant.
+
+267
+00:25:56,700 --> 00:26:00,580
+And that's how we will know that, yes, they are reporting on the right thing.
+
+268
+00:26:00,580 --> 00:26:02,920
+They don't have to say whether things are social or non-social.
+
+269
+00:26:04,140 --> 00:26:07,960
+And interestingly, what we find is that for non-autistic individuals,
+
+270
+00:26:08,960 --> 00:26:12,540
+they have a real advantage for social stimuli.
+
+271
+00:26:12,540 --> 00:26:18,040
+So they're detecting the social stimuli around the two and a half second mark
+
+272
+00:26:18,040 --> 00:26:23,440
+compared to a non-social stimuli, this is around 2.3 and this is around 2.6.
+
+273
+00:26:23,980 --> 00:26:30,340
+So for the non-social stimuli, it's taking slightly longer for them to detect.
+
+274
+00:26:30,580 --> 00:26:35,420
+Whereas autistic individuals do not show this advantage for social stimuli.
+
+275
+00:26:35,420 --> 00:26:44,020
+So they take about 3.5 seconds, 3.2 seconds, for detecting both social and non-social stimuli
+
+276
+00:26:44,020 --> 00:26:47,040
+to come out of suppression.
+
+277
+00:26:47,280 --> 00:26:50,880
+So, again, this is the time taken to detect these stimuli.
+
+278
+00:26:51,240 --> 00:26:52,780
+Now, of course, there are two things here.
+
+279
+00:26:52,880 --> 00:26:59,740
+One is the fact that non-autistics have this advantage in detecting social over non-social stimuli,
+
+280
+00:26:59,740 --> 00:27:12,100
+and there is a generalized kind of delay that's seen in the autistic group in reporting when they detect anything or not.
+
+281
+00:27:12,480 --> 00:27:14,800
+So that generalized delay could be one of two things.
+
+282
+00:27:14,920 --> 00:27:21,220
+One is many autistic individuals would only like to report on things once they're completely certain.
+
+283
+00:27:21,380 --> 00:27:28,340
+So the threshold that many autistic individuals employ for themselves is a higher threshold.
+
+284
+00:27:28,340 --> 00:27:30,460
+You want to be more certain before you report.
+
+285
+00:27:30,800 --> 00:27:37,380
+So that could be one of the reasons why this pattern of reaction times is seen.
+
+286
+00:27:37,380 --> 00:27:48,640
+It could also be that there is a general motor system delay in this autistic sample, which accounts for this.
+
+287
+00:27:48,740 --> 00:27:58,280
+But the particular interest to us is the lack of a social advantage that we see in non-autistic adults.
+
+288
+00:27:58,340 --> 00:28:02,520
+The social advantage that we see in
+
+289
+00:28:02,520 --> 00:28:07,000
+non-autistic adults is not seen in the autistic adults.
+
+290
+00:28:07,960 --> 00:28:12,400
+So these are all trying to measure social reward responsivity
+
+291
+00:28:12,400 --> 00:28:13,820
+using variety of techniques,
+
+292
+00:28:14,100 --> 00:28:17,500
+using measuring, looking time, and now measuring
+
+293
+00:28:17,500 --> 00:28:21,420
+how quickly do these stimuli release from suppression.
+
+294
+00:28:22,020 --> 00:28:28,320
+Then we took our first foray into digitalizing,
+
+295
+00:28:28,340 --> 00:28:30,120
+things. And this is
+
+296
+00:28:30,120 --> 00:28:32,220
+with my colleague and
+
+297
+00:28:32,220 --> 00:28:34,380
+collaborator, Liliana Ruta.
+
+298
+00:28:36,120 --> 00:28:36,440
+And
+
+299
+00:28:36,440 --> 00:28:38,340
+we were
+
+300
+00:28:38,340 --> 00:28:39,900
+looking at
+
+301
+00:28:39,900 --> 00:28:41,620
+very young children.
+
+302
+00:28:42,180 --> 00:28:44,320
+These were 14 to 42 month
+
+303
+00:28:44,320 --> 00:28:44,940
+old children.
+
+304
+00:28:46,400 --> 00:28:47,980
+And we
+
+305
+00:28:47,980 --> 00:28:50,080
+designed a simple game
+
+306
+00:28:50,080 --> 00:28:50,800
+for them.
+
+307
+00:28:51,800 --> 00:28:52,440
+Where
+
+308
+00:28:52,440 --> 00:28:54,160
+there are two buttons
+
+309
+00:28:54,160 --> 00:28:56,660
+that kind of run around,
+
+310
+00:28:57,260 --> 00:28:58,320
+dance around, and
+
+311
+00:28:58,340 --> 00:29:03,600
+And then if you press one button, you will get this social stimulus.
+
+312
+00:29:03,760 --> 00:29:08,000
+If you press another button, you get a non-social stimulus.
+
+313
+00:29:08,180 --> 00:29:16,080
+We chose a train in retrospect that was not a good choice, but effectively what we found
+
+314
+00:29:16,080 --> 00:29:23,020
+is that, and we had scrambled versions of the same images as well.
+
+315
+00:29:23,020 --> 00:29:27,520
+What we found is that for scrambled, if you had scrambled versions of these images,
+
+316
+00:29:28,080 --> 00:29:33,680
+then which button you press did not really differ between autistic and non-autistic toddlers.
+
+317
+00:29:34,280 --> 00:29:44,140
+Whereas if you, for the non-scrambled images, autistic toddlers pressed the button linked to the social stimulus
+
+318
+00:29:44,140 --> 00:29:46,780
+less than non-autistic toddlers.
+
+319
+00:29:46,780 --> 00:29:56,260
+Now, this experiment, again, for those of you who are interested in this area, might recognize this experiment from the 1990s.
+
+320
+00:29:56,260 --> 00:30:14,160
+This is a version of this experiment was done by Amy Klin in early 90s, where he had toys where you pressed one button to get a social sound and another button to get a non-social sound.
+
+321
+00:30:14,160 --> 00:30:17,820
+and he gave those real toys to autistic children's homes.
+
+322
+00:30:18,180 --> 00:30:23,560
+This is very much inspired by that work to say
+
+323
+00:30:23,560 --> 00:30:27,600
+it's just a more kind of more recent variety of it
+
+324
+00:30:27,600 --> 00:30:30,100
+where you press one button to see a social
+
+325
+00:30:30,100 --> 00:30:33,300
+and another button to see a non-social image.
+
+326
+00:30:34,400 --> 00:30:39,680
+Now, finally, while all of this was going on,
+
+327
+00:30:39,760 --> 00:30:44,020
+so we are always trying to develop new ways to measure
+
+328
+00:30:44,020 --> 00:30:49,100
+social reward response and then looking at it implicitly, explicitly,
+
+329
+00:30:49,500 --> 00:30:51,000
+below awareness and so and so forth.
+
+330
+00:30:51,560 --> 00:31:02,220
+This was the metanalysis that we did on about 6,000 participants looking at all kinds
+
+331
+00:31:02,220 --> 00:31:08,440
+of paradigms that have been used to measure social reward responsivity, and we find that
+
+332
+00:31:08,440 --> 00:31:11,120
+there are basically two classes of paradigms.
+
+333
+00:31:11,120 --> 00:31:15,520
+One is, sorry, the bottom of the slide is cutting off,
+
+334
+00:31:16,320 --> 00:31:20,300
+but one of this is called Seeking,
+
+335
+00:31:20,720 --> 00:31:26,160
+which is where you press a button to get a social stimulus,
+
+336
+00:31:26,360 --> 00:31:27,280
+or you do something.
+
+337
+00:31:27,380 --> 00:31:30,460
+There is an instrumental response to getting the social stimulus,
+
+338
+00:31:30,940 --> 00:31:34,180
+and then there is another class of paradigms called attending,
+
+339
+00:31:34,360 --> 00:31:36,660
+which is this preferential-looking type paradigms
+
+340
+00:31:36,660 --> 00:31:39,400
+where you're presented with social and non-social stimuli,
+
+341
+00:31:39,560 --> 00:31:40,720
+and you were just looking at it.
+
+342
+00:31:41,120 --> 00:31:45,780
+And we find that there's very significant strong evidence
+
+343
+00:31:45,780 --> 00:31:50,660
+for group differences between autistic and non-autistic individuals,
+
+344
+00:31:50,660 --> 00:31:53,820
+particularly for attending type paradigms.
+
+345
+00:31:53,820 --> 00:31:55,660
+So the effect size is bigger.
+
+346
+00:31:55,660 --> 00:31:57,960
+The effect size is still significant for seeking,
+
+347
+00:31:57,960 --> 00:31:59,420
+but it is smaller.
+
+348
+00:31:59,420 --> 00:32:03,320
+And here we find various moderators
+
+349
+00:32:03,320 --> 00:32:06,220
+of that group difference effect size.
+
+350
+00:32:06,220 --> 00:32:10,420
+There's only one that I'm going to mention here,
+
+351
+00:32:10,420 --> 00:32:13,500
+which is that if the stimuli are interacting,
+
+352
+00:32:13,740 --> 00:32:15,700
+if the presented stimuli,
+
+353
+00:32:15,780 --> 00:32:19,600
+if the social stimuli are interacting between themselves,
+
+354
+00:32:20,000 --> 00:32:24,140
+then that is often associated with much larger group difference
+
+355
+00:32:24,140 --> 00:32:31,920
+than other paradigms where there is no interaction,
+
+356
+00:32:31,920 --> 00:32:35,720
+or if the interaction is,
+
+357
+00:32:36,100 --> 00:32:39,340
+if the person on the screen is trying to speak to,
+
+358
+00:32:40,420 --> 00:32:42,820
+trying to speak to the participant themselves.
+
+359
+00:32:43,020 --> 00:32:48,740
+So these various moderators really try and pick up
+
+360
+00:32:48,740 --> 00:32:53,080
+which are the factors that often drive these group differences
+
+361
+00:32:53,080 --> 00:32:56,000
+that we are seeing in these large-scale meta-analysis.
+
+362
+00:32:57,020 --> 00:33:02,380
+So this brings me to the close of the first section,
+
+363
+00:33:02,580 --> 00:33:04,320
+of the lab-based section of the talk.
+
+364
+00:33:05,340 --> 00:33:09,900
+These are some of the very straightforward
+
+365
+00:33:09,900 --> 00:33:15,800
+and a quick summary of it, which is that we do see evidence for reduced social reward
+
+366
+00:33:15,800 --> 00:33:21,960
+responsibility in autism, which is not driven by low-level stimulus features, and the group
+
+367
+00:33:21,960 --> 00:33:28,400
+differences grow with trial time. These are observed even when stimuli are presented below
+
+368
+00:33:28,400 --> 00:33:35,240
+awareness. The big caveat is all of these findings are based on lab-based studies. They do not
+
+369
+00:33:35,240 --> 00:33:44,640
+often line up with some of the anecdotal work reports that suggest social interest and social
+
+370
+00:33:44,640 --> 00:33:50,480
+motivation in autistic individuals. And to that end, I presented some data that suggests
+
+371
+00:33:50,480 --> 00:33:59,060
+some degree of decoupling between explicit and implicit social preference in autistic
+
+372
+00:33:59,060 --> 00:34:11,740
+individuals. Now, here, before I go to the next slide, I'll just do a, this is a hat tip to my
+
+373
+00:34:11,740 --> 00:34:24,380
+previous work. I've just used smiling faces, but all smiles are not equal. And in a previous
+
+374
+00:34:24,380 --> 00:34:30,580
+line of work, which I'm not going to talk about because that's a separate talk, we look
+
+375
+00:34:30,580 --> 00:34:40,380
+at how smiles from rewarding individuals versus smiles from non-rewarding individuals can impact
+
+376
+00:34:40,380 --> 00:34:48,560
+upon empathic processes differently. So we go beyond social reward and we take it from social
+
+377
+00:34:48,560 --> 00:34:54,360
+rewards to empathy, that side of the link. But this is just, this is more
+
+378
+00:34:54,380 --> 00:34:59,900
+of a teaser before I move away from the lab-based work to outside the lab.
+
+379
+00:35:01,020 --> 00:35:07,680
+So this is where it also gets personal, because I have been, and I am very much a lab-based
+
+380
+00:35:07,680 --> 00:35:14,460
+researcher, but every time I would go to a conference, I would often face questions on,
+
+381
+00:35:15,420 --> 00:35:21,140
+so where are you from? It's like, okay, I'm from India, and so how many people in India have
+
+382
+00:35:21,140 --> 00:35:29,180
+autism and we would just kind of try and talk about some figures from studies done in the
+
+383
+00:35:29,180 --> 00:35:36,520
+UK and USA. And because India did not have a single study, prevalent study of autism
+
+384
+00:35:36,520 --> 00:35:45,420
+till we started working on it, basically. So 20, this is, this was a situation till around
+
+385
+00:35:45,420 --> 00:35:51,120
+2012, 2013. And there are lots of kind of kind of
+
+386
+00:35:51,140 --> 00:35:54,920
+gaps and challenges in autism research in India.
+
+387
+00:35:54,920 --> 00:35:57,160
+And the primary one was the detection gap,
+
+388
+00:35:57,160 --> 00:36:05,440
+because often these tools that are used for assessing
+
+389
+00:36:05,440 --> 00:36:07,800
+and detecting autism, they were not available
+
+390
+00:36:07,800 --> 00:36:09,840
+in local settings.
+
+391
+00:36:09,840 --> 00:36:13,140
+Clinical expertise is also kind of concentrated only
+
+392
+00:36:13,140 --> 00:36:16,200
+in urban areas, plus a huge variability
+
+393
+00:36:16,200 --> 00:36:18,760
+in culture, language, and all of that.
+
+394
+00:36:18,760 --> 00:36:21,120
+So, now,
+
+395
+00:36:21,140 --> 00:36:29,760
+Now, this kind of created attention within me that, you know, I'm trying to get more and more
+
+396
+00:36:29,760 --> 00:36:35,400
+into social reward responsivity and how best to measure it using different paradigms.
+
+397
+00:36:35,680 --> 00:36:41,060
+And yet the primary kind of questions I face at conferences is that how many people in India
+
+398
+00:36:41,060 --> 00:36:43,300
+have autism and I say, well, we don't know actually.
+
+399
+00:36:43,820 --> 00:36:50,900
+So what I did was, you know, what every fool will do is to jump into things that you don't know.
+
+400
+00:36:51,140 --> 00:37:01,940
+So I started translating and validating the screening diagnostic and task measures of autism in a couple of Indian languages.
+
+401
+00:37:02,340 --> 00:37:05,200
+This became like a research program of its own.
+
+402
+00:37:05,720 --> 00:37:09,220
+Then some of you will recognize these abbreviations.
+
+403
+00:37:09,220 --> 00:37:21,120
+These are standard autism assessment and diagnostic tools that we translated and validated in India.
+
+404
+00:37:21,140 --> 00:37:30,200
+and then we use these tools to generate the first prevalence estimate of autism
+
+405
+00:37:30,200 --> 00:37:34,420
+in 12,000 school children in India.
+
+406
+00:37:34,420 --> 00:37:40,820
+So this is from 11,849 to be more specific.
+
+407
+00:37:41,640 --> 00:37:51,000
+So we found that the prevalence was around 0.26%, which is one-fourth of the 1%
+
+408
+00:37:51,000 --> 00:38:02,380
+mark that is more universal. But one of the big kind of issues with our study design was that
+
+409
+00:38:02,380 --> 00:38:10,240
+we had a school-based design. So if children were not going to schools, we would not pick
+
+410
+00:38:10,240 --> 00:38:19,420
+them up. And many, very often, in India, the more profoundly autistic children would often be
+
+411
+00:38:19,420 --> 00:38:25,380
+staying at home. So when we wrote the paper, we said our estimate is possibly the lower
+
+412
+00:38:25,380 --> 00:38:32,720
+bound of the true estimate rather than. Now, this whole enterprise took us a large amount of time
+
+413
+00:38:32,720 --> 00:38:42,560
+and resources, and it had individuals, clinical psychologists with paper and pencil tools going
+
+414
+00:38:42,560 --> 00:38:49,120
+from school to school over years and doing all of these various assessments. That does not scale
+
+415
+00:38:49,120 --> 00:38:57,280
+well so we decided to move beyond paper and pencil using our using a digital
+
+416
+00:38:57,280 --> 00:39:05,300
+platform which we called start the it stands for screening tools for
+
+417
+00:39:05,300 --> 00:39:10,780
+autism risk using technology in retrospect I would not have chosen the word
+
+418
+00:39:10,780 --> 00:39:15,580
+risk but you know now now we know better it was a collaboration with a whole
+
+419
+00:39:15,580 --> 00:39:19,100
+bunch of people from across the globe the
+
+420
+00:39:19,120 --> 00:39:25,400
+The main idea was to develop a mobile, modular, open source platform for early assessment
+
+421
+00:39:25,400 --> 00:39:32,620
+of autism likelihood by non-specialist health workers in low resource settings.
+
+422
+00:39:32,620 --> 00:39:38,000
+So for start, what we had was questionnaire measures, like the ones that I already told
+
+423
+00:39:38,000 --> 00:39:42,800
+you that we translated and validated, so we had a few questionnaire measures.
+
+424
+00:39:42,800 --> 00:39:49,100
+But, and here is where the lab influences the field work, we also had tasks.
+
+425
+00:39:49,120 --> 00:39:55,840
+measures. And task measures, we included measures of social reward responsivity. This is using
+
+426
+00:39:55,840 --> 00:40:03,220
+a very similar preferential looking task, as well as the button task, the one where you press
+
+427
+00:40:03,220 --> 00:40:08,440
+one button to see the social and another button to see the non-social. We also had measures
+
+428
+00:40:08,440 --> 00:40:15,660
+of other potential dimensions of autism, which capture sensory interest, as well as visual
+
+429
+00:40:15,660 --> 00:40:19,100
+motor coordination. We had a final element, which
+
+430
+00:40:19,120 --> 00:40:27,120
+which captured the free play between parent and child.
+
+431
+00:40:27,120 --> 00:40:39,120
+In the next slide, I'm going to show you the very short video clipping on the video that we used for showing our parents in India.
+
+432
+00:40:39,120 --> 00:40:48,240
+This study was done in India and you can see some of the real footage.
+
+433
+00:40:48,240 --> 00:40:58,520
+So this is a sensor interest.
+
+434
+00:40:58,520 --> 00:41:04,320
+sensor interest. This is a preferential looking task for social. This is an attention capture
+
+435
+00:41:04,320 --> 00:41:38,060
+task. This is a button press. It's a bubble popping task. This is the button task. So one of the
+
+436
+00:41:38,060 --> 00:41:46,340
+key innovations here was because standard eye tracker costs several thousand pounds, we were
+
+437
+00:41:46,340 --> 00:41:52,620
+using the front camera of the tablet to do the eye tracking. When we were presenting the social
+
+438
+00:41:52,620 --> 00:41:54,920
+and non-social videos side by side,
+
+439
+00:41:55,460 --> 00:41:57,000
+we were using,
+
+440
+00:41:57,640 --> 00:41:59,740
+we used the front camera to get the footage.
+
+441
+00:42:00,440 --> 00:42:02,300
+And so it starts from, again,
+
+442
+00:42:02,680 --> 00:42:04,820
+those of you are interested in this technology,
+
+443
+00:42:04,820 --> 00:42:07,840
+it uses, so we thought, well,
+
+444
+00:42:08,000 --> 00:42:10,000
+MIT had just released an algorithm
+
+445
+00:42:10,000 --> 00:42:14,260
+called gaze capture and that dead tablet-based,
+
+446
+00:42:15,180 --> 00:42:17,440
+tablet-based eye tracking.
+
+447
+00:42:17,960 --> 00:42:22,600
+But the model that was trained in that algorithm,
+
+448
+00:42:22,620 --> 00:42:31,780
+that was trained in perfect lighting conditions with an iPad, with white faces in like very laboratory settings.
+
+449
+00:42:32,020 --> 00:42:37,060
+Moment we took it to the field in India with like there's a big blazing sun behind you,
+
+450
+00:42:37,360 --> 00:42:42,460
+plus there are several people on the screen sometimes, and the quality of the hardware is not that great.
+
+451
+00:42:42,780 --> 00:42:44,640
+The algorithm doesn't work.
+
+452
+00:42:44,640 --> 00:42:52,340
+So you had to retrain the entire algorithm using field data and labeling.
+
+453
+00:42:52,620 --> 00:42:55,720
+We went through a whole series of processes.
+
+454
+00:42:56,220 --> 00:42:58,960
+This is with my collaborator, Sharath Chandran,
+
+455
+00:42:59,140 --> 00:43:01,760
+in Indian Institute of Technology, Bombay.
+
+456
+00:43:02,640 --> 00:43:07,240
+And that resulted in over 91% accuracy
+
+457
+00:43:07,240 --> 00:43:09,900
+of telling whether the person is looking to the left
+
+458
+00:43:09,900 --> 00:43:12,040
+or to the right in field settings.
+
+459
+00:43:12,720 --> 00:43:14,980
+So that gave us the preferential looking measure
+
+460
+00:43:14,980 --> 00:43:16,040
+of social interest.
+
+461
+00:43:16,840 --> 00:43:19,480
+And then there were these, the button task
+
+462
+00:43:19,480 --> 00:43:20,640
+that you've already seen.
+
+463
+00:43:20,640 --> 00:43:27,080
+it's you press one button and you see social non-social stimuli and you press another button
+
+464
+00:43:27,080 --> 00:43:38,900
+and you see social stimuli and then you have then we had a visu motor coordination task where
+
+465
+00:43:38,900 --> 00:43:46,580
+you there is a bee flying across the screen and one has to trace the trajectory of the bee
+
+466
+00:43:46,580 --> 00:43:53,020
+and what we measure is the speed and acceleration and the jerkingness
+
+467
+00:43:53,040 --> 00:43:59,320
+or with which the B is being followed and also the error,
+
+468
+00:43:59,620 --> 00:44:03,780
+so the root-mean square error of how far you are from the B.
+
+469
+00:44:04,040 --> 00:44:06,220
+This is a marker of visual motor coordination.
+
+470
+00:44:07,120 --> 00:44:10,580
+So some very initial piloting we did in UK
+
+471
+00:44:10,580 --> 00:44:14,040
+was in typically developing children three to nine years old.
+
+472
+00:44:14,040 --> 00:44:17,680
+We found that the social preference through the button task
+
+473
+00:44:17,680 --> 00:44:21,700
+was positively related to social aptitude scale.
+
+474
+00:44:21,700 --> 00:44:28,480
+This is after accounting for the basic version of IQ using the BPVS.
+
+475
+00:44:28,720 --> 00:44:33,440
+This is more of a proof of principle, but then we went to the field in India.
+
+476
+00:44:34,060 --> 00:44:39,980
+Now this is done all, everybody, and the other thing that I forgot to mention is that
+
+477
+00:44:39,980 --> 00:44:47,780
+this platform, start is administered by community health workers.
+
+478
+00:44:47,780 --> 00:44:51,600
+It is not administered by research assistance or clinically trained people.
+
+479
+00:44:51,700 --> 00:45:01,760
+Most of the people who were administering our platform were actually just at a high school diploma or some of them were even high school dropouts.
+
+480
+00:45:02,580 --> 00:45:11,220
+So they were trained for two weeks and then they were administering and the whole thing pushes up to the central server from which we can analyze.
+
+481
+00:45:11,960 --> 00:45:16,800
+So this was done in about 131 individuals in and around Delhi.
+
+482
+00:45:16,800 --> 00:45:23,220
+each of these tasks, we had three groups, autistic toddlers,
+
+483
+00:45:23,780 --> 00:45:28,760
+toddlers with intellectual disability and typically developing.
+
+484
+00:45:28,920 --> 00:45:32,040
+So these are, so it's actually not toddlers,
+
+485
+00:45:32,140 --> 00:45:34,760
+it's three to seven-year-olds, three to six-year-olds.
+
+486
+00:45:35,400 --> 00:45:39,760
+And there we, so two and a half more, right.
+
+487
+00:45:39,760 --> 00:45:44,980
+So then we had, we see that most of these tasks had a different,
+
+488
+00:45:44,980 --> 00:45:53,740
+had a group difference between typically developing the neurotypical and the autistic groups.
+
+489
+00:45:54,500 --> 00:46:04,800
+Interestingly, though, the ID and the autism group were not discriminated by most of the tasks.
+
+490
+00:46:04,960 --> 00:46:13,440
+I think only the sensory task and the motor coordination showed some group difference between the ID and the autism group.
+
+491
+00:46:13,440 --> 00:46:26,320
+But other than that, ID and AC could not really be discriminated well, but everybody showed nearly all the tasks showed a clear difference from the typically developing group.
+
+492
+00:46:26,960 --> 00:46:36,820
+So then we combined the metrics from each of these tasks and using machine learning.
+
+493
+00:46:36,820 --> 00:46:47,160
+we found that the three-group classification between ASD-ID and TD was around 78%.
+
+494
+00:46:47,160 --> 00:46:51,220
+If we say, well, okay, what is the classification accuracy?
+
+495
+00:46:51,220 --> 00:46:58,640
+If we club ASD and ID, so whether you can tell whether this kid is neurotypical or not,
+
+496
+00:46:58,780 --> 00:47:03,200
+then the two-group classification is over 85%.
+
+497
+00:47:03,200 --> 00:47:09,580
+Just to calibrate what is good and what is bad or to calibrate our expectations,
+
+498
+00:47:10,400 --> 00:47:15,700
+structural MRI, brain structural MRI-based classification for ASD versus NT,
+
+499
+00:47:16,640 --> 00:47:19,980
+a two-group classification, is around the 80% mark.
+
+500
+00:47:19,980 --> 00:47:32,900
+So this is, this kind of helps us understand where we are going with the kind of numbers we have here with all these different tasks.
+
+501
+00:47:33,200 --> 00:47:46,360
+So this work was published a couple of years ago now, but it also made us think what I started with
+
+502
+00:47:46,360 --> 00:47:56,800
+in the very beginning of my talk, which is that none of these various constructs are specific to autism.
+
+503
+00:47:57,160 --> 00:48:00,360
+These are constructs that exist in the general population.
+
+504
+00:48:00,560 --> 00:48:01,560
+They exist as a continuum.
+
+505
+00:48:01,560 --> 00:48:04,780
+so we need to measure the general population.
+
+506
+00:48:05,160 --> 00:48:09,160
+So our current project, the one that we are kind of literally,
+
+507
+00:48:09,460 --> 00:48:11,420
+we have just finished and we're writing up now,
+
+508
+00:48:12,040 --> 00:48:14,160
+is called Stream.
+
+509
+00:48:15,080 --> 00:48:19,360
+It stands for scalable, transdiagnostic, early assessment of mental health.
+
+510
+00:48:19,660 --> 00:48:22,000
+But the idea is go beyond autism.
+
+511
+00:48:22,740 --> 00:48:30,180
+To think about the core, so you remember the three Gaussian's that I started with.
+
+512
+00:48:30,180 --> 00:48:32,980
+So now we are coming back to those Gaussian again.
+
+513
+00:48:33,520 --> 00:48:38,000
+So there's motor function, attention, and cognition, and social communication.
+
+514
+00:48:38,500 --> 00:48:45,980
+If we want to create, so our ambition here was to have something like what you have
+
+515
+00:48:45,980 --> 00:48:52,560
+for height and weight of growth curves, if we can have similar things for these constructs,
+
+516
+00:48:52,760 --> 00:48:54,980
+motor function, attention, cognition, social communication.
+
+517
+00:48:54,980 --> 00:49:00,000
+At that point, the aim will no longer be to say, well,
+
+518
+00:49:00,180 --> 00:49:02,160
+Does this child have autism or not?
+
+519
+00:49:02,640 --> 00:49:12,180
+The vision is that, you know, if we can map a child's position on one of these, say, motor function,
+
+520
+00:49:12,660 --> 00:49:21,460
+on a low percentile curve, then we know that this child will need some kind of intervention.
+
+521
+00:49:22,580 --> 00:49:29,440
+It's a secondary thing to figure out whether the child actually has what specific type of motor,
+
+522
+00:49:30,180 --> 00:49:40,960
+issues they might have, but we know that this child has difficulties in motor development.
+
+523
+00:49:41,560 --> 00:49:50,000
+And the crucial thing is, of course, if we can do this with a digital platform, then that can
+
+524
+00:49:50,000 --> 00:49:55,340
+be administered by a non-specialist, then we reduce the clinical burden. Of course, these things,
+
+525
+00:49:55,340 --> 00:50:00,160
+an expert pediatrician will be able to tell whether a child is doing well.
+
+526
+00:50:00,180 --> 00:50:07,380
+motorically or attention or in social communication, but we do not have an endless supply of
+
+527
+00:50:07,380 --> 00:50:16,240
+pediatricians. So what we did was to take start and combine it with two other tools. This is the tool
+
+528
+00:50:16,240 --> 00:50:23,380
+called the MDAT, developed by Melissa Gladstone from Liverpool, and this is a tool called Deep,
+
+529
+00:50:23,380 --> 00:50:30,160
+developed by Vikram Patel's group for cognitive assessments, and we have our start tool.
+
+530
+00:50:30,180 --> 00:50:33,380
+that we all combined to make one platform.
+
+531
+00:50:34,740 --> 00:50:37,720
+And here is the data from 4,000 children
+
+532
+00:50:37,720 --> 00:50:41,480
+using this platform from India and Malawi.
+
+533
+00:50:41,600 --> 00:50:43,840
+This work is still not published.
+
+534
+00:50:43,980 --> 00:50:47,260
+It's going to be showcased in Insar this year.
+
+535
+00:50:48,840 --> 00:50:52,720
+And this is mapping social preference
+
+536
+00:50:52,720 --> 00:50:55,420
+using the paradigm that you have seen
+
+537
+00:50:55,420 --> 00:50:57,740
+just with the front camera of the tablet
+
+538
+00:50:57,740 --> 00:50:59,040
+in 4,000 children.
+
+539
+00:51:00,180 --> 00:51:06,980
+And here, the point five is equal preference between social and non-social.
+
+540
+00:51:07,700 --> 00:51:12,340
+And what you see very interestingly, and I've not talked about sex differences so far,
+
+541
+00:51:12,420 --> 00:51:17,380
+but this was so strong here that we couldn't not highlight this.
+
+542
+00:51:17,840 --> 00:51:25,860
+That, you know, you see a very strong sex difference emerging early in life.
+
+543
+00:51:25,860 --> 00:51:28,600
+This is days of life since birth.
+
+544
+00:51:28,600 --> 00:51:34,940
+and then being fairly stable in later childhood.
+
+545
+00:51:36,040 --> 00:51:40,640
+Now, this is just for the social reward measure that we had,
+
+546
+00:51:40,640 --> 00:51:47,520
+but when we look at stream domains, we created the attention.
+
+547
+00:51:48,280 --> 00:51:52,740
+So we created each of the metrics from the stream tasks.
+
+548
+00:51:53,280 --> 00:51:56,980
+We created age-adjusted metrics,
+
+549
+00:51:56,980 --> 00:52:02,320
+and then we combine them to create what we call stream domain Z scores.
+
+550
+00:52:03,260 --> 00:52:07,080
+We had a cognitive Z score, a motor, and a social Z score,
+
+551
+00:52:07,540 --> 00:52:12,240
+and we validated it against the Griffith's mental development scale
+
+552
+00:52:12,240 --> 00:52:16,260
+in 1,000 children in India and Malawi,
+
+553
+00:52:16,900 --> 00:52:21,020
+which shows us fairly strong performance.
+
+554
+00:52:21,360 --> 00:52:23,900
+Again, this work is currently under review,
+
+555
+00:52:23,900 --> 00:52:26,560
+but the preprint is available on Med Archives.
+
+556
+00:52:26,980 --> 00:52:33,920
+look for my name or Ellen Williams, who's the first author of this, and Med Archive,
+
+557
+00:52:33,960 --> 00:52:35,040
+you'll find this work.
+
+558
+00:52:36,220 --> 00:52:45,740
+Finally, what I've talked about so far is, in the second part, is I've talked about scalable
+
+559
+00:52:45,740 --> 00:52:50,520
+neuroscience, moving autism phenotyping outside the lab.
+
+560
+00:52:50,520 --> 00:52:55,480
+I mean, we started with social reward responsivity as the lens through which we were looking
+
+561
+00:52:55,480 --> 00:53:01,960
+at autism, but, and then we created versions of it that can be tested at scale in large
+
+562
+00:53:01,960 --> 00:53:08,360
+samples, but then we also move beyond social reward responsivity per se. We move to sensory
+
+563
+00:53:08,360 --> 00:53:16,860
+and also cognitive and motor in this case. The key thing for scalable neuroscience is non-specialist
+
+564
+00:53:16,860 --> 00:53:22,560
+driven assessments because we just do not have enough specialists. And while I've done this work
+
+565
+00:53:22,560 --> 00:53:29,300
+in India and in Malawi, the stream was in India and Malawi, start was only in India,
+
+566
+00:53:30,000 --> 00:53:36,720
+I have to say that, you know, this dearth of specialists is also true for many parts of
+
+567
+00:53:36,720 --> 00:53:46,220
+UK. For many parts of the UK, there is a multi-year delay in assessing children,
+
+568
+00:53:46,780 --> 00:53:52,460
+and some of these delays potentially could be thought of, could be addressed,
+
+569
+00:53:52,560 --> 00:53:54,840
+by assessments such as these.
+
+570
+00:53:55,200 --> 00:53:57,660
+I've talked about start as a proof of principle
+
+571
+00:53:57,660 --> 00:54:02,140
+and also talked about our early results from the stream.
+
+572
+00:54:02,660 --> 00:54:08,840
+Finally, I want to thank a lot of my collaborators and funders
+
+573
+00:54:08,840 --> 00:54:13,100
+and most importantly, volunteers and their families.
+
+574
+00:54:13,700 --> 00:54:14,220
+Thank you.
+
+575
+00:54:14,220 --> 00:54:27,400
+Social reward can be trained and only
+
+576
+00:54:27,400 --> 00:54:31,560
+to train child for, you know, to pick more
+
+577
+00:54:31,560 --> 00:54:34,560
+That's a very difficult question.
+
+578
+00:54:34,560 --> 00:54:56,510
+I think I would say you can train the response to social stimuli, that something like you must look at humans, you must look at the eyes.
+
+579
+00:54:56,510 --> 00:55:10,330
+But whether you can, whether that kind of training, whether that will elicit the reward response from a child, from an individual, that we do not know.
+
+580
+00:55:10,570 --> 00:55:23,190
+There are possibilities, I mean, you know, there is some work from a Japanese group, Shimozo, who showed that if you, and they did a very interesting lab-based experiment.
+
+581
+00:55:23,190 --> 00:55:25,830
+I do not know whether it translates to outside the lab,
+
+582
+00:55:26,250 --> 00:55:31,150
+but they took some random visual characters
+
+583
+00:55:31,150 --> 00:55:33,830
+which have no significance to anyone
+
+584
+00:55:33,830 --> 00:55:38,430
+and they asked people to look at one of the characters
+
+585
+00:55:38,430 --> 00:55:40,670
+and not the other over a period of time.
+
+586
+00:55:40,730 --> 00:55:41,870
+They just trained them to look.
+
+587
+00:55:42,990 --> 00:55:47,010
+And then eventually that showed that just forcing them to look
+
+588
+00:55:47,010 --> 00:55:48,910
+at one over the other
+
+589
+00:55:48,910 --> 00:55:52,030
+makes them prefer that one over the other.
+
+590
+00:55:52,030 --> 00:55:59,170
+So the reward response almost follows the explicit training, even though initially there was no difference in reward response.
+
+591
+00:55:59,510 --> 00:56:07,570
+If you just really just tell them, keep looking, keep looking, eventually there might be some kind of a virtuous cycle that kicks in.
+
+592
+00:56:09,090 --> 00:56:12,670
+So I would say my bet will be yes.
+
+593
+00:56:18,970 --> 00:56:19,730
+Very far.
+
+594
+00:56:20,730 --> 00:56:27,410
+I was interested about the different in the social stimuli and the article for stimulus stimuli because what you see,
+
+595
+00:56:27,410 --> 00:56:33,270
+What we've shown is that the social stimuli mostly involved humans and the unsopholes
+
+596
+00:56:33,270 --> 00:56:39,390
+stimuli mostly involved not human, and there's a big difference, not a big difference between social
+
+597
+00:56:39,390 --> 00:56:42,230
+stimuli and just human faces.
+
+598
+00:56:42,430 --> 00:56:48,130
+There are a lot of features that are including human faces, but did you try to add human faces
+
+599
+00:56:48,130 --> 00:56:53,170
+to the non-social style of where you see it?
+
+600
+00:56:54,070 --> 00:56:54,910
+Right, no.
+
+601
+00:56:54,910 --> 00:57:02,690
+So, we have never, we have kept it to the simple use case.
+
+602
+00:57:03,190 --> 00:57:15,430
+Social stimuli in our definition, operational definition, was that social stimuli means a conspecific phase or body must be represented, and non-social is something that does not have that.
+
+603
+00:57:15,970 --> 00:57:24,010
+I mean, it is very much possible to have anthropomorphize versions of non-social stimuli and then kind of working out those,
+
+604
+00:57:24,010 --> 00:57:28,290
+is it really a strict category between the two or is it really
+
+605
+00:57:28,290 --> 00:57:31,990
+and in fact now that I say there is
+
+606
+00:57:31,990 --> 00:57:34,410
+so we did a paper with
+
+607
+00:57:34,410 --> 00:57:37,650
+with Peter Robinson and others showing
+
+608
+00:57:37,650 --> 00:57:40,690
+the anthropomorphism gradient
+
+609
+00:57:40,690 --> 00:57:44,010
+so you can have Rumba like robots
+
+610
+00:57:44,010 --> 00:57:48,090
+which have no human features
+
+611
+00:57:48,090 --> 00:57:51,130
+and then you can have fully human like robots
+
+612
+00:57:51,130 --> 00:57:53,990
+and how individuals empathizing
+
+613
+00:57:54,010 --> 00:57:57,810
+response varies as a function of how human-like things are.
+
+614
+00:57:57,810 --> 00:58:04,970
+So, but in, for our purposes, we wanted social and non-social to be as different from each other as possible.
+
+615
+00:58:05,590 --> 00:58:11,470
+At the same time, we wanted the non-s, the low-level stimulus features to be as closely matched as possible.
+
+616
+00:58:13,310 --> 00:58:20,010
+I guess it's kind of a follow-up question. First of all, fantastic dog, it's definitely with me and a way.
+
+617
+00:58:20,010 --> 00:58:33,670
+So most of the stability that you work with are social by obligation, but we think that both see a different sort of is cons when the children are exposed to social feeling by interaction?
+
+618
+00:58:34,410 --> 00:58:48,630
+Oh, yes, absolutely. No, I mean, one could easily argue that all the social stimuli that I have shown are not really social because you are not doing anything with them. You're just sitting.
+
+619
+00:58:48,630 --> 00:58:57,430
+now that's a core element of the assumption but you know this is this is where the trade-offs come in
+
+620
+00:58:57,430 --> 00:59:05,910
+where if I have a kind of free-flowing human interaction then because social interactions are
+
+621
+00:59:05,910 --> 00:59:12,230
+diadic it's very difficult to control which element will you and then you cannot then you can't
+
+622
+00:59:12,230 --> 00:59:18,610
+really generalize so I think in this case the assumption we are making is that if you are
+
+623
+00:59:18,630 --> 00:59:23,570
+If you're looking at the social stimuli, then you are generally more socially interested.
+
+624
+00:59:29,590 --> 00:59:30,290
+Well, thank you, ma'am.
+
+625
+00:59:30,590 --> 00:59:31,210
+Thank you.
+
+626
+00:59:31,710 --> 00:59:32,330
+Thank you.
+

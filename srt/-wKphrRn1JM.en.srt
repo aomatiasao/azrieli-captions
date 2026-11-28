@@ -1,0 +1,1316 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hello everyone, I am also excited to be here, maybe Liza will also help if I say so.
+
+2
+00:00:06,000 --> 00:00:11,000
+I am especially excited about the connection between the field world and the world of academia,
+
+3
+00:00:11,000 --> 00:00:19,000
+and as a media specialist, I returned to academia for the third time after many years in the field, as a nurse and as a teacher.
+
+4
+00:00:19,000 --> 00:00:26,000
+And finally, my doctoral work deals with the issue of the combination of special education,
+
+5
+00:00:26,000 --> 00:00:29,240
+the development of Ghanotistic children and the various educational frameworks
+
+6
+00:00:29,320 --> 00:00:32,360
+under the guidance of Prof. Ilan Dinstein and Prof. Gal Meiri,
+
+7
+00:00:32,440 --> 00:00:36,240
+and I struggled to start with a short story, but I decided to do so,
+
+8
+00:00:36,320 --> 00:00:38,720
+and I will say that, as they say, every large study
+
+9
+00:00:38,800 --> 00:00:40,800
+often begins with some kind of case study,
+
+10
+00:00:40,880 --> 00:00:44,360
+and I will say that my personal case study was a child who was in treatment,
+
+11
+00:00:44,440 --> 00:00:48,920
+he came to a communication clinic around the age of three for examination,
+
+12
+00:00:49,000 --> 00:00:53,320
+we quickly saw in the examination that his main difficulty
+
+13
+00:00:53,400 --> 00:00:55,640
+was not a verbal difficulty, but a primary communication difficulty,
+
+14
+00:00:55,640 --> 00:01:00,760
+and we quickly recommended that the child be diagnosed with autism.
+
+15
+00:01:00,840 --> 00:01:03,200
+And very quickly he was diagnosed with autism,
+
+16
+00:01:03,280 --> 00:01:06,640
+but it was in July, and from the very beginning,
+
+17
+00:01:06,720 --> 00:01:08,600
+everyone who is in the Ministry of Education knows
+
+18
+00:01:08,680 --> 00:01:11,320
+that this is already the month after the assassination
+
+19
+00:01:11,400 --> 00:01:14,320
+and the events of the abortion and abortion.
+
+20
+00:01:14,400 --> 00:01:16,960
+And in fact, he entered a regular kindergarten,
+
+21
+00:01:17,040 --> 00:01:21,600
+a typical kindergarten, I call it in my lecture,
+
+22
+00:01:21,680 --> 00:01:23,920
+with a personal assistant,
+
+23
+00:01:23,920 --> 00:01:27,920
+Although he was a minimum age child with a lot of developmental challenges
+
+24
+00:01:27,920 --> 00:01:32,920
+And after a year in this kindergarten, he was recommended to go to a special education kindergarten
+
+25
+00:01:32,920 --> 00:01:36,920
+And his parents transferred him to a special education kindergarten, according to the doctor's recommendations
+
+26
+00:01:36,920 --> 00:01:42,920
+And in fact, after a few months in a special education kindergarten, his mother began to raise questions
+
+27
+00:01:42,920 --> 00:01:47,920
+And she said, wait a minute, I think it could be that he even advanced more in the previous kindergarten
+
+28
+00:01:47,920 --> 00:01:50,920
+And as a clinician, I brought him into the process
+
+29
+00:01:50,920 --> 00:01:56,560
+And many questions began to arise within me about this matter, and I am sure that this is a concern for everyone who is sitting here.
+
+30
+00:01:56,560 --> 00:02:07,280
+Apparently, that's why we're here, and that's why I decided to get into this topic, which I will say that it was already a topic that began to be researched in the National Center for Research on Autism,
+
+31
+00:02:07,280 --> 00:02:09,760
+and I joined the team that studied it.
+
+32
+00:02:09,760 --> 00:02:16,680
+First of all, I will say that all my doctoral work, I dedicate to the Kapshiter family,
+
+33
+00:02:16,680 --> 00:02:25,680
+Jenny, Adina, Alin and Eitan, may they be remembered, Eitan was educated in a media school, a singing school in Be'er Sheva, a school of education with the help of my mother.
+
+34
+00:02:25,680 --> 00:02:34,680
+He and his family were all murdered in Shevaal in October when they were on their way from a camping in Ashkelon back home to Be'er Sheva.
+
+35
+00:02:34,680 --> 00:02:45,680
+I know that this is how we spend a very complex time in this context, but this is the minimum I feel that can be done, just to remember them.
+
+36
+00:02:45,680 --> 00:02:53,680
+how much a sweet, sweet and cheerful child will remember his or her family in our hearts to this day is for you and for you to remember.
+
+37
+00:02:53,680 --> 00:03:01,680
+So I will say that, first of all, most of the knowledge that there is about the development of genotistic children at an early age
+
+38
+00:03:01,680 --> 00:03:04,680
+comes from research that has been conducted on early intervention.
+
+39
+00:03:04,680 --> 00:03:10,680
+While most of the research shows improvement, and especially improvement in social media,
+
+40
+00:03:10,680 --> 00:03:17,680
+There are also studies that show that there are groups and within the population of autists who do not show improvement,
+
+41
+00:03:17,680 --> 00:03:24,680
+although we might want to think and say and see some kind of fantastic image that everyone is improving for treatment.
+
+42
+00:03:24,680 --> 00:03:33,680
+And there is a large study that was published recently, in 2024, which really describes two types of autism, type 1 and type 2,
+
+43
+00:03:33,680 --> 00:03:42,680
+that are related to them, and actually also a different response to treatment and intervention.
+
+44
+00:03:42,680 --> 00:03:47,680
+And if we look at the literature on the factors that affect the effectiveness of early intervention,
+
+45
+00:03:47,680 --> 00:03:53,680
+we also see the relationship between structure and content, the intervention method, the age at which the intervention began,
+
+46
+00:03:53,680 --> 00:03:58,680
+the intensity and duration of the intervention, and exposure to children with developmental development.
+
+47
+00:03:58,680 --> 00:04:09,240
+In our quest to ask about this issue of educational frameworks, we often do some kind of approach from treatment to education, and I think it was also mentioned in previous presentations.
+
+48
+00:04:09,240 --> 00:04:17,880
+Also Ilan, in the questions he presented at the opening of this day. So I ask the question, is an educational framework really a therapeutic framework?
+
+49
+00:04:17,880 --> 00:04:21,800
+is our main goal within the educational framework
+
+50
+00:04:21,880 --> 00:04:23,560
+to promote the child's cognitive,
+
+51
+00:04:23,640 --> 00:04:26,720
+communication and adaptability abilities,
+
+52
+00:04:26,800 --> 00:04:29,480
+or should it be a safe base,
+
+53
+00:04:29,560 --> 00:04:31,640
+a safe place for the child to explore
+
+54
+00:04:31,720 --> 00:04:33,960
+his strengths and weaknesses?
+
+55
+00:04:34,960 --> 00:04:37,120
+And this also relates to the first lecture
+
+56
+00:04:37,200 --> 00:04:38,800
+of the goals that were presented here
+
+57
+00:04:38,880 --> 00:04:40,040
+in the context of the educational framework,
+
+58
+00:04:40,120 --> 00:04:42,760
+but this is a question that I will leave open.
+
+59
+00:04:43,920 --> 00:04:44,680
+A little about the world,
+
+60
+00:04:44,760 --> 00:04:47,040
+and there was a complete lecture on what is happening in the world,
+
+61
+00:04:47,040 --> 00:04:48,840
+so I'll just say it briefly.
+
+62
+00:04:48,920 --> 00:04:51,080
+And I'll point out that there are countries
+
+63
+00:04:51,160 --> 00:04:53,520
+that we've seen, like Finland and Sweden,
+
+64
+00:04:53,600 --> 00:04:56,040
+where food policy is very dominant,
+
+65
+00:04:56,120 --> 00:04:59,360
+and we see that 10% of children
+
+66
+00:04:59,440 --> 00:05:00,480
+are in special education,
+
+67
+00:05:00,560 --> 00:05:02,560
+that is, 90% of them are integrated.
+
+68
+00:05:02,640 --> 00:05:04,360
+In countries like England and the United States,
+
+69
+00:05:04,440 --> 00:05:06,160
+from the data we've found,
+
+70
+00:05:06,240 --> 00:05:09,280
+about a third to a quarter
+
+71
+00:05:09,360 --> 00:05:11,200
+are in special education,
+
+72
+00:05:11,280 --> 00:05:12,920
+and about 60% of the population
+
+73
+00:05:13,000 --> 00:05:15,160
+are in collaboration programs.
+
+74
+00:05:15,160 --> 00:05:20,320
+And in our small country, the West, we also see an almost opposite ratio,
+
+75
+00:05:20,800 --> 00:05:25,240
+30% in integration and 70% in special education.
+
+76
+00:05:26,000 --> 00:05:29,960
+And I say that when we looked to see if there are studies that have been conducted in the world
+
+77
+00:05:30,040 --> 00:05:32,320
+that as a result of them determined the policy,
+
+78
+00:05:32,640 --> 00:05:36,160
+we did not see that there are some studies that have been checked,
+
+79
+00:05:36,240 --> 00:05:38,360
+and therefore we hope that this will be the case.
+
+80
+00:05:40,240 --> 00:05:43,360
+Also on this, so to speak, I will say it briefly,
+
+81
+00:05:43,360 --> 00:05:50,360
+I will say that in my lecture I go down to kindergarten grades, there were lectures that talked a lot about school age
+
+82
+00:05:50,360 --> 00:05:55,360
+And we really focused on preschool and kindergarten age
+
+83
+00:05:55,360 --> 00:06:02,360
+And if a child is diagnosed with autism at kindergarten age, today there are about three educational programs that he can enter
+
+84
+00:06:02,360 --> 00:06:06,360
+There is the type education that we know will be between 30 and 35 years old
+
+85
+00:06:06,360 --> 00:06:08,360
+I think 40 is a bit too much for children
+
+86
+00:06:08,360 --> 00:06:10,360
+He will mostly enter with a personal assistant
+
+87
+00:06:10,360 --> 00:06:13,400
+He is supposed to receive three hours of partial treatment in the garden,
+
+88
+00:06:13,480 --> 00:06:15,080
+usually by a combination nurse,
+
+89
+00:06:15,160 --> 00:06:17,320
+and in the special education framework
+
+90
+00:06:17,400 --> 00:06:19,640
+there are currently two closures that are being opened,
+
+91
+00:06:19,720 --> 00:06:21,360
+at least here in the south of the country.
+
+92
+00:06:21,440 --> 00:06:23,720
+There is special education, there are special education centers,
+
+93
+00:06:23,800 --> 00:06:25,240
+with TABAM and without TABAM.
+
+94
+00:06:25,320 --> 00:06:27,200
+TABAM is an advanced health treatment.
+
+95
+00:06:27,280 --> 00:06:30,320
+This means that the child receives the treatment room
+
+96
+00:06:30,400 --> 00:06:33,000
+that comes to him from the Ministry of Health in the garden,
+
+97
+00:06:33,080 --> 00:06:37,200
+and in a non-TABAM hospital, he will actually be with eight to nine children,
+
+98
+00:06:37,200 --> 00:06:41,520
+and is supposed to receive, from the uterus, about three hours of partial treatment.
+
+99
+00:06:41,600 --> 00:06:45,920
+When in a special education center, the hours it is supposed to receive the partial treatment
+
+100
+00:06:46,000 --> 00:06:49,040
+are supposed to be much more intensive, about ten hours of treatment,
+
+101
+00:06:49,120 --> 00:06:53,280
+by the treatment staff that enters the center and joins the educational staff.
+
+102
+00:06:53,360 --> 00:06:59,640
+While in the special education center, these children will be exposed to the development of a special education,
+
+103
+00:06:59,720 --> 00:07:02,360
+we know that in special education it will happen less often.
+
+104
+00:07:02,440 --> 00:07:06,480
+True, there are centers that sometimes have children who are partially integrated,
+
+105
+00:07:06,480 --> 00:07:08,760
+but it's not something that he has stolen.
+
+106
+00:07:10,880 --> 00:07:13,200
+When we tried to check in literature what is known,
+
+107
+00:07:13,440 --> 00:07:16,640
+so let's say there are studies that checked the efficiency
+
+108
+00:07:16,720 --> 00:07:18,680
+of each of the educational frameworks separately.
+
+109
+00:07:19,040 --> 00:07:22,440
+So if we look at these studies, we will see evidence
+
+110
+00:07:22,520 --> 00:07:25,440
+that there is improvement in cognitive abilities
+
+111
+00:07:25,520 --> 00:07:28,760
+both in special educational frameworks and in complementary frameworks.
+
+112
+00:07:29,120 --> 00:07:33,160
+There is also a discussion on improvement in social and media skills,
+
+113
+00:07:33,520 --> 00:07:35,560
+improvement in adaptive behaviors
+
+114
+00:07:35,560 --> 00:07:39,000
+And in the typical education, the education in the regular schools,
+
+115
+00:07:39,080 --> 00:07:42,760
+Also improvement in language and academic skills.
+
+116
+00:07:42,840 --> 00:07:47,080
+But very few studies really matched between two groups of children,
+
+117
+00:07:47,160 --> 00:07:48,840
+A group that is in special education,
+
+118
+00:07:48,920 --> 00:07:51,080
+In contrast to a group that is in a hybrid.
+
+119
+00:07:51,160 --> 00:07:54,440
+And I will briefly introduce the studies that we have seen,
+
+120
+00:07:54,520 --> 00:07:56,520
+And few studies that have done this.
+
+121
+00:07:56,600 --> 00:07:58,120
+And we will see that in the beginning,
+
+122
+00:07:58,200 --> 00:08:00,760
+The studies that I show are studies in high schools,
+
+123
+00:08:00,840 --> 00:08:03,320
+Because very few studies have proven high schools.
+
+124
+00:08:03,320 --> 00:08:08,320
+So, if we look here at a study by Reed from England in 2012,
+
+125
+00:08:08,320 --> 00:08:10,320
+Reed and Amitav, that is 97 children,
+
+126
+00:08:10,320 --> 00:08:12,320
+with an average age of eight and a half years,
+
+127
+00:08:12,320 --> 00:08:14,320
+they wanted to check the performance,
+
+128
+00:08:14,320 --> 00:08:19,320
+the change in the children's performance at the end of the year,
+
+129
+00:08:19,320 --> 00:08:20,320
+at the end of the school year,
+
+130
+00:08:20,320 --> 00:08:22,320
+and they checked it using two measurements,
+
+131
+00:08:22,320 --> 00:08:25,320
+the Vineland measurement, which checks adaptive behavior,
+
+132
+00:08:25,320 --> 00:08:26,320
+progressive behavior,
+
+133
+00:08:26,320 --> 00:08:29,320
+and the SDQ measurement,
+
+134
+00:08:29,320 --> 00:08:32,320
+Strength and Difficulty Questionnaire,
+
+135
+00:08:32,320 --> 00:08:36,320
+a measure that mainly examines the social behavior of the population.
+
+136
+00:08:36,320 --> 00:08:40,320
+And you can see the right side, you can look at the right side where it says
+
+137
+00:08:40,320 --> 00:08:46,320
+special, special education, and we see that the black square of the SDQ is at the top.
+
+138
+00:08:46,320 --> 00:08:50,320
+There was, there was an improvement specifically in the groups of special education
+
+139
+00:08:50,320 --> 00:08:55,320
+in the change of social behavior. So he showed some advantage to special education.
+
+140
+00:08:55,320 --> 00:09:01,320
+In another study they conducted, Weddington and Reid, also in the course of that group in 2017,
+
+141
+00:09:01,320 --> 00:09:06,320
+took 108 children at the age of 12 years old
+
+142
+00:09:06,320 --> 00:09:11,320
+and examined the specifications of the National Learning Program
+
+143
+00:09:11,320 --> 00:09:15,320
+and saw that in English, reading, writing, mathematics,
+
+144
+00:09:15,320 --> 00:09:22,320
+note the bars, the columns of the horizontal lines represent special education,
+
+145
+00:09:22,320 --> 00:09:25,320
+and we see that they are higher, and really here too,
+
+146
+00:09:25,320 --> 00:09:29,320
+he found some advantage in the frameworks of special education.
+
+147
+00:09:29,320 --> 00:09:39,080
+In addition, in 2014, another researcher examined about 98 children and we see here that he goes down to kindergarten, three to five years,
+
+148
+00:09:39,080 --> 00:09:44,560
+and here he is already doing something interesting and he divides the group, the large group, into several groups,
+
+149
+00:09:44,560 --> 00:09:49,320
+and he divides the children into those with a higher and lower level of behavior,
+
+150
+00:09:49,320 --> 00:09:53,560
+and those with a higher and lower social and emotional performance.
+
+151
+00:09:53,560 --> 00:09:58,600
+And what he sees in a very, very interesting way, and perhaps the opposite of what I think we were saying,
+
+152
+00:09:58,600 --> 00:10:03,680
+is that especially children with a lower level of behavior and with a lower
+
+153
+00:10:03,680 --> 00:10:09,640
+emotional social function, will see much more efficiency and much more progress in the combination,
+
+154
+00:10:09,640 --> 00:10:12,600
+which is the black lines.
+
+155
+00:10:12,600 --> 00:10:18,600
+Another researcher, who we will also see later, his research is also called Vivanti in Australia,
+
+156
+00:10:18,600 --> 00:10:23,600
+he has already examined their age range, at the age of two years, 44 children,
+
+157
+00:10:23,600 --> 00:10:27,600
+and here this study was a bit different, because he really examined a certain education method,
+
+158
+00:10:27,600 --> 00:10:35,600
+a certain group, the ISDM, which was also established in a group in which the children were integrated and also in a group in a special education group,
+
+159
+00:10:35,600 --> 00:10:41,600
+and he wanted to compare and see when we interact with exactly the same integration method, what the results would be.
+
+160
+00:10:41,600 --> 00:10:50,600
+And he checked it in some kind of interaction and emotional feeling in the kindergarten, including security, well-being, and he saw similar results.
+
+161
+00:10:50,600 --> 00:10:54,680
+That is, the children will see a similar change over the course of the year,
+
+162
+00:10:54,760 --> 00:10:56,520
+similar developmental results,
+
+163
+00:10:56,600 --> 00:10:58,840
+when the same intervention is given,
+
+164
+00:10:58,920 --> 00:11:01,160
+both in special education and in education.
+
+165
+00:11:01,800 --> 00:11:04,360
+And now I want to present a study by Dr. Michal Ilan,
+
+166
+00:11:04,440 --> 00:11:07,400
+from our center, which is the research institute in the field,
+
+167
+00:11:07,480 --> 00:11:13,720
+and it was conducted after 121 children at the age of 2 to 5 years old,
+
+168
+00:11:13,800 --> 00:11:17,880
+and first I want to show what she found in a change in the spectrum of symptoms.
+
+169
+00:11:17,880 --> 00:11:22,520
+on the basis of the value of the ADOS, which we know is a general equation,
+
+170
+00:11:22,600 --> 00:11:25,240
+and an equation in the middle graph, the S-A equation,
+
+171
+00:11:25,320 --> 00:11:27,480
+the social affect, the social behavior,
+
+172
+00:11:27,560 --> 00:11:30,920
+and the R-B, the repetitive and restrictive behaviors.
+
+173
+00:11:31,000 --> 00:11:33,720
+This is graph C.
+
+174
+00:11:33,800 --> 00:11:37,240
+And we see, first of all, we can see the dispersion.
+
+175
+00:11:37,320 --> 00:11:38,520
+The dispersion is very similar.
+
+176
+00:11:38,600 --> 00:11:41,640
+The black dots represent special education,
+
+177
+00:11:41,720 --> 00:11:45,400
+the black dots represent special education,
+
+178
+00:11:45,400 --> 00:11:54,400
+the black dots, the children who integrated in regular education, and we see a very similar spread and actually a very similar response,
+
+179
+00:11:54,400 --> 00:11:58,400
+a similar change between schools over the years.
+
+180
+00:11:58,400 --> 00:12:08,400
+Later on, they actually wanted to check what was happening in terms of language skills, and in terms of language skills, it is possible to check it in several ways.
+
+181
+00:12:08,400 --> 00:12:13,400
+One way that was checked was to see if the children were moving from one of the EDOS modules to another module.
+
+182
+00:12:13,400 --> 00:12:41,400
+The meaning is the type of test, there is a type of test that is more suitable for children with more or less disabilities and they wanted to see the language improvement and whether it went through a larger module and in fact the black boxes represent the children who did not have a change in the type of test and the broken boxes in those who did have a change and we see that 44% of the children who were in a combination went to a more complex language test, that is, they progressed more linguistically.
+
+183
+00:12:41,400 --> 00:12:47,800
+But it was a relatively poor assessment, and they wanted to check it in the form of a scale of 1 to 8,
+
+184
+00:12:47,800 --> 00:12:55,080
+a more complex, more sensitive scale, and there we see a similar picture to what we saw in the symptom material.
+
+185
+00:12:55,080 --> 00:12:59,720
+In fact, children progressed in a similar way, in terms of language, as it seems,
+
+186
+00:12:59,720 --> 00:13:03,160
+there is no obvious difference between the groups, between the special training for the combination,
+
+187
+00:13:03,160 --> 00:13:06,040
+when the language progress was checked in this way.
+
+188
+00:13:06,040 --> 00:13:11,320
+What was very interesting and important in this study was the impact of age on discrimination.
+
+189
+00:13:11,320 --> 00:13:17,920
+In fact, if we look at these graphs, we see that the top three graphs represent the combination group,
+
+190
+00:13:17,920 --> 00:13:23,520
+the bottom three graphs represent the specific education group, and everything as a function of the age of diagnosis.
+
+191
+00:13:23,520 --> 00:13:25,820
+We see that in the Y-axis we have the diagnosis age.
+
+192
+00:13:25,820 --> 00:13:31,820
+The younger the child was diagnosed, the more progress was made in the spectrum of symptoms,
+
+193
+00:13:31,820 --> 00:13:35,320
+not in relation to the educational framework in which the child was born.
+
+194
+00:13:35,320 --> 00:13:43,660
+Now, I will say that, of course, my understanding in the last few years is that there is simply no answer here, right?
+
+195
+00:13:43,660 --> 00:13:48,660
+Everyone also said this in previous presentations, and it really depends, and it depends on so many factors.
+
+196
+00:13:48,660 --> 00:13:56,660
+And I will say that in 2022, a researcher I presented earlier, and I understood in Australia, he said, I want to check the specific factors.
+
+197
+00:13:56,660 --> 00:14:03,660
+And I will not elaborate too much here on the graphs, I mainly, I will show you, just look at the X-axis,
+
+198
+00:14:03,660 --> 00:14:09,420
+on the X-axis and see that there are actually, he was looking for children who have more attention to an adult
+
+199
+00:14:09,420 --> 00:14:16,180
+player, and children with cognitive abilities, not higher cognitive abilities, and he saw that children with these characteristics
+
+200
+00:14:16,180 --> 00:14:23,660
+advanced more in combination. So if so, I will summarize a little bit of the underlying factors, we will see that
+
+201
+00:14:23,660 --> 00:14:28,420
+during the research I discussed, there was also a reference to the treatment hours that the child received from the
+
+202
+00:14:28,420 --> 00:14:36,420
+to social media, to the first emotional social skills, to adaptive skills, to non-verbal cognition, to social motivation.
+
+203
+00:14:36,420 --> 00:14:39,420
+And I can add here that these are only the characteristics of the child.
+
+204
+00:14:39,420 --> 00:14:43,420
+In the previous lecture, we understood how important the characteristics of the environment are,
+
+205
+00:14:43,420 --> 00:14:47,420
+and there are many more characteristics that we could think of that could strengthen the relationship.
+
+206
+00:14:47,420 --> 00:14:52,420
+And if we sum it up like this, we will see that the resources are limited,
+
+207
+00:14:52,420 --> 00:14:55,420
+there are studies that have been more effective for the special education group,
+
+208
+00:14:55,420 --> 00:15:02,420
+And there are studies that show actual efficiency and improvement in the combination group.
+
+209
+00:15:02,420 --> 00:15:06,420
+And also studies, especially in the early stages, that show similar developmental results.
+
+210
+00:15:06,420 --> 00:15:14,420
+So, in short, we have some kind of question mark, and I think we will remain a question mark at the end of this presentation.
+
+211
+00:15:14,420 --> 00:15:17,420
+But now I will present my research.
+
+212
+00:15:17,420 --> 00:15:25,420
+So in my research, we collected data on 2018, 2019 and 2020 children.
+
+213
+00:15:25,420 --> 00:15:32,420
+It was a prospective study, a long study, in which we looked after 119 children.
+
+214
+00:15:32,420 --> 00:15:40,420
+23 children who were included, 41 for special education and 55 children with disabilities.
+
+215
+00:15:40,420 --> 00:15:45,420
+I would like to say thank you for the fact that we were granted permission from the Ministry of Education.
+
+216
+00:15:45,420 --> 00:15:50,420
+We conducted several meetings with the nurses and presented them with the research,
+
+217
+00:15:50,420 --> 00:15:53,420
+as well as the researchers, representatives from the Ministry of Education.
+
+218
+00:15:53,420 --> 00:15:55,420
+We presented the research that will take place here in the south of Israel,
+
+219
+00:15:55,420 --> 00:15:59,420
+and we combined them and told them how they could take part in it.
+
+220
+00:15:59,420 --> 00:16:03,420
+I will say that the children were examined at two points of time.
+
+221
+00:16:03,420 --> 00:16:05,420
+The first point of time was the beginning of the school year,
+
+222
+00:16:05,420 --> 00:16:07,420
+the second point of time was the end of the school year,
+
+223
+00:16:07,420 --> 00:16:10,420
+when a year passed between the two points of time.
+
+224
+00:16:10,420 --> 00:16:14,420
+At two points of time, the parents arrived from the child at the center,
+
+225
+00:16:14,420 --> 00:16:18,460
+to the center, it was either in the Rakh and Sorokh University or in the University,
+
+226
+00:16:18,540 --> 00:16:21,140
+there the child passed the assessments and the parents were asked questions,
+
+227
+00:16:21,220 --> 00:16:22,460
+I'll explain later.
+
+228
+00:16:22,540 --> 00:16:27,500
+The average age of the children's first point of time was 3.26,
+
+229
+00:16:27,580 --> 00:16:30,860
+the average age of the second point of time was 4.3,
+
+230
+00:16:30,940 --> 00:16:34,580
+we are really talking about the average age range of between 3 and 4.
+
+231
+00:16:36,020 --> 00:16:40,580
+The measurements that were examined in the study were the ADOS assessment,
+
+232
+00:16:40,660 --> 00:16:43,540
+cognitive abilities by Bayley or Malen,
+
+233
+00:16:43,540 --> 00:16:47,140
+Stable behavior and anti-behavior behavior due to parents' questions.
+
+234
+00:16:47,220 --> 00:16:49,940
+I have to point out something really important briefly,
+
+235
+00:16:50,020 --> 00:16:54,020
+that at some point we also asked the kindergartens to fill in such questions,
+
+236
+00:16:54,100 --> 00:16:57,460
+both the ABC and the symptom material,
+
+237
+00:16:57,540 --> 00:17:00,260
+but because of the large amount of kindergartens,
+
+238
+00:17:00,340 --> 00:17:02,020
+it was difficult for us to collect enough information,
+
+239
+00:17:02,100 --> 00:17:04,900
+but we know and think it is so important
+
+240
+00:17:04,980 --> 00:17:09,700
+that the kindergartens will also take care of the progress of the children in the kindergarten,
+
+241
+00:17:09,780 --> 00:17:12,180
+and at some point we also included parents' characteristics,
+
+242
+00:17:12,180 --> 00:17:16,940
+and self-efficacy, I don't need to explain why in the last two years
+
+243
+00:17:17,020 --> 00:17:22,380
+these questions have been a bit complex and therefore these questions
+
+244
+00:17:22,460 --> 00:17:25,380
+were not covered in the study that I am currently presenting.
+
+245
+00:17:27,260 --> 00:17:29,820
+Here is a summary of the EDOS assessment,
+
+246
+00:17:30,780 --> 00:17:36,260
+and I will discuss it shortly, and I will get to the results.
+
+247
+00:17:36,780 --> 00:17:40,940
+So I will say that we divided the results into two main parts.
+
+248
+00:17:40,940 --> 00:17:47,540
+results that relate to the second point of time and results that really look at the individual change of each child.
+
+249
+00:17:47,540 --> 00:17:53,180
+I will briefly say that in the results of the second point of time, I will not go through all the graphs for now,
+
+250
+00:17:53,180 --> 00:18:00,060
+we saw some efficiency and improvement, an advantage I would say, for the matching group, that is, the green group,
+
+251
+00:18:00,060 --> 00:18:03,780
+both in the cognitive measure, both in the average behavior measure,
+
+252
+00:18:03,780 --> 00:18:09,260
+also in the measure that checks joint attention, common sense, language,
+
+253
+00:18:09,260 --> 00:18:14,260
+and also in some measurements from the opposing behavior, but, and here I say the but,
+
+254
+00:18:14,260 --> 00:18:19,260
+it is true that in the studies we thought about the first point of time and in the cognitive analysis,
+
+255
+00:18:19,260 --> 00:18:25,260
+in the M scale and in the age of diagnosis, but we still think that there are all kinds of influences,
+
+256
+00:18:25,260 --> 00:18:28,260
+we need to look at it, we need to look at it carefully, okay?
+
+257
+00:18:28,260 --> 00:18:32,260
+Because what we saw in the individual changes is already a slightly different picture.
+
+258
+00:18:32,260 --> 00:18:36,260
+In the individual changes, we really took the analysis of the second point of time,
+
+259
+00:18:36,260 --> 00:18:40,260
+we lost from the first point of time, and here we see, first of all,
+
+260
+00:18:40,260 --> 00:18:44,260
+graphs that represent the cognitive abilities, the progressive behavior
+
+261
+00:18:44,260 --> 00:18:48,260
+and the resistance behavior of the irritability index, and we all see
+
+262
+00:18:48,260 --> 00:18:52,260
+similar results in all the frameworks that we actually examined,
+
+263
+00:18:52,260 --> 00:18:56,260
+which was a combination of special education with the brain and special education
+
+264
+00:18:56,260 --> 00:19:00,260
+for the non-brain. When you see the enormous dispersion of the points,
+
+265
+00:19:00,260 --> 00:19:04,260
+you see the black dots, each point represents a child,
+
+266
+00:19:04,260 --> 00:19:06,260
+the terrible rupture on the surface of the mouth.
+
+267
+00:19:06,260 --> 00:19:09,260
+This is also the case with the substance of the symptoms,
+
+268
+00:19:09,260 --> 00:19:15,260
+similar to what Dr. Michal Ilan saw in her study.
+
+269
+00:19:15,260 --> 00:19:21,260
+And here I want to show what is interesting, the oral measure.
+
+270
+00:19:21,260 --> 00:19:25,260
+In relation to the oral measure, we found that it was,
+
+271
+00:19:25,260 --> 00:19:28,260
+and we saw it in several surgeries, not only in this surgery,
+
+272
+00:19:28,260 --> 00:19:30,260
+that the oral measure was indeed sensitive to change,
+
+273
+00:19:30,260 --> 00:19:37,260
+Even though all the changes I'm involved in, we saw something happening there, and in terms of language, we saw a significant improvement,
+
+274
+00:19:37,260 --> 00:19:43,260
+a significant improvement, both in the combination group and also in the special training group with the BAM.
+
+275
+00:19:43,260 --> 00:19:51,260
+In other words, if we sum up, I'll get to it later, I just wanted you to see the tremendous difference, the heterogeneity.
+
+276
+00:19:51,260 --> 00:19:55,260
+heterogeneity, heterogeneity not only in the population that we so much so,
+
+277
+00:19:55,260 --> 00:19:58,260
+all of this is indicated, both heterogeneity and heterogeneity in the progress
+
+278
+00:19:58,260 --> 00:20:02,260
+that children make in one year in kindergarten at the ages of three to four,
+
+279
+00:20:02,260 --> 00:20:06,260
+children who progress, children who show regression, children who leave the same thing.
+
+280
+00:20:06,260 --> 00:20:11,260
+And if we sum up, so let's say that what we saw, and maybe we would like to see another picture,
+
+281
+00:20:11,260 --> 00:20:16,260
+but this is the reality, apparently, that in terms of symptoms and cognitive abilities,
+
+282
+00:20:16,260 --> 00:20:21,260
+And the behavior of the disabled and the behavior of the opposite, once again, in the way in which we measured,
+
+283
+00:20:21,260 --> 00:20:27,260
+between the ages of three to four, we saw similar developmental results in the education sectors.
+
+284
+00:20:27,260 --> 00:20:33,260
+But, and I think maybe as a clinical communicator, I am excited to say that despite all the negative factors,
+
+285
+00:20:33,260 --> 00:20:39,260
+we saw a more significant language improvement among the children of the combination and children in special education sectors.
+
+286
+00:20:39,260 --> 00:20:45,260
+And it may be that it does emphasize the issue of, on the one hand, exposure to children with developmental disabilities,
+
+287
+00:20:45,260 --> 00:20:51,260
+And on the other hand, intensive care. Intensive care can definitely show improvement in certain measures.
+
+288
+00:20:51,260 --> 00:20:56,260
+There are many limitations to this study. We only examined one year.
+
+289
+00:20:56,260 --> 00:20:59,260
+We need to examine for a longer period of time.
+
+290
+00:20:59,260 --> 00:21:05,260
+We did not examine measures for the well-being of parents and children, which is so important and so significant.
+
+291
+00:21:05,260 --> 00:21:08,260
+Additional factors and, of course, policy management.
+
+292
+00:21:08,260 --> 00:21:14,820
+we want that from this kind of research and additional research that will increase the competition
+
+293
+00:21:14,820 --> 00:21:18,180
+and from measures that will be implemented within the Ministry of Education and the Ministry of Health,
+
+294
+00:21:18,180 --> 00:21:21,220
+it will be possible to establish a policy that is a policy based on opinions.
+
+295
+00:21:21,220 --> 00:21:27,540
+Finally, beyond the measures and the claims, we are all here for the benefit of children and autistic parents.
+
+296
+00:21:27,540 --> 00:21:32,340
+So thank you very much and thank you to all the partners at the Center for Autism Research.
+
+297
+00:21:32,340 --> 00:21:58,850
+So, first of all, a great question, and I will say that there is research, in fact, yes, she asked if it is possible that because the children who were integrated had better skills than in the beginning, so they saw the better progress.
+
+298
+00:21:58,850 --> 00:22:05,850
+So I will say that first of all, Dr. Michal Ilan and Moshe Avaba will present the studies that talk exactly about which children are included in the entire framework.
+
+299
+00:22:05,850 --> 00:22:07,370
+we'll talk about it later,
+
+300
+00:22:07,450 --> 00:22:11,050
+my research also had a part that talked about it,
+
+301
+00:22:11,130 --> 00:22:12,850
+but I'll say that in the studies we did,
+
+302
+00:22:12,930 --> 00:22:16,450
+the statistics are calculated at the first point of time.
+
+303
+00:22:16,530 --> 00:22:20,210
+That is, it's supposed to cancel the effect of the first point of time
+
+304
+00:22:20,290 --> 00:22:22,890
+and still show an advantage, okay?
+
+305
+00:22:22,970 --> 00:22:25,370
+So it's calculated in the first factors.
+
+306
+00:22:26,810 --> 00:22:28,250
+Excellent. A great question,
+
+307
+00:22:28,330 --> 00:22:30,290
+and I really didn't mention it for a long time,
+
+308
+00:22:30,370 --> 00:22:34,610
+she asked what about children who received in private or at home,
+
+309
+00:22:34,610 --> 00:22:40,850
+And that's true, we didn't fail and didn't succeed in getting a precise amount of the amount of treatment that the child received,
+
+310
+00:22:40,850 --> 00:22:46,250
+which, by the way, is not only in the combination, even in special education, we know that sometimes there is a shortage of nurses,
+
+311
+00:22:46,250 --> 00:22:53,970
+sometimes a nurse went on maternity leave, and we didn't fail in the fact that, in the end, how many hours of treatment exactly the child received.
+
+312
+00:22:53,970 --> 00:22:58,300
+That's right.
+
+313
+00:22:58,300 --> 00:23:05,780
+That's right, and that's what I don't want, I don't want this conclusion to come out of here, I say that as a media clinician and as someone who is part of my team,
+
+314
+00:23:05,780 --> 00:23:11,180
+and also as a researcher, there is a very complex picture here.
+
+315
+00:23:11,260 --> 00:23:15,420
+I think there is no single-sense argument here.
+
+316
+00:23:15,500 --> 00:23:18,180
+I think there really is a unique profile for each child,
+
+317
+00:23:18,260 --> 00:23:20,260
+and it seems that there is also a unique taste.
+
+318
+00:23:20,340 --> 00:23:23,700
+But it does, I think, cause thinking, and it does cause,
+
+319
+00:23:23,780 --> 00:23:26,580
+I think, at least for me as a clinician,
+
+320
+00:23:26,660 --> 00:23:29,980
+it made me think a little deeper about the issue of combination.
+
+321
+00:23:30,060 --> 00:23:34,540
+I think that in the end it does raise points that need to be taken into account.
+
+322
+00:23:34,540 --> 00:23:43,820
+First of all, yes, it was a statistic, but I will say that it is true, it is a certain observation.
+
+323
+00:23:43,820 --> 00:23:47,820
+I agree with the idea of ​​abundance, and therefore we also emphasize that it is in abundance.
+
+324
+00:23:47,820 --> 00:23:52,820
+The dispersion is very, very large. I will say that in another study we did a regression that checked which children
+
+325
+00:23:52,820 --> 00:23:57,820
+advanced more verbally and cognitively in all the sections.
+
+326
+00:23:57,820 --> 00:24:07,220
+Okay, and also there, I'll go back to what you said, but I'll say that maybe he says, maybe it's just, and I think that's a very nice argument,
+
+327
+00:24:07,220 --> 00:24:16,820
+it says how much each of these educational frameworks is important, because basically each one is important, I agree, and I'll say that well-being is also something that is very difficult to ask three-year-old children,
+
+328
+00:24:16,820 --> 00:24:21,820
+and the way is simply to ask the parents and then you also need to look for knowledge
+
+329
+00:24:21,820 --> 00:24:27,820
+that will be able to collect it accurately and correctly, and it is really, really important too.
+

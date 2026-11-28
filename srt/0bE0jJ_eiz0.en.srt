@@ -1,0 +1,436 @@
+1
+00:00:00,000 --> 00:00:02,880
+So I'm going to steal 10 minutes of your time
+
+2
+00:00:02,880 --> 00:00:06,580
+to give you the annual update, which we always do.
+
+3
+00:00:06,580 --> 00:00:10,180
+And then we'll jump into the main keynote lecture
+
+4
+00:00:10,180 --> 00:00:12,760
+by Professor Chakrabarti.
+
+5
+00:00:12,760 --> 00:00:17,040
+So first, I wanted to thank the sponsors.
+
+6
+00:00:17,040 --> 00:00:20,340
+We should all thank them for the wonderful food
+
+7
+00:00:20,340 --> 00:00:23,040
+that we're eating and this beautiful day.
+
+8
+00:00:23,040 --> 00:00:26,280
+And I also wanted to thank the steering committee
+
+9
+00:00:26,280 --> 00:00:29,980
+who chose the lectures and helped organize all of the
+
+10
+00:00:30,000 --> 00:00:32,580
+stay from a scientific perspective.
+
+11
+00:00:32,580 --> 00:00:35,280
+Thank you all.
+
+12
+00:00:35,280 --> 00:00:38,580
+The layout of the conference, as you see here,
+
+13
+00:00:38,580 --> 00:00:42,040
+we'll have one lecture in this hall right after me.
+
+14
+00:00:42,040 --> 00:00:43,320
+We'll have a short coffee break.
+
+15
+00:00:43,320 --> 00:00:46,680
+Then we walk over to building number 92,
+
+16
+00:00:46,680 --> 00:00:49,440
+and we have two sessions in parallel.
+
+17
+00:00:49,440 --> 00:00:51,300
+The first two are on cognitive functions
+
+18
+00:00:51,300 --> 00:00:53,480
+and biological mechanisms.
+
+19
+00:00:53,480 --> 00:00:55,360
+We come back here for lunch.
+
+20
+00:00:55,360 --> 00:00:58,980
+We come back here for lunch, and then we have
+
+21
+00:00:58,980 --> 00:00:59,980
+a poster session.
+
+22
+00:01:00,000 --> 00:01:04,600
+And then we go back to those same buildings for two other sessions about intervention,
+
+23
+00:01:04,820 --> 00:01:09,940
+diagnosis, and development, come back here for coffee and a final lecture, and then we'll, oh,
+
+24
+00:01:10,300 --> 00:01:17,060
+and then the most important thing for the survivors who stay until 630, we always take a group
+
+25
+00:01:17,060 --> 00:01:22,140
+photo that we're very proud of, so please try and make it there as well.
+
+26
+00:01:23,960 --> 00:01:28,720
+For those of you who don't know the sender, I'll just say briefly, this is, you know, an effort
+
+27
+00:01:28,720 --> 00:01:34,960
+that's been ongoing for over a decade. Part of our effort is having these conferences,
+
+28
+00:01:34,960 --> 00:01:41,360
+but there's a lot more to it. The vision of the center that's evolved from a regional center
+
+29
+00:01:41,360 --> 00:01:47,920
+that just handled data from the Negev and is now handling national data from multiple sites
+
+30
+00:01:47,920 --> 00:01:53,040
+that I'll show in a second. And all of our research and the research that we try to facilitate
+
+31
+00:01:53,040 --> 00:01:56,940
+is intended to improve diagnosis and treatment.
+
+32
+00:01:56,940 --> 00:01:59,920
+This is the structure of the center.
+
+33
+00:01:59,920 --> 00:02:03,660
+We employ about 30 individuals now.
+
+34
+00:02:03,660 --> 00:02:05,880
+And I have great opportunity to say thank you,
+
+35
+00:02:05,880 --> 00:02:08,700
+again to Galmeir, Tamara Kolodny, Dan Mnashin.
+
+36
+00:02:08,700 --> 00:02:12,420
+Also, David Zavida, who is our CEO,
+
+37
+00:02:12,420 --> 00:02:15,060
+and makes our life way easier.
+
+38
+00:02:15,060 --> 00:02:19,320
+And the entire team, particularly I want to mention
+
+39
+00:02:19,320 --> 00:02:23,020
+today, Orit Bukhrys-Koen-Rotman, who
+
+40
+00:02:23,040 --> 00:02:25,720
+who organized this conference and made it streamlined.
+
+41
+00:02:25,720 --> 00:02:30,920
+So thank you, Orit and Orit.
+
+42
+00:02:30,920 --> 00:02:33,860
+And the beautiful work of the team.
+
+43
+00:02:33,860 --> 00:02:35,760
+Oh, and I also wanted to mention that,
+
+44
+00:02:35,760 --> 00:02:38,540
+so some of us are getting older on the steering committee
+
+45
+00:02:38,540 --> 00:02:40,560
+in directing this effort.
+
+46
+00:02:40,560 --> 00:02:43,580
+And so there's a new generation of researchers
+
+47
+00:02:43,580 --> 00:02:45,420
+that I hope you'll meet today.
+
+48
+00:02:45,420 --> 00:02:48,000
+Jennifer Resnick and Guy Laban are here.
+
+49
+00:02:48,000 --> 00:02:50,420
+Is Kinert Sharfi also here?
+
+50
+00:02:50,420 --> 00:02:51,180
+Maybe not.
+
+51
+00:02:51,180 --> 00:02:54,200
+And Hadar Sadeh, who is on Fellowship in Toronto.
+
+52
+00:02:54,380 --> 00:02:58,620
+These are hopefully the next generation who will continue
+
+53
+00:02:58,620 --> 00:03:01,680
+to lead the center moving forward.
+
+54
+00:03:01,680 --> 00:03:05,340
+The work of the center is based on a strong partnership
+
+55
+00:03:05,340 --> 00:03:08,000
+with clinical partners that are spread out throughout Israel,
+
+56
+00:03:08,000 --> 00:03:09,420
+who you see here.
+
+57
+00:03:09,420 --> 00:03:13,020
+And the basis of all the work is that we have research
+
+58
+00:03:13,020 --> 00:03:15,940
+assistance from the center located in these sites
+
+59
+00:03:15,940 --> 00:03:18,980
+and these locations and collecting data
+
+60
+00:03:18,980 --> 00:03:23,140
+in a standardized manner for many, many autistic kids in Israel.
+
+61
+00:03:23,140 --> 00:03:26,120
+And we've now, the national database that we've created
+
+62
+00:03:26,120 --> 00:03:30,120
+has reached really numbers that are very high
+
+63
+00:03:30,120 --> 00:03:31,380
+in a global perspective.
+
+64
+00:03:31,380 --> 00:03:33,380
+There are very few databases in the world
+
+65
+00:03:33,380 --> 00:03:36,820
+that have so much, such a breadth of information
+
+66
+00:03:36,820 --> 00:03:38,620
+from autistic children.
+
+67
+00:03:38,620 --> 00:03:40,920
+Notice that everyone has an ADOS assessment,
+
+68
+00:03:40,920 --> 00:03:43,400
+and then many of the kids have additional assessments,
+
+69
+00:03:43,400 --> 00:03:47,800
+including genetics and other types of data.
+
+70
+00:03:47,800 --> 00:03:49,480
+And one of the things that we're really trying
+
+71
+00:03:49,480 --> 00:03:51,820
+to promote over the years is sharing this data
+
+72
+00:03:51,820 --> 00:03:53,120
+and having other researchers
+
+73
+00:03:53,140 --> 00:03:59,900
+use it. And so to enable that, this is probably the most important slide I'll show you
+
+74
+00:03:59,900 --> 00:04:06,100
+today. So this is, it's in Hebrew and I apologize for the English speakers because it's intended
+
+75
+00:04:06,100 --> 00:04:11,540
+for Israeli researchers. But one of the really important things that we do is give out seed grants
+
+76
+00:04:11,540 --> 00:04:18,680
+for research. And the idea is that these grants are not huge. They're 40,000 shekels, but they're
+
+77
+00:04:18,680 --> 00:04:21,860
+intended to give researchers an opportunity to kickstart
+
+78
+00:04:21,860 --> 00:04:26,880
+research with data and infrastructure that we have,
+
+79
+00:04:26,880 --> 00:04:29,460
+that we'd like to have you use.
+
+80
+00:04:29,460 --> 00:04:31,100
+It doesn't have to be with our data.
+
+81
+00:04:31,100 --> 00:04:33,460
+It can be with your data as well.
+
+82
+00:04:33,460 --> 00:04:36,060
+If you take a photo of that QR code,
+
+83
+00:04:36,060 --> 00:04:38,460
+you'll get to the actual link on the website
+
+84
+00:04:38,460 --> 00:04:40,380
+where you can submit these applications.
+
+85
+00:04:40,380 --> 00:04:41,240
+They're very easy.
+
+86
+00:04:41,240 --> 00:04:44,240
+It's a two-page application.
+
+87
+00:04:44,240 --> 00:04:48,660
+And we would love to get to fund your research.
+
+88
+00:04:48,680 --> 00:04:53,680
+and we're very proud that in the previous round of grants,
+
+89
+00:04:53,680 --> 00:04:56,680
+there were already two projects that came to fruition,
+
+90
+00:04:56,680 --> 00:05:00,680
+one that from Corey Schulman and Dorit Ben Shalom
+
+91
+00:05:00,680 --> 00:05:02,680
+that was actually published recently,
+
+92
+00:05:02,680 --> 00:05:07,680
+and another that's by Lydia and Gatsvaldi Harusi
+
+93
+00:05:07,680 --> 00:05:12,680
+that has been showcased in other locations.
+
+94
+00:05:12,680 --> 00:05:14,680
+And this is the goal, right?
+
+95
+00:05:14,680 --> 00:05:18,680
+The goal is to initiate research and enable groups to
+
+96
+00:05:18,680 --> 00:05:23,920
+to get further funding from others down the line.
+
+97
+00:05:23,920 --> 00:05:27,740
+Everything that we do, including all of the lectures
+
+98
+00:05:27,740 --> 00:05:30,020
+in this conference, is on the website.
+
+99
+00:05:30,020 --> 00:05:32,840
+I encourage you to go to the conferences section.
+
+100
+00:05:32,840 --> 00:05:34,880
+You can find lectures from all of the year,
+
+101
+00:05:34,880 --> 00:05:39,020
+from almost all nine years that we've been running this conference.
+
+102
+00:05:39,020 --> 00:05:43,400
+There's quite a lot of really interesting information
+
+103
+00:05:43,400 --> 00:05:45,140
+in there.
+
+104
+00:05:45,140 --> 00:05:48,280
+And just another, this is from the first conference
+
+105
+00:05:48,280 --> 00:05:51,600
+in 2018, I think.
+
+106
+00:05:51,600 --> 00:05:53,740
+So you see some familiar faces here.
+
+107
+00:05:53,740 --> 00:05:58,480
+This is to encourage you to make it to the end of the day
+
+108
+00:05:58,480 --> 00:06:00,480
+to day and participate in the group photos
+
+109
+00:06:00,480 --> 00:06:03,880
+so we can show you off in future conferences.
+

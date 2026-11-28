@@ -1,0 +1,1472 @@
+1
+00:00:06,610 --> 00:00:09,610
+It is an honor for me to present Ditsa Sagiv,
+
+2
+00:00:09,610 --> 00:00:12,610
+a social worker and an organizational advisor,
+
+3
+00:00:12,610 --> 00:00:16,610
+a lecturer at the School of Social Work in the Sapir Department,
+
+4
+00:00:16,610 --> 00:00:19,610
+the head of the Department of Innovation and Technologies
+
+5
+00:00:19,610 --> 00:00:23,610
+at the Ministry of Welfare and Social Security.
+
+6
+00:00:23,610 --> 00:00:25,610
+She has a PhD from the Bar-Ilan University,
+
+7
+00:00:25,610 --> 00:00:28,610
+is an expert in the investigation of violence
+
+8
+00:00:28,610 --> 00:00:31,610
+against people with disabilities,
+
+9
+00:00:31,610 --> 00:00:34,610
+and has done a lot of work in the treatment and development of
+
+10
+00:00:34,610 --> 00:00:37,610
+and people with disabilities in the cities of Tel Aviv and Jaffa,
+
+11
+00:00:37,610 --> 00:00:42,610
+and in recent years has been mainly engaged in policy, innovation and technologies
+
+12
+00:00:42,610 --> 00:00:44,610
+in the services of welfare.
+
+13
+00:00:44,610 --> 00:00:45,610
+Please.
+
+14
+00:00:46,610 --> 00:00:48,610
+Good morning.
+
+15
+00:00:49,610 --> 00:00:53,610
+It is an honor for me to be here and to speak with you.
+
+16
+00:00:55,610 --> 00:01:02,610
+So what I am going to present to you today is actually one of the most significant processes
+
+17
+00:01:02,610 --> 00:01:14,110
+I have the honor and the right to lead the Ministry of Welfare and this is actually a combination of advanced technologies for the benefit of the Welfare population.
+
+18
+00:01:14,110 --> 00:01:24,610
+And the project, the flag right now is a project of a combination of social robots, which is located, I will talk about the pilot in a moment,
+
+19
+00:01:24,610 --> 00:01:28,770
+but on the other hand, it is not only focused on marginalized populations,
+
+20
+00:01:28,850 --> 00:01:34,370
+it is focused on the general population of the recipients of services in the Ministry of Welfare,
+
+21
+00:01:34,450 --> 00:01:38,370
+but also on marginalized populations.
+
+22
+00:01:38,450 --> 00:01:46,610
+So, I will not expand, but it is clear to all of us that there is a crisis.
+
+23
+00:01:46,690 --> 00:01:49,490
+There is a crisis in the world of welfare services,
+
+24
+00:01:49,570 --> 00:01:52,530
+there is a crisis in the public sector in general,
+
+25
+00:01:52,530 --> 00:01:57,530
+And by the way, the crisis did not start on the 7th of October.
+
+26
+00:01:57,530 --> 00:02:02,530
+On the 7th of October, what did not work well before, it only intensified,
+
+27
+00:02:02,530 --> 00:02:06,530
+but there were many things that did not work well before.
+
+28
+00:02:06,530 --> 00:02:10,530
+And in general, I focus on the fact that, in my opinion,
+
+29
+00:02:10,530 --> 00:02:14,530
+the crisis in welfare services and in the profession of social work
+
+30
+00:02:14,530 --> 00:02:24,530
+It is also related to a very high rise in needs and in the change of the course of social challenges
+
+31
+00:02:24,530 --> 00:02:27,530
+that we need to deal with.
+
+32
+00:02:27,530 --> 00:02:32,530
+On the other hand, a shortage, by the way, it is not exactly a shortage in human resources,
+
+33
+00:02:32,530 --> 00:02:36,530
+we do not have a shortage of social workers, we have, I also teach social workers,
+
+34
+00:02:36,530 --> 00:02:43,530
+we have a shortage of social workers, we have a shortage of motivation for them to come and engage in the profession.
+
+35
+00:02:43,530 --> 00:02:47,530
+It's not that we're lacking people, we're lacking people who really want to work.
+
+36
+00:02:47,530 --> 00:02:50,530
+And it relates to the third type of crisis,
+
+37
+00:02:50,530 --> 00:02:53,530
+which is that we haven't adapted to our reality, to the change,
+
+38
+00:02:53,530 --> 00:02:55,530
+the change has been going on for many years,
+
+39
+00:02:55,530 --> 00:02:59,530
+and Generation Z comes and meets, in the best case scenario,
+
+40
+00:02:59,530 --> 00:03:08,530
+Generation Y in the services, and it doesn't want to be part of it.
+
+41
+00:03:08,530 --> 00:03:13,530
+So this whole story, which also leads to a very large trust crisis
+
+42
+00:03:13,530 --> 00:03:18,530
+of the public in welfare services, to a very low image of welfare services,
+
+43
+00:03:18,530 --> 00:03:22,530
+and on top of that they added all the technological revolution that is taking place,
+
+44
+00:03:22,530 --> 00:03:24,530
+and as if there is no connection between the two things,
+
+45
+00:03:24,530 --> 00:03:31,530
+all these things actually put the profession of social work and welfare services,
+
+46
+00:03:31,530 --> 00:03:35,530
+despite the monopoly, and as if who is behind us,
+
+47
+00:03:35,530 --> 00:03:41,530
+In my opinion, this is one of the most significant crisis of my life.
+
+48
+00:03:41,530 --> 00:03:47,530
+I went through a few crises in my career, and I went through a few very big changes in my career,
+
+49
+00:03:47,530 --> 00:03:49,530
+in order to adapt to the profession.
+
+50
+00:03:49,530 --> 00:03:55,530
+But the last revolution, the technological revolution, in a profession that in its DNA says,
+
+51
+00:03:55,530 --> 00:03:58,530
+sorry, technology is not me, it doesn't connect at all,
+
+52
+00:03:58,530 --> 00:04:01,530
+doesn't understand that the problem is with it, with the profession.
+
+53
+00:04:01,530 --> 00:04:07,770
+Because you can't live in the 21st century and say, no, I'm technology, it's not me.
+
+54
+00:04:08,770 --> 00:04:13,690
+One of the things that most fascinates me about these claims is that professional people
+
+55
+00:04:13,690 --> 00:04:16,890
+wear ideologies about their feelings.
+
+56
+00:04:17,610 --> 00:04:22,530
+Our population has no digital vision, not everyone is suitable for this,
+
+57
+00:04:22,530 --> 00:04:28,330
+not everyone wants this, and the truth is that in the examination of the meeting with reality,
+
+58
+00:04:28,330 --> 00:04:32,570
+these claims do not hold water.
+
+59
+00:04:34,170 --> 00:04:36,890
+So, before I get into the project itself,
+
+60
+00:04:36,970 --> 00:04:39,730
+I want to talk about the importance of the connection
+
+61
+00:04:39,810 --> 00:04:41,930
+between technology and people with disabilities.
+
+62
+00:04:42,290 --> 00:04:45,090
+It's not technology. Technology is, in my opinion, a medium.
+
+63
+00:04:45,170 --> 00:04:46,170
+It's not a goal.
+
+64
+00:04:46,250 --> 00:04:48,530
+You can do a lot of things without technology.
+
+65
+00:04:49,170 --> 00:04:51,610
+But technology, and not just artificial intelligence,
+
+66
+00:04:51,690 --> 00:04:53,970
+there is a tendency to talk about artificial intelligence,
+
+67
+00:04:54,050 --> 00:04:57,290
+but there are many other technologies
+
+68
+00:04:57,290 --> 00:05:02,930
+creates for our population, and certainly for people with disabilities,
+
+69
+00:05:02,930 --> 00:05:06,850
+new opportunities and new possibilities that were not there before.
+
+70
+00:05:06,850 --> 00:05:12,170
+With all the human connection and all the personal relationship and so on,
+
+71
+00:05:12,170 --> 00:05:17,930
+the story that technologies, with their dangers, and I am also aware of the dangers of technology,
+
+72
+00:05:17,930 --> 00:05:24,490
+creates new opportunities and a new sensitivity that was not allowed before,
+
+73
+00:05:24,490 --> 00:05:29,890
+And we, as a profession, don't have the privilege to say we are not in the story, we are not in the picture.
+
+74
+00:05:29,890 --> 00:05:40,090
+Because our commitment is first of all to the citizens and to allow them the maximum that can be given.
+
+75
+00:05:40,090 --> 00:05:47,490
+And, excuse me, in this case, technology is a means that can help us to advance the possibilities and opportunities that were not there before.
+
+76
+00:05:47,490 --> 00:05:53,490
+Therefore, there is no question in my mind whether technology is true or not,
+
+77
+00:05:53,490 --> 00:05:58,490
+but I always say that technology and one-to-one services are like yin and yang.
+
+78
+00:05:58,490 --> 00:06:03,490
+They complete each other and together they create a complete cycle.
+
+79
+00:06:03,490 --> 00:06:07,490
+So, in a few areas, technology can help us a lot.
+
+80
+00:06:07,490 --> 00:06:12,490
+The whole story of the combination of people with disabilities in the community,
+
+81
+00:06:12,490 --> 00:06:20,490
+I assume that as a community in this world, you are familiar or familiar with the law that passed a few years ago.
+
+82
+00:06:20,490 --> 00:06:23,490
+The amendment has not yet, but the law has passed.
+
+83
+00:06:23,490 --> 00:06:28,490
+And in my opinion, part of the maturity of the amendments, beyond all the bureaucracy,
+
+84
+00:06:28,490 --> 00:06:31,490
+and you will find me very critical of the way this story is handled,
+
+85
+00:06:31,490 --> 00:06:34,490
+but on the other hand, it is also because they do not begin to think differently.
+
+86
+00:06:34,490 --> 00:06:38,490
+And the inclusion of people in the community, in order to really allow them to live their own lives,
+
+87
+00:06:38,490 --> 00:06:45,490
+requires a different thinking and not to continue to create the same patterns of the same services.
+
+88
+00:06:45,490 --> 00:06:51,490
+But technology, for example, such as the combination of robots in self-sufficient apartments,
+
+89
+00:06:51,490 --> 00:06:55,490
+can greatly facilitate and advance the combination.
+
+90
+00:06:55,490 --> 00:06:58,490
+So there are all kinds of examples, I won't go into detail,
+
+91
+00:06:58,490 --> 00:07:02,490
+but there are all kinds of examples of the combination of robots that happen in the world
+
+92
+00:07:02,490 --> 00:07:07,490
+that actually allow people with severe disabilities to live more independently today,
+
+93
+00:07:07,490 --> 00:07:12,490
+such as the robot that assists in the whole process of eating,
+
+94
+00:07:12,490 --> 00:07:18,490
+all sorts of robots that assist in all sorts of areas of day-to-day management,
+
+95
+00:07:18,490 --> 00:07:23,490
+communication, information transfer.
+
+96
+00:07:23,490 --> 00:07:28,490
+TEMI, the third robot you see, is the robot that we work with
+
+97
+00:07:28,490 --> 00:07:32,490
+and have been using for more than 18 months in the Rav Hania workshops,
+
+98
+00:07:32,490 --> 00:07:34,490
+and we will talk about it later.
+
+99
+00:07:34,490 --> 00:07:44,490
+The second element in which technology can greatly help or advance the quality of life of people with disabilities,
+
+100
+00:07:44,490 --> 00:07:51,490
+and in general the population of those who receive benefits services, and in general the citizens,
+
+101
+00:07:51,490 --> 00:07:54,490
+is the reduction of disability and the increase of participation.
+
+102
+00:07:54,490 --> 00:08:00,490
+It is my ability, in fact, to be as less dependent on any volunteer,
+
+103
+00:08:00,490 --> 00:08:04,490
+who is a professional so that I can get the service.
+
+104
+00:08:04,490 --> 00:08:09,490
+I want to get up in the morning and be able to get the service myself,
+
+105
+00:08:09,490 --> 00:08:13,490
+not be dependent on whether the social worker will answer me,
+
+106
+00:08:13,490 --> 00:08:18,490
+whether he will give me permission, whether he will understand what I want and need.
+
+107
+00:08:18,490 --> 00:08:23,490
+I want to manage my life on my own,
+
+108
+00:08:23,490 --> 00:08:27,490
+and technology can also help a lot.
+
+109
+00:08:27,490 --> 00:08:37,490
+A classic example for people from Mivaron is the story of survival and, what do we call it,
+
+110
+00:08:37,490 --> 00:08:44,490
+self-sufficiency within the community. This is an example of a robot that,
+
+111
+00:08:44,490 --> 00:08:51,490
+apart from a survival tool or a robot dog, it really helps me.
+
+112
+00:08:51,490 --> 00:08:54,890
+I come with him and plan the order of the day,
+
+113
+00:08:54,970 --> 00:08:58,930
+a magical building, and he helps me and leads me,
+
+114
+00:08:59,010 --> 00:09:04,450
+and it also looks very attractive and so on.
+
+115
+00:09:04,530 --> 00:09:10,770
+Of course, today there is more and more of the story of robots as pets,
+
+116
+00:09:10,850 --> 00:09:14,370
+but again, an example of the way in which technology
+
+117
+00:09:14,450 --> 00:09:19,050
+can very much advance my self-discipline in the community.
+
+118
+00:09:19,050 --> 00:09:24,450
+Of course, technology helps us a lot, we saw it, by the way, very much after the 7th of October,
+
+119
+00:09:24,450 --> 00:09:31,450
+to transfer information, to manage information, to create management and management systems between branches,
+
+120
+00:09:31,450 --> 00:09:39,450
+and we really, after the 7th of October, were fascinated by many technological developments and applications,
+
+121
+00:09:39,450 --> 00:09:45,450
+whether to implement the organization, whether to implement other services and so on.
+
+122
+00:09:45,450 --> 00:09:50,450
+I have to say that the third sector, here as well, and the citizens,
+
+123
+00:09:50,450 --> 00:09:52,450
+are the ones who have introduced the innovation.
+
+124
+00:09:52,450 --> 00:09:54,450
+Let's not get confused here, okay?
+
+125
+00:09:54,450 --> 00:09:57,450
+Not government ministries, for that matter.
+
+126
+00:09:57,450 --> 00:10:01,450
+But I was so impressed by the draft,
+
+127
+00:10:01,450 --> 00:10:06,450
+which simply came out and did not wait for permits and so on.
+
+128
+00:10:06,450 --> 00:10:09,450
+Children in schools who have done many projects
+
+129
+00:10:09,450 --> 00:10:14,450
+to implement the whole process of detainees and detainees and so on,
+
+130
+00:10:14,450 --> 00:10:16,450
+is really outstanding.
+
+131
+00:10:16,450 --> 00:10:19,450
+When I teach a course on the state of prosperity,
+
+132
+00:10:19,450 --> 00:10:23,450
+I say, wow, that's great, but you know that this innovation of the citizens
+
+133
+00:10:23,450 --> 00:10:27,450
+gradually, gradually, the responsibility of the state
+
+134
+00:10:27,450 --> 00:10:32,450
+takes responsibility for this process, and that's the problem.
+
+135
+00:10:32,450 --> 00:10:36,450
+I will say that we, in the war, for example, the robots,
+
+136
+00:10:36,450 --> 00:10:41,450
+that we did not plan it before, it turns out that it is like the Emlin waterfall,
+
+137
+00:10:41,450 --> 00:10:44,450
+all the people who tried to enter the level were scared.
+
+138
+00:10:44,450 --> 00:10:48,450
+When the robot came and said, now there is an obstacle, we are going to the level,
+
+139
+00:10:48,450 --> 00:10:53,450
+all the prisoners and all the people got up, both with their bags and with their feet,
+
+140
+00:10:53,450 --> 00:10:56,450
+and followed it like the Emlin waterfall to the level.
+
+141
+00:10:56,450 --> 00:11:01,450
+And within the level it also activated them and created a process of development.
+
+142
+00:11:01,450 --> 00:11:07,450
+So once again, technology can help us even in critical situations.
+
+143
+00:11:07,450 --> 00:11:10,450
+So there are all kinds of examples of technologies.
+
+144
+00:11:10,450 --> 00:11:14,450
+Anyone who wants can get the presentation and get all the details.
+
+145
+00:11:14,450 --> 00:11:18,450
+Technology also requires us to make a change in perception,
+
+146
+00:11:18,450 --> 00:11:22,450
+in general, in the way that we understand complexity,
+
+147
+00:11:22,450 --> 00:11:27,450
+we understand difficulties, and also in the way we teach.
+
+148
+00:11:27,450 --> 00:11:32,450
+I teach students today, not like five years ago when I started teaching,
+
+149
+00:11:32,450 --> 00:11:35,450
+because the mathematical structure and the technology
+
+150
+00:11:35,450 --> 00:11:41,450
+require me to adapt myself and create a generation that goes to the field,
+
+151
+00:11:41,450 --> 00:11:47,450
+but that already thinks differently and is oriented differently.
+
+152
+00:11:47,450 --> 00:11:51,450
+So I talked a little about the law, I will not elaborate,
+
+153
+00:11:51,450 --> 00:11:58,450
+but we know that the law does not progress, only the evening of the end of this cabinet meeting
+
+154
+00:11:58,450 --> 00:12:03,450
+it was decided not to pass the amendments for all sorts of reasons and others.
+
+155
+00:12:03,450 --> 00:12:10,450
+But I will say that technology can greatly advance four main uses.
+
+156
+00:12:10,450 --> 00:12:16,450
+I will not expand on them, but we know that in the field of employment,
+
+157
+00:12:16,450 --> 00:12:20,450
+unfortunately, technology is still not enough.
+
+158
+00:12:20,450 --> 00:12:26,450
+and we are still finding the traditional, old way of doing business,
+
+159
+00:12:26,450 --> 00:12:31,450
+but we, Guy and Anokhi, are going to Japan in two weeks,
+
+160
+00:12:31,450 --> 00:12:34,450
+and one of the amazing projects we are going to see,
+
+161
+00:12:34,450 --> 00:12:36,450
+there is also a picture of it,
+
+162
+00:12:36,450 --> 00:12:39,450
+is people with very severe physical disability,
+
+163
+00:12:39,450 --> 00:12:42,450
+who are operating a remote coffee house using robots.
+
+164
+00:12:42,450 --> 00:12:45,450
+They are sitting in their own place and are operating.
+
+165
+00:12:45,450 --> 00:12:51,450
+So the story of robotics and, in general, the technology for business implementation, as I said,
+
+166
+00:12:51,450 --> 00:12:57,450
+opened up new opportunities for people who previously thought that everything they...
+
+167
+00:12:57,450 --> 00:13:02,450
+Sorry, I'm going back to the first example, but I still remember myself when I was leading it,
+
+168
+00:13:02,450 --> 00:13:06,450
+what is called, to break the barrier in the shadow.
+
+169
+00:13:06,450 --> 00:13:10,450
+I remember the... or the one-time traps in the...
+
+170
+00:13:10,450 --> 00:13:17,450
+The second thing I talked about, I won't repeat it again, is the whole story of independence and performance in the community, but also the story of discrimination.
+
+171
+00:13:17,450 --> 00:13:24,450
+Think about how many parents are worried that technology can give them information in real time about their situation.
+
+172
+00:13:24,450 --> 00:13:31,450
+In real time. By the way, with regard to Corona, the whole story of remote communication.
+
+173
+00:13:31,450 --> 00:13:36,450
+During the Corona period, I set up a system of government services for people with disabilities.
+
+174
+00:13:36,450 --> 00:13:45,450
+So the whole story that technology allows remote communication to the media simply changes the whole picture.
+
+175
+00:13:45,450 --> 00:13:55,450
+Social services, technology can not only eliminate human connection, but also create new opportunities for human relationships,
+
+176
+00:13:55,450 --> 00:14:02,450
+because human connection is not only dependent on a physical location, it can also be a virtual location.
+
+177
+00:14:02,450 --> 00:14:06,450
+And, of course, the whole story of education.
+
+178
+00:14:06,450 --> 00:14:09,450
+So I will not expand on the example, because I want to get to the project,
+
+179
+00:14:09,450 --> 00:14:13,450
+but this is the example of the cafe in Japan.
+
+180
+00:14:13,450 --> 00:14:15,450
+When we return, I will tell you.
+
+181
+00:14:15,450 --> 00:14:19,450
+There are other examples here for all kinds of...
+
+182
+00:14:19,450 --> 00:14:23,450
+I'm sure Guy will expand, because Guy studies them and deals with them,
+
+183
+00:14:23,450 --> 00:14:27,450
+but there are many robots that help professionals,
+
+184
+00:14:27,450 --> 00:14:36,450
+For example, in examination procedures, in speech, in education, in communication, and so on.
+
+185
+00:14:37,450 --> 00:14:48,450
+So, I want to say for a moment that, in my opinion, technology is not its goal to reduce the burden of the welfare system.
+
+186
+00:14:49,450 --> 00:14:53,450
+Its goal is to improve the quality of life and welfare of citizens.
+
+187
+00:14:53,450 --> 00:15:00,450
+If, in order to ease the work of professionals, to make the service more efficient and effective,
+
+188
+00:15:00,450 --> 00:15:04,450
+that's fine, but if not, then we don't need the technology.
+
+189
+00:15:04,450 --> 00:15:09,450
+The technology, I repeat and say, is a medium, it is not the goal.
+
+190
+00:15:09,450 --> 00:15:13,450
+I don't have a goal to include X projects of civil engineering.
+
+191
+00:15:13,450 --> 00:15:20,450
+I have a goal of improving services for citizens, and if civil engineering is the right medium to do this,
+
+192
+00:15:20,450 --> 00:15:34,180
+to do it, so we will do it this way. So why robots? The truth is that I came to this field
+
+193
+00:15:34,180 --> 00:15:43,180
+completely by chance. I came to this field completely by chance when I got in to manage
+
+194
+00:15:43,180 --> 00:15:49,180
+this lab. Someone sent me a Whatsapp. Listen, there is something very interesting here.
+
+195
+00:15:49,180 --> 00:16:02,180
+I was very worried, I got out of the office and went to see, and for the first time I saw the robot in an oncology unit for cancer patients in Tel HaShomer Hospital.
+
+196
+00:16:02,180 --> 00:16:12,180
+When you want to get to the oncology unit for children, you have to find an environment, let's say, not an elevator.
+
+197
+00:16:12,180 --> 00:16:16,180
+The room is one of the hardest, most complex rooms.
+
+198
+00:16:16,180 --> 00:16:21,180
+And when I entered the room and saw all the sick children around the robot there,
+
+199
+00:16:21,180 --> 00:16:26,180
+in a purified atmosphere, and when my sister tells me,
+
+200
+00:16:26,180 --> 00:16:31,180
+you know, I'm trying to convince the child to come to the treatment and I'm not succeeding,
+
+201
+00:16:31,180 --> 00:16:34,180
+the robot enters the room and leads him to the treatment without any problems.
+
+202
+00:16:34,180 --> 00:16:37,180
+It's a bit like what I told you about the level.
+
+203
+00:16:37,180 --> 00:16:43,740
+A robot creates a connection, which I still don't know how to explain,
+
+204
+00:16:43,820 --> 00:16:46,780
+but Gai, who will continue to study it one day, will give us the answer
+
+205
+00:16:46,860 --> 00:16:49,620
+as to why it is able to create it.
+
+206
+00:16:50,300 --> 00:16:55,100
+By the way, a physical robot is able to create it
+
+207
+00:16:55,180 --> 00:16:57,260
+more than other technological means,
+
+208
+00:16:57,340 --> 00:17:01,660
+such as a tablet, a computer, or a phone.
+
+209
+00:17:01,660 --> 00:17:14,660
+And I said that to me the story of the combination of robots is the story that begins with the first stage of dealing with the real crisis of the welfare services
+
+210
+00:17:14,660 --> 00:17:22,660
+and the desire to reach a state of some kind of hybrid prosperity
+
+211
+00:17:22,660 --> 00:17:28,660
+that integrates in an inherent way technology with the human race,
+
+212
+00:17:28,660 --> 00:17:34,660
+with the preservation of ethical rules, with the preservation of human values,
+
+213
+00:17:34,660 --> 00:17:41,660
+but without the phobias of the combination of technologies.
+
+214
+00:17:41,660 --> 00:17:51,660
+I entered this process and started to study it, and we really did a literature review and we went to see the project in a number of sessions.
+
+215
+00:17:51,660 --> 00:18:05,660
+I recruited partners and I studied and did a strategic analysis of why robots and not other technologies.
+
+216
+00:18:05,660 --> 00:18:11,620
+and we saw the story of social movements, such as the People's Republic of Israel,
+
+217
+00:18:11,700 --> 00:18:13,820
+and the story of the human rights crisis,
+
+218
+00:18:15,060 --> 00:18:18,100
+and the story of the demand for quality and dignity.
+
+219
+00:18:18,780 --> 00:18:22,620
+As service recipients, our perception of service has changed.
+
+220
+00:18:22,700 --> 00:18:26,100
+We want it all here and now, we want it to reach us,
+
+221
+00:18:26,180 --> 00:18:29,860
+we don't want it to cause us to leave and cause us to work too hard.
+
+222
+00:18:30,540 --> 00:18:34,060
+This whole process led me to the understanding that,
+
+223
+00:18:34,060 --> 00:18:39,700
+And probably in this story of social robots, there is some kind of excuse.
+
+224
+00:18:40,420 --> 00:18:46,220
+And then we tried to check and determine where the dangerous images are.
+
+225
+00:18:46,300 --> 00:18:47,420
+What could happen?
+
+226
+00:18:47,500 --> 00:18:53,340
+I do not completely ignore the fears in the background and the sounds of threat.
+
+227
+00:18:53,900 --> 00:18:56,860
+And we did a study of how many possible alternatives.
+
+228
+00:18:57,740 --> 00:19:02,020
+And it is clear to us that we chose the option of hybrid welfare.
+
+229
+00:19:02,100 --> 00:19:03,700
+I don't want a refugee welfare.
+
+230
+00:19:03,700 --> 00:19:07,540
+I don't want to put robots in so that, because of a place of tension,
+
+231
+00:19:07,620 --> 00:19:10,700
+and, okay, the robot will do it, because I don't have anyone else,
+
+232
+00:19:10,780 --> 00:19:14,740
+but not necessarily the robot is what gives the exclusive added value.
+
+233
+00:19:14,980 --> 00:19:19,420
+I definitely don't want robots to cancel all the human connection
+
+234
+00:19:19,500 --> 00:19:22,340
+and human relationships,
+
+235
+00:19:22,420 --> 00:19:25,500
+and I definitely don't want to create what you all are experiencing today
+
+236
+00:19:25,580 --> 00:19:27,580
+with all the boots that the service gives you,
+
+237
+00:19:27,900 --> 00:19:29,420
+a service that is quite familiar,
+
+238
+00:19:29,420 --> 00:19:33,660
+It's automatic, it doesn't really respond to me, and so on.
+
+239
+00:19:33,900 --> 00:19:36,180
+So we actually implemented the whole project,
+
+240
+00:19:36,260 --> 00:19:39,420
+we implement it from the point of view that we want to advance
+
+241
+00:19:39,500 --> 00:19:43,220
+to the direction of a smart hybrid hybrid
+
+242
+00:19:43,300 --> 00:19:47,300
+where robots, together with a human team, work together,
+
+243
+00:19:47,380 --> 00:19:49,780
+and each one does not cancel the other,
+
+244
+00:19:49,860 --> 00:19:54,180
+but gives its unique added value to the picture,
+
+245
+00:19:54,260 --> 00:19:57,740
+and that's how the project was built.
+
+246
+00:19:57,740 --> 00:20:04,740
+So I will tell you a little bit about the pilot. The pilot has been working for 18 months in seven
+
+247
+00:20:04,740 --> 00:20:11,740
+sections of the Salvation Services, sections for elderly people, two sections for people with disabilities,
+
+248
+00:20:11,740 --> 00:20:20,740
+a children's section, two sections for young people with disabilities, and a section for social services.
+
+249
+00:20:20,740 --> 00:20:25,740
+18 months ago, the robot became part of the team in these closures,
+
+250
+00:20:25,740 --> 00:20:31,740
+and I always tell the story that one day I called the head of the center for the elderly.
+
+251
+00:20:31,740 --> 00:20:37,740
+The robot, by the way, they got a call there, every closure has a name and a name,
+
+252
+00:20:37,740 --> 00:20:42,740
+so she called me, I don't understand, Tami didn't get to work today, Tami is the robot.
+
+253
+00:20:42,740 --> 00:20:45,740
+I tell her, what do you mean you didn't get to work?
+
+254
+00:20:45,740 --> 00:20:49,740
+She needs to go out at 8.30 to get the audience and she doesn't work.
+
+255
+00:20:49,740 --> 00:20:56,740
+This was, in my opinion, the greatest meaning of the understanding that
+
+256
+00:20:56,740 --> 00:21:00,740
+WALA has become part of the team.
+
+257
+00:21:00,740 --> 00:21:07,740
+It was very important for us, of course, there is an advisory committee that handles the project,
+
+258
+00:21:07,740 --> 00:21:11,740
+we have a researcher who does the evaluation research for the project,
+
+259
+00:21:11,740 --> 00:21:20,740
+And indeed, there were criteria for choosing the first authorities to join the pilot.
+
+260
+00:21:20,740 --> 00:21:30,740
+And I am really happy and proud to say that yesterday, the Ministry's committee was allowed to expand the project to 100 robots, from 7 robots to 100 robots.
+
+261
+00:21:30,740 --> 00:21:33,740
+And we are now preparing everything that is happening.
+
+262
+00:21:33,740 --> 00:21:42,740
+This means that we are on the way to turn it into some kind of service that is built-in within the systems of welfare services.
+
+263
+00:21:42,740 --> 00:21:48,740
+This is the robot. I won't go into detail, you can read about it later, but these are all the functions.
+
+264
+00:21:48,740 --> 00:21:51,740
+Again, the robot is essentially a tablet screen.
+
+265
+00:21:51,740 --> 00:21:53,740
+So they ask me, what is all this for?
+
+266
+00:21:53,740 --> 00:21:57,740
+Because there is something in the physicality of the robot
+
+267
+00:21:57,740 --> 00:22:02,740
+that produces different, different emotional responses
+
+268
+00:22:02,740 --> 00:22:09,740
+compared to projects of just tablets or TV stations.
+
+269
+00:22:09,740 --> 00:22:15,490
+This is our robot.
+
+270
+00:22:15,490 --> 00:22:19,490
+You can see it, I don't know if it will work, but let's see.
+
+271
+00:22:19,490 --> 00:22:22,490
+of the homeless is a separate field in itself.
+
+272
+00:22:22,490 --> 00:22:24,490
+We're talking to...
+
+273
+00:22:24,490 --> 00:22:26,490
+I'm talking to Shishka.
+
+274
+00:22:26,490 --> 00:22:28,490
+...
+
+275
+00:22:28,490 --> 00:22:30,490
+...
+
+276
+00:22:30,490 --> 00:22:32,490
+...
+
+277
+00:22:32,490 --> 00:22:36,760
+...
+
+278
+00:22:36,760 --> 00:22:40,550
+...
+
+279
+00:22:40,550 --> 00:22:42,550
+...
+
+280
+00:22:42,550 --> 00:22:44,550
+...
+
+281
+00:22:44,550 --> 00:22:46,550
+...
+
+282
+00:22:46,550 --> 00:22:48,550
+...
+
+283
+00:22:48,550 --> 00:22:50,550
+...
+
+284
+00:22:50,550 --> 00:22:52,550
+...
+
+285
+00:22:52,550 --> 00:22:53,870
+they sit and don't do anything.
+
+286
+00:22:53,950 --> 00:22:55,310
+They come from the moment they arrive,
+
+287
+00:22:55,390 --> 00:22:57,150
+they sit in the corner and don't do anything.
+
+288
+00:22:57,710 --> 00:23:00,230
+The robot is able to produce a number of responses
+
+289
+00:23:01,430 --> 00:23:04,990
+and adapt itself to the personal level.
+
+290
+00:23:05,070 --> 00:23:06,830
+And now, look, in a group of people,
+
+291
+00:23:06,910 --> 00:23:10,710
+no team member has time to make a one-to-one comparison.
+
+292
+00:23:11,670 --> 00:23:13,150
+And in groups of people with disabilities,
+
+293
+00:23:13,230 --> 00:23:15,190
+we have volunteers, you probably know this,
+
+294
+00:23:15,270 --> 00:23:18,070
+who want a lot of repetitive activities.
+
+295
+00:23:18,150 --> 00:23:20,270
+Read the story again and again.
+
+296
+00:23:20,350 --> 00:23:22,230
+The robot has endless patience.
+
+297
+00:23:22,230 --> 00:23:26,230
+And also that he builds the story with him.
+
+298
+00:23:26,310 --> 00:23:29,430
+And the story suits him, and it's his story.
+
+299
+00:23:29,510 --> 00:23:32,910
+And now the robot can sit with him 40 times
+
+300
+00:23:32,990 --> 00:23:37,390
+and again and again and again and again.
+
+301
+00:23:37,470 --> 00:23:39,550
+So that's the story of the project.
+
+302
+00:23:39,630 --> 00:23:43,230
+And it's important for you to understand that this story
+
+303
+00:23:43,310 --> 00:23:45,070
+didn't just include technology.
+
+304
+00:23:45,150 --> 00:23:46,790
+It requires a lot more change.
+
+305
+00:23:46,870 --> 00:23:51,590
+It requires a change in the perception of what the social worker's role is.
+
+306
+00:23:51,590 --> 00:23:56,630
+It requires a very clear definition of what the robot's role is,
+
+307
+00:23:56,750 --> 00:24:00,590
+what's yes and what's no, in this process.
+
+308
+00:24:01,390 --> 00:24:04,030
+And it requires constant consideration
+
+309
+00:24:04,350 --> 00:24:06,830
+of how to integrate these two things together
+
+310
+00:24:06,910 --> 00:24:11,750
+to create a unique added value.
+
+311
+00:24:12,670 --> 00:24:17,430
+And within this pilot, we also build a special service unit
+
+312
+00:24:18,030 --> 00:24:20,310
+that is specifically tailored to the population.
+
+313
+00:24:20,310 --> 00:24:23,190
+you'll see that the functions in the Center for Older Citizens today
+
+314
+00:24:23,270 --> 00:24:27,350
+are not the same or the concepts are very different
+
+315
+00:24:27,430 --> 00:24:31,830
+compared to the functions in the Center for Young People with Disabilities
+
+316
+00:24:31,910 --> 00:24:34,590
+or in the Center for People with Disabilities.
+
+317
+00:24:34,670 --> 00:24:38,550
+The functions themselves are based on the team,
+
+318
+00:24:38,630 --> 00:24:40,910
+and by the way, on the visitors,
+
+319
+00:24:40,990 --> 00:24:44,310
+to the specific characteristics and needs.
+
+320
+00:24:44,390 --> 00:24:48,550
+This is how we realized that people want to use stories.
+
+321
+00:24:48,550 --> 00:24:51,310
+They want to choose the characters in the stories.
+
+322
+00:24:51,390 --> 00:25:13,230
+And of course, the
+
+323
+00:25:13,230 --> 00:25:18,230
+and even the part of the technical learning, how I suddenly...
+
+324
+00:25:18,230 --> 00:25:20,230
+It's like when a new team member comes in, right?
+
+325
+00:25:20,230 --> 00:25:23,230
+There is a time for relaxation and relaxation, the same thing.
+
+326
+00:25:23,230 --> 00:25:30,230
+To a stage in which they mainly used the functions of games and songs and stories.
+
+327
+00:25:30,230 --> 00:25:35,230
+And today we are already at the stage in which the team members use the robot
+
+328
+00:25:35,230 --> 00:25:40,230
+as a tool, as part of the sessions, the therapeutic and interactive ones.
+
+329
+00:25:40,230 --> 00:25:48,630
+And we are really entering the stage where there will also be a real personal adaptation for each user,
+
+330
+00:25:48,630 --> 00:25:58,430
+there will really be the personal piece of each user, and each user can actually install the robot in a personal way.
+
+331
+00:25:58,430 --> 00:26:04,430
+So we can already see very impressive results,
+
+332
+00:26:04,430 --> 00:26:10,430
+also that the robot created a more positive atmosphere,
+
+333
+00:26:10,430 --> 00:26:15,430
+also a desire to receive service and change the image of the boxes,
+
+334
+00:26:15,430 --> 00:26:21,430
+also a professional team that, the moment it learned to use this tool,
+
+335
+00:26:21,430 --> 00:26:24,430
+how do they say to it today, no, you can't take it out,
+
+336
+00:26:24,430 --> 00:26:33,430
+It's not something you can go back to, but there is also something that works less, okay?
+
+337
+00:26:33,430 --> 00:26:38,430
+This is Gai's invention, I'm only from antiquity, but this is the story of the active mass.
+
+338
+00:26:38,430 --> 00:26:42,430
+When to put in a robot, we create a separate value.
+
+339
+00:26:42,430 --> 00:26:47,430
+It's not always, not always, there were two boxes for us to take out the robot,
+
+340
+00:26:47,430 --> 00:26:53,430
+it didn't work, or because there was no professional leadership that took responsibility for the matter,
+
+341
+00:26:53,430 --> 00:26:56,430
+or that the physical structure did not fit.
+
+342
+00:26:56,430 --> 00:26:59,430
+If the time it takes me to deploy the robot
+
+343
+00:26:59,430 --> 00:27:03,430
+is higher than the time I could have done the same action without it,
+
+344
+00:27:03,430 --> 00:27:06,430
+then you don't need a robot.
+
+345
+00:27:10,740 --> 00:27:14,740
+And in general, the vision that I am trying to advance and lead,
+
+346
+00:27:14,740 --> 00:27:17,740
+and when there are partners like Guy,
+
+347
+00:27:17,740 --> 00:27:20,740
+and when there are partners like One Robotics,
+
+348
+00:27:20,740 --> 00:27:22,740
+the company that is implementing it,
+
+349
+00:27:22,740 --> 00:27:30,740
+Because I don't have many partners in the government offices, they don't have the connection yet.
+
+350
+00:27:30,740 --> 00:27:43,740
+So my vision is to create an opportunity for every citizen of the State of Israel to give as much of his or her freedom to the professionals in order to get what he or she needs.
+
+351
+00:27:43,740 --> 00:27:48,340
+It will not intimidate professional people, it will not eliminate the need for professional people,
+
+352
+00:27:48,420 --> 00:27:55,700
+it will only enable people to manage their lives more independently and more independently,
+
+353
+00:27:55,780 --> 00:28:01,940
+and in this sense, in my opinion, technology gives an additional value
+
+354
+00:28:02,020 --> 00:28:07,180
+that in this condition of the advantage of an advantage over an advantage,
+
+355
+00:28:07,260 --> 00:28:09,340
+the advantage is much higher than the advantage,
+
+356
+00:28:09,340 --> 00:28:13,900
+But we always have to remember the story of ethics,
+
+357
+00:28:13,980 --> 00:28:16,940
+relationship, human sensitivity, and so on.
+
+358
+00:28:17,900 --> 00:28:21,740
+So that's it, that's my story, that's the pilot.
+
+359
+00:28:22,700 --> 00:28:26,380
+I'm doing a few more advanced technology pilots,
+
+360
+00:28:26,460 --> 00:28:31,420
+like reality and all kinds of projects for the artificial intelligence.
+
+361
+00:28:33,100 --> 00:28:35,980
+But this is the project that I always say,
+
+362
+00:28:36,060 --> 00:28:39,020
+now if I'm breaking it, that's it, I did it.
+
+363
+00:28:39,020 --> 00:28:40,820
+I left my mark.
+
+364
+00:28:40,900 --> 00:28:42,620
+This is an event that changes the attitude,
+
+365
+00:28:42,700 --> 00:28:44,420
+it's an event that changes the profession,
+
+366
+00:28:44,500 --> 00:28:46,700
+it's an event that changes perception,
+
+367
+00:28:47,620 --> 00:28:51,460
+and I hope you will be a part of this journey as well.
+
+368
+00:28:51,540 --> 00:28:52,860
+Thank you very much.
+

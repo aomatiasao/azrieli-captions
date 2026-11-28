@@ -1,0 +1,1436 @@
+1
+00:00:00,430 --> 00:00:04,830
+Hi everyone, my name is Simonsha Maizuri.
+
+2
+00:00:04,830 --> 00:00:13,110
+I'm happy to present a few insights from our lab about interbrain synchrony and how it can
+
+3
+00:00:13,110 --> 00:00:19,110
+help us understand empathic interaction, including empathic interaction in autism.
+
+4
+00:00:19,110 --> 00:00:24,990
+First, I would like to thank my students, collaborators, and funding agencies that contributed
+
+5
+00:00:24,990 --> 00:00:27,750
+to this set of experiment.
+
+6
+00:00:27,750 --> 00:00:30,410
+So I would like to start with the synchrony, because if you have
+
+7
+00:00:30,430 --> 00:00:37,950
+to approach planet Earth, you will see notice that one is, its defining principle is aggregation.
+
+8
+00:00:37,950 --> 00:00:43,070
+You see here, collective habitats, when you are on the plane, you always see like groups of
+
+9
+00:00:43,070 --> 00:00:49,510
+fair buildings and collective habitats, and you see a flock of birds, and we see herding
+
+10
+00:00:49,510 --> 00:00:55,910
+in mammals, and in humans too, we see synchrony everywhere.
+
+11
+00:00:55,910 --> 00:01:00,110
+When we clap our hands in synchrony, when we walk together, we synchronize our steps.
+
+12
+00:01:00,430 --> 00:01:02,590
+when we dance, when we talk.
+
+13
+00:01:03,810 --> 00:01:08,190
+So synchrony emerges almost in every social interaction.
+
+14
+00:01:08,190 --> 00:01:16,250
+In a recent theory we suggested, we argue that we have in the brain three neural network
+
+15
+00:01:16,250 --> 00:01:22,010
+that are basically geared toward alignment in all forms of synchrony, alignment in movement,
+
+16
+00:01:22,350 --> 00:01:26,710
+like when we align our movement when we walk, alignment in emotion,
+
+17
+00:01:26,870 --> 00:01:30,090
+like when we feel empathy towards each other and align our emotion.
+
+18
+00:01:30,430 --> 00:01:34,830
+and alignment in cognition when we conform to other people view.
+
+19
+00:01:34,830 --> 00:01:39,950
+And these three neural network are the alignment reward system,
+
+20
+00:01:39,950 --> 00:01:43,330
+which basically the reward circuitry that signal
+
+21
+00:01:43,330 --> 00:01:45,670
+that we are connected to the group,
+
+22
+00:01:45,670 --> 00:01:49,550
+the misalignment system that signal
+
+23
+00:01:49,550 --> 00:01:52,990
+that there is a gap between ourselves and other,
+
+24
+00:01:52,990 --> 00:01:55,510
+including the ACC and the insula.
+
+25
+00:01:55,510 --> 00:01:57,910
+And the observation execution system,
+
+26
+00:01:57,910 --> 00:02:00,410
+or the mirror neuron system that includes the inferior front
+
+27
+00:02:00,430 --> 00:02:08,430
+Elgyros and the IPL and the premotor cortex are part of our ability to synchronize and match our direction to other.
+
+28
+00:02:08,430 --> 00:02:27,430
+Now in autism, there is evidence showing that many individuals with autism show poor ability to synchronize to imitate other and to all coordinate the behavior both in terms of movement and in emotion.
+
+29
+00:02:27,430 --> 00:02:34,230
+In one study, for example, it has been shown that the individual with autism synchronize
+
+30
+00:02:34,230 --> 00:02:39,610
+their gaze shifts less and need more time to follow other gaze.
+
+31
+00:02:39,610 --> 00:02:47,270
+So in task of gaze detection, they show less and slower synchronization in gaze.
+
+32
+00:02:47,270 --> 00:02:54,210
+So in our lab, we wanted to see whether also they show some different patterns with
+
+33
+00:02:54,210 --> 00:02:59,650
+neurotypical in their ability to synchronize their tapping in a drumming
+
+34
+00:02:59,650 --> 00:03:07,710
+paradigm in a that includes triads mother father and a child and we recruited the
+
+35
+00:03:07,710 --> 00:03:13,230
+23 participants around the age of four and basically the task had three
+
+36
+00:03:13,230 --> 00:03:18,450
+condition a free drumming condition where they they each one was given a
+
+37
+00:03:18,450 --> 00:03:23,550
+tablet and they just had to play with the tablet and drum as if it was a real
+
+38
+00:03:23,550 --> 00:03:29,390
+drum, then we had an instructed, instructed the synchrony drumming condition, and another
+
+39
+00:03:29,390 --> 00:03:33,010
+condition where the child leads the synchrony.
+
+40
+00:03:33,010 --> 00:03:38,970
+And as we can see here, we had some synchrony in the spontaneous synchrony.
+
+41
+00:03:38,970 --> 00:03:45,950
+And then in the instructed synchrony, we had sharp increase in the tendency to synchronize,
+
+42
+00:03:45,950 --> 00:03:53,030
+and there was no increase, significant increase when the child is leading in the parents'
+
+43
+00:03:53,030 --> 00:03:59,270
+following. And then we compared the autistic individual to neurotypicals in the
+
+44
+00:03:59,270 --> 00:04:05,210
+spontaneous and instructed synchrony and child lead condition and we found a
+
+45
+00:04:05,210 --> 00:04:12,830
+significant difference when we break down the triad into dyad. So we see a significant
+
+46
+00:04:12,830 --> 00:04:19,970
+difference from neurotypical when the mother in the mother child diet, father
+
+47
+00:04:19,970 --> 00:04:23,010
+child dad and even in the mother father. Okay. So
+
+48
+00:04:23,030 --> 00:04:28,030
+So we see poor performance in spontaneous synchrony.
+
+49
+00:04:28,030 --> 00:04:34,550
+However, when we looked at intentional synchrony, we found no significant differences between groups,
+
+50
+00:04:34,550 --> 00:04:37,810
+and also when we looked at the child lead condition.
+
+51
+00:04:37,810 --> 00:04:45,270
+So overall, we see that when participants are asked to spontaneously synchronize their drumming,
+
+52
+00:04:45,270 --> 00:04:49,150
+they are not asked, they are just asked to drum, and we want to see whether they spontaneously
+
+53
+00:04:49,150 --> 00:04:53,010
+starts to synchronize their movement, typically.
+
+54
+00:04:53,030 --> 00:04:57,110
+developing children are able to synchronize and normally starting to
+
+55
+00:04:57,110 --> 00:05:03,110
+synchronize and in an SD group we see no such synchrony but when we
+
+56
+00:05:03,110 --> 00:05:09,050
+explicitly instruct them to synchronize they have no problem in following the
+
+57
+00:05:09,050 --> 00:05:12,770
+instruction and synchronize so basically they're able to synchronize when
+
+58
+00:05:12,770 --> 00:05:18,830
+they're when they're explicitly instructed to do so and we also carried out a
+
+59
+00:05:18,830 --> 00:05:23,010
+similar study with just students with various degrees
+
+60
+00:05:23,030 --> 00:05:27,350
+of autism trait is measured by the AQ scale.
+
+61
+00:05:27,350 --> 00:05:30,950
+This was led by in Balmarton Alper,
+
+62
+00:05:30,950 --> 00:05:34,010
+former PhD students in my lab.
+
+63
+00:05:34,010 --> 00:05:36,890
+In this task, basically, participants were
+
+64
+00:05:36,890 --> 00:05:38,810
+sitting in a group of four.
+
+65
+00:05:38,810 --> 00:05:41,610
+And each one was given a laptop.
+
+66
+00:05:41,610 --> 00:05:44,090
+And they were told that each circle
+
+67
+00:05:44,090 --> 00:05:47,670
+represent their own movement.
+
+68
+00:05:47,670 --> 00:05:51,790
+So each one was designated with a carloff or circles.
+
+69
+00:05:51,790 --> 00:05:53,010
+And they had two.
+
+70
+00:05:53,030 --> 00:05:56,710
+condition, control, or spontaneous condition,
+
+71
+00:05:56,710 --> 00:05:59,210
+where they just move randomly on the screen.
+
+72
+00:05:59,210 --> 00:06:01,910
+And we wanted to see whether they start synchronizing,
+
+73
+00:06:01,910 --> 00:06:05,330
+even when there is no instruction to synchronize.
+
+74
+00:06:05,330 --> 00:06:09,110
+And instructed synchrony condition.
+
+75
+00:06:09,110 --> 00:06:11,330
+And we see in this instructed synchrony condition,
+
+76
+00:06:11,330 --> 00:06:14,490
+they become really like a herd of mammals, right?
+
+77
+00:06:14,490 --> 00:06:20,250
+They just start moving together, like a flock.
+
+78
+00:06:20,250 --> 00:06:23,010
+And of course, we see, we see.
+
+79
+00:06:23,030 --> 00:06:26,790
+when we track their movement, we see like instructed synchrony,
+
+80
+00:06:26,790 --> 00:06:29,970
+we see that they are altogether moving
+
+81
+00:06:29,970 --> 00:06:31,710
+compared to the spontaneous condition.
+
+82
+00:06:31,710 --> 00:06:33,470
+And when we scored the task,
+
+83
+00:06:33,470 --> 00:06:37,790
+we divided it to three scores based on a biological model
+
+84
+00:06:37,790 --> 00:06:38,990
+of animal flocking.
+
+85
+00:06:38,990 --> 00:06:44,510
+Usually biological flocking is divided into two measures,
+
+86
+00:06:44,510 --> 00:06:46,910
+attraction, repulsion and alignment.
+
+87
+00:06:46,910 --> 00:06:51,290
+Attraction is when you have to move toward your neighbor.
+
+88
+00:06:51,290 --> 00:06:54,390
+Repulsion is when you have to move away from your neighbor
+
+89
+00:06:54,390 --> 00:06:55,990
+to avoid collision.
+
+90
+00:06:55,990 --> 00:06:58,610
+And alignment is when you have to change your direction
+
+91
+00:06:58,610 --> 00:07:02,370
+with your neighbor.
+
+92
+00:07:02,370 --> 00:07:08,450
+And first, when we compared real groups for participants
+
+93
+00:07:08,450 --> 00:07:12,230
+to pseudo groups, we created pseudo groups by reshuffling
+
+94
+00:07:12,230 --> 00:07:16,650
+all our sample into pseudo groups, we see that,
+
+95
+00:07:16,650 --> 00:07:18,450
+of course, in the instructed synchrony,
+
+96
+00:07:18,450 --> 00:07:21,230
+we see a high level of synchronization in all measured
+
+97
+00:07:21,290 --> 00:07:23,990
+of alignment, attraction, and repulsion.
+
+98
+00:07:23,990 --> 00:07:26,430
+But also in the spontaneous synchrony condition,
+
+99
+00:07:26,430 --> 00:07:30,410
+we see a significant difference between real and pseudo groups.
+
+100
+00:07:30,410 --> 00:07:34,370
+And it means that when you just put four people in the room,
+
+101
+00:07:34,370 --> 00:07:35,870
+they start synchronizing.
+
+102
+00:07:35,870 --> 00:07:37,430
+OK, spontaneously.
+
+103
+00:07:37,430 --> 00:07:40,230
+We just tell them, OK, just moving this arena.
+
+104
+00:07:40,230 --> 00:07:44,090
+They start moving in a synchronized manner.
+
+105
+00:07:44,090 --> 00:07:47,270
+So it means that humans have this basic tendency
+
+106
+00:07:47,270 --> 00:07:50,870
+to synchronize, like basic,
+
+107
+00:07:50,870 --> 00:07:52,870
+social animals.
+
+108
+00:07:52,870 --> 00:07:56,270
+And then when we divided our sample into low AQ,
+
+109
+00:07:56,270 --> 00:08:01,110
+based of the autism quotient scale and a high AQ,
+
+110
+00:08:01,110 --> 00:08:04,430
+we found significant difference only in the spontaneous
+
+111
+00:08:04,430 --> 00:08:07,030
+synchrony condition compared to the instructed synchrony.
+
+112
+00:08:07,030 --> 00:08:08,690
+So this is very similar to what we found
+
+113
+00:08:08,690 --> 00:08:11,170
+with the real autistic sample.
+
+114
+00:08:11,170 --> 00:08:14,870
+Students with high autistic traits have difficulty
+
+115
+00:08:14,870 --> 00:08:16,990
+in synchronizing spontaneously.
+
+116
+00:08:16,990 --> 00:08:19,750
+But when I are instructed to synchrony,
+
+117
+00:08:19,750 --> 00:08:20,690
+they show some difference.
+
+118
+00:08:20,690 --> 00:08:23,450
+but it was not significance, okay?
+
+119
+00:08:23,450 --> 00:08:27,410
+So again, we conclude that humans spontaneously
+
+120
+00:08:27,410 --> 00:08:32,290
+heard with the group, and that spontaneous synchrony
+
+121
+00:08:32,290 --> 00:08:36,410
+is poor individual with autism or individual
+
+122
+00:08:36,410 --> 00:08:38,410
+with a high autistic trait.
+
+123
+00:08:38,410 --> 00:08:40,310
+Now, another interesting thing to look at
+
+124
+00:08:40,310 --> 00:08:45,790
+is the brain basis of our ability to synchronize.
+
+125
+00:08:45,790 --> 00:08:48,450
+And in recent years, social neuroscientists
+
+126
+00:08:48,450 --> 00:08:50,670
+have begun to be interested, not
+
+127
+00:08:50,690 --> 00:08:54,230
+only in what happens in brain activity within one brain,
+
+128
+00:08:54,230 --> 00:08:59,910
+but also what happens when we looked at between brain activity.
+
+129
+00:08:59,910 --> 00:09:03,030
+If until now the brain was regarded as one unit
+
+130
+00:09:03,030 --> 00:09:05,670
+with multiple network, now social scientists
+
+131
+00:09:05,670 --> 00:09:08,430
+starts to think of a social interaction
+
+132
+00:09:08,430 --> 00:09:11,810
+as an extended neural network involving both intra-brain
+
+133
+00:09:11,810 --> 00:09:13,590
+and interbrain connection.
+
+134
+00:09:13,590 --> 00:09:15,410
+And while intra-brain connection are probably
+
+135
+00:09:15,410 --> 00:09:18,950
+mediated by some anatomical connection,
+
+136
+00:09:18,950 --> 00:09:24,270
+Interbrain connection are probably mediated by sensory behavioral signal.
+
+137
+00:09:24,270 --> 00:09:32,870
+And many studies in different groups show that level of interbrain coupling, which is basically
+
+138
+00:09:32,870 --> 00:09:33,870
+a correlation.
+
+139
+00:09:33,870 --> 00:09:42,030
+It's just a correlation between activity of two brain regions, predict higher level of cooperation,
+
+140
+00:09:42,030 --> 00:09:45,710
+high level of empathy, good connectedness.
+
+141
+00:09:45,710 --> 00:09:48,830
+OK, so we see many emerging findings showing
+
+142
+00:09:48,830 --> 00:09:51,890
+that interbrain synchrony is a reliable measure
+
+143
+00:09:51,890 --> 00:09:55,190
+of level of connectedness between an individual.
+
+144
+00:09:55,190 --> 00:09:56,990
+And in our lab, we were also interested
+
+145
+00:09:56,990 --> 00:10:00,530
+in measuring interbrain synchrony with regard to empathy.
+
+146
+00:10:00,530 --> 00:10:04,110
+And we know that during empathy, we have basically
+
+147
+00:10:04,110 --> 00:10:07,610
+to a participant a target and an empathizer.
+
+148
+00:10:07,610 --> 00:10:11,390
+The target usually communicates some signal of distress,
+
+149
+00:10:11,390 --> 00:10:14,450
+with a facial expression or verbal responses.
+
+150
+00:10:14,450 --> 00:10:15,570
+And then the empathizer,
+
+151
+00:10:15,570 --> 00:10:21,470
+perceive this response and response back.
+
+152
+00:10:21,470 --> 00:10:24,990
+It could be with facial expression.
+
+153
+00:10:24,990 --> 00:10:27,030
+It could be with some verbal response.
+
+154
+00:10:27,030 --> 00:10:30,390
+It could also be with touch, like an empathic touch
+
+155
+00:10:30,390 --> 00:10:31,590
+condition.
+
+156
+00:10:31,590 --> 00:10:37,290
+And then this perception of behavior of the empathizer
+
+157
+00:10:37,290 --> 00:10:39,530
+feeds back to the target.
+
+158
+00:10:39,530 --> 00:10:44,050
+And we see a closed loop interaction.
+
+159
+00:10:44,050 --> 00:10:45,550
+And when all these processes.
+
+160
+00:10:45,570 --> 00:10:51,250
+says occurs simultaneously, we can see enhanced interbrain synchrony that could support
+
+161
+00:10:51,250 --> 00:10:52,250
+empathy.
+
+162
+00:10:52,250 --> 00:10:56,210
+So in one study that we carried out in the Phyllis was first study that we carried out
+
+163
+00:10:56,210 --> 00:10:57,770
+on empathy and interbrain synchrony.
+
+164
+00:10:57,770 --> 00:11:01,810
+It was led by Pavl D'Golstein, my former PhD student.
+
+165
+00:11:01,810 --> 00:11:08,130
+And he wanted to see whether we see interbrain synchrony in romantic couples during handholding
+
+166
+00:11:08,130 --> 00:11:09,210
+and paint conditions.
+
+167
+00:11:09,210 --> 00:11:15,550
+So we recruited to the lab romantic couples and one was inflicted with the physical pen using
+
+168
+00:11:15,570 --> 00:11:21,070
+the term that's attached to the arm, and the partner was instructed to either hold their
+
+169
+00:11:21,070 --> 00:11:24,350
+hand or just be present in the room.
+
+170
+00:11:24,350 --> 00:11:28,390
+And we looked at the alpha-muban synchronization in the alpha-muban.
+
+171
+00:11:28,390 --> 00:11:35,650
+You used the circular correlation analysis to analyze brain-to-brain synchronization.
+
+172
+00:11:35,650 --> 00:11:40,570
+And as you can see here, each yellow line here represents a significant correlation between
+
+173
+00:11:40,570 --> 00:11:41,570
+the brains.
+
+174
+00:11:41,570 --> 00:11:45,550
+And we see that the highest number of links between the brain is seeing.
+
+175
+00:11:45,570 --> 00:11:53,250
+is in the empathic touch or comfortic touch condition compared to the control condition where there is either no touch or no pain
+
+176
+00:11:53,250 --> 00:12:01,290
+Okay, so we see that interbrain synchrony is higher during an empathic touch condition when one partner
+
+177
+00:12:01,290 --> 00:12:08,170
+Consul the other partner and the most interesting finding in this experiment was the level of interbrain synchrony
+
+178
+00:12:08,170 --> 00:12:15,550
+predicted pain reduction so the extent of synchrony between them predicts reduced pain as if
+
+179
+00:12:15,570 --> 00:12:21,090
+the connectedness between them creates a shared pain situation or blurs the
+
+180
+00:12:21,090 --> 00:12:28,230
+boundaries between the self and the other or perhaps allows a higher empathy and
+
+181
+00:12:28,230 --> 00:12:32,850
+providing more attuned touch so we see that interbrain coupling is important
+
+182
+00:12:32,850 --> 00:12:38,310
+it could be a potential mechanism for analgesia and reduction of pain and we
+
+183
+00:12:38,310 --> 00:12:45,330
+also carried out a similar study with F NIRS and between strangers and with no
+
+184
+00:12:45,330 --> 00:12:50,330
+touch just with conversation. So we had participants coming to the lab and discussing
+
+185
+00:12:50,330 --> 00:12:59,430
+a high emotional intensity experiences. And we also had a neutral condition where they just shared
+
+186
+00:12:59,430 --> 00:13:06,770
+real regular everyday events. And so we had basically two conditions, five minutes of shared
+
+187
+00:13:06,770 --> 00:13:11,850
+distress, which is the empathy condition and five minutes of neutral conversation and it was
+
+188
+00:13:11,850 --> 00:13:17,130
+counterbalance and we used FNIRS to measure during those five minutes interbra and
+
+189
+00:13:17,130 --> 00:13:23,670
+synchrony and what we see here is basically an effect of emotional
+
+190
+00:13:23,670 --> 00:13:28,590
+convergence between the target and the empathizer within five minutes so we
+
+191
+00:13:28,590 --> 00:13:37,170
+see here that the target who feels a high level of sadness at the beginning
+
+192
+00:13:37,170 --> 00:13:41,830
+of the emotional sharing feels a high level of sadness compared to
+
+193
+00:13:41,850 --> 00:13:44,250
+to the empathizer.
+
+194
+00:13:44,250 --> 00:13:46,410
+However, at the end of the five minutes,
+
+195
+00:13:46,410 --> 00:13:48,210
+we see some convergence.
+
+196
+00:13:48,210 --> 00:13:51,970
+The target shows reduced sadness,
+
+197
+00:13:51,970 --> 00:13:55,050
+and the empathizer show increased level of sadness.
+
+198
+00:13:55,050 --> 00:14:00,450
+Is this, there are emotional status or state
+
+199
+00:14:00,450 --> 00:14:02,650
+converge over just five minutes.
+
+200
+00:14:02,650 --> 00:14:04,290
+So we talk to a person five minute,
+
+201
+00:14:04,290 --> 00:14:05,750
+and your emotions are converging.
+
+202
+00:14:05,750 --> 00:14:10,310
+We also see this slightly in the control condition,
+
+203
+00:14:10,310 --> 00:14:11,390
+but it was not significant,
+
+204
+00:14:11,390 --> 00:14:12,970
+because we had like a floor effect
+
+205
+00:14:12,970 --> 00:14:15,370
+because there was no sadness at all.
+
+206
+00:14:15,370 --> 00:14:18,290
+So we said that this convergence occur
+
+207
+00:14:18,290 --> 00:14:20,610
+even between strangers.
+
+208
+00:14:20,610 --> 00:14:27,910
+And one slide, I just deleted it by error,
+
+209
+00:14:27,910 --> 00:14:31,830
+but I will just tell you that in this condition,
+
+210
+00:14:31,830 --> 00:14:35,930
+we also find interbrain synchrony
+
+211
+00:14:35,930 --> 00:14:37,770
+doing the emotional sharing condition
+
+212
+00:14:37,770 --> 00:14:40,950
+compared to the neutral sharing condition.
+
+213
+00:14:40,950 --> 00:14:44,270
+and we found that the level of interbin synchrony
+
+214
+00:14:44,270 --> 00:14:46,010
+in the inferior frontal gyrus
+
+215
+00:14:46,010 --> 00:14:48,430
+in the mirror neuron system
+
+216
+00:14:48,430 --> 00:14:50,130
+predicts the level of pain reduction.
+
+217
+00:14:50,330 --> 00:14:51,950
+So higher level of asynchrony
+
+218
+00:14:51,950 --> 00:14:55,370
+predicts lower level of distress.
+
+219
+00:14:56,170 --> 00:14:58,570
+So then we wanted to carry out a similar experiment
+
+220
+00:14:58,570 --> 00:15:00,710
+and compare individuals with autism
+
+221
+00:15:00,710 --> 00:15:04,010
+compared to neurotypical individuals.
+
+222
+00:15:04,730 --> 00:15:06,990
+And we recruited to the lab diads
+
+223
+00:15:06,990 --> 00:15:09,010
+of parent and child diet
+
+224
+00:15:09,010 --> 00:15:16,930
+And instead of having negative emotional sharing, we wanted to focus on positive emotion
+
+225
+00:15:16,930 --> 00:15:22,170
+on sharing because most studies on empathy usually focus on negative emotions, like when we empathize
+
+226
+00:15:22,170 --> 00:15:29,730
+with pain or sadness, but we know from your life that we also feel empathy towards positive
+
+227
+00:15:29,730 --> 00:15:31,170
+situations.
+
+228
+00:15:32,130 --> 00:15:38,410
+So we wanted to see what happens when the parents shares a positive experience with the child
+
+229
+00:15:38,410 --> 00:15:40,010
+and whether we see interbrainsynchrony
+
+230
+00:15:40,010 --> 00:15:44,210
+and whether there's differences in a level of empathy
+
+231
+00:15:44,210 --> 00:15:47,650
+between individual with ASD and controls.
+
+232
+00:15:47,650 --> 00:15:49,850
+And we know for many years now
+
+233
+00:15:49,850 --> 00:15:52,390
+that there is the double empathy problem in autism
+
+234
+00:15:52,390 --> 00:15:55,930
+that people with autism and others suggest
+
+235
+00:15:55,930 --> 00:16:00,130
+that perhaps there is no real difficulty in autism,
+
+236
+00:16:00,130 --> 00:16:04,830
+in empathy in autism, but perhaps there is this problem
+
+237
+00:16:04,830 --> 00:16:08,110
+that autistic people have trouble empathizing
+
+238
+00:16:08,110 --> 00:16:10,990
+with neurotypical and neurotypical have trouble empathizing
+
+239
+00:16:10,990 --> 00:16:15,310
+and understanding individuals with neurotism.
+
+240
+00:16:15,310 --> 00:16:21,870
+So we wanted to see whether we see this bidirectional effect.
+
+241
+00:16:21,870 --> 00:16:26,050
+And as I mentioned, parents shared a positive event,
+
+242
+00:16:26,050 --> 00:16:30,130
+like a vacation they had, and also a neutral story.
+
+243
+00:16:30,130 --> 00:16:35,690
+And we asked the children whether they felt excitement
+
+244
+00:16:35,690 --> 00:16:37,730
+after hearing the story.
+
+245
+00:16:37,730 --> 00:16:42,270
+And we found no difference, not in the control
+
+246
+00:16:42,270 --> 00:16:46,510
+and in the positive condition.
+
+247
+00:16:46,510 --> 00:16:49,850
+No difference between the autistic and the neurotypical.
+
+248
+00:16:49,850 --> 00:16:54,870
+It was a slight higher rating for the neurotypical,
+
+249
+00:16:54,870 --> 00:16:56,230
+but it was not significant.
+
+250
+00:16:56,230 --> 00:16:59,130
+Also, we asked more cognitive empathy question,
+
+251
+00:16:59,130 --> 00:17:02,870
+like I try to understand my parents' point of view,
+
+252
+00:17:02,870 --> 00:17:04,810
+also no difference.
+
+253
+00:17:04,810 --> 00:17:07,290
+But when we looked at interbrain synchrony,
+
+254
+00:17:07,290 --> 00:17:14,910
+We did find differences in interbrain synchrony, particularly in region related to the medial
+
+255
+00:17:14,910 --> 00:17:16,670
+prefrontal cortex.
+
+256
+00:17:16,670 --> 00:17:24,350
+So we see significant different in regions that show interbrain synchrony in the dorsolateral
+
+257
+00:17:24,350 --> 00:17:28,390
+and the medial prefrontal cortex and the IFG and medial prefrontal cortex.
+
+258
+00:17:28,390 --> 00:17:33,970
+So overall, although there were no behavioral differences, and children with autism show comparable
+
+259
+00:17:33,970 --> 00:17:36,390
+performance in the empathy task.
+
+260
+00:17:36,390 --> 00:17:43,390
+We see that we do see differences in the immediate prefrontal-based interbrain synchrony
+
+261
+00:17:43,390 --> 00:17:51,390
+and perhaps they use different mentalization skills to understand the parents.
+
+262
+00:17:51,390 --> 00:17:56,390
+Now, the last thing that I would like to discuss is the possibility of changing
+
+263
+00:17:56,390 --> 00:18:03,390
+and driving causal inferences between interbrain synchrony and behavior.
+
+264
+00:18:03,390 --> 00:18:05,390
+Because we know that the brain is plastic.
+
+265
+00:18:05,390 --> 00:18:11,830
+We know that there is brain plasticity in the level of synapses, brain structures, functional connectivity,
+
+266
+00:18:12,030 --> 00:18:15,790
+but perhaps there is also plasticity in interbrain synchrony.
+
+267
+00:18:16,410 --> 00:18:21,830
+And perhaps we know in neuroscience that the two synapses, they fire together, they wire together.
+
+268
+00:18:21,990 --> 00:18:25,330
+So perhaps when two brains are fired together, they wire together,
+
+269
+00:18:25,410 --> 00:18:28,190
+and perhaps it contributes to learning.
+
+270
+00:18:29,050 --> 00:18:35,370
+And one way to examine this is to look at multiple interaction and see how interbrain-single
+
+271
+00:18:35,390 --> 00:18:38,390
+develops over multiple interaction.
+
+272
+00:18:38,390 --> 00:18:44,390
+And to examine this directly and examine causal links between interborne synchrony
+
+273
+00:18:44,390 --> 00:18:47,390
+and training in interborn synchrony and behavior,
+
+274
+00:18:47,390 --> 00:18:53,390
+we design in the lab neurofeedback, a dyadic neurofeedback platform,
+
+275
+00:18:53,390 --> 00:19:02,390
+where basically participants are trained to improve and train their interborn synchrony.
+
+276
+00:19:02,390 --> 00:19:08,390
+This study is led by Mario Francis, a PhD student in my lab.
+
+277
+00:19:08,390 --> 00:19:15,390
+And basically we bring to the lab two strangers students from University of Haifa
+
+278
+00:19:15,390 --> 00:19:20,390
+and they observe a screen where they see a fish on the screen.
+
+279
+00:19:20,390 --> 00:19:27,390
+And in real time, we collect data on the level of interbrain synchrony from each one of them.
+
+280
+00:19:27,390 --> 00:19:31,390
+And this cycle feeds back to the fish on the screen.
+
+281
+00:19:31,390 --> 00:19:39,390
+on the screen and basically we tell them to try to make the fish swim faster.
+
+282
+00:19:39,390 --> 00:19:41,390
+Okay, so they observe this fish.
+
+283
+00:19:41,390 --> 00:19:46,390
+Okay, now it's not swimming because there is no synchrony between them.
+
+284
+00:19:46,390 --> 00:19:51,390
+So it is just observing and trying all those strategies to make the fish swim faster,
+
+285
+00:19:51,390 --> 00:19:55,390
+and it's a bit confusing because they don't really know what to do.
+
+286
+00:19:55,390 --> 00:19:59,390
+But then suddenly there is some random synchronization between them,
+
+287
+00:19:59,390 --> 00:20:04,750
+And they are navigating this reinforcement and they are trying to improve the level of synchronization
+
+288
+00:20:04,750 --> 00:20:06,290
+between them.
+
+289
+00:20:06,290 --> 00:20:10,730
+And gradually, they improve their ability to synchronize.
+
+290
+00:20:10,730 --> 00:20:13,910
+And they do it in three sessions in the lab.
+
+291
+00:20:13,910 --> 00:20:17,110
+They come to the lab in three different days.
+
+292
+00:20:17,110 --> 00:20:22,710
+And we measure the level of connectedness before the first meeting and then a follow-up after
+
+293
+00:20:22,710 --> 00:20:24,670
+the third meeting.
+
+294
+00:20:24,670 --> 00:20:27,330
+And we wanted to see three things.
+
+295
+00:20:27,330 --> 00:20:33,170
+First, to see whether diads are capable of improving their interbrainsynchron,
+
+296
+00:20:33,170 --> 00:20:35,230
+if they are able to learn to improve those synchrony.
+
+297
+00:20:35,230 --> 00:20:38,950
+Two, if it improved the level of connectedness between them,
+
+298
+00:20:38,950 --> 00:20:46,950
+if they become more, they feel like more identification or more connection.
+
+299
+00:20:46,950 --> 00:20:49,830
+And three, we wanted to see generalization.
+
+300
+00:20:49,830 --> 00:20:55,470
+If the ability to, if they improve their ability within the diet to connect,
+
+301
+00:20:55,470 --> 00:21:01,350
+Perhaps we can train them to improve their social skills outside the diet, to generalize
+
+302
+00:21:01,350 --> 00:21:05,750
+disability to different persons.
+
+303
+00:21:05,750 --> 00:21:13,370
+So first, we measured level of connectedness, and we had six scales of connectedness, and
+
+304
+00:21:13,370 --> 00:21:20,350
+we see that in three out of six scales, we had significant improvement compared to the control
+
+305
+00:21:20,350 --> 00:21:21,350
+condition.
+
+306
+00:21:21,350 --> 00:21:25,450
+I didn't mention that the control condition basically involve a pre-recorded field.
+
+307
+00:21:25,470 --> 00:21:27,470
+that just move randomly.
+
+308
+00:21:27,470 --> 00:21:28,470
+Okay?
+
+309
+00:21:28,470 --> 00:21:34,470
+So we see, for example, a level of how much I want to get to know the person,
+
+310
+00:21:34,470 --> 00:21:39,470
+how much I want to meet him again, how much I felt that I understood him.
+
+311
+00:21:39,470 --> 00:21:45,470
+We see gradual increase over three minutes, three meetings, three sessions.
+
+312
+00:21:45,470 --> 00:21:51,470
+When we looked, when we break down this linear progression into three sessions,
+
+313
+00:21:51,470 --> 00:21:55,470
+we see that they're learning only in the three meetings.
+
+314
+00:21:55,470 --> 00:22:03,850
+So meeting one and two, we see comparable level of synchrony, but the improvement is only seen in the third meeting.
+
+315
+00:22:03,950 --> 00:22:09,090
+And now we're carrying out another follow-up study with four meetings to see whether we can also improve.
+
+316
+00:22:09,890 --> 00:22:16,550
+And I will also mention that we also measure whether there is generalization within the brain,
+
+317
+00:22:16,630 --> 00:22:21,810
+because we focused on training the inferior frontal gyrus, because this is the region that we usually identify,
+
+318
+00:22:21,810 --> 00:22:24,910
+showing the highest level of interbrain synchrony.
+
+319
+00:22:24,910 --> 00:22:27,470
+So we wanted to see whether the interbrain synchrony
+
+320
+00:22:27,470 --> 00:22:29,470
+generalize to other regions.
+
+321
+00:22:29,470 --> 00:22:32,130
+And we see the level of interwin synchrony
+
+322
+00:22:32,130 --> 00:22:34,710
+between the right IFG and also the IPL
+
+323
+00:22:34,710 --> 00:22:37,650
+and also lateral prefrontal cortex and other regions.
+
+324
+00:22:37,650 --> 00:22:40,590
+So we see an overall generalization of the synchronization
+
+325
+00:22:40,590 --> 00:22:46,150
+to different regions in the real group
+
+326
+00:22:46,150 --> 00:22:48,250
+compared to the sham group.
+
+327
+00:22:48,250 --> 00:22:51,650
+And I think the most important thing is,
+
+328
+00:22:51,810 --> 00:23:01,810
+We now look at whether they show improved social skills outside the specific diet.
+
+329
+00:23:01,810 --> 00:23:03,810
+And we see improved empathy.
+
+330
+00:23:03,810 --> 00:23:06,810
+It's only a small effect.
+
+331
+00:23:06,810 --> 00:23:11,810
+But we do see a significant difference in performance in the empathy for pain.
+
+332
+00:23:11,810 --> 00:23:20,810
+You know this empathy for pain when you show, you observe painful pictures and you rate how much pain you feel when you see the pictures.
+
+333
+00:23:20,810 --> 00:23:27,810
+So we see an increase in empathy ratings in the neurofeedback, but not in the control condition.
+
+334
+00:23:27,810 --> 00:23:35,810
+And we're now trying to, as I mentioned, to improve the task because many of our participants say that it is actually boring
+
+335
+00:23:35,810 --> 00:23:39,810
+to come to the lab free time and just observe a moving fish.
+
+336
+00:23:39,810 --> 00:23:45,810
+So we're having participants do a more interesting task involving point.
+
+337
+00:23:45,810 --> 00:23:49,810
+They see like a picture with a pixel blurred.
+
+338
+00:23:49,810 --> 00:23:56,810
+blurred and they are told to try to make the picture with higher focus.
+
+339
+00:23:56,810 --> 00:24:05,810
+Okay, so they are trying to like reveal the picture together and each picture they reveal they get like points.
+
+340
+00:24:05,810 --> 00:24:12,810
+And we want to see whether they see more picture and this is a better reinforcement than just the moving fish.
+
+341
+00:24:12,810 --> 00:24:19,810
+And we have them coming for four meetings instead of three to see whether we can see like stronger,
+
+342
+00:24:19,810 --> 00:24:23,670
+effect of training and also whether it translates into better skills.
+
+343
+00:24:23,670 --> 00:24:29,470
+And our hope is to also perhaps recruit individuals
+
+344
+00:24:29,470 --> 00:24:32,810
+who seek to improve their social skills
+
+345
+00:24:32,810 --> 00:24:34,310
+like individual with autism,
+
+346
+00:24:34,310 --> 00:24:37,210
+perhaps who look for other approaches
+
+347
+00:24:37,210 --> 00:24:38,870
+to improve their social skills.
+
+348
+00:24:38,870 --> 00:24:43,110
+So we consider while planning to have this experiment
+
+349
+00:24:43,110 --> 00:24:45,810
+with training of individual with autism.
+
+350
+00:24:45,810 --> 00:24:49,610
+And of course, other population and situation
+
+351
+00:24:49,610 --> 00:25:04,140
+also relevant to testing this platform with so thank you and thank you yeah we
+
+352
+00:25:04,140 --> 00:25:08,160
+have a few minutes for questions I'll ask one short one okay in the feedback
+
+353
+00:25:08,160 --> 00:25:12,420
+condition what do participants think that they're doing well it's very
+
+354
+00:25:12,420 --> 00:25:18,180
+variable some people say that they don't know what they did but you still still
+
+355
+00:25:18,180 --> 00:25:22,920
+see improvement and it's it's an effect that some people report in our
+
+356
+00:25:22,920 --> 00:25:26,980
+feedback that sometimes the the strategy is implicit you don't really
+
+357
+00:25:27,000 --> 00:25:31,720
+know what you were doing and it happens some say that they were trying to breathe
+
+358
+00:25:31,720 --> 00:25:39,060
+together to to move together or every diet have their own strategy when I tried
+
+359
+00:25:39,060 --> 00:25:49,340
+it I didn't understand what I was doing and you see that it's just works okay
+

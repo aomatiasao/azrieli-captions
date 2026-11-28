@@ -1,0 +1,560 @@
+1
+00:00:06,450 --> 00:00:11,450
+I would like to invite our last speaker to this room, Dr. Leora Menelis Baram,
+
+2
+00:00:11,450 --> 00:00:16,450
+who is a psychologist and post-doctorate in the field of Prof. Raymond Einstein,
+
+3
+00:00:16,450 --> 00:00:21,450
+and her research combines the tools of a medical school to deepen our clinical understanding of autism.
+
+4
+00:00:21,450 --> 00:00:29,450
+And I would like to say personally that Leora and I have been in the same path for almost the same years at the National Center,
+
+5
+00:00:29,450 --> 00:00:35,450
+and Leora will represent here the young generation of the National Center.
+
+6
+00:00:35,450 --> 00:00:52,450
+I am also very excited to be here and to speak in this panel, and today I will be talking about my research on stereotypical movements, or steaming movements, and their connection to the development of children at an early age.
+
+7
+00:00:52,450 --> 00:00:58,450
+And in order to check this, I used the tools of artificial intelligence.
+
+8
+00:00:58,450 --> 00:01:05,430
+So, before I start, I would like to draw a line on the concepts.
+
+9
+00:01:05,430 --> 00:01:12,430
+In the language of research, we call them re-motor movements, stereotypical motor movements.
+
+10
+00:01:12,430 --> 00:01:18,430
+The articles that were written on these projects use this term.
+
+11
+00:01:18,430 --> 00:01:21,430
+In the artistic community, they are referred to as steaming.
+
+12
+00:01:21,430 --> 00:01:25,430
+I will use both terms and I am actually aiming at the same thing.
+
+13
+00:01:25,430 --> 00:01:27,430
+So what am I aiming for?
+
+14
+00:01:27,430 --> 00:01:32,430
+Many of the autists, 50-80% of them, show recurrent movements,
+
+15
+00:01:32,430 --> 00:01:37,430
+such as walking on a few fingers, waving hands, jumping, turning in circles.
+
+16
+00:01:37,430 --> 00:01:46,430
+And there are two opposing approaches to stereotypical movements.
+
+17
+00:01:46,430 --> 00:01:54,430
+The first approach is the expression approach, an approach that is relatively old, it was very popular in the 90s and 2000s,
+
+18
+00:01:54,430 --> 00:01:59,430
+and it suggests that the fact that the child is busy with repetitive movements,
+
+19
+00:01:59,430 --> 00:02:04,430
+it bothers him to learn new things and to be in social interaction.
+
+20
+00:02:04,430 --> 00:02:14,430
+On the other hand, an approach that has been going and taking shape in recent years and has risen from ideas and conversations with people with autism,
+
+21
+00:02:14,430 --> 00:02:22,430
+for people with autism, the fact that for people with autism, the movements of the rhythms
+
+22
+00:02:22,430 --> 00:02:28,430
+help them to control the feeling of anxiety and to control emotional pressure.
+
+23
+00:02:28,430 --> 00:02:41,430
+Now, it is especially important to understand where the truth is, because the first approach led to many
+
+24
+00:02:41,430 --> 00:02:46,430
+methods of intervention that try to reduce the stereotypical movements of children.
+
+25
+00:02:46,430 --> 00:02:51,430
+And on the other hand, when we talk to people with autism, they realize that
+
+26
+00:02:51,430 --> 00:02:57,430
+the attempt to reduce their stereotypical movements creates in them even more anger and more frustration.
+
+27
+00:02:57,430 --> 00:03:06,580
+So when I went to the research library, I found that there are very few studies that really investigate this.
+
+28
+00:03:06,580 --> 00:03:11,580
+The main reason is that it is very difficult to measure stereotypical movements,
+
+29
+00:03:11,580 --> 00:03:17,580
+steaming, and also RRBs in general is something that is a little more difficult for us to measure.
+
+30
+00:03:17,580 --> 00:03:20,580
+Most studies were on very small examples.
+
+31
+00:03:20,580 --> 00:03:24,580
+If they looked at video clips, they looked at very short video clips.
+
+32
+00:03:24,580 --> 00:03:27,580
+And most looked at parents' subjective opinions,
+
+33
+00:03:27,580 --> 00:03:32,580
+which actually convey more of the parents' feeling of how bad the child's movements are,
+
+34
+00:03:32,580 --> 00:03:35,580
+of the child, or how much the child is disturbed by the child's actions,
+
+35
+00:03:35,580 --> 00:03:40,530
+rather than simply their violence.
+
+36
+00:03:40,530 --> 00:03:43,530
+So, in order to answer this question,
+
+37
+00:03:43,530 --> 00:03:46,530
+we made use of the National Center for Neurodiversity's
+
+38
+00:03:46,530 --> 00:03:49,530
+data warehouse, which contains
+
+39
+00:03:49,530 --> 00:03:52,530
+data on more than 4,000 children,
+
+40
+00:03:52,530 --> 00:03:55,530
+and specifically we used the video clips
+
+41
+00:03:55,530 --> 00:03:58,530
+that Yaniv also talked about, from
+
+42
+00:03:58,530 --> 00:04:01,530
+the children's diagnoses, and specifically
+
+43
+00:04:01,530 --> 00:04:07,530
+from the IDOS test, each video film uses 3 to 5 cameras,
+
+44
+00:04:10,510 --> 00:04:14,510
+and I used an algorithm that was developed in our lab,
+
+45
+00:04:15,510 --> 00:04:20,510
+by a student named Tal Barami, led by Prof. Landinstein,
+
+46
+00:04:21,510 --> 00:04:26,510
+and what the algorithm does, it goes through the test videos
+
+47
+00:04:27,510 --> 00:04:30,510
+and it identifies the subjects in which the child makes a return turn.
+
+48
+00:04:30,510 --> 00:04:42,510
+Now, first of all, I will tell you how it works, also because we are at an AI conference, and also so that you will believe me when I present my results regarding the development of the children.
+
+49
+00:04:42,510 --> 00:04:56,510
+So, the algorithm is first of all open and can be found in the Github. It is based on full recordings of the children's Edos, and it is set up in front of a scientific symbol of students.
+
+50
+00:04:56,510 --> 00:05:05,140
+So, when they built the tool, three students sat down and carefully marked
+
+51
+00:05:05,140 --> 00:05:09,140
+hundreds of hours of videos of children's experiments, when they started and ended the movement,
+
+52
+00:05:09,140 --> 00:05:12,140
+which is repetitive, which is a steaming movement.
+
+53
+00:05:12,140 --> 00:05:16,140
+And they also determined which movement it was exactly.
+
+54
+00:05:16,140 --> 00:05:20,140
+It can be seen that hand movements, repetitive playing with objects,
+
+55
+00:05:20,140 --> 00:05:23,140
+were very explosive movements.
+
+56
+00:05:23,140 --> 00:05:26,140
+But the most explosive movement was the category of another.
+
+57
+00:05:26,140 --> 00:05:30,140
+Many times it is about the children's idiosyncratic movements,
+
+58
+00:05:30,140 --> 00:05:34,140
+like, for example, a child sitting and turning his finger around the cup.
+
+59
+00:05:34,140 --> 00:05:41,930
+After we received a very large number of samples,
+
+60
+00:05:41,930 --> 00:05:46,930
+we took a very large number of samples that do not have a stereotypical movement
+
+61
+00:05:46,930 --> 00:05:49,930
+and entered it into a model.
+
+62
+00:05:49,930 --> 00:05:54,930
+We used 80% of the data to later check its performance.
+
+63
+00:05:54,930 --> 00:06:03,930
+If you pay attention, we did not use the video itself of the children, we use a representation of their child.
+
+64
+00:06:03,930 --> 00:06:13,930
+We use a program called YOLO, which allows us to find the child's parts.
+
+65
+00:06:13,930 --> 00:06:17,620
+So how does it work?
+
+66
+00:06:17,620 --> 00:06:23,620
+So in the video you can see a picture from the EDOS test.
+
+67
+00:06:23,620 --> 00:06:26,620
+The algorithm first of all identifies all the people in the room.
+
+68
+00:06:26,620 --> 00:06:29,620
+Then it identifies who the child is.
+
+69
+00:06:29,620 --> 00:06:32,620
+And then it records the child we are talking about.
+
+70
+00:06:32,620 --> 00:06:36,620
+I'm not sure you can see exactly the child here, but it appears.
+
+71
+00:06:36,620 --> 00:06:44,620
+And then it goes through every section for 6.6 seconds and decides whether there is a stereotypical behavior or not.
+
+72
+00:06:44,620 --> 00:06:49,620
+As a result, we have a value for the number of movements and the percentage of time
+
+73
+00:06:49,620 --> 00:06:53,620
+where the child performed repetitive movements during the test.
+
+74
+00:06:53,620 --> 00:07:02,400
+Here are a few examples of the algorithm's performance.
+
+75
+00:07:02,400 --> 00:07:06,400
+On the right, below, you can see the representation of the child's movements.
+
+76
+00:07:06,400 --> 00:07:09,400
+This is what the algorithm received as input.
+
+77
+00:07:09,400 --> 00:07:15,400
+Above, this is the output of the algorithm, how sure it is that it sees a stereotypical movement.
+
+78
+00:07:15,400 --> 00:07:35,420
+I'm not sure if you can see this, but there is a jump here, and another example.
+
+79
+00:07:35,420 --> 00:08:00,830
+There is a combination of a jump and a rise on the tip of the toes.
+
+80
+00:08:00,830 --> 00:08:06,830
+In the next step, and so that you can believe that it works, I will show you the performance of the algorithm
+
+81
+00:08:06,830 --> 00:08:12,830
+compared to the student's manual calculation, 20% of the data was not at the training stage.
+
+82
+00:08:12,830 --> 00:08:21,830
+Each point on the graph is a child, and the amount of time, excuse me, the accuracy of the stereotypical movements that it produces.
+
+83
+00:08:21,830 --> 00:08:25,830
+On the x-axis is the linear equation, and on the y-axis is the algorithm.
+
+84
+00:08:25,830 --> 00:08:30,830
+The closer they are to the vertical line, the more agreement they have.
+
+85
+00:08:30,830 --> 00:08:38,830
+So you can see that they reached an agreement of 0.8, which is quite high considering that the algorithm ran,
+
+86
+00:08:38,830 --> 00:08:43,630
+and the people who sat and prayed ran for a 45-minute video,
+
+87
+00:08:43,710 --> 00:08:48,050
+and there are things that excite me.
+
+88
+00:08:49,250 --> 00:08:49,970
+Okay.
+
+89
+00:08:50,050 --> 00:08:54,290
+And from here we came up with the question that really interested me,
+
+90
+00:08:54,370 --> 00:08:58,450
+and it is, what can we learn from this, about the development of children?
+
+91
+00:09:02,610 --> 00:09:08,050
+So we took videos of 459 autistic children from the age of one to four,
+
+92
+00:09:08,130 --> 00:09:09,970
+so they were all very young.
+
+93
+00:09:09,970 --> 00:09:14,970
+Of these, 151 returned to a routine assessment for the past year to three years,
+
+94
+00:09:14,970 --> 00:09:18,970
+and we looked at three areas of skills.
+
+95
+00:09:18,970 --> 00:09:24,970
+The first is their cognitive assessment of the assessment that was made.
+
+96
+00:09:24,970 --> 00:09:28,970
+The second is their day-to-day function, which is a question of parents called ABAS,
+
+97
+00:09:28,970 --> 00:09:31,970
+which checks how much the child is independent in his day-to-day life.
+
+98
+00:09:31,970 --> 00:09:34,970
+Does he brush his teeth alone? Does he go to services alone?
+
+99
+00:09:34,970 --> 00:09:38,970
+And the third is their social media skills,
+
+100
+00:09:38,970 --> 00:09:40,970
+just as all the shopping malls in Edos are known to be.
+
+101
+00:09:42,970 --> 00:09:47,970
+So the first and most striking finding is that there is a very large difference between different children.
+
+102
+00:09:47,970 --> 00:09:52,970
+So on the X-axis you can see the accuracy of the movements that the child represents per minute,
+
+103
+00:09:52,970 --> 00:09:57,970
+and on the Y-axis is the number of children who represented this accuracy.
+
+104
+00:09:57,970 --> 00:10:00,970
+So you can see that there are children who represent very few movements,
+
+105
+00:10:00,970 --> 00:10:02,970
+there are children who represent a lot.
+
+106
+00:10:02,970 --> 00:10:06,970
+We did not find any difference between boys and girls in the accuracy of the movements,
+
+107
+00:10:06,970 --> 00:10:13,890
+we did not find a connection between the amount of steaming children did to their age.
+
+108
+00:10:13,890 --> 00:10:19,890
+And this is the background with the main medium, so I will try to do it slowly.
+
+109
+00:10:19,890 --> 00:10:26,890
+When we checked the connection, the correlation between the duration of the movements the child performed
+
+110
+00:10:26,890 --> 00:10:32,890
+or between the amount of time the child was engaged in repetitive movements,
+
+111
+00:10:32,890 --> 00:10:37,890
+we did not find a connection to any of the areas of the skills I talked about.
+
+112
+00:10:37,890 --> 00:10:41,890
+We did not find a link to the children's non-verbal cognitive abilities.
+
+113
+00:10:41,890 --> 00:10:44,890
+We did not find a link to his social communication skills,
+
+114
+00:10:44,890 --> 00:10:46,890
+as it was established during the ADOS period.
+
+115
+00:10:46,890 --> 00:10:50,890
+And we did not find a link to the daily work that was done by the Abbas.
+
+116
+00:10:50,890 --> 00:10:57,680
+In other words, children who spent a lot of time in handcuffs
+
+117
+00:10:57,680 --> 00:11:01,680
+could have been children with higher abilities,
+
+118
+00:11:01,680 --> 00:11:03,680
+as it was established, or lower abilities,
+
+119
+00:11:03,680 --> 00:11:07,680
+but there was no law here.
+
+120
+00:11:07,680 --> 00:11:13,680
+The next thing we looked at is actually a real analysis of the distribution rate.
+
+121
+00:11:13,680 --> 00:11:19,680
+Are children who at the first point of time performed more repetitive movements, more steaming behaviors,
+
+122
+00:11:19,680 --> 00:11:23,680
+advanced more or less than other children?
+
+123
+00:11:23,680 --> 00:11:32,680
+So, on the x-axis, we see the accuracy of the movements that children saw at the first point of time,
+
+124
+00:11:32,680 --> 00:11:41,680
+and on the other hand we see the change in the behavior of the children as it appeared when they returned to school after a year to three years.
+
+125
+00:11:41,680 --> 00:11:56,830
+And here, too, we can see that the lines are straight, which means that there is no connection between the number of children's first movements and their progress over time.
+
+126
+00:11:56,830 --> 00:11:58,830
+So what does this actually mean to us?
+
+127
+00:11:58,830 --> 00:12:04,830
+So the first thing is that it is possible to question the assumption that
+
+128
+00:12:04,830 --> 00:12:07,830
+steaming at a young age affects the development of children.
+
+129
+00:12:07,830 --> 00:12:14,830
+This also raises a question about the need for treatments that reduce such behaviors.
+
+130
+00:12:14,830 --> 00:12:18,830
+But I will say that not every movement is the same.
+
+131
+00:12:18,830 --> 00:12:22,830
+And there are children whose steaming behaviors are self-harm,
+
+132
+00:12:22,830 --> 00:12:24,830
+children who hit their head, for example.
+
+133
+00:12:24,830 --> 00:12:35,830
+for example, and then many times a caregiver will offer the children alternative behavior that can replace the behavior of the self-harm.
+
+134
+00:12:35,830 --> 00:12:50,970
+So, in the bottom row, we see in the study that stimming is a separate measure, it is very different between children, and it develops separately from other abilities.
+
+135
+00:12:50,970 --> 00:12:57,970
+But I would just like to say that there are also limitations to this study, so first of all we looked at very young children.
+
+136
+00:12:57,970 --> 00:13:06,970
+I don't know if we look at older adults, at children who perform steaming at the age of 15, if there is any connection there.
+
+137
+00:13:06,970 --> 00:13:13,970
+And we only looked at two points of time, which were relatively close to each other, and in a small fraction.
+
+138
+00:13:13,970 --> 00:13:21,470
+We almost found the movements, maybe there are specific movements that behave differently from other movements.
+
+139
+00:13:21,470 --> 00:13:32,860
+We examined them only in this context of the ADOS, and also in a qualitative way, and we need to continue and improve the algorithms.
+
+140
+00:13:32,860 --> 00:13:44,360
+And that's it, I want to thank my manager, Ilan Dinstein, the clinical teams, and especially the families and the children who participated in the study.
+

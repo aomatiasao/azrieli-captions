@@ -1,0 +1,1712 @@
+1
+00:00:00,240 --> 00:00:06,320
+Okay, so I'm Judah Kohler, I'm on faculty in the School of Education at Hebrew University.
+
+2
+00:00:06,480 --> 00:00:08,740
+We're of the pleasure to run the Autism Child and Family Lab.
+
+3
+00:00:09,180 --> 00:00:13,780
+I also have the privilege to be the director of the Jerusalem region of the Israeli National Center.
+
+4
+00:00:14,360 --> 00:00:16,740
+So I feel like I'm home.
+
+5
+00:00:18,300 --> 00:00:26,380
+The way these sessions are structured, for those of you who didn't figure out in the morning, the first two talks are 30 minutes, and then each subsequent talk is 12 minutes.
+
+6
+00:00:26,380 --> 00:00:30,060
+So I'll speak now for about 25 minutes, take questions, and then we'll.
+
+7
+00:00:30,240 --> 00:00:33,640
+We will move on to NIRIT.
+
+8
+00:00:33,640 --> 00:00:36,550
+Okay.
+
+9
+00:00:36,550 --> 00:00:43,210
+So it is my tradition before I dive into the talk to share credit with my lab, everything that
+
+10
+00:00:43,210 --> 00:00:48,390
+I'm going to share with you, both in terms of the actual research findings, and also sort
+
+11
+00:00:48,390 --> 00:00:53,430
+of the conceptualization and the thought processes are very much a collaborative effort.
+
+12
+00:00:53,430 --> 00:00:56,130
+So I have the privilege to be standing here, but it's very much something that stems from
+
+13
+00:00:56,130 --> 00:01:01,410
+the work of everybody you see on the screen, which means that also the negative parts stem
+
+14
+00:01:01,410 --> 00:01:03,550
+from everybody that you see on the screen.
+
+15
+00:01:03,550 --> 00:01:06,410
+And so my preferred breakdown is that all praise
+
+16
+00:01:06,410 --> 00:01:08,590
+and compliments come to me directly.
+
+17
+00:01:08,590 --> 00:01:11,590
+I have a bunch of students here, if you could raise their hands.
+
+18
+00:01:11,590 --> 00:01:17,130
+So all the criticism can be spread around to the lab members
+
+19
+00:01:17,130 --> 00:01:19,490
+in the room.
+
+20
+00:01:19,490 --> 00:01:22,990
+In the next 25 minutes or so, I'm going to begin
+
+21
+00:01:22,990 --> 00:01:28,170
+by talking about what I think is maybe the key challenge
+
+22
+00:01:28,170 --> 00:01:31,390
+in certainly clinical autism science, that of the very
+
+23
+00:01:31,410 --> 00:01:37,750
+ability that we see in the developmental trajectories of young autistic children and young autistic
+
+24
+00:01:37,750 --> 00:01:43,570
+children in general. And I'll talk about how we may need to rethink our focus if we're going
+
+25
+00:01:43,570 --> 00:01:49,950
+to actually make progress in that field. I'll present a framework that shifts the unit of analysis
+
+26
+00:01:49,950 --> 00:01:55,230
+from the individual child to the broader developmental system specifically looking at parents
+
+27
+00:01:55,230 --> 00:02:00,170
+and families. And I'll illustrate this framework with a few empirical examples from our lab.
+
+28
+00:02:00,170 --> 00:02:10,930
+And finally, I'll end by talking about how shifting our perspective may be actually essential if we want to truly understand how to support autistic children and their families.
+
+29
+00:02:12,290 --> 00:02:13,710
+I'm going to be talking about children.
+
+30
+00:02:14,310 --> 00:02:22,730
+So some of what I say is relevant to adults also, but most of what I say is really relevant to autistic children.
+
+31
+00:02:31,920 --> 00:02:33,640
+Well, it's been fun. Thank you very much.
+
+32
+00:02:33,880 --> 00:02:34,920
+Are there any questions?
+
+33
+00:02:41,630 --> 00:02:41,990
+No.
+
+34
+00:02:41,990 --> 00:02:44,630
+No, okay, okay, no, no, no.
+
+35
+00:02:44,690 --> 00:02:46,190
+Sit, sit, sit, sit, sit, we're good, we're good.
+
+36
+00:02:46,530 --> 00:02:47,390
+It was afraid of you.
+
+37
+00:02:47,390 --> 00:02:49,490
+You stood up and it started working.
+
+38
+00:02:49,870 --> 00:02:50,070
+Okay.
+
+39
+00:02:51,990 --> 00:02:56,270
+Chronogeneity is a term that was coined by my good friend Stelios Georgiatis,
+
+40
+00:02:56,430 --> 00:02:58,790
+who's at McMaster University in Ontario.
+
+41
+00:02:59,570 --> 00:03:05,450
+And this term is meant to capture the diversity of developmental trajectories of autistic children over time.
+
+42
+00:03:06,390 --> 00:03:11,490
+This notion to my mind is, like I said, one of, if not the primary challenge
+
+43
+00:03:11,490 --> 00:03:17,030
+in autism science, certainly in clinical autism science. We know that some children
+
+44
+00:03:17,030 --> 00:03:23,310
+develop with increasing independence and adaptive functioning over time, others display
+
+45
+00:03:23,310 --> 00:03:28,590
+persistent behavioral challenges, still others regress or follow mixed or nonlinear paths,
+
+46
+00:03:28,590 --> 00:03:33,210
+and we know that this variability spans from everything from cognition to autism symptom
+
+47
+00:03:33,210 --> 00:03:38,610
+expression to language, to support needs, and response to intervention. And I'll argue
+
+48
+00:03:38,610 --> 00:03:49,090
+that one, despite decades of research, our ability to understand this variability is extremely
+
+49
+00:03:49,090 --> 00:03:54,010
+limited in a very humbling way. And I would argue that one reason for this is that perhaps
+
+50
+00:03:54,010 --> 00:04:00,260
+we've been looking at only part of the picture. Because as a field, autism research has overwhelmingly
+
+51
+00:04:00,260 --> 00:04:05,020
+considered the child, looking at the individual and considering interpersonal traits
+
+52
+00:04:05,020 --> 00:04:10,000
+in an attempt to explain this chronogeneity. We look at genetics, we look at neurobiased,
+
+53
+00:04:10,020 --> 00:04:14,860
+We look at cognition, social communication, patterns, and play, and symptom expression.
+
+54
+00:04:14,860 --> 00:04:25,840
+This work has been extraordinarily important as a field and has taught us a tremendous amount, including, essentially, giving us the ability to diagnose and try to support autistic children.
+
+55
+00:04:26,980 --> 00:04:39,140
+But this focus on the child, on the individual, has also implicitly treated context as secondary, as background, as noise or covariates, something to be controlled or considered.
+
+56
+00:04:40,020 --> 00:04:43,300
+rather than as a potential driver or as an integral part
+
+57
+00:04:43,300 --> 00:04:46,480
+of the developmental process and the developmental system.
+
+58
+00:04:46,480 --> 00:04:48,620
+The unit of analysis has been,
+
+59
+00:04:48,620 --> 00:04:50,660
+and in large part, continues today,
+
+60
+00:04:50,660 --> 00:04:52,940
+to be the individual child.
+
+61
+00:04:52,940 --> 00:04:57,640
+But we know that development does not happen in isolation,
+
+62
+00:04:57,640 --> 00:04:59,000
+and that it's not just about the child.
+
+63
+00:04:59,000 --> 00:05:00,900
+We know that development emerges
+
+64
+00:05:00,900 --> 00:05:03,640
+through continuous interaction between the child
+
+65
+00:05:03,640 --> 00:05:05,420
+and their surrounding systems.
+
+66
+00:05:05,420 --> 00:05:07,920
+So I think we would benefit as a field
+
+67
+00:05:07,920 --> 00:05:10,000
+from considering this issue of heterogene
+
+68
+00:05:10,020 --> 00:05:13,020
+of chronogeneity of chronogeneity from different perspectives.
+
+69
+00:05:13,020 --> 00:05:19,020
+A contextual perspective recognizes that children develop within nested environments.
+
+70
+00:05:19,020 --> 00:05:24,020
+We know about parents, we know about families, schools, the broader communities.
+
+71
+00:05:24,020 --> 00:05:30,020
+A transactional framework emphasizes that these influences are transactional.
+
+72
+00:05:30,020 --> 00:05:32,020
+They're bidirectional.
+
+73
+00:05:32,020 --> 00:05:36,020
+Small changes in the child along the way
+
+74
+00:05:36,020 --> 00:05:40,020
+or small changes in the system along the way cascade.
+
+75
+00:05:40,020 --> 00:05:45,320
+pulling the developmental trajectories in one direction or pushing it in another.
+
+76
+00:05:45,480 --> 00:05:49,240
+Children shape their environments and those environments in turn shape the children.
+
+77
+00:05:49,800 --> 00:05:54,520
+Over time, a developmental perspective shines light on how these interactions snowball,
+
+78
+00:05:55,040 --> 00:05:56,060
+how they accumulate.
+
+79
+00:05:59,400 --> 00:06:03,140
+If we want to understand why children develop the way they do
+
+80
+00:06:03,140 --> 00:06:07,400
+and why different children who look very similar at a single point in time
+
+81
+00:06:07,400 --> 00:06:12,480
+might diverge in their development, I think it's essential for us to look beyond the child.
+
+82
+00:06:12,540 --> 00:06:16,240
+to consider the systems within which this development is unfolding.
+
+83
+00:06:16,900 --> 00:06:19,080
+And part of the inspiration for what I'm presenting today
+
+84
+00:06:19,080 --> 00:06:21,280
+came from two recent conceptual papers
+
+85
+00:06:21,280 --> 00:06:24,600
+that for me crystallized a shift that I think and sort of hope
+
+86
+00:06:24,600 --> 00:06:26,100
+is happening in the field.
+
+87
+00:06:27,420 --> 00:06:29,960
+First, Marsha Malik and her colleagues published a recent piece
+
+88
+00:06:29,960 --> 00:06:32,920
+in autism research, arguing that contextual factors
+
+89
+00:06:32,920 --> 00:06:35,580
+should be conceptualized as primary exposure,
+
+90
+00:06:36,120 --> 00:06:37,560
+not merely as covariates.
+
+91
+00:06:38,460 --> 00:06:42,120
+And Peter Rosenbaum, in a really lovely complimentary piece,
+
+92
+00:06:42,120 --> 00:06:45,840
+not specifically about autism, that he published in BMJ pediatrics,
+
+93
+00:06:46,480 --> 00:06:50,900
+emphasized that the child cannot be understood apart from the family and environmental contexts,
+
+94
+00:06:51,140 --> 00:06:56,580
+and it should not be understood, apart from those contexts in which the development unfolds.
+
+95
+00:06:57,720 --> 00:07:02,180
+These papers helped sharpen a question that has become central to our work.
+
+96
+00:07:02,940 --> 00:07:08,020
+Okay, context matters, but how? How does context matter?
+
+97
+00:07:08,020 --> 00:07:14,560
+Can we identify specific mechanisms through which context is influencing development?
+
+98
+00:07:15,160 --> 00:07:21,460
+Because if we can answer that question in a holistic, zoomed-out, integrated, meaningful way,
+
+99
+00:07:22,020 --> 00:07:27,640
+then we can not only further understanding of why different autistic children develop in different ways,
+
+100
+00:07:28,060 --> 00:07:33,880
+but we can possibly consider heretofore unconsidered ways to support these children and their families.
+
+101
+00:07:33,880 --> 00:07:44,320
+To move from this idea to thinking about how it might actually be implemented, what I'd like to do is give three empirical examples from the work that we're doing in our lab today.
+
+102
+00:07:46,360 --> 00:07:49,420
+The bridge between these examples is a concept called family accommodation.
+
+103
+00:07:49,540 --> 00:07:55,060
+A family accommodation is something that I'm not going to dive into right now in depth in terms of what it is and how it's so important.
+
+104
+00:07:55,380 --> 00:08:04,920
+My wonderful PhD student Tamara Matt Spiceman will speak in, I don't know, later, and she will present the really fundamental work that she's been doing in her doctorate in that area.
+
+105
+00:08:05,160 --> 00:08:08,400
+But family accommodation here is being used as an example.
+
+106
+00:08:08,980 --> 00:08:10,440
+So I do need to explain it a little bit.
+
+107
+00:08:10,780 --> 00:08:18,080
+Family accommodation refers to changes that parents make to reduce or avoid their children's distress that stems from an impairment.
+
+108
+00:08:18,280 --> 00:08:20,540
+In this case, we're talking about the children's RRBs.
+
+109
+00:08:20,940 --> 00:08:23,320
+Okay, so I'm going to say it again because there's a critical point here.
+
+110
+00:08:23,320 --> 00:08:28,580
+Family accommodation refers to proactive modifications or adjustments that parents are making
+
+111
+00:08:28,580 --> 00:08:34,780
+that is intended to reduce or prevent the distress in their child that stems from
+
+112
+00:08:34,780 --> 00:08:39,700
+their autistic traits. Here, the restricted and repetitive behaviors. This
+
+113
+00:08:39,700 --> 00:08:44,840
+accommodation is a natural and in some ways a very adaptive response. It likely reflects
+
+114
+00:08:44,840 --> 00:08:49,420
+parental sensitivity and responsiveness and attunement, but at the same time, it may be
+
+115
+00:08:49,420 --> 00:08:57,100
+shaping the child's development in unintended ways. What I would like to do here is use
+
+116
+00:08:57,100 --> 00:09:03,040
+accommodation, as I mentioned, as an exemplar to shine a light on the importance of zooming
+
+117
+00:09:03,040 --> 00:09:07,160
+out and looking beyond the child. I'm going to do that
+
+118
+00:09:07,180 --> 00:09:11,260
+by starting out by talking about what accommodation does,
+
+119
+00:09:11,260 --> 00:09:13,980
+shifting to why accommodation happens,
+
+120
+00:09:13,980 --> 00:09:18,220
+and then moving on to how accommodation works.
+
+121
+00:09:18,220 --> 00:09:20,000
+So family accommodation can be understood
+
+122
+00:09:20,000 --> 00:09:22,640
+as part of a regulatory process or a loop
+
+123
+00:09:22,640 --> 00:09:25,700
+within the child and parent diet.
+
+124
+00:09:25,700 --> 00:09:29,000
+The child becomes distressed or dysregulated.
+
+125
+00:09:29,000 --> 00:09:32,140
+Parents naturally respond by modifying the environment
+
+126
+00:09:32,140 --> 00:09:33,940
+to reduce that distress, which might include
+
+127
+00:09:33,940 --> 00:09:36,980
+removing demands, changing routines, or providing
+
+128
+00:09:36,980 --> 00:09:44,060
+preferred objects like you see in the example here. In the short term, this works. It's super
+
+129
+00:09:44,060 --> 00:09:49,800
+effective. The child comes down. You see that the distress is reduced. We're eliminated altogether.
+
+130
+00:09:50,840 --> 00:09:56,440
+But this response also changes the regular, the child's regulatory strategies. It changes what the
+
+131
+00:09:56,440 --> 00:10:03,140
+child predicts, and it changes what the parent observes. Over time, accommodation becomes
+
+132
+00:10:03,140 --> 00:10:08,900
+embedded in, part and parcel of the developmental process, shaping both the child's regulatory
+
+133
+00:10:08,900 --> 00:10:16,780
+development and the parents' understanding of the child's abilities. Toby Graucher's PhD focused on the
+
+134
+00:10:16,780 --> 00:10:21,060
+link between family accommodation and emotion regulation. Some of you may have seen her poster.
+
+135
+00:10:21,180 --> 00:10:24,940
+She was not able to be here today, but some of you may have seen her poster during lunch
+
+136
+00:10:24,940 --> 00:10:31,940
+that provides a deeper look into the studies that I'll be talking about. Now, I'm sure everybody in this
+
+137
+00:10:31,940 --> 00:10:37,940
+remembers that at this very conference last year, both in my talk and in Toby's poster, we talked
+
+138
+00:10:37,940 --> 00:10:44,380
+about cross-sectional findings between family accommodation and emotion regulation, showing that
+
+139
+00:10:44,380 --> 00:10:51,050
+higher accommodation is associated with higher affect. Longitudinally, we found that this association
+
+140
+00:10:51,050 --> 00:10:57,150
+persists across development. So children whose families engage in higher accommodation at baseline
+
+141
+00:10:57,150 --> 00:11:02,990
+show consistently elevated negative affect over time, suggesting that indeed accommodation is becoming
+
+142
+00:11:02,990 --> 00:11:08,190
+part of the developmental process, not something happening next to it, but something happening
+
+143
+00:11:08,190 --> 00:11:14,150
+along with it. Because the motion regulation plays a central role in behavioral regulation,
+
+144
+00:11:14,350 --> 00:11:18,710
+or behavior, behavioral functioning. Our next question was, does accommodation also associate
+
+145
+00:11:18,710 --> 00:11:23,750
+with behavior, both cross-sectionally and over time? And the answer that we got when we looked
+
+146
+00:11:23,750 --> 00:11:29,210
+at the data was, yes, it does. First, we found that family accommodation was also linked to child
+
+147
+00:11:29,210 --> 00:11:32,970
+disruptive behavior significantly at baseline. When I say baseline, I mean
+
+148
+00:11:32,990 --> 00:11:38,690
+time of diagnosis, meaning children whose families had higher accommodation, also had children
+
+149
+00:11:38,690 --> 00:11:44,230
+with higher levels of disruptive behavior. And this association held over time. So what we see
+
+150
+00:11:44,230 --> 00:11:48,870
+here are trajectories over three time points, six months apart, over the year following
+
+151
+00:11:48,870 --> 00:11:53,390
+diagnosis. Each line represents children grouped by their family accommodation levels at
+
+152
+00:11:53,390 --> 00:11:58,710
+baseline, low, moderate, and high accommodation. What's significant here is that the differences
+
+153
+00:11:58,710 --> 00:12:04,530
+at baseline persist over time, over the entire year after the diagnosis.
+
+154
+00:12:04,650 --> 00:12:07,270
+And this point is critical conceptually.
+
+155
+00:12:07,910 --> 00:12:12,350
+Accommodation is not just a parent responding to disruptive behavior in the moment.
+
+156
+00:12:13,610 --> 00:12:19,170
+It is parents modifying the environment in a way that seems to be shaping the developmental
+
+157
+00:12:19,170 --> 00:12:19,710
+pathway.
+
+158
+00:12:20,250 --> 00:12:22,310
+Parents modify the environment to reduce distress.
+
+159
+00:12:22,990 --> 00:12:26,950
+The accommodation may also hear, and it seems like it is reducing the opportunity for
+
+160
+00:12:26,950 --> 00:12:30,430
+the child to practice flexibility, frustration, tolerance,
+
+161
+00:12:30,430 --> 00:12:33,390
+teach themselves coping mechanisms,
+
+162
+00:12:33,390 --> 00:12:35,650
+teach themselves to regulate themselves.
+
+163
+00:12:35,650 --> 00:12:37,150
+And so the first point that I want to make here
+
+164
+00:12:37,150 --> 00:12:39,990
+is that accommodation is not just correlated with development.
+
+165
+00:12:39,990 --> 00:12:42,670
+It participates in development, organizing
+
+166
+00:12:42,670 --> 00:12:45,250
+the trajectory of behavior over time.
+
+167
+00:12:45,250 --> 00:12:48,530
+The truth is that I don't know if parents accommodate
+
+168
+00:12:48,530 --> 00:12:51,790
+their autistic children because of their children's
+
+169
+00:12:51,790 --> 00:12:53,710
+behavioral profiles, or if those children
+
+170
+00:12:53,710 --> 00:12:56,850
+have those behavioral profiles because those parents
+
+171
+00:12:56,950 --> 00:13:00,450
+engage in more accommodation.
+
+172
+00:13:00,450 --> 00:13:03,910
+What we do know, what we think we know from these data,
+
+173
+00:13:03,910 --> 00:13:05,770
+is that accommodation and disruptive behavior
+
+174
+00:13:05,770 --> 00:13:06,730
+are coupled.
+
+175
+00:13:06,730 --> 00:13:07,330
+They're linked.
+
+176
+00:13:07,330 --> 00:13:09,650
+They have something to do with each other.
+
+177
+00:13:09,650 --> 00:13:12,550
+And this raises an important mechanistic question.
+
+178
+00:13:12,550 --> 00:13:16,350
+If accommodation is shaping developmental trajectories,
+
+179
+00:13:16,350 --> 00:13:18,890
+what lies behind the accommodation?
+
+180
+00:13:18,890 --> 00:13:22,030
+What is shaping the accommodation itself?
+
+181
+00:13:22,030 --> 00:13:24,730
+We assume that accommodation is not just
+
+182
+00:13:24,730 --> 00:13:26,850
+a reflection of child characteristics, that
+
+183
+00:13:26,950 --> 00:13:34,750
+who look a certain way are likely to have parents who accommodate more. We assume that it is something that emerges within the diet, within the parent-child system.
+
+184
+00:13:34,750 --> 00:13:42,750
+And so the next empirical example that I'll give focuses on one candidate mechanism on the parent level, that of cognitive control.
+
+185
+00:13:42,750 --> 00:13:58,710
+Okay, cognitive control can be defined as the ability to tolerate distress, inhibit immediate reactions, and maintain longer-term goals.
+
+186
+00:13:58,710 --> 00:14:03,870
+in work led by Tal Mench Lifshitz, a PhD student that I have the privilege to work with
+
+187
+00:14:03,870 --> 00:14:07,110
+along with more Nachum, even though she deserted me and isn't here for the talk.
+
+188
+00:14:08,450 --> 00:14:11,770
+We examined the link between accommodation and different parent characteristics,
+
+189
+00:14:11,930 --> 00:14:13,930
+and I'm cherry-picking from her findings here.
+
+190
+00:14:14,550 --> 00:14:16,510
+Tal's poster during lunch was on a different study.
+
+191
+00:14:17,630 --> 00:14:22,430
+Here, she shows that parents with lower cognitive control tend to accommodate more.
+
+192
+00:14:23,250 --> 00:14:28,690
+So in a moment when a child is distressed, this capacity, this capacity to stay.
+
+193
+00:14:28,710 --> 00:14:34,870
+stop to think about the future to plan, seems to interact with the way in which parents
+
+194
+00:14:34,870 --> 00:14:40,310
+are responding. Whether a parent decides to reduce the demand in that moment, modify their
+
+195
+00:14:40,310 --> 00:14:47,230
+behavior, modify the environment, or support the child through it. So accommodation may not
+
+196
+00:14:47,230 --> 00:14:53,590
+be determined solely by the child. It also seems to depend on parent regulatory capacity.
+
+197
+00:14:57,230 --> 00:15:01,570
+This helps clarify the mechanism that we're looking for. Accommodation doesn't seem like it's
+
+198
+00:15:01,570 --> 00:15:05,510
+purely driven by the child. It seems like it's coming from the diet, shaped in part by the
+
+199
+00:15:05,510 --> 00:15:10,230
+interaction between child distress, and at least in part, parent cognitive control. So in this way,
+
+200
+00:15:10,290 --> 00:15:16,010
+we have parent cognitive control, driving accommodation, which is driving regulatory experience
+
+201
+00:15:16,010 --> 00:15:21,670
+and developmental trajectories over time. So this position is cognitive control upstream of
+
+202
+00:15:21,670 --> 00:15:26,690
+accommodation. So far, we've established two pieces of the mechanism that we're talking about.
+
+203
+00:15:26,690 --> 00:15:30,690
+First, we saw what family accommodation does.
+
+204
+00:15:30,690 --> 00:15:32,690
+It associates with developmental trajectories,
+
+205
+00:15:32,690 --> 00:15:34,690
+at least in disruptive behavior,
+
+206
+00:15:34,690 --> 00:15:37,690
+and as you'll hear from Tamar Matz, in other areas as well.
+
+207
+00:15:37,690 --> 00:15:40,690
+Secondly, we examined why accommodation happens.
+
+208
+00:15:40,690 --> 00:15:42,690
+So obviously, this is a very specific lens,
+
+209
+00:15:42,690 --> 00:15:46,690
+and there are other mechanisms that underlie accommodation,
+
+210
+00:15:46,690 --> 00:15:48,690
+but here we've shown that at least to some degree,
+
+211
+00:15:48,690 --> 00:15:50,690
+the accommodation may stem from
+
+212
+00:15:50,690 --> 00:15:52,690
+or be associated with parental cognitive control.
+
+213
+00:15:52,690 --> 00:15:55,690
+And this brings us to the final step.
+
+214
+00:15:55,690 --> 00:16:01,310
+How does accommodation actually work mechanistically within that diet, within the parent-child and family system?
+
+215
+00:16:01,390 --> 00:16:14,440
+Because if accommodation reflects how parents respond to their child's distress, it may also shape what parents are able to observe within their child's abilities, changing the parent's internal model of the child.
+
+216
+00:16:14,440 --> 00:16:24,320
+So the next empirical example examines this directly by asking whether accommodation influences how accurately parents perceive their child's social cognitive abilities.
+
+217
+00:16:24,320 --> 00:16:27,200
+And this image illustrates the mechanism that I'm talking about.
+
+218
+00:16:27,560 --> 00:16:34,700
+I am aware that the AI drew the dotted line that's meant to indicate the mom's visual attention coming out of the mom's nose.
+
+219
+00:16:35,340 --> 00:16:41,960
+I made several attempts to fix it, and then I gave up, and I decided that it would be entertaining, and so it's here.
+
+220
+00:16:43,180 --> 00:16:47,660
+On the left, we have a parent allowing her child to engage independently with a challenging task.
+
+221
+00:16:47,960 --> 00:16:50,100
+This kid is putting together a puzzle that might be hard for him.
+
+222
+00:16:50,360 --> 00:16:53,500
+He might be getting frustrated along the way, but what's mom doing?
+
+223
+00:16:53,500 --> 00:16:58,360
+mom's hanging back. Mom is allowing her child the opportunity to deal with that challenge,
+
+224
+00:16:58,460 --> 00:17:02,520
+to deal with that frustration, to process those emotions on his own, and to push through,
+
+225
+00:17:02,900 --> 00:17:08,900
+and to assemble that puzzle independently. On the right, the same parent with the same child,
+
+226
+00:17:09,240 --> 00:17:14,300
+with the same puzzle, is stepping in. She's modifying the situation. She's simplifying the task,
+
+227
+00:17:14,680 --> 00:17:21,120
+providing support. Again, this response makes sense. It's natural, and it is likely a reaction
+
+228
+00:17:21,120 --> 00:17:24,140
+to child distress that's either happening already
+
+229
+00:17:24,140 --> 00:17:26,480
+or child distress that this mom knows
+
+230
+00:17:26,480 --> 00:17:29,220
+is coming in 30 seconds because she knows her child.
+
+231
+00:17:29,600 --> 00:17:31,460
+So this is not coming from a place of judgment.
+
+232
+00:17:31,540 --> 00:17:33,680
+It all makes sense, but it also matters.
+
+233
+00:17:34,360 --> 00:17:37,300
+This act of accommodation changes what the parent gets to observe.
+
+234
+00:17:37,740 --> 00:17:39,440
+It changes what the child gets to learn.
+
+235
+00:17:39,820 --> 00:17:41,560
+When challenges are consistently modified,
+
+236
+00:17:41,860 --> 00:17:43,480
+when challenges are consistently removed,
+
+237
+00:17:44,000 --> 00:17:47,020
+parents have fewer opportunities to see what their child can do independently
+
+238
+00:17:47,020 --> 00:17:50,180
+without those modifications and without that support.
+
+239
+00:17:50,180 --> 00:17:53,060
+and the child has fewer opportunities to see what they can do.
+
+240
+00:17:53,860 --> 00:17:56,540
+So zooming in on the parent, we asked a very specific question.
+
+241
+00:17:57,300 --> 00:18:03,880
+Can we operationalize a way to know how accurately parents truly perceive their child's abilities?
+
+242
+00:18:04,820 --> 00:18:07,940
+And if so, does accommodation associate with that accuracy?
+
+243
+00:18:09,540 --> 00:18:13,220
+This project was spearheaded by lab alum Liraz Saspartas Joseph,
+
+244
+00:18:13,640 --> 00:18:17,300
+with the big assist from Michal Peretz in collaboration with Anad Peri,
+
+245
+00:18:17,300 --> 00:18:19,180
+I'm a dear colleague.
+
+246
+00:18:19,680 --> 00:18:22,460
+To approach these questions, we developed something that we call Tom Squared,
+
+247
+00:18:22,820 --> 00:18:27,140
+which directly assesses how accurately parents can predict their child's theory of mind.
+
+248
+00:18:27,400 --> 00:18:31,120
+So Tom Squared, meaning parents' theory of mind, of child's theory of mind.
+
+249
+00:18:31,120 --> 00:18:32,560
+I'm fairly proud of the name.
+
+250
+00:18:33,600 --> 00:18:36,240
+Rather than asking parents for general impressions,
+
+251
+00:18:36,760 --> 00:18:40,900
+here we measure how accurately they predict the child's responses on specific tasks,
+
+252
+00:18:41,440 --> 00:18:45,120
+giving us a direct way to quantify parental perception accuracy,
+
+253
+00:18:45,280 --> 00:18:46,980
+which we call Tom Squared accuracy.
+
+254
+00:18:47,300 --> 00:18:49,380
+So this is how we did it.
+
+255
+00:18:49,380 --> 00:18:57,430
+We took a group of 43 autistic children and their parents who were in the lab and we did this.
+
+256
+00:18:57,430 --> 00:19:18,120
+Shamin, can I do anything about it?
+
+257
+00:19:18,120 --> 00:19:20,120
+No, I hear it.
+
+258
+00:19:20,120 --> 00:19:25,990
+This.
+
+259
+00:19:25,990 --> 00:19:26,990
+Okay.
+
+260
+00:19:26,990 --> 00:19:30,850
+What you see here, critically, is Adido Lev administering the task, who also, I will say, came
+
+261
+00:19:30,850 --> 00:19:35,730
+to the rescue and found a way to clip these videos in time for this talk.
+
+262
+00:19:35,730 --> 00:19:41,530
+Administering a fairly standard theory of mind test to a cute little girl who comes in to the lab.
+
+263
+00:19:41,530 --> 00:19:52,470
+the girl leaves and her mom comes in. I'm not sure how much you can tell from the video,
+
+264
+00:19:52,590 --> 00:19:57,690
+so I'll just talk while it's going. But the mom comes in and sits across from Adi. And instead
+
+265
+00:19:57,690 --> 00:20:01,990
+of Adi administering the theory of mind tasks to the mom, she says to the mom, please answer
+
+266
+00:20:01,990 --> 00:20:07,210
+as if you were your child. So they go through the same exact tasks and she says, please tell us
+
+267
+00:20:07,210 --> 00:20:15,580
+how you think your child would respond to each of these tasks. So as I said, this is what we
+
+268
+00:20:15,580 --> 00:20:21,320
+called Tom Squared Accuracy, giving us for the first time a direct empirical window into
+
+269
+00:20:21,320 --> 00:20:28,950
+parental mentalization accuracy in autism. In terms of findings. So first of all, parents were
+
+270
+00:20:28,950 --> 00:20:33,370
+reasonably accurate. There were six items on this task, and the average Tom Squared accuracy in our
+
+271
+00:20:33,370 --> 00:20:38,150
+sample is 3.96, meaning that parents correctly predicted their child's performance on about
+
+272
+00:20:38,150 --> 00:20:44,270
+two-thirds of tasks, which is not bad. It's pretty respectable. But accommodation, family accommodation,
+
+273
+00:20:44,270 --> 00:20:48,270
+was very clearly associated with reduced accuracy.
+
+274
+00:20:48,270 --> 00:20:51,990
+So what you see here is that for each one point increase
+
+275
+00:20:51,990 --> 00:20:55,550
+in accommodation, the odds of accurate parental prediction
+
+276
+00:20:55,550 --> 00:20:57,830
+dropped by almost 30%.
+
+277
+00:20:57,830 --> 00:21:00,650
+In other words, parents who engaged in more accommodation
+
+278
+00:21:00,650 --> 00:21:02,990
+had reduced or lower Tom squared accuracy.
+
+279
+00:21:02,990 --> 00:21:04,270
+Again, they're more finding in the paper.
+
+280
+00:21:04,270 --> 00:21:05,450
+I'm cherry picking.
+
+281
+00:21:05,450 --> 00:21:07,190
+But importantly, this was not simply explained
+
+282
+00:21:07,190 --> 00:21:09,230
+by autism symptoms severity.
+
+283
+00:21:09,230 --> 00:21:12,050
+So it's not that parents had reduced tom squared accuracy
+
+284
+00:21:12,050 --> 00:21:14,250
+when children were more impaired or their symptom expression
+
+285
+00:21:14,270 --> 00:21:18,930
+was elevated, it seems to be specifically linked to family accommodation.
+
+286
+00:21:21,260 --> 00:21:24,800
+And this is exactly what we would expect if what we said is true.
+
+287
+00:21:25,260 --> 00:21:29,960
+If accommodation is changing what the parents have the opportunity to observe over time.
+
+288
+00:21:31,260 --> 00:21:36,240
+So taken together, these three empirical examples illustrate accommodation as just one
+
+289
+00:21:36,240 --> 00:21:40,340
+contextual mechanism that is operating within the developmental system.
+
+290
+00:21:40,420 --> 00:21:43,580
+So first, we saw that accommodation predicted disruptive behavior trajectories.
+
+291
+00:21:43,580 --> 00:21:52,920
+Then we saw that accommodation associated with parental cognitive control, and then we saw that accommodation predicted or was associated with reduced tom squared accuracy.
+
+292
+00:21:53,380 --> 00:21:58,520
+Obviously, these things are happening simultaneously and an interaction with each other.
+
+293
+00:21:58,520 --> 00:22:04,200
+And taken together, these findings show that accommodation influences development through multiple pathways.
+
+294
+00:22:04,760 --> 00:22:10,520
+These processes unfold together over time within the parent-child diet within the family.
+
+295
+00:22:10,980 --> 00:22:13,480
+But I want to remind again that accommodation is one example.
+
+296
+00:22:13,580 --> 00:22:15,020
+It's just an exemplar here.
+
+297
+00:22:15,520 --> 00:22:27,160
+It represents a broader class, a really large category of contextual mechanisms that are certainly having significant effects on the types of processes that we're talking about here and on chronogeneity.
+
+298
+00:22:27,540 --> 00:22:33,040
+And if we want to understand heterogeneity and autism, we cannot do that by looking only at the child.
+
+299
+00:22:33,640 --> 00:22:39,120
+We must also systematically study contextual processes and how they interact with children over time.
+
+300
+00:22:40,320 --> 00:22:43,180
+Importantly, the idea that we need to look beyond the child is not a new idea.
+
+301
+00:22:43,180 --> 00:22:46,120
+I'm not here preaching something that has never been said before.
+
+302
+00:22:46,360 --> 00:22:48,920
+The field recognizes that development doesn't occur in isolation.
+
+303
+00:22:49,280 --> 00:22:51,180
+We've talked here a lot about family processes.
+
+304
+00:22:51,600 --> 00:22:53,040
+Think about parent-child interactions.
+
+305
+00:22:53,280 --> 00:22:56,040
+Think about emotional environments at home.
+
+306
+00:22:56,160 --> 00:22:58,020
+Think about parenting stress, emotional availability.
+
+307
+00:22:58,660 --> 00:23:04,080
+We know that all of these associate to varying degrees with development in different ways over time.
+
+308
+00:23:04,960 --> 00:23:07,640
+We know that peer environments play a critical role.
+
+309
+00:23:08,220 --> 00:23:12,960
+Children receiving a proper exposure to supportive peer environment,
+
+310
+00:23:13,180 --> 00:23:16,180
+show more positive gains specifically in social competence,
+
+311
+00:23:16,180 --> 00:23:20,180
+and the opposite, reduced opportunities for positive peer interactions,
+
+312
+00:23:20,180 --> 00:23:28,180
+raise the likelihood that a child will end up developing higher internalizing and externalizing symptoms.
+
+313
+00:23:28,180 --> 00:23:30,180
+Of course, we know about school environments.
+
+314
+00:23:30,180 --> 00:23:33,180
+We know that different types and levels of support in schools matter.
+
+315
+00:23:33,180 --> 00:23:36,180
+We know that they interact with development.
+
+316
+00:23:36,180 --> 00:23:40,180
+We know that socioeconomic and neighborhood context operators upstream influences
+
+317
+00:23:40,180 --> 00:23:43,180
+across multiple domains, one of the most consistent findings,
+
+318
+00:23:43,180 --> 00:23:44,660
+It's just socioeconomic status.
+
+319
+00:23:45,200 --> 00:23:49,500
+Families in more resource-rich areas have more access to diagnostic services,
+
+320
+00:23:49,640 --> 00:23:53,160
+to intervention services, to better schools, to better community supports.
+
+321
+00:23:53,240 --> 00:23:54,480
+And these things matter.
+
+322
+00:23:55,020 --> 00:23:57,480
+They make a difference now, and they make a difference in the long run.
+
+323
+00:23:59,930 --> 00:24:03,250
+This represents a wide range of contextual systems that we know.
+
+324
+00:24:03,670 --> 00:24:09,270
+The literature already tells us that they reliably associate with developmental outcomes in autistic children.
+
+325
+00:24:09,910 --> 00:24:14,110
+But critically, these findings, if you look at the literature, they exist in parallel.
+
+326
+00:24:14,110 --> 00:24:15,870
+they're rarely integrated.
+
+327
+00:24:16,690 --> 00:24:20,450
+We don't have a unified mechanistic model of development
+
+328
+00:24:20,450 --> 00:24:23,710
+that takes the child and all of these various systems
+
+329
+00:24:23,710 --> 00:24:26,090
+into account and looks at what happens over time.
+
+330
+00:24:27,250 --> 00:24:29,170
+Despite that, these distinct findings
+
+331
+00:24:29,170 --> 00:24:31,290
+do make one thing very, very clear.
+
+332
+00:24:31,950 --> 00:24:34,670
+Context matters, and it matters across multiple levels.
+
+333
+00:24:35,050 --> 00:24:37,530
+We know this, but we don't know how these variables
+
+334
+00:24:37,530 --> 00:24:40,270
+influence and interact over time in the context
+
+335
+00:24:40,270 --> 00:24:42,490
+of different child and family profiles.
+
+336
+00:24:42,490 --> 00:24:48,640
+To wrap up, development does not unfold within the child alone.
+
+337
+00:24:49,180 --> 00:24:54,220
+It unfolds within a system of relationships, within a system of systems that interact with the child over time.
+
+338
+00:24:55,020 --> 00:24:59,900
+The examples I showed, we focused on one very specific contextual process.
+
+339
+00:25:00,560 --> 00:25:01,680
+But it's just one example.
+
+340
+00:25:01,800 --> 00:25:09,900
+The larger point is that contextual processes, like these, help explain why developmental pathways diverge.
+
+341
+00:25:10,520 --> 00:25:13,780
+They contribute to our understanding, or they should be contributing to our understanding
+
+342
+00:25:13,780 --> 00:25:19,180
+of chronogeneity. If we want to understand this chronogeneity, we must move beyond the
+
+343
+00:25:19,180 --> 00:25:24,020
+child. We need to understand the dynamic system surrounding the child and how that system
+
+344
+00:25:24,020 --> 00:25:30,860
+shapes experience, learning, adaptation. From this perspective, context is not something to control
+
+345
+00:25:30,860 --> 00:25:37,080
+for. It's not a covariate. It's something that we must study directly together with the child.
+
+346
+00:25:40,430 --> 00:25:46,430
+We recognize that this is a large challenge, and we recognize that there is massive works
+
+347
+00:25:46,430 --> 00:25:51,290
+massive amounts of work ahead, but we also recognize the essential nature of this work
+
+348
+00:25:51,290 --> 00:25:56,550
+if we are to succeed in meaningfully understanding and supporting autistic children and their families.
+
+349
+00:25:56,850 --> 00:26:01,790
+I want to again thank all our collaborators, students, and the families and children that participated in this work.
+
+350
+00:26:09,080 --> 00:26:10,660
+Okay, so we have a few minutes for questions.
+
+351
+00:26:10,960 --> 00:26:12,280
+I'm now, you know, I'm now the chair.
+
+352
+00:26:12,580 --> 00:26:13,940
+We have a few minutes for questions for Judah.
+
+353
+00:26:16,870 --> 00:26:17,110
+Yeah.
+
+354
+00:26:30,620 --> 00:26:31,020
+Yeah.
+
+355
+00:26:31,520 --> 00:26:35,620
+So I think you're right.
+
+356
+00:26:36,580 --> 00:26:39,740
+I think you're right, and I think that that would, I don't know.
+
+357
+00:26:39,820 --> 00:26:40,860
+This is not an empirical answer.
+
+358
+00:26:40,880 --> 00:26:42,960
+but I think that that is one of the reasons
+
+359
+00:26:42,960 --> 00:26:44,780
+that our field does not look enough
+
+360
+00:26:44,780 --> 00:26:46,980
+at parents and at families and its systems
+
+361
+00:26:46,980 --> 00:26:48,600
+because we have a really, really dark history.
+
+362
+00:26:49,180 --> 00:26:50,960
+But I also think that at this
+
+363
+00:26:50,960 --> 00:26:52,660
+point, it's 2026,
+
+364
+00:26:53,300 --> 00:26:54,420
+and I think it's wrong
+
+365
+00:26:54,420 --> 00:26:56,980
+to stay away from those questions just because
+
+366
+00:26:56,980 --> 00:26:58,860
+of our dark past, because
+
+367
+00:26:58,860 --> 00:27:00,900
+I really think that we're missing very, very valuable
+
+368
+00:27:00,900 --> 00:27:01,440
+information.
+
+369
+00:27:05,020 --> 00:27:06,700
+Explain to me why
+
+370
+00:27:06,700 --> 00:27:32,790
+a correlation between
+
+371
+00:27:32,790 --> 00:27:33,470
+I can't.
+
+372
+00:27:34,890 --> 00:27:36,650
+So I think I tried to say explicitly.
+
+373
+00:27:36,670 --> 00:27:39,430
+I don't know, like, there's no cause for directionality here.
+
+374
+00:27:40,170 --> 00:27:41,510
+There's no call for directionality.
+
+375
+00:27:41,570 --> 00:27:42,990
+I don't know what comes first.
+
+376
+00:27:43,030 --> 00:27:49,230
+And I'm not sure maybe like a Sib, like an infant sibling study might allow us to really ask that question.
+
+377
+00:27:49,790 --> 00:27:52,390
+But I think for me it doesn't matter, actually.
+
+378
+00:27:52,690 --> 00:27:57,890
+What this tells me is that the accommodation is an integral part of the developmental process,
+
+379
+00:27:57,890 --> 00:27:59,350
+that it's impacting development.
+
+380
+00:27:59,650 --> 00:28:06,290
+And also in the end, as a clinical researcher, it means that it is a port of entry into supporting development without knowing
+
+381
+00:28:06,290 --> 00:28:11,510
+what comes first, I know that that is, as you'll hear a little bit from Tamar, I know that
+
+382
+00:28:11,510 --> 00:28:15,890
+that is something that you can target an intervention, therefore hopefully, you know, intervening
+
+383
+00:28:15,890 --> 00:28:16,450
+in that cycle.
+
+384
+00:28:18,330 --> 00:28:18,770
+I say now.
+
+385
+00:28:19,570 --> 00:28:20,930
+Thank you for a great talk.
+
+386
+00:28:21,250 --> 00:28:22,210
+Thank you for saying that.
+
+387
+00:28:22,890 --> 00:28:23,730
+Elon was rude.
+
+388
+00:28:23,730 --> 00:28:24,770
+He didn't say that for it.
+
+389
+00:28:26,970 --> 00:28:35,330
+So, um, not me.
+
+390
+00:28:35,410 --> 00:28:36,010
+I don't accommodate.
+
+391
+00:28:36,330 --> 00:28:36,530
+Yes.
+
+392
+00:28:37,530 --> 00:28:42,090
+I was thinking how myself and my daughter used to be developing and whenever she goes into
+
+393
+00:28:42,090 --> 00:28:44,010
+a fit, I, you know, I try.
+
+394
+00:28:44,030 --> 00:28:49,630
+So it seems like it's relevant for many different children.
+
+395
+00:28:49,630 --> 00:28:55,630
+So kind of my question is how is autism and how does it change between typically
+
+396
+00:28:55,630 --> 00:29:00,630
+developing children and children diagnosed with different clinical diagnosis?
+
+397
+00:29:00,630 --> 00:29:02,630
+Yeah, so I'll answer in two directions.
+
+398
+00:29:02,630 --> 00:29:06,630
+First of all, I didn't say, but the world of accommodation started from anxiety and OCD.
+
+399
+00:29:06,630 --> 00:29:12,630
+Where there there's decades of research pointing to the role of accommodation and the significance,
+
+400
+00:29:12,630 --> 00:29:14,630
+which you'll hear more, sorry.
+
+401
+00:29:14,630 --> 00:29:17,750
+I can't answer that. I'll answer in the other direction.
+
+402
+00:29:19,250 --> 00:29:24,790
+The accommodation always happens. Right, of course. It's a mistake to bring research topics home, right?
+
+403
+00:29:24,830 --> 00:29:28,250
+Because now when I'm with my kids, my wife is like, Judah, you're accommodating. Stop it.
+
+404
+00:29:28,790 --> 00:29:37,810
+And it's true. I do accommodate. But I don't pay as high a price because my kids are typically developing in their own ways.
+
+405
+00:29:39,730 --> 00:29:44,570
+So I think it's not, we all accommodate. And this notion of accommodation is something that is,
+
+406
+00:29:44,630 --> 00:29:47,430
+It's just a natural part of parenting.
+
+407
+00:29:47,430 --> 00:29:49,990
+Here, because we're talking about a population
+
+408
+00:29:49,990 --> 00:29:52,570
+with support needs, I think it's more significant
+
+409
+00:29:52,570 --> 00:29:55,130
+to sort of shine a light on the role that it's playing.
+
+410
+00:29:55,130 --> 00:29:56,690
+And again, in the end, to think about how we might
+
+411
+00:29:56,690 --> 00:29:59,150
+be able to utilize it to support these kids.
+
+412
+00:29:59,150 --> 00:30:06,400
+But the dynamic, I think, exists universally.
+
+413
+00:30:06,400 --> 00:30:07,580
+I would imagine both.
+
+414
+00:30:07,580 --> 00:30:10,720
+So it is true that kids with more disruptive behaviors,
+
+415
+00:30:10,720 --> 00:30:14,040
+if there's more to accommodate, so there might be
+
+416
+00:30:14,040 --> 00:30:15,540
+a quantitative difference.
+
+417
+00:30:15,540 --> 00:30:17,580
+I think the qualitative difference is really
+
+418
+00:30:17,580 --> 00:30:19,460
+and the price that you pay, right?
+
+419
+00:30:19,780 --> 00:30:21,420
+So I can say, like, yes, I'm accommodating,
+
+420
+00:30:21,620 --> 00:30:24,480
+and, like, we'll all be okay, right?
+
+421
+00:30:24,680 --> 00:30:26,640
+Whereas for some of these kids, like,
+
+422
+00:30:27,060 --> 00:30:28,100
+there might be something to consider.
+
+423
+00:30:29,360 --> 00:30:29,760
+Sure.
+
+424
+00:30:30,100 --> 00:30:31,240
+I have no idea what time it is.
+
+425
+00:30:32,980 --> 00:30:33,580
+I'm done.
+
+426
+00:30:34,300 --> 00:30:34,660
+Awesome.
+
+427
+00:30:35,100 --> 00:30:35,320
+Okay.
+
+428
+00:30:35,940 --> 00:30:37,580
+Thank you very much for the wonderful talk.
+
