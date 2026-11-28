@@ -1,0 +1,640 @@
+1
+00:00:00,720 --> 00:00:07,720
+Hi, can you hear me?
+
+2
+00:00:07,720 --> 00:00:09,720
+No?
+
+3
+00:00:09,720 --> 00:00:15,720
+Well, I'm a bit nervous, and I'm also a recent patient, so the level of anxiety is already quite high.
+
+4
+00:00:15,720 --> 00:00:21,720
+And also the subject I'm going to talk about is a bit... not simple.
+
+5
+00:00:21,720 --> 00:00:25,720
+It's not recorded...
+
+6
+00:00:25,720 --> 00:00:37,240
+My name is Tania Nitzan, I am a communication and doctoral student at the National Center for Neurosurgery and Neurodevelopment
+
+7
+00:00:37,240 --> 00:00:40,240
+and at the Children and Families Neurosurgery and Neurosurgery Institute.
+
+8
+00:00:40,240 --> 00:00:46,240
+Today I will present to you the study that we published after the 7th of October,
+
+9
+00:00:46,240 --> 00:00:49,240
+we are a little more than a year after,
+
+10
+00:00:49,240 --> 00:00:55,240
+the study that wants to examine the effect of war on autistic children and their parents.
+
+11
+00:00:55,240 --> 00:01:06,080
+So, first of all, I want to open with hope that 101 of the prisoners will return to their homes safely,
+
+12
+00:01:06,080 --> 00:01:16,080
+that the soldiers will return home safely, and that we will be in a simpler situation and that we will not have to start a day in this protected space.
+
+13
+00:01:16,080 --> 00:01:26,080
+Basically, here on the screen you can see the list of participants of the research I will present to you.
+
+14
+00:01:26,080 --> 00:01:33,080
+Dr. Judah Kohler, from the Hebrew University, was the researcher who initiated the current study.
+
+15
+00:01:33,080 --> 00:01:41,080
+He referred us, the doctoral students, to Shir and Johnny, who are already half-doctorates in the lab,
+
+16
+00:01:41,080 --> 00:01:49,080
+and Tamar Mads, together with Ronit Shussel from Alut, Dr. Yonath Rom from the Hebrew University,
+
+17
+00:01:49,080 --> 00:01:57,080
+at the Hebrew University, Prof. Ofer Golan from Bar-Ilan and Prof. Ilan Dinstein from the Center and from Ben-Gurion.
+
+18
+00:01:57,080 --> 00:02:02,080
+And here in the picture you can see the student council of the institute.
+
+19
+00:02:02,080 --> 00:02:06,080
+You can see here a joint effort of the student council.
+
+20
+00:02:06,080 --> 00:02:13,080
+There is a group of students, Jews and Arabs, Israelis and Palestinians,
+
+21
+00:02:13,080 --> 00:02:19,080
+that we all see in research as a mechanism for improving the quality of life of children and parents.
+
+22
+00:02:19,080 --> 00:02:26,080
+Before I start, I want to talk a little bit about my language, about how I represent it.
+
+23
+00:02:26,080 --> 00:02:31,080
+I will use a language that refers to a person as an individual,
+
+24
+00:02:31,080 --> 00:02:37,080
+and expresses the fact that autism defines the whole of a person and not something that a person has,
+
+25
+00:02:37,080 --> 00:02:41,080
+so I will say autistic children and not children with autism.
+
+26
+00:02:41,080 --> 00:02:48,520
+Today we will talk about autistic children and war, about parents of autistic children.
+
+27
+00:02:48,520 --> 00:02:55,520
+I will present to you our research findings and I will share with you my thoughts on the future.
+
+28
+00:02:55,520 --> 00:03:02,520
+Avraham Lincoln said that there has never been a good war or that it has never been a bad war.
+
+29
+00:03:02,520 --> 00:03:08,520
+We see it today, it is very prominent in our country and it is also supported by empirical findings.
+
+30
+00:03:08,520 --> 00:03:19,520
+From the point of view of research, we see that the war has negative effects on children and parents in a wide range of ways.
+
+31
+00:03:19,520 --> 00:03:27,520
+We can see this in a large number of PTSD, emotional and emotional disorders, sleep disorders and psychosomatization in children.
+
+32
+00:03:27,520 --> 00:03:33,520
+In parents, we can see emotional and emotional disorders and challenges in the field of education.
+
+33
+00:03:33,520 --> 00:03:43,520
+As far as we know, there have not yet been studies that have studied the effects of war on children or on autistic people,
+
+34
+00:03:43,520 --> 00:03:50,520
+and today we do see studies that come out following the war that continues in Ukraine,
+
+35
+00:03:50,520 --> 00:03:53,520
+which focus on children with disabilities in a broader sense,
+
+36
+00:03:53,520 --> 00:04:01,520
+and show evidence that children with disabilities are more vulnerable compared to children without disabilities in terms of health,
+
+37
+00:04:01,520 --> 00:04:10,520
+and that autistic children are more vulnerable to non-disabled children.
+
+38
+00:04:10,520 --> 00:04:17,520
+In the context of trauma and autism, trauma that is not necessarily linked to war,
+
+39
+00:04:17,520 --> 00:04:21,520
+children, as Mordy also presented here before me,
+
+40
+00:04:21,520 --> 00:04:29,520
+we see that children are at a high risk of developing post-traumatic depression compared to the general population,
+
+41
+00:04:29,520 --> 00:04:38,520
+and that parents of autistic children also tend to experience higher levels of depression, anxiety and other health problems
+
+42
+00:04:38,520 --> 00:04:41,520
+compared to parents of neurotypical children.
+
+43
+00:04:41,520 --> 00:04:51,660
+And in addition to everything I presented here about the general effects of war on children and their parents,
+
+44
+00:04:51,660 --> 00:04:58,660
+the negative effects of war on children with disabilities,
+
+45
+00:04:58,660 --> 00:05:01,660
+and the connection between autism and trauma.
+
+46
+00:05:01,660 --> 00:05:04,660
+This led us to the current research goal,
+
+47
+00:05:04,660 --> 00:05:09,660
+in which we wanted to evaluate the effects of the Hamas attack on Israel on October 7,
+
+48
+00:05:09,660 --> 00:05:12,660
+and the war that broke out following them,
+
+49
+00:05:12,660 --> 00:05:17,660
+on autistic children and their parents, compared to non-autistic children and their parents.
+
+50
+00:05:17,660 --> 00:05:21,660
+The second goal was to compare the emotional state of autistic children and their parents
+
+51
+00:05:21,660 --> 00:05:25,660
+before and after the terrorist attack on October 7.
+
+52
+00:05:25,660 --> 00:05:29,040
+So how did we do that?
+
+53
+00:05:29,040 --> 00:05:42,040
+we created a series of targeted questions, parents' questions, and spread them through the various media for parents of children in the age of 3 to 17.
+
+54
+00:05:42,040 --> 00:05:52,040
+The first point of time was within 30 days after the 7th of October, and afterwards, one to two months' questions,
+
+55
+00:05:52,040 --> 00:05:56,040
+which we are currently collecting from the last point of time.
+
+56
+00:05:56,040 --> 00:06:04,040
+We collected samples of depression and anxiety, DAS, a question about the trauma of the child and the elderly,
+
+57
+00:06:04,040 --> 00:06:13,040
+and general questions, also questions about the demographic situation, and also the effects of the 7th of October directly on our test subjects.
+
+58
+00:06:13,040 --> 00:06:22,040
+At the first point of time, within 30 days, we managed to reach 92 families,
+
+59
+00:06:22,040 --> 00:06:33,040
+of 35 non-autistic parents and 57 autistic children.
+
+60
+00:06:33,040 --> 00:06:38,040
+The population was quite similar in terms of the characteristics of the sample.
+
+61
+00:06:38,040 --> 00:06:41,040
+Almost half of the children were boys in both groups,
+
+62
+00:06:41,040 --> 00:06:43,040
+an average age of 7.
+
+63
+00:06:43,040 --> 00:06:47,040
+3.5% of the parents who answered the questions were mothers,
+
+64
+00:06:47,040 --> 00:06:50,040
+with an average age of 40.
+
+65
+00:06:50,040 --> 00:06:57,040
+44% of autistic children were diagnosed with the need for support on an internal level,
+
+66
+00:06:57,040 --> 00:07:03,040
+22% were diagnosed with low levels of support, and almost 20% with high levels of support.
+
+67
+00:07:03,040 --> 00:07:10,320
+We wanted to see what the direct impact was on the children in our competition,
+
+68
+00:07:10,320 --> 00:07:17,320
+and we saw that 14% of the non-autistic group and 7% of the autistic group
+
+69
+00:07:17,320 --> 00:07:26,320
+Autistic people knew someone who was kidnapped, almost five out of the group knew someone who was killed on the 7th of October
+
+70
+00:07:26,320 --> 00:07:37,320
+and a relatively high percentage, 70% of the non-autistic group and 44% of the autistic group knew someone who was in military service or active military service.
+
+71
+00:07:37,320 --> 00:07:43,320
+A low percentage of the audience also knew someone who was thought to be wonderful.
+
+72
+00:07:43,320 --> 00:07:53,020
+The first measure we looked at was the child's traumatic disorder, according to the parent's analysis.
+
+73
+00:07:53,020 --> 00:08:00,020
+The measure we used in the questionnaire includes questions that are slightly different for the younger ages,
+
+74
+00:08:00,020 --> 00:08:03,020
+from the age of 3 to 6 and from the age of 7 to 17.
+
+75
+00:08:03,020 --> 00:08:06,020
+In this measure we saw three main things.
+
+76
+00:08:06,020 --> 00:08:18,020
+First of all, we saw that in the autistic group, there are higher levels of trauma compared to non-autistic children in both age groups.
+
+77
+00:08:18,020 --> 00:08:26,020
+Another thing we saw is that in the older group, the parents tend to have higher levels of trauma compared to the younger group,
+
+78
+00:08:26,020 --> 00:08:30,020
+and we see that this was beyond the autistic group.
+
+79
+00:08:30,020 --> 00:08:36,020
+The last thing we saw, the yellow line that suddenly appeared on the screen,
+
+80
+00:08:36,020 --> 00:08:40,020
+is the clinical side of the measurement.
+
+81
+00:08:40,020 --> 00:08:45,020
+This is something that is very significant, because all the children in our class
+
+82
+00:08:45,020 --> 00:08:51,020
+were above the clinical side of the measurement for traumatic trauma,
+
+83
+00:08:51,020 --> 00:08:55,020
+which is not surprising for a parent.
+
+84
+00:08:55,020 --> 00:09:07,020
+Now, in terms of the levels of the parents, depression, anxiety, and anxiety, we saw that in the level of anxiety and anxiety,
+
+85
+00:09:07,020 --> 00:09:16,020
+parents of autistic children reached higher levels of anxiety and anxiety compared to non-autistic parents.
+
+86
+00:09:16,020 --> 00:09:24,020
+Also in the depression level, there was a similar picture, but this difference between the parents was not clear between the groups.
+
+87
+00:09:24,020 --> 00:09:34,580
+By chance, we discovered, after we started the study, that there was a study that was published before October 7th,
+
+88
+00:09:34,580 --> 00:09:38,580
+a study by Michal Ashtamker, a master's student at the National Center for Keratosis,
+
+89
+00:09:38,580 --> 00:09:44,580
+and it allowed us to evaluate the emotional state of the parents before and after October 7th.
+
+90
+00:09:44,580 --> 00:09:50,580
+I will state that these are different studies, that is, they are not the same parents as before and after.
+
+91
+00:09:50,580 --> 00:10:00,580
+And this assessment revealed to us a rather bizarre picture, but not unexpected,
+
+92
+00:10:00,580 --> 00:10:05,580
+in which the levels of anxiety, depression and depression were reduced by 2 to 4,
+
+93
+00:10:05,580 --> 00:10:10,470
+in the comparison of after the 7th of October.
+
+94
+00:10:10,470 --> 00:10:20,470
+I promise that from here it is going to improve, after all this complicated picture.
+
+95
+00:10:20,470 --> 00:10:24,470
+We continued to follow up after the families for a long time.
+
+96
+00:10:24,470 --> 00:10:29,470
+As I said, we continued to send the questions to the families once a month.
+
+97
+00:10:29,470 --> 00:10:34,470
+Right now, I am presenting to you data that was collected until the 7th of May.
+
+98
+00:10:34,470 --> 00:10:41,470
+Right now, we are completing the last collection point and after that we will analyze the total findings.
+
+99
+00:10:41,470 --> 00:10:47,470
+But what we saw is that in terms of child trauma,
+
+100
+00:10:47,470 --> 00:10:50,470
+both in the younger group and the older group,
+
+101
+00:10:50,470 --> 00:10:53,470
+about six months after the 7th of October,
+
+102
+00:10:53,470 --> 00:10:56,470
+we see a decrease in the levels of trauma
+
+103
+00:10:56,470 --> 00:11:00,470
+compared to what we saw at the first point.
+
+104
+00:11:00,470 --> 00:11:03,470
+In the older group, we still see,
+
+105
+00:11:03,470 --> 00:11:05,470
+but the red is the autism test,
+
+106
+00:11:05,470 --> 00:11:09,470
+we see higher levels of trauma
+
+107
+00:11:09,470 --> 00:11:15,470
+compared to the non-autistic group.
+
+108
+00:11:15,470 --> 00:11:24,140
+From the point of view of the patient's emotional state, we also saw that over the course of a long period of time,
+
+109
+00:11:24,140 --> 00:11:31,700
+there was a decrease in the levels of anxiety, in the levels of anxiety and in the levels of depression.
+
+110
+00:11:31,700 --> 00:11:36,700
+Starting from the second point of time, we thought that it was not logical to check the child's trauma,
+
+111
+00:11:36,700 --> 00:11:42,700
+but we did not check the patient's trauma immediately after October 7th.
+
+112
+00:11:42,700 --> 00:11:45,700
+We added another measure to check the patient's trauma.
+
+113
+00:11:45,700 --> 00:11:50,700
+and it can be seen that in the first point we collected,
+
+114
+00:11:50,700 --> 00:11:53,700
+that is, from the 7th of December to the 7th of January,
+
+115
+00:11:53,700 --> 00:12:02,700
+the level of trauma for autistic children was higher compared to the non-autistic group,
+
+116
+00:12:02,700 --> 00:12:07,700
+but in both groups, in the end, there is a decrease in the levels of trauma.
+
+117
+00:12:07,700 --> 00:12:12,300
+This leads us to conclusions.
+
+118
+00:12:12,300 --> 00:12:15,300
+First of all, in terms of the traumatic impact,
+
+119
+00:12:15,300 --> 00:12:19,900
+All the children in the competition, both autistic children and non-autistic children,
+
+120
+00:12:19,980 --> 00:12:24,940
+showed signs of Traumatic Disorder, which are significant from a clinical point of view.
+
+121
+00:12:25,580 --> 00:12:27,940
+We saw a difference between young and old,
+
+122
+00:12:28,020 --> 00:12:32,020
+when the older group showed more Traumatic Disorder
+
+123
+00:12:32,100 --> 00:12:33,660
+compared to the younger group.
+
+124
+00:12:34,180 --> 00:12:36,740
+We saw a difference between autistic and non-autistic,
+
+125
+00:12:36,820 --> 00:12:42,060
+when the autistic group showed higher levels of Traumatic Disorder
+
+126
+00:12:42,140 --> 00:12:43,540
+compared to non-autistic.
+
+127
+00:12:43,540 --> 00:12:49,040
+Also in terms of the emotional state of the parents, we saw that parents of autistic children
+
+128
+00:12:49,040 --> 00:12:53,540
+were more anxious and depressed than those who were not autistic,
+
+129
+00:12:53,540 --> 00:13:00,540
+and that parents of autistic children, after the war, were on higher levels of P2 and P4
+
+130
+00:13:00,540 --> 00:13:04,790
+of negative emotions compared to before the war.
+
+131
+00:13:04,790 --> 00:13:11,790
+This is not surprising at all, and we see that in general autistic children
+
+132
+00:13:11,790 --> 00:13:14,090
+experience more of a post-traumatic stress,
+
+133
+00:13:14,090 --> 00:13:17,590
+autistic children's parents experience more negative feelings,
+
+134
+00:13:17,590 --> 00:13:22,990
+and there are special challenges facing autistic children's parents.
+
+135
+00:13:22,990 --> 00:13:30,590
+This is quite similar to what is known about the effects of war and trauma and autism.
+
+136
+00:13:30,590 --> 00:13:37,190
+It could also be related to the fact that autistic children have a need to maintain a regular schedule,
+
+137
+00:13:37,190 --> 00:13:39,490
+difficulty in coping with changes,
+
+138
+00:13:39,490 --> 00:13:47,490
+But the other important thing that we saw, and I promised to say something positive,
+
+139
+00:13:47,490 --> 00:13:52,490
+is a common improvement in the number of years over time after the 7th of October,
+
+140
+00:13:52,490 --> 00:13:57,490
+which indicates a gap that exists in all of us.
+
+141
+00:13:57,490 --> 00:14:04,490
+So, what are the challenges? First of all, being a parent is challenging in itself.
+
+142
+00:14:04,490 --> 00:14:15,490
+Being a parent to a child during a war is even more challenging, and being a parent to an autistic child during a war is probably even more challenging.
+
+143
+00:14:15,490 --> 00:14:24,490
+These findings emphasize that autistic children and their parents are more vulnerable and need more extensive support in difficult times such as disasters,
+
+144
+00:14:24,490 --> 00:14:31,490
+disasters, disasters, wars, and this support must take into account the unique needs of the population.
+
+145
+00:14:31,490 --> 00:14:39,490
+And the other important thing we saw is that the majority of autistic children and non-autistic children
+
+146
+00:14:39,490 --> 00:14:43,490
+are facing severe poverty and improvement in their welfare estimates over time.
+
+147
+00:14:43,490 --> 00:14:54,930
+Now, there is the link, you can search for the link to the website of the office,
+
+148
+00:14:54,930 --> 00:14:58,930
+There are two things that I recommend you to look into.
+
+149
+00:14:58,930 --> 00:15:01,930
+There is a rubric of firecrackers,
+
+150
+00:15:01,930 --> 00:15:04,930
+which contains materials that were prepared,
+
+151
+00:15:04,930 --> 00:15:06,930
+amazing materials were prepared,
+
+152
+00:15:06,930 --> 00:15:10,930
+to support families in such situations.
+
+153
+00:15:10,930 --> 00:15:11,930
+And there is also,
+
+154
+00:15:11,930 --> 00:15:12,930
+sorry,
+
+155
+00:15:12,930 --> 00:15:13,930
+one moment,
+
+156
+00:15:13,930 --> 00:15:16,930
+and there is also a link to the article
+
+157
+00:15:16,930 --> 00:15:19,930
+that some of the findings that I presented to you
+
+158
+00:15:19,930 --> 00:15:20,930
+appear in it.
+
+159
+00:15:20,930 --> 00:15:23,930
+This article is also in the Hebrew version.
+
+160
+00:15:24,930 --> 00:15:30,930
+And thank you to all the partners in the research, and thank you for listening.
+

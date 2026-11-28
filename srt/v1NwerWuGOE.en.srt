@@ -1,0 +1,964 @@
+1
+00:00:03,310 --> 00:00:07,310
+Good evening. First of all, I am delighted to be here today.
+
+2
+00:00:07,310 --> 00:00:09,310
+So, thank you for the invitation.
+
+3
+00:00:09,310 --> 00:00:14,310
+I am coming from the Brugdel machine, which is a machine for social and national research.
+
+4
+00:00:14,310 --> 00:00:18,310
+We do not do clinical research, but we do research mainly for the government,
+
+5
+00:00:18,310 --> 00:00:22,310
+in order to provide data that will help to control policy.
+
+6
+00:00:22,310 --> 00:00:26,310
+And, in fact, the research we did here was done by the Education Department,
+
+7
+00:00:26,310 --> 00:00:29,310
+in order to understand what the parents' expectations are.
+
+8
+00:00:29,310 --> 00:00:33,310
+And I will start and explain in what context it was.
+
+9
+00:00:33,310 --> 00:00:42,130
+So, I wasn't here this morning, I apologize, I didn't have the opportunity to come, so you may have already seen it.
+
+10
+00:00:42,130 --> 00:00:49,130
+But the data, when I look at them, I see that these are data from two or three years ago,
+
+11
+00:00:49,130 --> 00:00:57,130
+that about 60% of special education students are integrated, about 20% in small classrooms,
+
+12
+00:00:57,130 --> 00:01:01,130
+and about another 20% in special education schools.
+
+13
+00:01:01,130 --> 00:01:03,630
+This data is for all special education students.
+
+14
+00:01:03,630 --> 00:01:05,130
+I say from the beginning of our research,
+
+15
+00:01:05,130 --> 00:01:07,130
+it deals with all special education students,
+
+16
+00:01:07,130 --> 00:01:09,130
+and not only autistic students,
+
+17
+00:01:09,130 --> 00:01:12,130
+but some of the parents who participated in the study,
+
+18
+00:01:12,130 --> 00:01:15,130
+and of course there were parents of autistic children.
+
+19
+00:01:16,130 --> 00:01:19,130
+We looked at these data starting in 2006,
+
+20
+00:01:19,130 --> 00:01:21,130
+and we see less stability,
+
+21
+00:01:21,130 --> 00:01:25,630
+in the sense that the data did not change dramatically from year to year,
+
+22
+00:01:25,630 --> 00:01:29,630
+less than 60% combined over the years.
+
+23
+00:01:29,630 --> 00:01:37,130
+In terms of the legislation and the policy of the State of Israel, we see that there is a need for coordination.
+
+24
+00:01:37,130 --> 00:01:46,130
+If it is the coordination law, thank you, if it is the coordination law, which was passed in 2002,
+
+25
+00:01:46,130 --> 00:01:51,130
+which promotes coordination in regular schools, if it is the reduction of resources,
+
+26
+00:01:51,130 --> 00:01:58,130
+and if it is the reform or the reform that you all know, which is from the year 2018,
+
+27
+00:01:58,130 --> 00:02:04,130
+And one of the things that appeared in the reform is that the parents actually choose the framework.
+
+28
+00:02:04,130 --> 00:02:07,130
+The election mandate officially passed to the parents.
+
+29
+00:02:07,130 --> 00:02:10,130
+I'm not saying that the parents weren't involved in the election either.
+
+30
+00:02:10,130 --> 00:02:12,130
+But now the parents can decide.
+
+31
+00:02:12,130 --> 00:02:17,130
+They don't choose exactly the school, but they say whether it's a special education school,
+
+32
+00:02:17,130 --> 00:02:20,130
+a special education class, or integrated.
+
+33
+00:02:20,130 --> 00:02:24,130
+And in fact, the Ministry of Education wants to understand what the considerations are.
+
+34
+00:02:24,130 --> 00:02:34,660
+on what the parents decide where to send their children, and in fact there is some understanding that for every framework there are advantages,
+
+35
+00:02:34,660 --> 00:02:38,660
+and again I understand that you have already talked about it in the morning, that when we are talking about a combination,
+
+36
+00:02:38,660 --> 00:02:44,660
+we are talking about something that on the one hand develops the society as a standardized and equal society,
+
+37
+00:02:44,660 --> 00:02:54,660
+that is, it is important so that the next generation will also receive, that the society will be able to feed the need for children with disabilities in the regular education system,
+
+38
+00:02:54,660 --> 00:02:59,660
+and it also provides tools for children themselves to integrate into their society, into their adulthood,
+
+39
+00:02:59,660 --> 00:03:05,660
+whether it is in terms of employment, whether it is in terms of politics, economics, social, family, from all aspects.
+
+40
+00:03:05,660 --> 00:03:09,660
+And on the other hand, there are special educational programs, whether they are classrooms or schools,
+
+41
+00:03:09,660 --> 00:03:15,660
+which provide an appropriate learning environment and an educational framework that provides a genuine education
+
+42
+00:03:15,660 --> 00:03:19,660
+and knows better how to serve the students.
+
+43
+00:03:19,660 --> 00:03:22,660
+So what did we do in the study?
+
+44
+00:03:22,660 --> 00:03:26,660
+First of all, our goal was to understand what the parents' recommendations were,
+
+45
+00:03:26,660 --> 00:03:31,660
+what educational programs they preferred, what they would like, and what is the curriculum that guides them.
+
+46
+00:03:31,660 --> 00:03:35,680
+So we had three stages in the study.
+
+47
+00:03:35,680 --> 00:03:43,680
+We did a literature review of this whole issue of parents' decisions in the field of special education around the world,
+
+48
+00:03:43,680 --> 00:03:45,680
+as a review of the world.
+
+49
+00:03:45,680 --> 00:03:51,680
+We made ideas, eight parents and seven professional people and a policy officer,
+
+50
+00:03:51,680 --> 00:03:55,680
+in order to understand the curriculum and on the basis of all this material that we collected,
+
+51
+00:03:55,680 --> 00:03:59,680
+whether it is what happens in literature and whether it is what happens, what was said in the ideas,
+
+52
+00:03:59,680 --> 00:04:03,680
+we built a questionnaire and presented it to parents who, that same year,
+
+53
+00:04:03,680 --> 00:04:07,680
+their children were admitted to the Education and Education Committee,
+
+54
+00:04:07,680 --> 00:04:13,680
+only those who go to schools, since we realized that the curriculum in kindergartens
+
+55
+00:04:13,680 --> 00:04:18,680
+and in schools with a different curriculum system and it was impossible to integrate the two communities.
+
+56
+00:04:18,680 --> 00:04:23,680
+So all this research was done in schools and the question was both in Hebrew and in Arabic,
+
+57
+00:04:23,680 --> 00:04:28,680
+so that it would also allow parents of Arabic speakers to participate, and indeed we had a very nice atmosphere.
+
+58
+00:04:28,680 --> 00:04:34,680
+It was revealed through the SMS portal, all the parents who applied for the Immigration and Immigration Committee
+
+59
+00:04:34,680 --> 00:04:38,680
+that year received the SMS and asked to answer a question.
+
+60
+00:04:38,680 --> 00:04:42,680
+In total, we had more than 1,500 questions on the question.
+
+61
+00:04:42,680 --> 00:04:48,680
+I think this is a respectable achievement, and we could move forward and see what actually happens.
+
+62
+00:04:48,680 --> 00:04:50,680
+So let's start with what happens in the world.
+
+63
+00:04:50,680 --> 00:04:53,680
+From a literary point of view, what did we actually find?
+
+64
+00:04:53,680 --> 00:05:00,680
+First of all, the first thing we found is that parents are not able to choose an ideal framework.
+
+65
+00:05:00,680 --> 00:05:05,680
+They are not able to find what they would have liked best.
+
+66
+00:05:05,680 --> 00:05:17,680
+They have a training system, and they need to adapt and find the most convenient framework to consider the needs of the family, the abilities and resources that the family has.
+
+67
+00:05:17,680 --> 00:05:19,680
+That is, there is some kind of compensation here.
+
+68
+00:05:19,680 --> 00:05:28,680
+What is not surprising to us, by the way, is that this compensation seems to always exist when we make decisions, even when the children are not limited, that is, we need to make decisions.
+
+69
+00:05:28,680 --> 00:05:37,680
+And here, but also around the world, there is no ideal framework that parents can choose quietly.
+
+70
+00:05:37,680 --> 00:05:44,680
+We found that when you choose a educational framework, there are rules for all parents.
+
+71
+00:05:44,680 --> 00:05:50,680
+In Israel, maybe it's a little less relevant, because there is less choice for parents whose child is without disability.
+
+72
+00:05:50,680 --> 00:05:55,680
+Usually it goes according to a geographical chart, like what you have in the area, you have to go.
+
+73
+00:05:55,680 --> 00:06:00,280
+But all over the world, parents can often choose the educational framework,
+
+74
+00:06:00,360 --> 00:06:03,680
+and then, when there are no children with disabilities, what is the process of education?
+
+75
+00:06:04,080 --> 00:06:07,680
+We saw that the first thing is the academic quality of the school,
+
+76
+00:06:07,760 --> 00:06:09,080
+that is, the academic achievements.
+
+77
+00:06:09,160 --> 00:06:12,320
+This was the first process when it came to children with disabilities.
+
+78
+00:06:13,200 --> 00:06:15,680
+Then, the parents' views,
+
+79
+00:06:16,000 --> 00:06:18,560
+their views on what is important to them,
+
+80
+00:06:18,880 --> 00:06:20,920
+the values that are in the school,
+
+81
+00:06:21,600 --> 00:06:22,960
+the issue of security,
+
+82
+00:06:23,640 --> 00:06:25,120
+geographical proximity,
+
+83
+00:06:25,120 --> 00:06:29,720
+The professional level of the teachers, which is definitely related to the academic quality.
+
+84
+00:06:29,720 --> 00:06:35,880
+The extent to which the school uses experiential methods, i.e. there is a basis in learning.
+
+85
+00:06:35,880 --> 00:06:42,280
+Differential learning, i.e. the ability to adapt to the needs of different students,
+
+86
+00:06:42,280 --> 00:06:46,920
+because even when the children are not qualified, there is a difference in the needs of the children.
+
+87
+00:06:46,920 --> 00:06:53,240
+Students come with different needs, so it is also as if the school is able to provide support for the children.
+
+88
+00:06:53,240 --> 00:07:02,240
+The extent of the involvement that parents can have, and the cost of education, which is not relevant in Israel at all, but there are places that are.
+
+89
+00:07:02,240 --> 00:07:06,240
+And then we said, okay, what happens when it comes to children with disabilities?
+
+90
+00:07:06,240 --> 00:07:12,240
+So it turns out that all the studies I talked about earlier are also relevant for parents when the child is with disabilities,
+
+91
+00:07:12,240 --> 00:07:20,240
+but simply their strength decreases and the things that rise as the most significant are related to children with disabilities.
+
+92
+00:07:20,240 --> 00:07:23,240
+The first thing is the cessation of educational supports and services.
+
+93
+00:07:24,240 --> 00:07:26,240
+I don't think I surprised you.
+
+94
+00:07:27,240 --> 00:07:30,240
+The first thing is the support and educational services,
+
+95
+00:07:30,240 --> 00:07:33,240
+and then the special benefits that are required for the child,
+
+96
+00:07:33,240 --> 00:07:36,240
+and then the services of health professionals.
+
+97
+00:07:36,240 --> 00:07:39,240
+That is, we are talking here, the first things are
+
+98
+00:07:39,240 --> 00:07:42,240
+what services the child will receive in the same school they choose,
+
+99
+00:07:42,240 --> 00:07:44,240
+in the same category they choose,
+
+100
+00:07:44,240 --> 00:07:46,240
+what services and what support the child will receive.
+
+101
+00:07:46,240 --> 00:07:53,440
+Then there is a structural structure, which is once again a challenge, because as Michal said, I met one autistic child, I met one.
+
+102
+00:07:53,440 --> 00:07:59,040
+Also within the framework there is a difference in the ability and the structural structure to adapt to the needs of the student.
+
+103
+00:07:59,040 --> 00:08:05,440
+The size of the classroom, it surprised me that it did not go above all children, but it turns out that when it comes to children with disabilities,
+
+104
+00:08:05,440 --> 00:08:11,440
+it is one of the main considerations of the size of the classroom or the relationship between teachers and students, like how many teachers are in the classroom.
+
+105
+00:08:11,440 --> 00:08:16,040
+Personal characteristics of teachers, their approach, their ability to eat.
+
+106
+00:08:16,040 --> 00:08:24,040
+It is also important that the school is close to the family or to the child's friends, not to cut them off from the environment.
+
+107
+00:08:24,040 --> 00:08:32,040
+And the issue of shelter or food for children with disabilities by other students, by the parents of the students.
+
+108
+00:08:32,040 --> 00:08:41,040
+So, in fact, when we talk about children with disabilities, what is important is to be able to adapt it to the needs of the child
+
+109
+00:08:41,040 --> 00:08:44,040
+than with a good curriculum in terms of education.
+
+110
+00:08:44,040 --> 00:08:47,040
+This topic of education was less significant.
+
+111
+00:08:49,040 --> 00:08:52,040
+And I said, okay, so far we've seen what's going on in the world,
+
+112
+00:08:52,040 --> 00:08:54,040
+we've understood what's going on in Israel.
+
+113
+00:08:55,040 --> 00:08:57,040
+The first thing we asked the parents,
+
+114
+00:08:57,040 --> 00:09:01,040
+these are parents who have already completed the Zakahut and Ifyun committee
+
+115
+00:09:01,040 --> 00:09:04,040
+and have already asked to say what they chose, in what framework,
+
+116
+00:09:04,040 --> 00:09:06,040
+so we asked them, okay, what did you choose?
+
+117
+00:09:08,320 --> 00:09:11,320
+And if we look at what our parents gave us,
+
+118
+00:09:11,320 --> 00:09:50,970
+So, a combination of about 60%, a special education class of about 20%, the only thing that we found a little less than what we saw in the division of the general population is that in a special education school it was a little less than what it was before, because we have here another 5% who said, we have not yet received the same decision, so, excuse me, I do not hear the discussion, so it is difficult for me to respond, okay, so I will move on and there will be questions at the end, I will be happy to hear.
+
+119
+00:09:51,970 --> 00:10:01,470
+So, first of all, we see that the parents are very, very similar to what we saw in the general population.
+
+120
+00:10:01,470 --> 00:10:07,470
+We asked the parents if they were satisfied with their decision, because we saw that the parents are doing some kind of compensation.
+
+121
+00:10:07,470 --> 00:10:11,470
+There is no ideal framework here that meets all the requirements.
+
+122
+00:10:11,470 --> 00:10:15,470
+And two thirds of the parents, oh, sorry, it's not yet complete.
+
+123
+00:10:15,470 --> 00:10:18,470
+Did you get a satisfactory score in order to make the decision?
+
+124
+00:10:18,470 --> 00:10:22,470
+And two thirds of the parents say yes, we got a satisfactory score, to a large extent, to a very large extent.
+
+125
+00:10:22,470 --> 00:10:28,470
+we felt good, we received all the information we needed, we still have to pay attention that a third of the parents,
+
+126
+00:10:28,470 --> 00:10:33,470
+parents who received information in an intermediate way, or not at all, or does not require it,
+
+127
+00:10:33,470 --> 00:10:40,470
+that is, there is still something to do to improve the matter so that they can make a decision in a good and balanced way,
+
+128
+00:10:40,470 --> 00:10:43,470
+and there is also a quote here, for example, from one of the parents, he says,
+
+129
+00:10:43,470 --> 00:10:49,470
+the lack is mainly in full adoption, to make sure that the parents have all the information needed to make a decisive decision.
+
+130
+00:10:49,470 --> 00:10:52,470
+The feeling is that there are people on the road who have access to a moment.
+
+131
+00:10:52,470 --> 00:10:56,470
+When you are a parent, you always have to try to get the information, to verify the possibilities.
+
+132
+00:10:56,470 --> 00:11:01,470
+That is, even parents who are complete, there is a feeling that you need to be very active
+
+133
+00:11:01,470 --> 00:11:05,470
+in order to get the information and to make the decision.
+
+134
+00:11:05,470 --> 00:11:10,470
+We tried to see what characterizes parents and children,
+
+135
+00:11:10,470 --> 00:11:14,470
+that is, what characterizes the idea of choosing in any type of framework.
+
+136
+00:11:14,470 --> 00:11:26,470
+What is marked in circles is in fact the things that came out that there are clear differences, and we see, these are things that are quite similar to what Michal also said, at least in some of them, there is the issue of the child's job.
+
+137
+00:11:26,470 --> 00:11:34,470
+This is according to parent surveys, yes, we did not check anything, we did not do a test, but we asked the parents to what extent the disability affects the child's daily job.
+
+138
+00:11:34,470 --> 00:11:39,470
+And when the parents said it is very difficult, then it was more likely to go to a special school.
+
+139
+00:11:39,470 --> 00:11:47,470
+And on the other hand, when parents said that it was not difficult or difficult in a low degree, they chose more integration.
+
+140
+00:11:47,470 --> 00:11:52,470
+If it was students of a primary school, there was more tendency to integrate.
+
+141
+00:11:52,470 --> 00:11:57,470
+On the other hand, in a secondary school, there was more tendency to choose special schools of education.
+
+142
+00:11:57,470 --> 00:12:00,470
+There was also an interest in the position of the child in the family.
+
+143
+00:12:00,470 --> 00:12:05,470
+When it was a single child, there was more tendency for the child to be integrated.
+
+144
+00:12:05,470 --> 00:12:09,470
+And when not, then in classrooms or in a classroom or in a school.
+
+145
+00:12:09,470 --> 00:12:14,470
+Economic situation, that is, again, we did not check objectively, we asked the parents, what do you say?
+
+146
+00:12:14,470 --> 00:12:16,470
+What is your economic situation?
+
+147
+00:12:16,470 --> 00:12:20,470
+And the parents who said that their economic situation was good, were more inclined to choose in combination.
+
+148
+00:12:20,470 --> 00:12:27,470
+And the level of education, just as Michal said, that parents with academic education are more inclined to choose in combination.
+
+149
+00:12:27,470 --> 00:12:34,470
+That is, if I look at what increases the choice in combination, again, it is not one to one, it is just a little more risk.
+
+150
+00:12:34,470 --> 00:12:37,710
+Still, this does not mean that all academic parents choose in combination,
+
+151
+00:12:37,710 --> 00:12:43,470
+but that if the level of activity of the child is high, and he is in primary school, and the child is in high school,
+
+152
+00:12:43,470 --> 00:12:47,870
+and the parent thinks that he is in a good economic situation, and he has academic education parents,
+
+153
+00:12:47,870 --> 00:12:51,870
+there is a higher chance that the parents will choose in combination.
+
+154
+00:12:51,870 --> 00:12:59,530
+We took a range of assumptions after we saw them and heard from the parents,
+
+155
+00:12:59,530 --> 00:13:03,530
+and we saw that there are assumptions related to the child, that is, what does the child prefer?
+
+156
+00:13:03,530 --> 00:13:05,850
+who sometimes ask the child what he prefers,
+
+157
+00:13:05,930 --> 00:13:08,930
+or a desire to advance his independence, not to criticize him.
+
+158
+00:13:09,010 --> 00:13:10,450
+These are just examples.
+
+159
+00:13:10,530 --> 00:13:12,730
+There are concerns related to the framework.
+
+160
+00:13:12,810 --> 00:13:14,570
+Does she deserve protection and security?
+
+161
+00:13:14,650 --> 00:13:17,090
+The ability of the team?
+
+162
+00:13:17,170 --> 00:13:19,250
+There were concerns related to the family.
+
+163
+00:13:19,330 --> 00:13:22,730
+That is, there is an issue of financial expenses related to regular education.
+
+164
+00:13:22,810 --> 00:13:25,970
+I know that you say there isn't, but we also heard from parents
+
+165
+00:13:26,050 --> 00:13:28,370
+that sometimes, even if they are not supposed to,
+
+166
+00:13:28,450 --> 00:13:30,970
+they pay for a driver's license when they study regular education.
+
+167
+00:13:30,970 --> 00:13:35,370
+And there is also the issue that because they sometimes get less support from the school,
+
+168
+00:13:36,010 --> 00:13:40,450
+they take the child after two years of treatment, and then it is covered in financial statements,
+
+169
+00:13:40,450 --> 00:13:41,450
+that's what we were told.
+
+170
+00:13:42,610 --> 00:13:45,370
+Is it appropriate for the values and culture of the family?
+
+171
+00:13:45,530 --> 00:13:46,690
+Where do the brothers study?
+
+172
+00:13:47,250 --> 00:13:51,770
+There were studies related to supporting conditions, such as a long study day,
+
+173
+00:13:52,690 --> 00:13:54,090
+the framework also operates in the summer,
+
+174
+00:13:54,090 --> 00:13:57,250
+assessments, all kinds of logistical things, and what others told them.
+
+175
+00:13:57,370 --> 00:14:00,290
+What do they think they got from professionals or from other parents
+
+176
+00:14:00,290 --> 00:14:08,290
+that are similar to them. So there was really a range of assessments and before us the parents the list and we told them to grade from 1 to 10
+
+177
+00:14:08,290 --> 00:14:18,290
+how meaningful each assessment is to you. I know it's a must, but these are the assessments that were the most important for the entire framework.
+
+178
+00:14:18,290 --> 00:14:26,290
+Now, I put logos that you will see that some of the assessments are the same assessments. If you look at the lungs, for example,
+
+179
+00:14:26,290 --> 00:14:32,050
+So I have a feeling that this is what is right for the child, just a feeling of the belly, it appears in three of them, just the location is different.
+
+180
+00:14:32,650 --> 00:14:38,550
+The same thing if I look at the level of the team, it appears in all of them again in different locations, but what do I see?
+
+181
+00:14:39,050 --> 00:14:47,670
+I see that parents who chose a special education school or a special education class, this subject of support is increasing significantly, that is, parents
+
+182
+00:14:47,670 --> 00:14:52,670
+that the support that is given to the children, the artists, the services,
+
+183
+00:14:52,670 --> 00:14:54,670
+it is very important for them,
+
+184
+00:14:54,670 --> 00:14:56,670
+they went to special training courses.
+
+185
+00:14:56,670 --> 00:14:58,670
+On the other hand, parents who
+
+186
+00:14:58,670 --> 00:15:02,670
+it was with the most important that this is a course that will promote the independence of the child,
+
+187
+00:15:02,670 --> 00:15:05,670
+so they chose a combination.
+
+188
+00:15:05,670 --> 00:15:09,670
+That is to say, but all the discounts that appeared high,
+
+189
+00:15:09,670 --> 00:15:11,670
+they are discounts that in terms of parents,
+
+190
+00:15:11,670 --> 00:15:14,670
+they are discounts that relate to the good of the child.
+
+191
+00:15:14,670 --> 00:15:17,710
+I told you, there are also logistic assessments,
+
+192
+00:15:17,790 --> 00:15:19,630
+which are related to the family values.
+
+193
+00:15:19,710 --> 00:15:21,270
+We found all kinds of assessment systems,
+
+194
+00:15:21,350 --> 00:15:24,070
+and all the assessments that were listed here are...
+
+195
+00:15:24,150 --> 00:15:25,710
+The framework will advance the child,
+
+196
+00:15:25,790 --> 00:15:27,070
+it will ensure his safety,
+
+197
+00:15:27,150 --> 00:15:29,310
+that his safety, if it was important,
+
+198
+00:15:29,390 --> 00:15:31,630
+they sent to a specific education framework,
+
+199
+00:15:31,710 --> 00:15:33,790
+whether it's a classroom or a school.
+
+200
+00:15:34,670 --> 00:15:37,150
+And of course, the desire for the child to learn in the environment that is close to him,
+
+201
+00:15:37,230 --> 00:15:42,070
+these are parents who chose in combination.
+
+202
+00:15:42,150 --> 00:15:44,350
+On the other hand, what was less important?
+
+203
+00:15:44,430 --> 00:15:46,270
+The logistic assessments.
+
+204
+00:15:46,270 --> 00:15:51,150
+If we look at what the parents have learned in the lowest grades,
+
+205
+00:15:51,230 --> 00:15:53,510
+it corresponds to the family's abilities,
+
+206
+00:15:53,590 --> 00:15:55,350
+there are teachers who study here,
+
+207
+00:15:55,430 --> 00:15:57,590
+the framework is suitable for culture and values,
+
+208
+00:15:57,670 --> 00:15:59,910
+that is, what is most important, I understand,
+
+209
+00:16:00,270 --> 00:16:04,710
+what is most important to the parents is the child's well-being,
+
+210
+00:16:05,070 --> 00:16:07,270
+even if it is in terms of the prices,
+
+211
+00:16:07,350 --> 00:16:10,310
+the price they will pay, the family will pay personally,
+
+212
+00:16:10,390 --> 00:16:12,670
+they will make the deductions, and as Michal said,
+
+213
+00:16:12,750 --> 00:16:15,390
+we saw those who send the child to a framework
+
+214
+00:16:15,390 --> 00:16:17,390
+that does not contribute to the culture or values,
+
+215
+00:16:17,390 --> 00:16:18,390
+because there is a framework.
+
+216
+00:16:18,390 --> 00:16:21,390
+It is more important to them that they learn in the appropriate framework.
+
+217
+00:16:21,390 --> 00:16:25,390
+This does not mean that the system should falter in these procedures.
+
+218
+00:16:25,390 --> 00:16:29,390
+It is important for me to say that it is important for the family to be good.
+
+219
+00:16:29,390 --> 00:16:34,390
+In the end, the fact that the parents are willing to give up does not mean that the system should give up
+
+220
+00:16:34,390 --> 00:16:37,390
+and not try to provide them with all the logistical conditions,
+
+221
+00:16:37,390 --> 00:16:42,390
+because a family that is good for them is also good for the children who grow up in it
+
+222
+00:16:42,390 --> 00:16:43,390
+and good for all the friends in it.
+
+223
+00:16:43,390 --> 00:16:49,390
+So it's important, I mean, it doesn't mean that it can be messed up, it means that the parents are willing to make the decision, you don't have to help them.
+
+224
+00:16:49,390 --> 00:17:00,620
+Yes, they also had the option to add their own estimates, but on the contrary, all the ideas we made were really a well-deserved list of estimates.
+
+225
+00:17:00,620 --> 00:17:07,620
+It didn't go as smoothly as we predicted. I will move on to the quotes quickly, I am moving forward.
+
+226
+00:17:07,620 --> 00:17:13,620
+I want to get to the factors that are used to determine a choice in a combination.
+
+227
+00:17:13,620 --> 00:17:19,940
+If we looked at those who did not choose in combination, what can help you choose in combination?
+
+228
+00:17:19,940 --> 00:17:25,940
+So first of all, if you look at the things that came up significantly, it's all about support.
+
+229
+00:17:25,940 --> 00:17:32,940
+Training of the team, fewer students in the classroom, more medical treatments, more hours of riding.
+
+230
+00:17:32,940 --> 00:17:35,940
+That is, give us more support, we will come to a combination.
+
+231
+00:17:35,940 --> 00:17:37,940
+And the subject matter is the food.
+
+232
+00:17:37,940 --> 00:17:42,940
+The relationship of the other students in the school, the relationship of the team, the relationship of the parents of the students.
+
+233
+00:17:42,940 --> 00:17:46,940
+That is, two of the most significant things are food and services.
+
+234
+00:17:46,940 --> 00:17:52,940
+I also want you to see that there are parents who say, no matter what, we are not going to school.
+
+235
+00:17:52,940 --> 00:18:00,940
+But it is 18% of those who chose communication classes or small classes or special education schools.
+
+236
+00:18:00,940 --> 00:18:04,940
+That is, in percentages, it is something like 7% of the parents who voted for the school.
+
+237
+00:18:04,940 --> 00:18:08,940
+That is, this guy who says we will never go to school is small.
+
+238
+00:18:08,940 --> 00:18:11,940
+Parents are willing to go to school, but they will give us conditions.
+
+239
+00:18:11,940 --> 00:18:18,940
+And I conclude, and conclude, and say that what we see is a desire for a combination.
+
+240
+00:18:18,940 --> 00:18:20,940
+Just a lack of infrastructure that allows it.
+
+241
+00:18:20,940 --> 00:18:26,940
+We need to provide more suitable infrastructure, and we will see an increase in the combination.
+

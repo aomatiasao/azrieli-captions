@@ -1,0 +1,956 @@
+1
+00:00:01,680 --> 00:00:10,020
+Thank you, Gal, and good afternoon, everyone.
+
+2
+00:00:10,020 --> 00:00:16,020
+I will talk today about medical cannabis, in children with autism,
+
+3
+00:00:16,020 --> 00:00:20,020
+the current perspectives, and the journey from bedside to bench,
+
+4
+00:00:20,020 --> 00:00:23,020
+and then to bedside once again.
+
+5
+00:00:23,020 --> 00:00:27,020
+So I have few potential conflicts of interest.
+
+6
+00:00:27,020 --> 00:00:30,020
+More than few.
+
+7
+00:00:30,020 --> 00:00:34,020
+Okay, so as you probably know, currently currently,
+
+8
+00:00:34,020 --> 00:00:36,480
+there is no effective pharmacological treatment
+
+9
+00:00:36,480 --> 00:00:39,120
+for the core symptoms of autism.
+
+10
+00:00:39,120 --> 00:00:42,300
+There are behavioral treatments, as we have heard from offer,
+
+11
+00:00:42,300 --> 00:00:46,260
+but pharmacological treatments we don't have.
+
+12
+00:00:46,260 --> 00:00:48,700
+There are approved antipsychotic medications
+
+13
+00:00:48,700 --> 00:00:52,680
+for the associated irritability, but these medications
+
+14
+00:00:52,680 --> 00:00:56,820
+may have a substantial adverse event, primarily metabolic one
+
+15
+00:00:56,820 --> 00:00:59,620
+related to the increased appetite and obesity.
+
+16
+00:01:01,540 --> 00:01:04,000
+As you know, or most of you know,
+
+17
+00:01:04,020 --> 00:01:11,300
+our brains functions through neuronal circuits in which one neuron activates the next and the
+
+18
+00:01:11,300 --> 00:01:17,300
+gap between two neurons is being called a synapse and the presynaptic neuron activates the
+
+19
+00:01:17,300 --> 00:01:25,140
+post-synaptic neuron via neurotransmitters and the endocannabinoid system helps regulating this
+
+20
+00:01:25,140 --> 00:01:33,860
+synaptic transmission for example if one circuit is overactive the post-synaptic neuron releases
+
+21
+00:01:33,860 --> 00:01:40,960
+endocannabinoids that cross back across the synapse and activates the CB1 receptor,
+
+22
+00:01:41,080 --> 00:01:46,780
+the cannabinoid type 1 receptor, that decrease activity in that circuit.
+
+23
+00:01:49,220 --> 00:01:57,560
+So, ASD is highly irritable, and many of the genes implicated in ASD are also involved in
+
+24
+00:01:57,560 --> 00:02:00,520
+synaptic transmission, as we've heard earlier today.
+
+25
+00:02:00,520 --> 00:02:08,000
+and the endocannabinoid system also influenced the synaptic transmission, as I've just said.
+
+26
+00:02:09,100 --> 00:02:14,380
+Alterations of the endocannabinoid system have been found in many animal models of autism,
+
+27
+00:02:14,680 --> 00:02:19,780
+both monogenic models, polygenic models, even environmental models.
+
+28
+00:02:20,600 --> 00:02:27,000
+And lower blood endocannabinoid levels have been found in the blood of children with autism,
+
+29
+00:02:27,000 --> 00:02:30,460
+both by our group and by other groups.
+
+30
+00:02:30,660 --> 00:02:34,820
+So the endocannabinoid system is probably involved in ASD.
+
+31
+00:02:35,420 --> 00:02:37,780
+In most of the animal models of ASD,
+
+32
+00:02:37,780 --> 00:02:40,700
+activation of the endocannabinoid system
+
+33
+00:02:40,700 --> 00:02:43,620
+reduce the autistic-like symptoms.
+
+34
+00:02:45,870 --> 00:02:49,910
+The primary endocannabinoids 2AG and anandamide
+
+35
+00:02:49,910 --> 00:02:54,530
+directly activate the CB1 receptors that open potassium channel,
+
+36
+00:02:54,690 --> 00:02:56,010
+closes calcium channels,
+
+37
+00:02:56,010 --> 00:02:59,310
+and reduce neuronal excitation.
+
+38
+00:03:00,570 --> 00:03:07,590
+The cannabis plan contains two main endocannabinoids, sorry, THC and CBD.
+
+39
+00:03:07,590 --> 00:03:15,510
+THC directly activates the CB1 receptor, and CBD indirectly activates the CB1 receptor
+
+40
+00:03:15,510 --> 00:03:18,570
+by increasing the levels of endocannabinoids.
+
+41
+00:03:19,370 --> 00:03:25,990
+CBD also interacts with many other receptors and channels to reduce neurone,
+
+42
+00:03:26,010 --> 00:03:34,350
+excitation. In microglia, CBD has anti-inflammatory effects that may
+
+43
+00:03:34,350 --> 00:03:40,710
+attenuate the pro-inflammatory effect observed in children with autism. So
+
+44
+00:03:40,710 --> 00:03:45,930
+theoretically, CBD should benefit children with autism, but the key question
+
+45
+00:03:45,930 --> 00:03:52,230
+remains, does it actually work? So several case serious and uncontrolled
+
+46
+00:03:52,230 --> 00:03:57,430
+studies suggested that CBD rich medical cannabis, say,
+
+47
+00:03:57,450 --> 00:04:04,830
+improve both the irritability and the core, even the core symptoms of autism and it's
+
+48
+00:04:04,830 --> 00:04:14,610
+quite safe, relatively safe treatment, but these were uncontrolled study and many very
+
+49
+00:04:14,610 --> 00:04:21,990
+promising treatments failed in placebo control studies. I will briefly review a
+
+50
+00:04:21,990 --> 00:04:26,670
+relatively large placebo control studies that we have conducted earlier with
+
+51
+00:04:26,670 --> 00:04:33,650
+150 children with severe ASD symptoms. This is important, so most of them had severe ASD symptoms.
+
+52
+00:04:34,710 --> 00:04:41,850
+We have examined three treatment options. The first was whole plant cannabis extract that contained
+
+53
+00:04:41,850 --> 00:04:50,050
+20 times more CBDs than THC. Second option was placebo, and the third option was pure CBD and pure
+
+54
+00:04:50,050 --> 00:04:56,550
+THC. It's the same ratio in those as in ARM A, but without the additional components of the
+
+55
+00:04:56,550 --> 00:05:02,150
+cannabis plant. The children received this treatment, one of these treatments, they have been
+
+56
+00:05:02,150 --> 00:05:08,150
+randomized to receive one of these treatment for three months, and then after four weeks of
+
+57
+00:05:08,150 --> 00:05:17,890
+washout, they received another treatment for additional 12 weeks, and we found no treatment-related
+
+58
+00:05:17,890 --> 00:05:26,270
+serious adverse events. The rates of mild adverse events were quite similar across the
+
+59
+00:05:26,270 --> 00:05:33,050
+placebo, the pure cannabinoids, and the whole plant extract arms, and moderate adverse events
+
+60
+00:05:33,050 --> 00:05:40,410
+were slightly lower in the placebo group compared to the pure cannabinoids and the whole plant
+
+61
+00:05:40,410 --> 00:05:47,690
+extract. The most common adverse events were sleepiness, fatigue, decrease appetite, and weight
+
+62
+00:05:47,690 --> 00:05:55,310
+loss. The primary outcome in this study was the behavioral problems, and in the clinician
+
+63
+00:05:55,310 --> 00:06:03,050
+global impression of improvement, the response rate was higher in the cannabinoids, in green,
+
+64
+00:06:03,210 --> 00:06:09,710
+compared to the placebo in blue stripes, with 43% of the children receiving cannabinoids,
+
+65
+00:06:09,830 --> 00:06:15,970
+either much improved or very much improved in the behavioral problems compared to 21%
+
+66
+00:06:15,970 --> 00:06:21,710
+with the placebo, and the findings were similar in the second treatment period.
+
+67
+00:06:21,710 --> 00:06:43,130
+In the parental questionnaires, in the home situation questionnaires, there was a strong placebo effect in the first treatment period, in the second treatment period, the response rates were similar to the clinician assessment, favoring cannabinoid treatment.
+
+68
+00:06:43,130 --> 00:06:49,990
+We found no difference between the pure cannabinoids and the whole plant extract
+
+69
+00:06:49,990 --> 00:06:57,910
+in both cannabinoid compounds, about 50% of the children who received cannabinoids,
+
+70
+00:06:58,150 --> 00:07:03,210
+substantially improved in the behavioral problems according to the clinician assessment
+
+71
+00:07:03,210 --> 00:07:07,670
+and also according to the parental assessment.
+
+72
+00:07:08,450 --> 00:07:12,510
+A secondary outcome in the study was the...
+
+73
+00:07:13,130 --> 00:07:23,970
+improvement or meaningful improvement in the core autistic symptoms, and again, no difference between the whole plant extract in red and the pure cannabinoids in gray.
+
+74
+00:07:24,470 --> 00:07:35,450
+About third of the participants improved with cannabinoids compared to about 13% of the participants who received placebo,
+
+75
+00:07:35,450 --> 00:07:42,270
+and we measured core symptoms using the social responsiveness scale.
+
+76
+00:07:43,130 --> 00:07:50,310
+Importantly, the BMI of the participants who receive cannabinoids decreased during the treatment
+
+77
+00:07:50,310 --> 00:07:53,890
+as opposed to participants who received placebo.
+
+78
+00:07:53,890 --> 00:07:58,610
+And this was actually a good thing because most of the participants who lose weight or
+
+79
+00:07:58,610 --> 00:08:01,270
+BMI were overweight to start with.
+
+80
+00:08:01,270 --> 00:08:06,110
+So this was not a problem, this was a good thing.
+
+81
+00:08:06,110 --> 00:08:14,430
+Another placebo-controlled study that was published a year later from Brazil used very low levels
+
+82
+00:08:14,430 --> 00:08:18,810
+of cannabinoids, less than 5% of the doses used
+
+83
+00:08:18,810 --> 00:08:22,630
+in other studies with cannabis.
+
+84
+00:08:22,630 --> 00:08:26,670
+Also, the outcome measures were not ideal for intervention
+
+85
+00:08:26,670 --> 00:08:27,990
+study.
+
+86
+00:08:27,990 --> 00:08:30,690
+The results were mixed, but it's very hard
+
+87
+00:08:30,690 --> 00:08:35,670
+to say much about these results because of the limitation
+
+88
+00:08:35,670 --> 00:08:37,930
+of the study.
+
+89
+00:08:37,930 --> 00:08:43,530
+Recently, more recently, another study from San Diego,
+
+90
+00:08:43,530 --> 00:08:48,710
+placebo-controlled study, evaluated the effects of Epidiolex, pure CBD.
+
+91
+00:08:51,030 --> 00:08:58,390
+Epidiolex, pure CBD in 42 children with autism, with severe behavioral problems.
+
+92
+00:08:58,390 --> 00:09:04,830
+The children received or epidemiolax or placebo for eight weeks and then crossed over to the
+
+93
+00:09:04,830 --> 00:09:08,490
+other treatment that they didn't receive in the first treatment period.
+
+94
+00:09:08,490 --> 00:09:23,210
+And there were three primary outcome in that study, repetitive behaviors, general behavior as assessed by the child behavior checklist, the CBCL, and core symptoms as assessed by the EDOS 2.
+
+95
+00:09:24,010 --> 00:09:34,410
+And this study didn't find any advantage of the pure CBD over placebo in all of the three primary outcome measures.
+
+96
+00:09:34,410 --> 00:09:45,170
+Notably, clinician global impression rating did demonstrate a higher response rate with CBD over placebo,
+
+97
+00:09:45,410 --> 00:09:49,510
+but this was not a pre-specified outcome measure, so we cannot count it.
+
+98
+00:09:50,970 --> 00:09:57,470
+Another large placebo-controlled study from the U.S. was recently terminated, not published yet,
+
+99
+00:09:57,470 --> 00:10:01,250
+but the results appears in Klingaltrise.com.
+
+100
+00:10:01,250 --> 00:10:07,970
+This was a large study with 103 children across 23 locations in the U.S.
+
+101
+00:10:08,610 --> 00:10:20,770
+And again, the children received pure CBD for 12 weeks, and the primary outcome measures were either aberrant behavior or socialization.
+
+102
+00:10:20,770 --> 00:10:38,590
+Okay, so 49 received CBD, 54 received placebo, and about quarter of each group terminated the study early from various reasons.
+
+103
+00:10:39,670 --> 00:10:46,070
+And again, children who received pure CBD improved, but children who received placebo improved even better.
+
+104
+00:10:47,810 --> 00:10:49,130
+This is not funny.
+
+105
+00:10:49,130 --> 00:10:51,170
+Placebo is a very, very good treatment.
+
+106
+00:10:51,330 --> 00:10:55,550
+I had a lecture about placebo last year or two years ago,
+
+107
+00:10:55,670 --> 00:10:57,330
+and I am a huge fan of placebo.
+
+108
+00:10:58,290 --> 00:11:01,710
+But as you see, both of these North American studies
+
+109
+00:11:01,710 --> 00:11:06,750
+didn't demonstrate any improvement of CBD over placebo.
+
+110
+00:11:07,210 --> 00:11:12,370
+And the question is, first, why we found a difference from placebo
+
+111
+00:11:12,370 --> 00:11:15,710
+is they didn't found, and what can we do next?
+
+112
+00:11:16,170 --> 00:11:18,730
+So there are several reasons to explain,
+
+113
+00:11:18,730 --> 00:11:20,930
+maybe the differences in the studies.
+
+114
+00:11:21,570 --> 00:11:27,130
+First, the demographics, we used our target populations
+
+115
+00:11:27,130 --> 00:11:30,870
+where low-functioning children, children with profound autism
+
+116
+00:11:30,870 --> 00:11:34,590
+or children with low-functioning autism.
+
+117
+00:11:35,390 --> 00:11:40,050
+And the target populations in this North American studies
+
+118
+00:11:40,050 --> 00:11:43,770
+where children, you can see the IQ, the average IQ is 99.
+
+119
+00:11:44,190 --> 00:11:46,950
+So they use higher-functioning children.
+
+120
+00:11:47,050 --> 00:11:48,550
+Maybe this is one reason.
+
+121
+00:11:48,730 --> 00:11:54,590
+I believe that another reason can be that they used pure CBD,
+
+122
+00:11:55,270 --> 00:12:02,030
+and we used pure CBD or extract, but with some amount of THC,
+
+123
+00:12:02,150 --> 00:12:06,210
+a low amount, very low amount, but some amount of THC.
+
+124
+00:12:06,830 --> 00:12:08,410
+So where do we go from here?
+
+125
+00:12:09,050 --> 00:12:11,410
+Should we use some THC?
+
+126
+00:12:11,710 --> 00:12:16,530
+On one hand, THC can exacerbate anxiety and cause other psychiatric disorders,
+
+127
+00:12:16,530 --> 00:12:27,590
+But on the other hand, it seems that CBD alone is just not sufficient for ASD, as opposed to epilepsy, in which the role of CBD is established.
+
+128
+00:12:27,970 --> 00:12:32,030
+But in autism, it seems that we need some THC.
+
+129
+00:12:32,290 --> 00:12:35,770
+There are also pre-clinical studies from Israel to support it.
+
+130
+00:12:36,670 --> 00:12:42,770
+Another question is, should we use whole plant extract, which contains also turpents?
+
+131
+00:12:42,770 --> 00:12:50,590
+The turpents appears in many plants, many different turpents, also in the cannabinoids,
+
+132
+00:12:51,190 --> 00:12:57,510
+in the cannabis plant, and they can act synergistically, at least some of them, with the major cannabinoids.
+
+133
+00:12:57,510 --> 00:12:59,690
+So maybe the effect will be higher.
+
+134
+00:13:00,250 --> 00:13:05,990
+Or should we use pure CBD and pure THC that are more repeatable and consistent?
+
+135
+00:13:05,990 --> 00:13:07,390
+consistent,
+
+136
+00:13:08,030 --> 00:13:13,390
+perhaps if we will combine CBD with selected turpins,
+
+137
+00:13:13,670 --> 00:13:16,450
+we would be able to avoid THC altogether.
+
+138
+00:13:17,210 --> 00:13:19,370
+So these are a lot of questions,
+
+139
+00:13:19,750 --> 00:13:22,350
+and how can we test that?
+
+140
+00:13:22,750 --> 00:13:23,630
+This is a challenge,
+
+141
+00:13:23,750 --> 00:13:28,590
+because there are many compounds, CBD, THC, different turpents.
+
+142
+00:13:28,590 --> 00:13:34,810
+And then, as you know, autism is a very complicated disorder,
+
+143
+00:13:34,810 --> 00:13:41,630
+varied by etiology, by clinical manifestation, and the symptoms that we are measuring
+
+144
+00:13:41,630 --> 00:13:47,150
+are influenced by many external factors that can change from time to time.
+
+145
+00:13:47,770 --> 00:13:50,730
+And our outcome measures are largely subjective.
+
+146
+00:13:51,410 --> 00:13:56,550
+So it's very difficult to conduct studies in that area.
+
+147
+00:13:56,550 --> 00:14:01,170
+So we have started with a simpler system of neuronal progenitor cells.
+
+148
+00:14:01,830 --> 00:14:04,790
+In this system, cells are being taken from the patient.
+
+149
+00:14:04,810 --> 00:14:11,770
+patient, for example, lymphocytes, and then they are reprogrammed back into stem cells and
+
+150
+00:14:11,770 --> 00:14:19,210
+then directed to differentiated to neuronal progenitor cells and cortical neurons.
+
+151
+00:14:19,930 --> 00:14:29,950
+And in this system, drug screening becomes much more straightforward, and we took blood and
+
+152
+00:14:29,950 --> 00:14:35,050
+cells from two patients with ring to be loss of function mutation,
+
+153
+00:14:35,050 --> 00:14:41,190
+children with autism, and four children with nootipical development as control.
+
+154
+00:14:41,190 --> 00:14:51,430
+And these six cell lines were evaluated with a series of electrophysiological studies,
+
+155
+00:14:51,430 --> 00:14:57,070
+with patch clamp recordings in the laboratory of Professor Shani Stern from
+
+156
+00:14:57,070 --> 00:14:59,870
+Haifa, Yara Hussain, was a postdoc.
+
+157
+00:14:59,950 --> 00:15:08,950
+And the first evaluation was the neuronal excitability or in simple terms,
+
+158
+00:15:08,950 --> 00:15:15,950
+the number of action potentials that are being generated in response to electrical stimulation.
+
+159
+00:15:15,950 --> 00:15:22,950
+And on the left, you can see the normal neuronal excitability in the control neurons,
+
+160
+00:15:22,950 --> 00:15:28,950
+and in red and orange, you can see the reduce.
+
+161
+00:15:28,950 --> 00:15:36,950
+the reduced activity observed in the untreated mutant cell lines.
+
+162
+00:15:36,950 --> 00:15:45,170
+These are an 11-week-old neurons, and at this stage, the neuronal excitability of the
+
+163
+00:15:45,170 --> 00:15:48,730
+mutine neurons is reduced.
+
+164
+00:15:48,730 --> 00:15:53,190
+In different stages, we have different responses.
+
+165
+00:15:53,190 --> 00:15:58,930
+And the study was repeated, the essay were repeated multiple times, approximately.
+
+166
+00:15:58,950 --> 00:16:06,950
+15 times for each cell line and the differences between the cell line were statistically significant.
+
+167
+00:16:06,950 --> 00:16:16,710
+And when the cells were treated and the cell medium were treated with different combinations
+
+168
+00:16:16,710 --> 00:16:26,630
+of cannabinoids and terpenes during cell growth, we found a partial correction of the deficits
+
+169
+00:16:26,630 --> 00:16:31,170
+with some of the treatments, for example, with treatment eight here,
+
+170
+00:16:31,170 --> 00:16:36,030
+in one of the mutant celline, and treatment 11 here,
+
+171
+00:16:36,030 --> 00:16:39,270
+in the other mutant celline.
+
+172
+00:16:39,270 --> 00:16:41,850
+The study was blinded, so at this stage,
+
+173
+00:16:41,850 --> 00:16:45,950
+we didn't know which treatment this number represented.
+
+174
+00:16:47,190 --> 00:16:54,030
+Another essay that they did was the synaptic activity.
+
+175
+00:16:54,030 --> 00:17:02,430
+At this essay, the cell membrane is clamped to minus 60
+
+176
+00:17:02,430 --> 00:17:05,910
+millivolt to prevent spontaneous firing.
+
+177
+00:17:05,910 --> 00:17:10,990
+And then the synaptic activity is being recorded.
+
+178
+00:17:10,990 --> 00:17:15,610
+And you can see on the left, again, the normal synaptic activity
+
+179
+00:17:15,610 --> 00:17:21,990
+and the reduced activity in the red and orange.
+
+180
+00:17:21,990 --> 00:17:28,230
+saline mutant celline untreated mutant salines and again it was repeated multiple times and you
+
+181
+00:17:28,230 --> 00:17:35,350
+can see that both in the rate of the excitatory post-synaptic current there is a difference and also
+
+182
+00:17:35,350 --> 00:17:44,070
+in the amplitude of the excitatory post-synaptic currents there is a significant difference
+
+183
+00:17:44,070 --> 00:17:51,350
+between the cells and again treatment eight and eleven that were helpful before are also effective
+
+184
+00:17:51,350 --> 00:17:54,690
+in this kind of essays along with treatment 10.
+
+185
+00:17:54,690 --> 00:17:58,650
+And after unblinding, we found that treatment eight
+
+186
+00:17:58,650 --> 00:18:01,970
+contained CBD with selected turpents.
+
+187
+00:18:01,970 --> 00:18:07,010
+Treatment 11 contained CBD with other set of terpenes.
+
+188
+00:18:07,010 --> 00:18:14,730
+And treatment 10 contained CBD plus THC plus selected terpents.
+
+189
+00:18:14,730 --> 00:18:18,670
+Treatments that didn't contain turpents.
+
+190
+00:18:18,670 --> 00:18:21,330
+For example, treatment 7, which was only CBD,
+
+191
+00:18:21,350 --> 00:18:24,790
+and treatment 9, which was CBD plus THC,
+
+192
+00:18:24,790 --> 00:18:28,150
+but without turpenes, were clearly less effective.
+
+193
+00:18:29,590 --> 00:18:33,590
+So next, we conducted a pilot clinical study
+
+194
+00:18:33,590 --> 00:18:39,590
+with 16 children, all with severe ASD symptoms.
+
+195
+00:18:40,390 --> 00:18:43,590
+And again, they have been treated with three treatments.
+
+196
+00:18:43,590 --> 00:18:47,190
+Here, all of the children received all three treatments,
+
+197
+00:18:47,190 --> 00:18:51,190
+each treatment for four weeks in a randomized order,
+
+198
+00:18:51,350 --> 00:18:52,810
+and in a blinded fashion.
+
+199
+00:18:52,810 --> 00:18:54,950
+So we didn't know what they're receiving.
+
+200
+00:18:54,950 --> 00:18:57,810
+They didn't know what they are receiving each month.
+
+201
+00:18:57,810 --> 00:18:59,230
+So there was three options.
+
+202
+00:18:59,230 --> 00:19:03,350
+Option A was whole plant extract, 20 to 1,
+
+203
+00:19:03,350 --> 00:19:07,290
+CBD to THC ratio, enriched with the same selected
+
+204
+00:19:07,290 --> 00:19:11,450
+turpents examine in the preclinical study.
+
+205
+00:19:11,450 --> 00:19:16,630
+Option two was CBD, THC, exactly the same as A,
+
+206
+00:19:16,630 --> 00:19:18,410
+but without the turpins.
+
+207
+00:19:18,410 --> 00:19:21,210
+And option C was CBD and turpins,
+
+208
+00:19:21,210 --> 00:19:23,370
+but without the THC.
+
+209
+00:19:23,370 --> 00:19:27,610
+And again, the children received all of these three treatments
+
+210
+00:19:27,610 --> 00:19:30,870
+in a different order, and they were blinded
+
+211
+00:19:30,870 --> 00:19:34,190
+to their site.
+
+212
+00:19:34,190 --> 00:19:41,330
+And we have examined both behavior and core autistic symptoms.
+
+213
+00:19:41,330 --> 00:19:45,590
+The behavior was assessed by the aberrant behavior checklist
+
+214
+00:19:45,590 --> 00:19:47,690
+irritability subscale.
+
+215
+00:19:47,690 --> 00:19:50,450
+And you can see that with all of the three treatments,
+
+216
+00:19:50,450 --> 00:19:52,530
+there was improvement from baseline, but the improvement
+
+217
+00:19:52,530 --> 00:19:59,530
+the improvement was statistically significant only with compounds containing
+
+218
+00:19:59,530 --> 00:20:12,270
+THC, so THC is important for behavior in compound C it was not significant and also the
+
+219
+00:20:12,270 --> 00:20:17,670
+difference between oil A and oil C was statistically significant.
+
+220
+00:20:17,670 --> 00:20:21,630
+In the core symptoms of autism we see a different picture.
+
+221
+00:20:22,530 --> 00:20:32,550
+The only oil that was that demonstrated statistically significant improvement from baseline was, again, oil A.
+
+222
+00:20:33,350 --> 00:20:41,650
+But, for example, oil B that contained CBD plus THC, but not selected turpents, didn't demonstrate significant improvement.
+
+223
+00:20:41,650 --> 00:20:45,090
+And the difference between A and B was significant.
+
+224
+00:20:47,330 --> 00:20:52,510
+Oil C, sorry, that contained CBD plus terpents, demonstrated.
+
+225
+00:20:52,530 --> 00:20:57,530
+tendency towards significant, but it was not significant enough.
+
+226
+00:20:57,530 --> 00:21:04,530
+So if I summarize that, it seems that THC is important for improvement in the behavioral
+
+227
+00:21:04,530 --> 00:21:11,530
+problems and therapists are seems crucial for improvement in the core autistic symptoms.
+
+228
+00:21:11,530 --> 00:21:18,530
+And our current study is a larger study with 70-8 participants.
+
+229
+00:21:18,530 --> 00:21:21,530
+This is an ongoing study, a larger study.
+
+230
+00:21:21,530 --> 00:21:28,530
+larger study. We measure three different compounds. The first is terpen-en-rich
+
+231
+00:21:28,530 --> 00:21:37,530
+C-28-T1, which means we have mainly CBD, low doses of THC, and selected terpenes.
+
+232
+00:21:37,530 --> 00:21:44,030
+The other option is CBD and selected terpenes, but without the THC, and the third option is
+
+233
+00:21:44,030 --> 00:21:51,510
+placebo. There are a lot of efficacy and safety evaluations in this study, including
+
+234
+00:21:51,530 --> 00:21:55,570
+including a lot of biomarkers, assessments.
+
+235
+00:21:55,570 --> 00:21:58,330
+And we hope that the result of this study
+
+236
+00:21:58,330 --> 00:22:03,090
+will help us evaluate better the role
+
+237
+00:22:03,090 --> 00:22:06,510
+of endocana- of cannabinoid treatment
+
+238
+00:22:06,510 --> 00:22:08,290
+in children with autism.
+
+239
+00:22:08,290 --> 00:22:09,650
+So thank you.
+

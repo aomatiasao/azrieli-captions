@@ -1,0 +1,720 @@
+1
+00:00:00,240 --> 00:00:02,740
+Okay, so good afternoon.
+
+2
+00:00:04,240 --> 00:00:09,300
+For a couple of years now, I've stood here and shared our findings
+
+3
+00:00:09,300 --> 00:00:12,160
+from the research on the Roeim Rahok program.
+
+4
+00:00:12,880 --> 00:00:19,700
+And this will be the final chapter of my doctorate work.
+
+5
+00:00:20,420 --> 00:00:23,080
+And this is the first time I'm presenting as a doctor.
+
+6
+00:00:23,580 --> 00:00:26,780
+So it's really exciting for me.
+
+7
+00:00:28,080 --> 00:00:29,440
+Thank you very much.
+
+8
+00:00:30,240 --> 00:00:35,240
+Today, we will look at the military service
+
+9
+00:00:35,240 --> 00:00:39,240
+of autistic young adults through two perspectives.
+
+10
+00:00:39,240 --> 00:00:42,240
+The soldiers' own perspective and the perspective
+
+11
+00:00:42,240 --> 00:00:44,240
+of their commanders.
+
+12
+00:00:44,240 --> 00:00:47,240
+Two different yet equally important viewpoints
+
+13
+00:00:47,240 --> 00:00:51,240
+along the journey of military service.
+
+14
+00:00:51,240 --> 00:00:55,240
+This research was conducted at the Brookner Autism Research Center
+
+15
+00:00:55,240 --> 00:00:58,240
+in Ariel University under the supervision
+
+16
+00:00:58,240 --> 00:00:59,240
+of Professor Esther Ben-Itschak.
+
+17
+00:00:59,240 --> 00:01:03,240
+and I want personally to thank Esty,
+
+18
+00:01:03,240 --> 00:01:06,240
+and not only for her expertise and guidance,
+
+19
+00:01:06,240 --> 00:01:09,240
+but also for supporting me on my journey
+
+20
+00:01:09,240 --> 00:01:12,240
+over the years and my work.
+
+21
+00:01:12,240 --> 00:01:19,580
+Thank you.
+
+22
+00:01:19,580 --> 00:01:23,580
+To understand our findings, we first need to understand the program.
+
+23
+00:01:23,580 --> 00:01:26,580
+Roeim Rahok was founded with a clear vision,
+
+24
+00:01:26,580 --> 00:01:28,580
+to give young autistic adults the opportunity
+
+25
+00:01:28,580 --> 00:01:31,580
+to develop their skills and make meaningful contribution
+
+26
+00:01:31,580 --> 00:01:33,580
+to themselves, to society,
+
+27
+00:01:33,580 --> 00:01:37,660
+society and to the country.
+
+28
+00:01:37,660 --> 00:01:40,580
+This is achieved through military service in the IDF
+
+29
+00:01:40,580 --> 00:01:44,500
+and later on in the workforce, focusing
+
+30
+00:01:44,500 --> 00:01:48,440
+on high demand vocational fields, like electronics, programming,
+
+31
+00:01:48,440 --> 00:01:51,800
+and a real photo analysis that align
+
+32
+00:01:51,800 --> 00:01:55,340
+with the unique strengths of autistic individuals.
+
+33
+00:01:55,340 --> 00:01:57,160
+An important component of the program
+
+34
+00:01:57,160 --> 00:02:01,240
+is the supportive framework led by a multidisciplinary team,
+
+35
+00:02:01,240 --> 00:02:03,140
+including speech therapists, occupations,
+
+36
+00:02:03,140 --> 00:02:06,980
+to pensional therapists and psychotherapists.
+
+37
+00:02:06,980 --> 00:02:09,680
+This support is provided both to the soldiers
+
+38
+00:02:09,680 --> 00:02:12,440
+and to the commanders.
+
+39
+00:02:12,440 --> 00:02:16,740
+The guiding principle is always about balance.
+
+40
+00:02:16,740 --> 00:02:19,100
+It's the balance between developing skills
+
+41
+00:02:19,100 --> 00:02:21,320
+and meeting high professional demands
+
+42
+00:02:21,320 --> 00:02:25,900
+while providing the necessary accommodations.
+
+43
+00:02:25,900 --> 00:02:29,240
+At its core, it's a win-win approach.
+
+44
+00:02:29,240 --> 00:02:32,860
+The military benefits from highly skilled motivated soldiers,
+
+45
+00:02:32,860 --> 00:02:36,200
+while the soldiers gain a service experience
+
+46
+00:02:36,200 --> 00:02:38,500
+that is empowering and life changing.
+
+47
+00:02:40,060 --> 00:02:42,800
+The program consists of five stages,
+
+48
+00:02:42,800 --> 00:02:44,720
+and this study focuses on the periods
+
+49
+00:02:44,720 --> 00:02:48,100
+from three months vocational training course
+
+50
+00:02:49,360 --> 00:02:58,410
+through the first year of military service.
+
+51
+00:02:58,410 --> 00:03:02,470
+In the workplace, we know there is a great importance
+
+52
+00:03:02,470 --> 00:03:05,410
+in aligning expectations and improving
+
+53
+00:03:05,410 --> 00:03:07,690
+and providing mutual feedback.
+
+54
+00:03:07,690 --> 00:03:08,830
+Most organizations,
+
+55
+00:03:08,850 --> 00:03:15,010
+today conduct annual reviews to capture both employees' experience and the manager's
+
+56
+00:03:15,010 --> 00:03:17,470
+evaluation of performance.
+
+57
+00:03:17,470 --> 00:03:23,930
+The same logic applies to military service, where the soldiers' functioning can be interpreted
+
+58
+00:03:23,930 --> 00:03:30,790
+very differently by the soldiers themselves and by their commanders.
+
+59
+00:03:30,790 --> 00:03:35,390
+The commander's perspective is essential because it gives us a professional objective measures
+
+60
+00:03:35,390 --> 00:03:38,830
+of how the soldiers actually function and meets demands.
+
+61
+00:03:38,850 --> 00:03:40,850
+of the high vocational environment.
+
+62
+00:03:40,850 --> 00:03:45,850
+However, the soldier's own perspective is just as critical.
+
+63
+00:03:45,850 --> 00:03:49,850
+It captures the internal experience, his self-awareness,
+
+64
+00:03:49,850 --> 00:03:54,850
+and subjective challenges that an outside observer sometimes cannot see,
+
+65
+00:03:54,850 --> 00:03:59,850
+especially when it comes to the soldiers on the autism spectrum.
+
+66
+00:03:59,850 --> 00:04:02,850
+By bringing these two viewpoints together,
+
+67
+00:04:02,850 --> 00:04:06,850
+we move away from a one-sided assessment.
+
+68
+00:04:06,850 --> 00:04:13,850
+This allows us to gain a much more balanced and accurate understanding of what functioning really looks like.
+
+69
+00:04:13,850 --> 00:04:21,930
+When we look at the literature on autistic adults in vocational settings, several gaps emerged.
+
+70
+00:04:21,930 --> 00:04:25,930
+Most studies rely on caregivers.
+
+71
+00:04:25,930 --> 00:04:35,930
+Whoever talked, Professor O'Farlane talked about the role of parents a little bit in adult population.
+
+72
+00:04:35,930 --> 00:04:40,930
+So most studies rely on caregivers' external reports
+
+73
+00:04:41,830 --> 00:04:46,030
+and much less on supervisors in the workplace context.
+
+74
+00:04:47,230 --> 00:04:49,530
+As a result, multi-informed perspectives,
+
+75
+00:04:49,530 --> 00:04:52,130
+especially comparisons between self-reports
+
+76
+00:04:52,130 --> 00:04:55,530
+and the workplace evaluation remain limited.
+
+77
+00:04:57,030 --> 00:05:02,930
+Supervisors' evaluations are more in qualitative research,
+
+78
+00:05:02,930 --> 00:05:05,530
+more interviews, and less in standardized,
+
+79
+00:05:05,530 --> 00:05:08,830
+that is measures, measured.
+
+80
+00:05:08,830 --> 00:05:12,890
+Standard measures with supervisors and longitudinal comparisons
+
+81
+00:05:12,890 --> 00:05:16,890
+across informants are also rare.
+
+82
+00:05:16,890 --> 00:05:18,950
+The present study addresses these gaps
+
+83
+00:05:18,950 --> 00:05:21,410
+by incorporating a commander's perspective,
+
+84
+00:05:21,410 --> 00:05:25,550
+comparing soldiers' self-reports with commander's evaluation
+
+85
+00:05:25,550 --> 00:05:29,210
+and tracking adaptive behavior and autism characteristics
+
+86
+00:05:29,210 --> 00:05:32,350
+over time during military service.
+
+87
+00:05:32,350 --> 00:05:34,830
+Importantly, this is exemplary.
+
+88
+00:05:34,830 --> 00:05:37,210
+This is examined within military setting,
+
+89
+00:05:37,210 --> 00:05:39,390
+which to the best of our knowledge,
+
+90
+00:05:39,390 --> 00:05:41,350
+has not been previously studied
+
+91
+00:05:41,350 --> 00:05:48,110
+and may represent the first of its own kind investigation.
+
+92
+00:05:48,110 --> 00:05:51,430
+Our sample included 46 Roemrakok soldiers
+
+93
+00:05:51,430 --> 00:05:55,670
+from a range of vocational fields and 36 commanders.
+
+94
+00:05:55,670 --> 00:05:59,990
+Since military roles change over time,
+
+95
+00:05:59,990 --> 00:06:02,990
+the commanders were not always the same individuals
+
+96
+00:06:02,990 --> 00:06:04,270
+in T1 and T2.
+
+97
+00:06:05,390 --> 00:06:07,370
+T1 was conducted immediately
+
+98
+00:06:07,390 --> 00:06:10,350
+after the vocational training course.
+
+99
+00:06:10,350 --> 00:06:13,170
+And at this time point, the raiders
+
+100
+00:06:13,170 --> 00:06:15,390
+were mainly course commanders,
+
+101
+00:06:15,390 --> 00:06:18,730
+who had known the soldiers for about three months.
+
+102
+00:06:18,730 --> 00:06:21,850
+Some later continued with them into the unit,
+
+103
+00:06:21,850 --> 00:06:24,110
+and some did not.
+
+104
+00:06:24,110 --> 00:06:28,650
+T2 was conducted at the end of the first year of military service,
+
+105
+00:06:28,650 --> 00:06:31,750
+and the raiders were the unit commanders.
+
+106
+00:06:31,750 --> 00:06:34,690
+All commanders had at least three months
+
+107
+00:06:34,690 --> 00:06:37,370
+of familiarity with the soldiers,
+
+108
+00:06:37,390 --> 00:06:41,750
+with overall acquaintance, ranging between three months to 12 months.
+
+109
+00:06:42,910 --> 00:06:47,430
+We assess two domains, autism characteristic using SRS2,
+
+110
+00:06:47,730 --> 00:06:52,090
+including social communication and restricted repetitive behaviors,
+
+111
+00:06:52,090 --> 00:06:58,310
+and adaptive behavior using Abbas across the conceptual, social, and practical domains.
+
+112
+00:06:59,030 --> 00:07:05,110
+Both questioners include self-report and external report version suitable for adults.
+
+113
+00:07:05,110 --> 00:07:13,100
+Our field's objective was to understand how similar soldiers and their direct supervisors
+
+114
+00:07:13,100 --> 00:07:18,820
+perceive functioning whether they describe the same reality or different ones.
+
+115
+00:07:18,820 --> 00:07:23,280
+The second objective was to follow change across time and see whether functioning
+
+116
+00:07:23,280 --> 00:07:27,580
+improves, declines or remains stable over the year.
+
+117
+00:07:27,580 --> 00:07:33,840
+And the third objective was to examine the relationship between this perspective, the relationship
+
+118
+00:07:33,840 --> 00:07:36,280
+between this perspective, does the gap between them
+
+119
+00:07:36,280 --> 00:07:40,480
+stay constant, narrow, or within over time?
+
+120
+00:07:40,480 --> 00:07:42,820
+To address these objectives together,
+
+121
+00:07:42,820 --> 00:07:45,900
+we use maneuver with repeated measures.
+
+122
+00:07:45,900 --> 00:07:48,100
+So with these objectives in mind,
+
+123
+00:07:48,100 --> 00:07:53,710
+let's look at what we actually found.
+
+124
+00:07:53,710 --> 00:07:58,430
+Looking at adaptive behavior, two main patterns emerged.
+
+125
+00:07:58,430 --> 00:08:02,550
+First, across all domains, in both perspectives,
+
+126
+00:08:02,550 --> 00:08:05,770
+conceptual, social, and practical functioning
+
+127
+00:08:05,770 --> 00:08:06,890
+was within the average.
+
+128
+00:08:06,910 --> 00:08:13,970
+range. However, soldiers constantly rated their adaptive skills significantly
+
+129
+00:08:13,970 --> 00:08:21,730
+higher than their directed supervisors. So both describe adequate adaptive
+
+130
+00:08:21,730 --> 00:08:28,600
+behavior, but they don't describe it in the same level. This may reflect
+
+131
+00:08:28,600 --> 00:08:34,540
+different reference points. After completing the training course, soldiers
+
+132
+00:08:34,540 --> 00:08:38,620
+may evaluate themselves relatively to their own
+
+133
+00:08:38,620 --> 00:08:49,220
+progress and growing independence, more of self-affecacy, where supervisors evaluate performance
+
+134
+00:08:49,220 --> 00:08:56,680
+relative to work pace, flexibility, expectations, and that's why we see the gap.
+
+135
+00:08:56,680 --> 00:09:00,460
+This is one of our assumptions.
+
+136
+00:09:00,460 --> 00:09:07,440
+Importantly, both soldiers and commanders show the same longitudinal pattern, stability.
+
+137
+00:09:07,440 --> 00:09:10,080
+While they deferred in level, they agreed that functioning
+
+138
+00:09:10,100 --> 00:09:18,270
+remain consistent through the year of service.
+
+139
+00:09:18,270 --> 00:09:22,050
+Here we see different pattern than in adaptive behavior.
+
+140
+00:09:22,050 --> 00:09:23,530
+For autism characteristics,
+
+141
+00:09:23,530 --> 00:09:28,010
+soldiers and direct supervisors largely agreed.
+
+142
+00:09:28,010 --> 00:09:30,870
+Both describe the traits as mild,
+
+143
+00:09:30,870 --> 00:09:33,730
+and this agreement remains stable across the year.
+
+144
+00:09:36,790 --> 00:09:40,770
+One possible explanation is the shared context.
+
+145
+00:09:40,770 --> 00:09:43,870
+Autism is openly addressed during the training course
+
+146
+00:09:43,870 --> 00:09:46,610
+and the service.
+
+147
+00:09:46,610 --> 00:09:52,880
+And both soldiers and commanders receive ongoing guidance.
+
+148
+00:09:52,880 --> 00:09:56,340
+This may promote a common language and a more realistic self
+
+149
+00:09:56,340 --> 00:09:59,520
+and external understanding.
+
+150
+00:09:59,520 --> 00:10:03,300
+Looking closer to the subdomains, the pattern changes.
+
+151
+00:10:03,300 --> 00:10:06,420
+Social communication remained relatively stable,
+
+152
+00:10:06,420 --> 00:10:10,160
+and it aligns with the finding of adaptive behavior.
+
+153
+00:10:10,160 --> 00:10:13,020
+Restricted and repetitive behaviors, however,
+
+154
+00:10:13,020 --> 00:10:15,800
+increased over time.
+
+155
+00:10:15,800 --> 00:10:18,600
+This increase may reflect higher stress
+
+156
+00:10:18,600 --> 00:10:23,160
+or sensory load associated with military demands
+
+157
+00:10:23,160 --> 00:10:25,260
+throughout the year.
+
+158
+00:10:25,260 --> 00:10:29,180
+Or it may indicate reduced social masking
+
+159
+00:10:29,180 --> 00:10:35,160
+as soldiers become more comfortable in their roles.
+
+160
+00:10:35,160 --> 00:10:38,220
+As we did not directly assess subjective experience
+
+161
+00:10:38,220 --> 00:10:41,480
+or differentiate between types of repetitive behavior,
+
+162
+00:10:41,480 --> 00:10:44,660
+we cannot determine which explanation
+
+163
+00:10:44,660 --> 00:10:47,280
+better accounts for the change.
+
+164
+00:10:47,280 --> 00:10:48,280
+And this is in our moment.
+
+165
+00:10:48,300 --> 00:10:56,690
+minds for future studies.
+
+166
+00:10:56,690 --> 00:11:03,150
+So to conclude, this mini study highlights the value
+
+167
+00:11:03,150 --> 00:11:05,730
+of longitudinal multi-informant approach
+
+168
+00:11:05,730 --> 00:11:09,650
+for understanding functioning in real vocational environments.
+
+169
+00:11:09,650 --> 00:11:13,350
+Looking at both soldiers and commanders' perspectives,
+
+170
+00:11:13,350 --> 00:11:17,670
+employees and supervisors revealed not only differences
+
+171
+00:11:17,670 --> 00:11:21,650
+in how functioning is evaluated, but also agreement
+
+172
+00:11:21,650 --> 00:11:26,630
+regarding autism characteristic and the trajectory over time.
+
+173
+00:11:26,630 --> 00:11:31,050
+Together, these findings show that relying on a single perspective
+
+174
+00:11:31,050 --> 00:11:33,650
+provides only partial picture.
+
+175
+00:11:33,650 --> 00:11:35,670
+A more accurate understanding that leads
+
+176
+00:11:35,670 --> 00:11:38,810
+to a more precise support emerges only
+
+177
+00:11:38,810 --> 00:11:43,360
+when multiple viewpoints are considered.
+
+178
+00:11:43,360 --> 00:11:46,320
+Thank you very much, sincere appreciation
+
+179
+00:11:46,320 --> 00:11:50,400
+to all contributors and participants in this research.
+
+180
+00:11:50,400 --> 00:11:51,240
+Thank you.
+

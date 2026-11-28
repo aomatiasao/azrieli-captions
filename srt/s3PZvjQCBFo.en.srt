@@ -1,0 +1,680 @@
+1
+00:00:00,140 --> 00:00:00,700
+Hello.
+
+2
+00:00:02,500 --> 00:00:03,720
+I'm a little bit nervous.
+
+3
+00:00:05,620 --> 00:00:07,520
+Seeing, but not always pointing.
+
+4
+00:00:08,340 --> 00:00:10,400
+A behavioural eye-tracking study of visual perception
+
+5
+00:00:10,400 --> 00:00:12,080
+in minimally verbal autistic children.
+
+6
+00:00:12,980 --> 00:00:14,500
+So, as I'm sure you're all aware,
+
+7
+00:00:14,620 --> 00:00:18,000
+the 25 to 30% of children or individuals with autism
+
+8
+00:00:18,000 --> 00:00:22,500
+remain minimally to non-verbal after the age of eight.
+
+9
+00:00:23,220 --> 00:00:26,440
+And they are consistently underrepresented in research.
+
+10
+00:00:26,440 --> 00:00:52,070
+Okay, they at risk have been underestimated likely due to the fact that standard measures are not suited to then complex, sensory, behavioral, and communicative profiles, expecting us to use pointing and following language instructions when performing.
+
+11
+00:00:52,570 --> 00:00:57,770
+This calls for involuntary and automatic measures, as well as a needful,
+
+12
+00:00:57,790 --> 00:00:59,150
+alternative response measures.
+
+13
+00:01:01,510 --> 00:01:04,790
+And there have been a few studies lately
+
+14
+00:01:04,790 --> 00:01:08,030
+who have actually shown more heterogeneity
+
+15
+00:01:08,030 --> 00:01:09,550
+amongst the merely verbal autism,
+
+16
+00:01:09,550 --> 00:01:14,410
+some scoring within age range on IQ measures.
+
+17
+00:01:14,410 --> 00:01:17,450
+For instance, as Koshane and colleagues,
+
+18
+00:01:17,450 --> 00:01:22,190
+who did the RCPM, the nonverbal intelligence experiment
+
+19
+00:01:22,190 --> 00:01:25,030
+in puzzle board form and found about 50%
+
+20
+00:01:25,030 --> 00:01:26,590
+performing with the age range.
+
+21
+00:01:26,590 --> 00:01:27,770
+We have recently also done this.
+
+22
+00:01:27,790 --> 00:01:30,190
+and found similar results.
+
+23
+00:01:31,050 --> 00:01:32,770
+Furthermore, research in our lab,
+
+24
+00:01:33,950 --> 00:01:37,390
+Elliot and us and colleagues have found
+
+25
+00:01:37,390 --> 00:01:42,170
+that hidden reading skills via eye gaze,
+
+26
+00:01:42,250 --> 00:01:43,130
+but not via pointing.
+
+27
+00:01:43,670 --> 00:01:44,410
+Here's an example.
+
+28
+00:01:44,850 --> 00:01:47,430
+Ed Kiran presented this a few years ago,
+
+29
+00:01:48,490 --> 00:01:51,830
+where the eye gaze obviously is the eye gaze
+
+30
+00:01:51,830 --> 00:01:55,490
+and the child correctly looks
+
+31
+00:01:55,490 --> 00:01:56,970
+according to the word presented.
+
+32
+00:01:57,790 --> 00:02:05,390
+And today I'm going to focus on visual perception, where we show indications of comparable
+
+33
+00:02:05,390 --> 00:02:11,030
+hidden skills in early visual processing via eye gaze and atypical pointing.
+
+34
+00:02:11,030 --> 00:02:15,830
+And we also show atypical local pointing, or what appears to be local pointing, when there
+
+35
+00:02:15,830 --> 00:02:19,550
+is actually access to global perception.
+
+36
+00:02:19,550 --> 00:02:25,270
+Anyone who spent more than two minutes in an institution for children with autism, whether
+
+37
+00:02:25,270 --> 00:02:32,090
+verbal or nonverbal, know that visual age, visual supports, and visual schedules are everywhere.
+
+38
+00:02:32,090 --> 00:02:34,750
+And in particular, when they are many verbal.
+
+39
+00:02:34,750 --> 00:02:41,430
+And yet, we know very little about how the visual perception processing is working.
+
+40
+00:02:41,430 --> 00:02:48,650
+Let me give you here a clinical example from one of the Ghanaitik Shora that I work in.
+
+41
+00:02:48,650 --> 00:02:50,650
+This is Michali.
+
+42
+00:02:50,650 --> 00:02:56,170
+spent probably something like two and a half years without a communication
+
+43
+00:02:56,170 --> 00:03:01,310
+tool she is not many verbal she's nonverbal she had one way of communicating her
+
+44
+00:03:01,310 --> 00:03:05,710
+desires by tapping her chest we tried with an iPad we tried the most basic
+
+45
+00:03:05,710 --> 00:03:10,630
+condition of the PX and she had no problem exchanging a card she just did not
+
+46
+00:03:10,630 --> 00:03:17,170
+exchange card according to her desire then inspired by my studies PhDs
+
+47
+00:03:17,170 --> 00:03:20,630
+in visual in visual perception not related to autism
+
+48
+00:03:20,650 --> 00:03:32,750
+We presented a different format based on visual crowding, visual pop-out effect and grouping.
+
+49
+00:03:33,450 --> 00:03:37,570
+And the first day we presented to Michali this visual display, she picked the right card.
+
+50
+00:03:39,150 --> 00:03:46,910
+She subsequently, over several months of working, Michali was capable of picking the picture of the iPad among several distractors.
+
+51
+00:03:46,910 --> 00:03:56,910
+Her road ahead is still very long, but this is just to show you the significance of visual presentation,
+
+52
+00:03:56,910 --> 00:04:02,910
+how it can affect the performance and it's not necessarily just a difficulty in communication.
+
+53
+00:04:02,910 --> 00:04:04,910
+Okay.
+
+54
+00:04:04,910 --> 00:04:14,910
+So, do many of verbal children with autism process visual information differently, or is there a disconnect between action and perception?
+
+55
+00:04:14,910 --> 00:04:41,150
+In the first study, inspired by Udi Zohari and colleagues in Hebrew University, on congenital cataract, not really relevant, but what suited us in the task where they were very suitable for our children, they could be presented short trials, we could let them have breaks, I could get them praise, and it would not affect in any significant way, at least that's what we thought, and it seems to be correct, the way they performed.
+
+56
+00:04:41,150 --> 00:04:47,450
+We presented them with visual oddball tasks of low visual stimuli and mid-level visual stimuli.
+
+57
+00:04:48,210 --> 00:04:54,290
+As you can see, the mid-level visual stimuli requires more visual integration to see the 3D,
+
+58
+00:04:54,410 --> 00:04:55,590
+to see the kinetalusion.
+
+59
+00:04:55,790 --> 00:04:56,390
+I don't know if you can.
+
+60
+00:04:56,490 --> 00:04:57,390
+Okay, fine.
+
+61
+00:04:57,870 --> 00:05:07,950
+This was done on a touchscreen via pointing, and we also tested via eye gaze this simple condition of black-white saliency.
+
+62
+00:05:07,950 --> 00:05:12,290
+We deliberately did not choose social stimuli.
+
+63
+00:05:12,530 --> 00:05:20,130
+We didn't want social information to confuse our results or understanding of our results.
+
+64
+00:05:21,130 --> 00:05:26,950
+Okay, we had 22 mini-reverbal children with autism, that means less than 30 spoken words.
+
+65
+00:05:27,990 --> 00:05:34,730
+In every condition, I would give them 8 to 10 practice trials, either pointed to the correct answer or guiding them if they agreed.
+
+66
+00:05:34,730 --> 00:05:39,570
+and they would receive praise, desired items,
+
+67
+00:05:39,570 --> 00:05:41,950
+continued on cooperation, and on success.
+
+68
+00:05:42,450 --> 00:05:43,770
+Okay, this was also during praise
+
+69
+00:05:43,770 --> 00:05:46,770
+and also during practice
+
+70
+00:05:46,770 --> 00:05:48,970
+and also during actual testing.
+
+71
+00:05:49,910 --> 00:05:51,090
+And what do we find?
+
+72
+00:05:51,650 --> 00:05:52,930
+Overall, as you can see,
+
+73
+00:05:53,010 --> 00:05:54,650
+there's a significant difference in performance
+
+74
+00:05:54,650 --> 00:05:56,770
+during low and mid-level visual tasks.
+
+75
+00:05:57,510 --> 00:06:00,190
+There is a deterioration in the group.
+
+76
+00:06:00,850 --> 00:06:03,450
+And just to show you one way you can see it,
+
+77
+00:06:03,450 --> 00:06:10,390
+It performs in, there's a group here, or a lot of children, I can't see my thing.
+
+78
+00:06:10,950 --> 00:06:15,530
+You can see that they're all performing in the low-level visual tasks on the almost at ceiling,
+
+79
+00:06:15,950 --> 00:06:19,650
+and when we presented them with the mid-level visual tasks, they gradually deteriorated.
+
+80
+00:06:21,210 --> 00:06:30,650
+So this suggests attenuated visual processing, or is true perceptual processing hidden when tested via pointing in MVSD?
+
+81
+00:06:30,810 --> 00:06:32,670
+Do they see the point, but not point to what they see?
+
+82
+00:06:33,450 --> 00:06:36,010
+Let me show you here a particular low performer,
+
+83
+00:06:37,110 --> 00:06:40,450
+a child who were consistently performed at chance level
+
+84
+00:06:40,450 --> 00:06:42,670
+on all tasks, low and mid-level.
+
+85
+00:06:43,050 --> 00:06:44,750
+Here we tested him via eyes.
+
+86
+00:06:52,860 --> 00:06:56,860
+And it seems to be that his visual system is recognizing the oddball,
+
+87
+00:06:57,800 --> 00:07:02,820
+whilst his fingers, his pointing, is consistently failing to do so.
+
+88
+00:07:03,820 --> 00:07:05,160
+Hang on, why can I not get out of here?
+
+89
+00:07:06,180 --> 00:07:10,060
+Okay, and here is the group of the children who performed at
+
+90
+00:07:10,140 --> 00:07:16,580
+at a near chance level in both low and mid-level visual tasks,
+
+91
+00:07:17,300 --> 00:07:23,540
+as a group, perform significantly better during eye gaze than during pointing.
+
+92
+00:07:26,410 --> 00:07:31,610
+We also found that even successful detection of the Kanita oddball,
+
+93
+00:07:32,330 --> 00:07:34,390
+successful detection of the global kanita abel,
+
+94
+00:07:35,070 --> 00:07:38,710
+was presented with some children with unusual pointing performance,
+
+95
+00:07:38,710 --> 00:07:42,550
+what you may call local pointing.
+
+96
+00:07:44,310 --> 00:07:47,910
+However, they did detect the global percept
+
+97
+00:07:47,910 --> 00:07:50,190
+even though they chose to point locally.
+
+98
+00:07:52,490 --> 00:07:53,870
+And we saw that again.
+
+99
+00:07:53,990 --> 00:07:56,550
+This wasn't measured in the first time we ran it.
+
+100
+00:07:58,150 --> 00:08:01,370
+And I'll show you here, a child who is doing the same.
+
+101
+00:08:01,910 --> 00:08:03,250
+Oh God, I can't listen to myself.
+
+102
+00:08:05,850 --> 00:08:07,590
+He's consistently pointing, he's finding the same.
+
+103
+00:08:07,590 --> 00:08:10,230
+he's finding the circular contour,
+
+104
+00:08:10,450 --> 00:08:12,570
+but he's consistently pointing to a particular location
+
+105
+00:08:12,570 --> 00:08:14,570
+on the screen, under a circle, sorry.
+
+106
+00:08:15,010 --> 00:08:16,710
+So then we asked the second question to study.
+
+107
+00:08:16,870 --> 00:08:19,130
+Do they see the global but point local?
+
+108
+00:08:20,430 --> 00:08:21,910
+And we tested this three ways.
+
+109
+00:08:22,050 --> 00:08:25,190
+We tested it in the contour detection task again.
+
+110
+00:08:26,410 --> 00:08:28,750
+We tested it with a single canita.
+
+111
+00:08:29,230 --> 00:08:29,950
+Where would they point?
+
+112
+00:08:30,110 --> 00:08:32,270
+I was just telling them point to what appears on the screen.
+
+113
+00:08:32,370 --> 00:08:34,670
+They were already very practiced in pointing,
+
+114
+00:08:34,670 --> 00:08:36,110
+so that didn't take very much.
+
+115
+00:08:36,110 --> 00:08:48,370
+And then we created a drag-and-drop game where they would have to choose the correct solid shape to drag to the particular canica illusion presented at the center.
+
+116
+00:08:49,630 --> 00:08:52,410
+Due to limits of time, I will only talk about one and three.
+
+117
+00:08:53,430 --> 00:09:06,090
+And as you see here, whilst children with autism also pointed to the center, they significantly more often that children, near typical children, they pointed to the frame, and they also pointed to small garbore patches within a circle.
+
+118
+00:09:06,110 --> 00:09:11,390
+within a circle and interestingly as I showed you the child who pointed
+
+119
+00:09:11,390 --> 00:09:18,590
+consistently locally on the circle you know it's like an interpreter you know local
+
+120
+00:09:18,590 --> 00:09:22,430
+global autism we look we think of it as a local global perception dissociation
+
+121
+00:09:22,430 --> 00:09:26,810
+and immediately I was interpreting it as okay they point locally but really when
+
+122
+00:09:26,810 --> 00:09:34,070
+you think of it the circle appears random places on the screen and yet and yet
+
+123
+00:09:34,070 --> 00:09:38,070
+they consistently point to one area,
+
+124
+00:09:38,070 --> 00:09:42,070
+their pointing is distributed within one half of the circle,
+
+125
+00:09:42,070 --> 00:09:46,070
+meaning they do perceive the global object
+
+126
+00:09:46,070 --> 00:09:48,070
+because it's in relation to the entire object.
+
+127
+00:09:48,070 --> 00:09:52,070
+And what we then asked was the near typical children
+
+128
+00:09:52,070 --> 00:09:55,070
+who consistently pointed to the center,
+
+129
+00:09:55,070 --> 00:09:58,070
+where would they point on the frame?
+
+130
+00:09:58,070 --> 00:10:01,070
+And indeed, they behave exactly the same,
+
+131
+00:10:01,070 --> 00:10:03,070
+even more localized than a,
+
+132
+00:10:03,070 --> 00:10:07,850
+than a mini-reverbal children with autism.
+
+133
+00:10:07,850 --> 00:10:09,650
+Okay.
+
+134
+00:10:09,650 --> 00:10:13,950
+Finally, the test, are they capable of dragging
+
+135
+00:10:13,950 --> 00:10:18,210
+the local shape to the solid shape
+
+136
+00:10:18,210 --> 00:10:20,450
+to the global illusion?
+
+137
+00:10:20,450 --> 00:10:23,390
+This is a child that is consistently pointed
+
+138
+00:10:23,390 --> 00:10:25,490
+to the local inducers on the Kenetza
+
+139
+00:10:25,490 --> 00:10:28,570
+has no problem receiving of the global illusion
+
+140
+00:10:28,570 --> 00:10:30,770
+and drag the correct shape.
+
+141
+00:10:30,770 --> 00:10:33,650
+And at least two-thirds of the children
+
+142
+00:10:33,650 --> 00:10:34,530
+succeeded in that.
+
+143
+00:10:34,730 --> 00:10:35,930
+So what do we see?
+
+144
+00:10:37,210 --> 00:10:39,190
+The eyes are superior to pointing.
+
+145
+00:10:39,870 --> 00:10:43,590
+Both eye gaze and atypical pointing support hidden perceptual skills,
+
+146
+00:10:44,190 --> 00:10:48,490
+localized pointing, whilst accessing global percepts,
+
+147
+00:10:49,030 --> 00:10:51,170
+supports perception behavioral disconnect.
+
+148
+00:10:51,670 --> 00:10:55,610
+We have discussed a little bit amongst ourselves, me and Professor Bonnet,
+
+149
+00:10:56,010 --> 00:11:00,870
+what could be explaining this unusual behavior?
+
+150
+00:11:01,550 --> 00:11:04,550
+And we're thinking in a direction of affordance selection,
+
+151
+00:11:04,730 --> 00:11:11,730
+deficit. A deficit in selecting the appropriate behavior when a number of alternatives are available, that there is an
+
+152
+00:11:11,730 --> 00:11:27,730
+cause, and affordance is the environment offers several options of how to act upon it, and every item, as Erez also pointed out, can be approached in a consistent manner or in a lot of different ways.
+
+153
+00:11:27,730 --> 00:11:34,710
+This is an example, and every day example, I'm sure all of you can relate to, you're standing in the kitchen, there's a walk-hawk in the kitchen,
+
+154
+00:11:34,730 --> 00:11:38,650
+I can either look at my wristwatch or I can look at the clock.
+
+155
+00:11:38,650 --> 00:11:43,050
+The battery on the clock on the wall died several weeks ago and I didn't change it.
+
+156
+00:11:43,050 --> 00:11:46,570
+And yet I consistently look up at the wall clock.
+
+157
+00:11:46,570 --> 00:11:52,410
+The competition between the two affordances, my watch and the wall clock have failed.
+
+158
+00:11:52,410 --> 00:12:00,410
+In neurotypical individuals, multiple affords compete but contextual goals and efficiency guide selection.
+
+159
+00:12:00,410 --> 00:12:04,570
+With minimally verbal, we are considering the context in appropriate affordances,
+
+160
+00:12:04,570 --> 00:12:07,970
+may be stronger and may cause competition to fail.
+
+161
+00:12:07,970 --> 00:12:11,970
+So in one, in the one with the odd ball,
+
+162
+00:12:11,970 --> 00:12:13,810
+there are six affordances, and yes,
+
+163
+00:12:13,810 --> 00:12:14,770
+it's a correct answer.
+
+164
+00:12:14,770 --> 00:12:16,990
+In the other two, there are at least two
+
+165
+00:12:16,990 --> 00:12:18,290
+affordances in the triangle,
+
+166
+00:12:18,290 --> 00:12:19,810
+and there are at least three affordances
+
+167
+00:12:19,810 --> 00:12:24,510
+in the contour, and yet there's no correct answer,
+
+168
+00:12:24,510 --> 00:12:27,130
+but neurotypical children choose to point consistently
+
+169
+00:12:27,130 --> 00:12:31,920
+to the center and down-regulate alternatives.
+
+170
+00:12:31,920 --> 00:12:33,280
+Thank you.
+

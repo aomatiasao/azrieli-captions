@@ -1,0 +1,912 @@
+1
+00:00:00,370 --> 00:00:06,690
+Hi, my name is Evan. I'm from Barthal University from this campus in Sphat, their faculty of medicine.
+
+2
+00:00:07,490 --> 00:00:12,690
+In the last 10 to 15 years, I've been studying epigenetics in the good brain axis in autism.
+
+3
+00:00:13,230 --> 00:00:18,350
+However, I'm not going to talk about that today. We're going to talk about multi-omics and metabolomics.
+
+4
+00:00:20,010 --> 00:00:24,430
+What is the basis, basically, we just see if I can get? Do you see my arrow? No.
+
+5
+00:00:24,930 --> 00:00:25,590
+How do we do that?
+
+6
+00:00:27,250 --> 00:00:30,070
+I think I got it. Just one second? No, right?
+
+7
+00:00:30,370 --> 00:00:38,170
+Yeah, cool. So the basis of these studies is in a biobank and registry that we have developed in the last 10 years,
+
+8
+00:00:38,290 --> 00:00:45,730
+where we currently have about 150 families who are in this registry and have donated biological samples to help in our research.
+
+9
+00:00:45,850 --> 00:00:49,870
+And, of course, these are samples that are readily available to other researchers.
+
+10
+00:00:51,090 --> 00:00:56,750
+While we have done so far with the samples, we've done multiple omics analysis, what we see here.
+
+11
+00:00:57,090 --> 00:00:59,950
+We have done microbiome studies in a fecal microbiome.
+
+12
+00:01:00,370 --> 00:01:08,370
+the fecal, short-chain fatty acids, serum metabolites, and 20 serum cytokines, basically doing an immune system profiling.
+
+13
+00:01:08,750 --> 00:01:15,450
+And these are all done on the same samples, which allows us to do an analysis where we don't only look at each of these parameters separately,
+
+14
+00:01:15,450 --> 00:01:19,010
+but we can now start comparing them and start looking at how to interact.
+
+15
+00:01:19,450 --> 00:01:28,930
+So I'll be showing today as our very first sort of preliminary results of the multi-omics, but then I want to zoom in on one particular metabolite that we found, which I think is very interesting.
+
+16
+00:01:30,370 --> 00:01:36,210
+In terms, I'm going to ask the first question that we can ask here is of those four omics that we tested,
+
+17
+00:01:36,610 --> 00:01:42,170
+which one of them was best able to differentiate between neurotypical and autism?
+
+18
+00:01:42,610 --> 00:01:45,170
+And a very simple answer was the serum metabolites.
+
+19
+00:01:45,790 --> 00:01:48,870
+And it was the metabolites showed very large differences between the samples,
+
+20
+00:01:49,370 --> 00:01:51,590
+using an area under the curve of 0.81.
+
+21
+00:01:51,850 --> 00:01:57,650
+In other words, they, with 81% deficiency, were able to differentiate between neurotypical and autism,
+
+22
+00:01:57,650 --> 00:02:03,570
+cytokines much less in the microbiome and the shortchanged fatty acids almost not at all.
+
+23
+00:02:04,010 --> 00:02:10,690
+Again, this is when taking it as a snapshot, all of the metabolites, all of the microbiome, all of these, each of these omics.
+
+24
+00:02:11,230 --> 00:02:20,890
+Now, of course, it can improve this if we take, for example, to 10 metabolites to change the most between the neurotypical and autism samples.
+
+25
+00:02:20,890 --> 00:02:27,410
+So these are the 10 which change the most, and we can get a 93.9% differentiation accuracy.
+
+26
+00:02:27,650 --> 00:02:32,810
+between control and autism using these particular 10 metabolites.
+
+27
+00:02:33,710 --> 00:02:41,350
+So we can see to our first lesson here is the metabolites were the ones of the most differentiated between the two populations.
+
+28
+00:02:42,270 --> 00:02:49,030
+However, another important thing to look at is when we do these multiomics is can we now look more into subgroups within the autism
+
+29
+00:02:49,030 --> 00:02:57,250
+itself? We found here is that metabolites are not able really to differentiate between subgroups or find the subgroups based on metabolites.
+
+30
+00:02:57,650 --> 00:03:03,390
+we were able to find subgroups based on cytokines, and this is what we show here.
+
+31
+00:03:03,510 --> 00:03:09,590
+So, for example, if we have these are the, these are the, so this is a neurotypical group.
+
+32
+00:03:09,750 --> 00:03:14,030
+This is one subgroup of autism, and this is another subgroup of autism.
+
+33
+00:03:14,730 --> 00:03:18,750
+So we see that one subgroup was very similar in their immune profile.
+
+34
+00:03:18,910 --> 00:03:24,650
+What I mean here, I'm reminding you is we checked, we did basically a lives of 20 cytokines in the blood.
+
+35
+00:03:24,650 --> 00:03:29,830
+I mean, there can another group in autism, which had an increased cytokine profile.
+
+36
+00:03:30,390 --> 00:03:37,010
+That cytokine profile was basically due to the increases in two cytokines, TNF alpha, and IFN gamma,
+
+37
+00:03:37,670 --> 00:03:39,870
+which are two pro-inflammatory cytokines.
+
+38
+00:03:39,990 --> 00:03:42,550
+So we see it in one subgroup, but not in another.
+
+39
+00:03:43,210 --> 00:03:46,630
+Now we can ask, okay, we have these cytokine-defined subgroups.
+
+40
+00:03:47,170 --> 00:03:54,470
+Now, can we now look at the subgroups to see if they have differences in metabolites or any other parameters that we have tested,
+
+41
+00:03:54,650 --> 00:03:59,090
+far. And one thing we found is that there were three metabolites, there were very
+
+42
+00:03:59,090 --> 00:04:03,470
+differentiated between these two groups, one of them being glutamate, just a major
+
+43
+00:04:03,470 --> 00:04:08,030
+excitatory neurotransmitter. We find that also very much increased in this
+
+44
+00:04:08,030 --> 00:04:14,090
+second subgroup of altism. So again, we can find two subgroups, one having a higher
+
+45
+00:04:14,090 --> 00:04:19,410
+inflammatory markers and higher glutamate and another one not. So this is what we
+
+46
+00:04:19,410 --> 00:04:24,210
+see one example of using this multi-omics for looking at
+
+47
+00:04:24,210 --> 00:04:28,770
+different subgroups. I don't think you see this very well, but this is another, we
+
+48
+00:04:28,770 --> 00:04:34,150
+able to find another way to define subgroups, and this is actually based on the microbiome
+
+49
+00:04:34,150 --> 00:04:41,650
+and short chain fatty acid data. We see here more on the right side of this graph
+
+50
+00:04:41,650 --> 00:04:48,250
+is almost all of the nortypical individuals are found here on the right side and also
+
+51
+00:04:48,250 --> 00:04:54,150
+some of the autism individuals. And the left side is almost all autism. And we find
+
+52
+00:04:54,210 --> 00:04:59,990
+in this group here is, again, high bacteriase and high butyric acid and lobefidobacterium,
+
+53
+00:05:00,110 --> 00:05:02,490
+and the opposite in this right group.
+
+54
+00:05:02,750 --> 00:05:06,790
+So again, we're finding different subgroups based on the transphratesidesides and microbiome.
+
+55
+00:05:07,210 --> 00:05:09,910
+So we're going much more in depth than the lack of time.
+
+56
+00:05:09,990 --> 00:05:14,870
+I'm not going into this now, but we have a lot of studies looking at bacteriades and neuroinflammation,
+
+57
+00:05:15,070 --> 00:05:15,670
+et cetera, et cetera.
+
+58
+00:05:16,330 --> 00:05:21,870
+But again, I'm using these examples to show you how you can start to define subgroups looking at by multi-aomic data.
+
+59
+00:05:21,870 --> 00:05:27,290
+So I'm now going to talk a little bit more about one metabolite in particular.
+
+60
+00:05:27,390 --> 00:05:31,610
+Because they said the metabolites changed a lot, the most, of any of these amic groups.
+
+61
+00:05:32,370 --> 00:05:36,210
+One of them that was the most increased is a molecule called sarcozyne.
+
+62
+00:05:36,810 --> 00:05:39,430
+I also never heard of it before we did the study.
+
+63
+00:05:39,790 --> 00:05:41,050
+Circozine is an amino acid.
+
+64
+00:05:41,590 --> 00:05:45,730
+It is basically a methylated glycine, glycine with an added methyl group.
+
+65
+00:05:46,390 --> 00:05:51,230
+Now, why did this interest me so much, other than it being the most increased, was number one,
+
+66
+00:05:51,230 --> 00:05:53,770
+this is readily, rather readily,
+
+67
+00:05:53,910 --> 00:05:55,110
+crosses the blood-brain barrier
+
+68
+00:05:55,110 --> 00:05:56,250
+through glycine transporter,
+
+69
+00:05:56,550 --> 00:05:57,670
+and many studies have shown
+
+70
+00:05:57,670 --> 00:05:58,750
+there is a good correlation
+
+71
+00:05:58,750 --> 00:06:01,150
+between CSF levels and blood levels.
+
+72
+00:06:01,770 --> 00:06:02,750
+Number one, number two,
+
+73
+00:06:02,890 --> 00:06:04,530
+the circlesine is very neural active.
+
+74
+00:06:05,030 --> 00:06:07,070
+Why? It basically causes the activation
+
+75
+00:06:07,070 --> 00:06:09,390
+of NMDA receptors, the glutaminergic
+
+76
+00:06:09,390 --> 00:06:11,410
+NMDA receptors. How does it
+
+77
+00:06:11,410 --> 00:06:12,730
+do that? Through two
+
+78
+00:06:12,730 --> 00:06:15,210
+mechanisms. One is
+
+79
+00:06:15,210 --> 00:06:17,350
+that it binds the glycine transporter
+
+80
+00:06:17,350 --> 00:06:19,450
+on astrocytes and binds it
+
+81
+00:06:19,450 --> 00:06:21,210
+and blocks it. So now we have a lot
+
+82
+00:06:21,230 --> 00:06:24,190
+of glycine in the synapses.
+
+83
+00:06:24,850 --> 00:06:27,290
+And glycine is a co-agonist of the NMDA receptor.
+
+84
+00:06:28,210 --> 00:06:32,610
+And also, other studies have shown it directly binds the NMDA receptor and can activate it.
+
+85
+00:06:32,990 --> 00:06:39,070
+So here we have an amino acid, which is the most increased we found in our cohort, and it can
+
+86
+00:06:39,070 --> 00:06:41,830
+bind and activate the NMDA receptor.
+
+87
+00:06:42,550 --> 00:06:48,070
+In fact, circlesane is most studied today in neurology as a possible treatment in schizophrenia.
+
+88
+00:06:48,070 --> 00:06:50,850
+Because in schizophrenia, you have hypoactivation.
+
+89
+00:06:51,230 --> 00:06:53,390
+less activation of the NMDA receptor.
+
+90
+00:06:54,030 --> 00:06:56,670
+So they try to give sarcozine to increase this activation.
+
+91
+00:06:57,370 --> 00:07:02,930
+And autism, much of one of the theories is actually of hyper excitability in the brain,
+
+92
+00:07:03,070 --> 00:07:06,990
+and when we would be too much activation of receptors such as NMDA.
+
+93
+00:07:07,690 --> 00:07:09,770
+So we wanted to look into this over more further.
+
+94
+00:07:09,950 --> 00:07:14,070
+So we went back to our more basic preclinical studies that we do in a lab.
+
+95
+00:07:14,510 --> 00:07:16,690
+So we look at in mice.
+
+96
+00:07:16,930 --> 00:07:20,830
+Now, this is not a mutation model because we want to model what happens really when you increase
+
+97
+00:07:20,830 --> 00:07:23,890
+circlesine levels in a mouse.
+
+98
+00:07:23,890 --> 00:07:27,050
+So we give it to regular C-57 black mice.
+
+99
+00:07:27,050 --> 00:07:30,610
+But we did here one thing where we give to one cohort, which
+
+100
+00:07:30,610 --> 00:07:33,490
+is adult mice, and one which is developing mice
+
+101
+00:07:33,490 --> 00:07:34,910
+at four weeks of age.
+
+102
+00:07:34,910 --> 00:07:37,030
+So we compare between circles and increases
+
+103
+00:07:37,030 --> 00:07:39,470
+at the youth and in the adult mice.
+
+104
+00:07:39,470 --> 00:07:41,530
+And we look, first of all, at behavior,
+
+105
+00:07:41,530 --> 00:07:44,090
+how this affects their behavior.
+
+106
+00:07:44,090 --> 00:07:47,750
+Number one, when you look at anxiety-related tests,
+
+107
+00:07:47,750 --> 00:07:49,270
+which is an open field and dark light,
+
+108
+00:07:49,270 --> 00:07:50,810
+we see that giving the youth
+
+109
+00:07:50,830 --> 00:07:58,410
+Young mice, circling during the development, induces a very robust anxiety like phenotype
+
+110
+00:07:58,410 --> 00:08:01,270
+in both the open field and dark light mazes.
+
+111
+00:08:01,810 --> 00:08:03,990
+In adults, it has much less of an effect.
+
+112
+00:08:04,650 --> 00:08:10,130
+Giving Circus and adults does not have a large effect, but in youth, it has a very robust effect.
+
+113
+00:08:11,390 --> 00:08:17,390
+Same thing we did in the social interaction maize that has been discussed before.
+
+114
+00:08:17,390 --> 00:08:46,770
+this time we give circlesine. I also didn't mention before that we gave it two different doses. We call low dose and a high dose. And so the actual low dose of sarcozine in the young group was able to cause a decrease in sociability. And the adult mice, again, the circlesine had no effect on their sociability. Again, giving this circlesian during the youth, during the development, caused a phenotype. Also did many other tests. I'm just showing a few here.
+
+115
+00:08:47,390 --> 00:08:49,350
+where they actually had a decrease,
+
+116
+00:08:49,850 --> 00:08:53,410
+sort of a strange phenotype of a decrease in grooming,
+
+117
+00:08:53,590 --> 00:08:55,930
+also a decrease of movement in general.
+
+118
+00:08:56,370 --> 00:08:58,670
+Now, we did motor tests to see this isn't a motor problem,
+
+119
+00:08:58,750 --> 00:09:02,550
+but also sort of looks like apathy at a certain level.
+
+120
+00:09:03,010 --> 00:09:04,850
+So you see this also happening when you give them,
+
+121
+00:09:04,950 --> 00:09:07,770
+particularly to the young mice again.
+
+122
+00:09:08,610 --> 00:09:13,650
+So in summary, we saw an increase of circus in individuals with autism.
+
+123
+00:09:13,650 --> 00:09:17,230
+We go to mice and we see these neurodevelopmental effects.
+
+124
+00:09:17,390 --> 00:09:20,710
+So we want to ask, is this really due to the NMDA receptor?
+
+125
+00:09:21,010 --> 00:09:22,930
+Because, you know, circlesin is amino acid.
+
+126
+00:09:23,030 --> 00:09:24,070
+It can affect many things.
+
+127
+00:09:24,530 --> 00:09:27,890
+So we decided to block the NMDA receptor using Mementine.
+
+128
+00:09:28,090 --> 00:09:30,550
+Mementine is an FDA-approved drug for Alzheimer.
+
+129
+00:09:31,350 --> 00:09:33,130
+And it blocks the NMDA receptor.
+
+130
+00:09:33,690 --> 00:09:38,630
+So we did this experiment again, but basically now where we give my circlucin,
+
+131
+00:09:38,930 --> 00:09:42,530
+and it gives one experimental group, circlesine, with Mementine,
+
+132
+00:09:42,650 --> 00:09:45,630
+to block the NMD receptor and see how that affects the behavior.
+
+133
+00:09:45,630 --> 00:09:55,910
+And in fact, you see that Mementine can attenuate some of the behavioral effects of Sarkozyne, such as in the anxiety tests and in the social interaction test.
+
+134
+00:09:56,390 --> 00:10:09,830
+So in other words, what we see here is that, again, Sarkozyne introduces these behaviors, Mementine inhibits it, therefore supporting the hypothesis, this is all through hyperactivation of the NMDA receptor in the brain.
+
+135
+00:10:09,830 --> 00:10:14,510
+So that's, we saw there.
+
+136
+00:10:14,750 --> 00:10:19,770
+I would do want to mention there are some behaviors that the momentum did not affect,
+
+137
+00:10:21,070 --> 00:10:25,970
+but was still decreases, this was basically those apathy-like behaviors we talked about before.
+
+138
+00:10:26,110 --> 00:10:30,710
+So some of Sarcozine's effect is likely through NMD receptors, also has some effects, which are not,
+
+139
+00:10:31,270 --> 00:10:32,210
+which is perfectly fine.
+
+140
+00:10:32,850 --> 00:10:38,230
+So, of course, we want to look a little bit more into one of the possible medical mechanisms with which Sarcozine is working.
+
+141
+00:10:38,230 --> 00:10:39,810
+So we know it might be through the end.
+
+142
+00:10:39,830 --> 00:10:44,150
+MDA receptor, but how is this causing long-term changes in the brain?
+
+143
+00:10:44,150 --> 00:10:48,370
+So we start with doing RNA-Sec analysis in the frontal cortex.
+
+144
+00:10:48,370 --> 00:10:54,430
+So again, we have here four experimental groups again, control, giving sarcozyne, giving
+
+145
+00:10:54,430 --> 00:10:57,510
+only mementine or giving circlesine and memminton.
+
+146
+00:10:57,510 --> 00:11:03,990
+We see here, sarcozine causes an increase of many genes in the frontal cortex.
+
+147
+00:11:03,990 --> 00:11:08,870
+And we look at those genes that sarcozine increases, then memmantine attenuates.
+
+148
+00:11:08,870 --> 00:11:17,190
+And we look at those genes, like the genontology, so there are many genes involved in the glutaminergic synapse, synapse organization, abnormal social behavior.
+
+149
+00:11:17,890 --> 00:11:21,090
+I give some examples here of MPCB2, GABRB2.
+
+150
+00:11:21,330 --> 00:11:22,750
+Also, ADNP was one of them.
+
+151
+00:11:23,010 --> 00:11:23,930
+I just didn't put it there.
+
+152
+00:11:24,030 --> 00:11:24,250
+I forgot.
+
+153
+00:11:24,390 --> 00:11:24,570
+Sorry.
+
+154
+00:11:26,390 --> 00:11:33,950
+So we have many of those genes, which sarcozine is increasing in the brain, and memantine is able to attenuate there.
+
+155
+00:11:33,950 --> 00:11:34,950
+It's increased.
+
+156
+00:11:34,950 --> 00:11:40,910
+There are also genes, I won't go into it too much, so I want to take up too much time with this,
+
+157
+00:11:40,910 --> 00:11:46,670
+but there are also other genes that Mementine decreases, sorry, sarcozine decreases, particularly
+
+158
+00:11:46,670 --> 00:11:52,250
+interesting in mitochondrial-related genes and in translational-related genes.
+
+159
+00:11:52,610 --> 00:12:01,110
+So these types of genes are being decreased by sarcozine increases by giving sarcozine.
+
+160
+00:12:01,390 --> 00:12:04,930
+Maybe the apathy-related behavior is due to decreases in a mitochondrial disease.
+
+161
+00:12:04,950 --> 00:12:11,190
+genes. One thing which I think is very interesting was coming out of this. About two months ago,
+
+162
+00:12:11,290 --> 00:12:16,150
+two, three months ago, there's been a few studies coming out about the possible use of
+
+163
+00:12:16,150 --> 00:12:22,890
+mementine as a treatment in autism. This is a study done in mass general hospital in Boston,
+
+164
+00:12:22,890 --> 00:12:27,430
+and they published a paper. I think this is in JAMA psychiatry in two months ago of using
+
+165
+00:12:27,430 --> 00:12:32,450
+mement to treat social impairment and youths with autism. What is interesting of what they did here
+
+166
+00:12:32,450 --> 00:12:38,410
+is they took people, they took children, and they put them into an MRI, a type of MRI,
+
+167
+00:12:38,890 --> 00:12:44,250
+and scanned for the glutamate levels in their brain, and then gave before and after,
+
+168
+00:12:44,250 --> 00:12:49,270
+and then gave the mementine treatment. What they found, what they report, is people who had,
+
+169
+00:12:49,410 --> 00:12:54,730
+in beginning, high levels of glutamate, in their brain, these are the people who responded
+
+170
+00:12:54,730 --> 00:12:59,790
+to mementine treatment. So again, giving the idea that if we know there's particular individuals
+
+171
+00:12:59,790 --> 00:13:01,890
+with hyperacetability, more glutamate,
+
+172
+00:13:02,290 --> 00:13:03,170
+memminton can help.
+
+173
+00:13:03,810 --> 00:13:06,410
+So my theory or what I think is maybe,
+
+174
+00:13:06,610 --> 00:13:08,630
+if we can, since putting someone in a machine
+
+175
+00:13:08,630 --> 00:13:09,830
+and looking for glutamate is very hard,
+
+176
+00:13:10,130 --> 00:13:12,130
+is, you know, it's a hard thing to do.
+
+177
+00:13:12,450 --> 00:13:15,050
+So maybe even just looking at sarcozine levels in the blood
+
+178
+00:13:15,050 --> 00:13:16,950
+can be another type of biomarker
+
+179
+00:13:16,950 --> 00:13:18,550
+and seeing, because that can also work
+
+180
+00:13:18,550 --> 00:13:20,450
+with the exact same biological mechanism
+
+181
+00:13:20,450 --> 00:13:23,330
+and see if those people also might be more responsive
+
+182
+00:13:23,330 --> 00:13:25,050
+to mementine or not.
+
+183
+00:13:25,290 --> 00:13:28,390
+So there's a possible clinical translation in the future.
+
+184
+00:13:28,390 --> 00:13:36,090
+Last thing I'll mention from data, again, just putting up a rather hard-to-read slide here.
+
+185
+00:13:36,350 --> 00:13:41,890
+But as I mentioned before, we've been looking a lot at also the effects of gut microbiome that we saw
+
+186
+00:13:41,890 --> 00:13:43,530
+it increased in individuals with autism.
+
+187
+00:13:44,090 --> 00:13:48,390
+And it comes up all the time, just like every data, every analysis that we do, again,
+
+188
+00:13:48,470 --> 00:13:53,570
+the increase of glutaminergic genes, an increase of Shank 3, the increase of chem kinase,
+
+189
+00:13:53,570 --> 00:13:58,150
+et cetera, of all these genes that are coming up when we give these environmental
+
+190
+00:13:58,390 --> 00:14:02,750
+insults that are that have some association with autism.
+
+191
+00:14:02,750 --> 00:14:06,610
+This is something that's coming up all the time in our studies.
+
+192
+00:14:06,610 --> 00:14:09,350
+So to conclude, or what I've said,
+
+193
+00:14:09,350 --> 00:14:11,730
+Cere Metabolites are the most effective predictive
+
+194
+00:14:11,730 --> 00:14:15,210
+autism out of those optics, out of those omics that we looked at.
+
+195
+00:14:15,210 --> 00:14:18,670
+Inflammatory cytokines and glutamate can distinguish
+
+196
+00:14:18,670 --> 00:14:20,950
+from different subgroups of autism.
+
+197
+00:14:20,950 --> 00:14:24,050
+Circusine increases in autism in our cohort,
+
+198
+00:14:24,050 --> 00:14:26,750
+and we see that it can have neurodevelopmental effects
+
+199
+00:14:26,750 --> 00:14:31,470
+mostly through its activity on the NMDA receptor.
+
+200
+00:14:31,470 --> 00:14:34,250
+The most important thing, I wish Godes Salaire.
+
+201
+00:14:34,250 --> 00:14:35,550
+Be happy it's a dar.
+
+202
+00:14:35,550 --> 00:14:38,250
+And everything else, I want to thank
+
+203
+00:14:38,250 --> 00:14:39,550
+all of these wonderful people.
+
+204
+00:14:39,550 --> 00:14:42,950
+And if you have any questions, yeah.
+
+205
+00:14:50,590 --> 00:14:52,010
+Thank you.
+
+206
+00:14:52,010 --> 00:15:05,010
+No, no, the metabolites aren't the suburb.
+
+207
+00:15:05,010 --> 00:15:05,850
+Okay, that's what I want to say.
+
+208
+00:15:05,850 --> 00:15:06,810
+We didn't find it.
+
+209
+00:15:06,810 --> 00:15:07,930
+When we use metabolites, you don't
+
+210
+00:15:07,950 --> 00:15:11,450
+find subgroups. We can use the metabolites well to differentiate between the control,
+
+211
+00:15:11,450 --> 00:15:16,710
+the neurotypical, and the altism. The subgroups are only defined by cytokines.
+
+212
+00:15:16,710 --> 00:15:20,590
+That's how you define them. And then once you define them by cytokines, then you can ask the
+
+213
+00:15:20,590 --> 00:15:24,430
+question, okay, are there any differences in metabolites also in that group?
+
+214
+00:15:24,430 --> 00:15:28,430
+Okay. So, did you look on behavior?
+
+215
+00:15:28,430 --> 00:15:35,580
+That's the, that's, that's, that's, in humans, in humans, nothing nice. That's the next step.
+
+216
+00:15:35,580 --> 00:15:37,220
+So, well, next step. Next thing.
+
+217
+00:15:37,220 --> 00:15:49,220
+So in the first part, to the samples, we have samples from, like, children and adults and women and men and, like, different, and do you find any difference in the...
+
+218
+00:15:49,220 --> 00:16:01,900
+So, we, for this, for, for looking at the subgroups, from what I remember, I don't think we saw any particular, let's say, sex bias between the two subgroups, if that's a question, for example.
+
+219
+00:16:03,220 --> 00:16:03,820
+Do you guys?
+
+220
+00:16:04,820 --> 00:16:06,720
+Okay, Julia, I tell about it. She knows more than me.
+
+221
+00:16:07,220 --> 00:16:08,720
+It was covener and suggested.
+
+222
+00:16:09,720 --> 00:16:09,880
+No.
+
+223
+00:16:10,160 --> 00:16:12,900
+Even and that, mostly it was children.
+
+224
+00:16:12,900 --> 00:16:14,120
+They were children and there.
+
+225
+00:16:14,780 --> 00:16:21,080
+And it was poverty and subject for age and for sex.
+
+226
+00:16:22,540 --> 00:16:25,030
+No questions?
+
+227
+00:16:26,030 --> 00:16:26,390
+Okay.
+
+228
+00:16:26,890 --> 00:16:27,610
+That's the other speaking.
+

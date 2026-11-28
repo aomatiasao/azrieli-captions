@@ -1,0 +1,552 @@
+1
+00:00:06,540 --> 00:00:11,540
+I would like to invite our last speaker in this room,
+
+2
+00:00:11,540 --> 00:00:15,540
+Rimon Tubin, who is an engineer, founder and CEO of Akotizm.
+
+3
+00:00:15,540 --> 00:00:19,540
+Also, Rimon has been a partner of the Center's activities for many years,
+
+4
+00:00:19,540 --> 00:00:23,540
+part of the announcement committee of the current conference,
+
+5
+00:00:23,540 --> 00:00:29,540
+and the one who organized the technological event that was outside, at the Eid event.
+
+6
+00:00:29,540 --> 00:00:31,540
+So, Rimon.
+
+7
+00:00:31,540 --> 00:00:32,540
+Hello everyone.
+
+8
+00:00:32,540 --> 00:00:36,540
+Nice to meet you, my name is Ramon Toubin, I am the founder and CEO of ACOTYSM.
+
+9
+00:00:36,540 --> 00:00:41,540
+Until seven years ago, I hardly knew what autism was.
+
+10
+00:00:41,540 --> 00:00:47,540
+I got to know it a little from my personal story as a father in Juval with autism.
+
+11
+00:00:47,540 --> 00:00:55,540
+With age, the challenges rose and I understood that I had to get up and do something.
+
+12
+00:00:55,540 --> 00:00:59,540
+I had a record of 25 years in high-tech.
+
+13
+00:00:59,540 --> 00:01:04,540
+I knew how much reality can be changed with innovation, innovation and technology.
+
+14
+00:01:04,540 --> 00:01:10,540
+And I said, I want to weave the autistic chain in its solutions, innovative technologies.
+
+15
+00:01:10,540 --> 00:01:12,540
+But how do we do that?
+
+16
+00:01:12,540 --> 00:01:18,540
+So I said, we will use the wisdom of the masses, invite people to draw ideas,
+
+17
+00:01:18,540 --> 00:01:24,540
+we will do it in an hackathon, we will take them after that, we will guide them and we will continue.
+
+18
+00:01:24,540 --> 00:01:33,540
+Today I will present to you at the end of our eighth hackathon, I will talk a little bit about numbers.
+
+19
+00:01:33,540 --> 00:01:41,540
+In our seventh hackathon, we got close to half a million people, we got close to 100 ideas,
+
+20
+00:01:41,540 --> 00:01:48,540
+20 of them entered the two-day hackathon, and ten of the participants,
+
+21
+00:01:48,540 --> 00:01:51,940
+The panel, which I call the Sanedrin, helped us to choose.
+
+22
+00:01:52,020 --> 00:01:56,540
+They joined the membership program for half a year in the Al-Minal community,
+
+23
+00:01:56,620 --> 00:02:00,420
+they finished at Demo Day, and joined the membership community.
+
+24
+00:02:00,500 --> 00:02:04,500
+Today we have in the membership community more than 60 members,
+
+25
+00:02:04,580 --> 00:02:07,540
+30 of which are from the Employee Service Program,
+
+26
+00:02:07,620 --> 00:02:11,700
+eight of which you saw here outside and are invited,
+
+27
+00:02:11,780 --> 00:02:15,500
+and we will also send you the details at the end.
+
+28
+00:02:15,500 --> 00:02:31,500
+Today I chose to talk about a career. I think that the subject of a career is a game changer in life and as a father of a child or a 26-year-old boy today I think what will guarantee his independence in the future.
+
+29
+00:02:31,500 --> 00:02:40,000
+I think that if we have a goal for employment, for tourism and for the family,
+
+30
+00:02:40,000 --> 00:02:45,500
+we can for a moment close our eyes or be calm.
+
+31
+00:02:45,500 --> 00:02:54,220
+So first of all, they once said that blood affects the system.
+
+32
+00:02:54,220 --> 00:02:59,720
+Today we believe that there are relations between the person and the system.
+
+33
+00:02:59,720 --> 00:03:03,220
+We need to develop them together, in synergy.
+
+34
+00:03:03,220 --> 00:03:12,070
+Excuse me, I went off track.
+
+35
+00:03:13,670 --> 00:03:16,270
+Are we asking the right question?
+
+36
+00:03:17,870 --> 00:03:20,670
+Instead of asking what kind of work he can do,
+
+37
+00:03:21,270 --> 00:03:25,070
+ask what he wants and can be.
+
+38
+00:03:25,670 --> 00:03:27,270
+We're talking about a world,
+
+39
+00:03:27,270 --> 00:03:30,870
+a much more open approach, a modern approach,
+
+40
+00:03:33,680 --> 00:03:35,480
+what I mentioned earlier.
+
+41
+00:03:36,680 --> 00:03:39,680
+A career doesn't start at the age of 18.
+
+42
+00:03:39,680 --> 00:03:48,680
+If we expect that someone will be involved in the operation at the age of 18, 21 or later, we must start long before.
+
+43
+00:03:48,680 --> 00:03:55,680
+We are already starting with early diagnosis, as Aryeh, Tau and many others have said,
+
+44
+00:03:55,680 --> 00:03:59,680
+as soon as we diagnose earlier and we know how to give more appropriate treatment,
+
+45
+00:03:59,680 --> 00:04:06,680
+we can move forward and continue with us in the educational system, in the garden, in the hospital, in all life cycles.
+
+46
+00:04:06,680 --> 00:04:12,340
+In addition, there were a few initiatives here.
+
+47
+00:04:12,340 --> 00:04:15,340
+There is also their summary here that I will send to you,
+
+48
+00:04:15,340 --> 00:04:22,120
+and in the end I will invite a few initiatives to present briefly.
+
+49
+00:04:22,120 --> 00:04:26,120
+So what is the connection between all that we talked about here today
+
+50
+00:04:26,120 --> 00:04:30,120
+for a career, or between all the initiatives for a career?
+
+51
+00:04:30,120 --> 00:04:34,120
+We are talking about education, about education, about communication,
+
+52
+00:04:34,120 --> 00:04:36,120
+about a well-maintained environment,
+
+53
+00:04:36,120 --> 00:04:43,490
+on self-reliance, on self-reliance, and on social skills.
+
+54
+00:04:43,490 --> 00:04:49,490
+Our story is not AI, as has been said before.
+
+55
+00:04:49,490 --> 00:04:53,490
+Our story is a person, and a person will always be at the center,
+
+56
+00:04:53,490 --> 00:04:55,490
+and AI is here to guide it.
+
+57
+00:04:55,490 --> 00:05:02,800
+We have a lot of open questions that we are coming to develop solutions to,
+
+58
+00:05:02,800 --> 00:05:06,800
+but one question I will close on and say again and again.
+
+59
+00:05:06,800 --> 00:05:09,800
+Nothing about us without us.
+
+60
+00:05:09,800 --> 00:05:15,960
+We do not develop solutions for people with autism, we develop them with them.
+
+61
+00:05:16,520 --> 00:05:21,640
+And when I check what are the indicators of success of our campaigns over the years,
+
+62
+00:05:22,200 --> 00:05:28,560
+a person with autism was recognized as a leader or a guide in each of the activities.
+
+63
+00:05:33,880 --> 00:05:38,320
+And a moment before I invite the candidates, I want to end with a question.
+
+64
+00:05:41,840 --> 00:05:46,160
+What can people with autism do with the help of AI?
+
+65
+00:05:47,160 --> 00:05:51,160
+I'd like to invite to the stage Eran Dvir, one of our ambassadors,
+
+66
+00:05:51,240 --> 00:05:55,320
+a 20-year-old who is returning, to tell us a little bit about his scale.
+
+67
+00:05:56,200 --> 00:05:58,120
+Hello everyone.
+
+68
+00:05:59,160 --> 00:06:02,680
+We built a platform called Aeroz.
+
+69
+00:06:02,760 --> 00:06:06,040
+I'm Eran, father of a teenager with autism.
+
+70
+00:06:06,760 --> 00:06:10,920
+On this platform, people can practice,
+
+71
+00:06:11,000 --> 00:06:13,640
+learn and practice social interactions.
+
+72
+00:06:13,640 --> 00:06:16,960
+In fact, we know that one of the most difficult things
+
+73
+00:06:17,040 --> 00:06:19,400
+is managing conversations, managing interactions,
+
+74
+00:06:19,800 --> 00:06:22,040
+not only for people with autism, but in general.
+
+75
+00:06:22,440 --> 00:06:25,000
+And personal communication, in the end,
+
+76
+00:06:25,080 --> 00:06:28,680
+is one of the most significant tools
+
+77
+00:06:28,760 --> 00:06:31,400
+for social and business integration,
+
+78
+00:06:31,480 --> 00:06:33,200
+if we remember the world of employment.
+
+79
+00:06:33,720 --> 00:06:37,440
+Our platform takes research-based programs,
+
+80
+00:06:38,440 --> 00:06:40,760
+the first of which is called PEERS from UCLA,
+
+81
+00:06:40,760 --> 00:06:48,760
+and translates them into parts of the study and practice of the conversations in front of the avatar.
+
+82
+00:06:48,760 --> 00:06:55,760
+Everything, of course, is based on AI, which, as Rimon said, we use AI to create this solution.
+
+83
+00:06:55,760 --> 00:07:03,760
+And we are currently in stages of piloting, both in Canada and here in Israel.
+
+84
+00:07:03,760 --> 00:07:07,760
+I think that with some of you I spoke outside like this and showed you the examples.
+
+85
+00:07:07,760 --> 00:07:12,760
+In any case, I think that both the presentation of Rimul and the way to reach her
+
+86
+00:07:12,760 --> 00:07:20,760
+I will be very happy to show, to exemplify and to encourage all the people who are having a hard time
+
+87
+00:07:20,760 --> 00:07:25,760
+and want to take part in society, to take these steps.
+
+88
+00:07:25,760 --> 00:07:26,760
+Thank you.
+
+89
+00:07:26,760 --> 00:07:27,760
+Thank you.
+
+90
+00:07:27,760 --> 00:07:37,760
+Daheran Tevet, she is also the manager of the Acotism initiative and is participating in the previous program.
+
+91
+00:07:37,760 --> 00:07:44,480
+Excuse me. First of all, hello everyone. Nice to meet you, my name is Tevet.
+
+92
+00:07:44,480 --> 00:07:50,480
+I am the manager of the Acotism initiative and also the CEO and founder of My Voice AI.
+
+93
+00:07:50,480 --> 00:07:55,480
+This initiative started last year in the Acotism hackathon.
+
+94
+00:07:55,480 --> 00:07:59,480
+As you have heard, it is also the beginning of the new year, 2027.
+
+95
+00:07:59,480 --> 00:08:03,480
+At the beginning of January, we will of course publish the articles in the near future.
+
+96
+00:08:03,480 --> 00:08:08,480
+The initiative that we are developing at My Voice AI is actually a platform for communication
+
+97
+00:08:08,480 --> 00:08:11,480
+for people who are non-verbal and minimally verbal.
+
+98
+00:08:11,480 --> 00:08:15,480
+What this means is that people who have difficulty in speech and speech, in communication, on the lips.
+
+99
+00:08:15,480 --> 00:08:19,480
+Our focus is on the autistic population, autists who are non-verbal,
+
+100
+00:08:19,480 --> 00:08:23,480
+autists who are actually having a hard time communicating on a daily basis.
+
+101
+00:08:23,480 --> 00:08:30,480
+Of course, what exists today is an alternative media platform, TATACH, for those who are familiar with it.
+
+102
+00:08:30,480 --> 00:08:36,480
+It is actually something that is relatively old in its technology, the combination of material and software,
+
+103
+00:08:36,480 --> 00:08:43,480
+something relatively complex or for some of the autistic people it is necessary to use it.
+
+104
+00:08:43,480 --> 00:08:50,480
+Our goal is to actually use and analyze the existing technologies today
+
+105
+00:08:50,480 --> 00:08:55,320
+and in fact develop for them some kind of communication platform that is not material-based,
+
+106
+00:08:55,320 --> 00:08:57,920
+in fact customized for each user,
+
+107
+00:08:57,920 --> 00:09:01,440
+the possibility of free translation with AI-based correction,
+
+108
+00:09:01,440 --> 00:09:07,320
+human text-to-speech and a Jewish dashboard for education and treatment people.
+
+109
+00:09:07,320 --> 00:09:12,440
+Our goal is really to help and support their daily communication,
+
+110
+00:09:12,440 --> 00:09:13,640
+to enable them independence.
+
+111
+00:09:13,640 --> 00:09:18,840
+We have also gone out for pre-seed training and are still looking for people who want to join pilots.
+
+112
+00:09:18,840 --> 00:09:22,440
+we are already with pilots in the Harim School for Autism and the Or organization.
+
+113
+00:09:22,440 --> 00:09:27,240
+Of course, anyone who is interested and wants to hear more information is welcome to visit our website
+
+114
+00:09:27,240 --> 00:09:29,640
+maymakafvoice.ai
+
+115
+00:09:29,640 --> 00:09:32,040
+and thank you very much and good luck to all of us.
+
+116
+00:09:32,040 --> 00:09:38,880
+Hello everyone, I am Dror, I am the CEO of Barvox.
+
+117
+00:09:38,880 --> 00:09:41,280
+Thank you very much for inviting me.
+
+118
+00:09:41,280 --> 00:09:46,480
+I actually founded Barvox from a personal experience,
+
+119
+00:09:46,480 --> 00:09:50,280
+I am also a father to a young man on the spectrum between 27 years old, amazing.
+
+120
+00:09:50,280 --> 00:09:55,280
+he lives his life, he runs marathons, he likes to write magazines, songs,
+
+121
+00:09:55,280 --> 00:09:58,280
+he wants to be a part of us if we just let him.
+
+122
+00:09:58,280 --> 00:10:01,280
+And basically we are a group that came from the world of high-tech,
+
+123
+00:10:01,280 --> 00:10:05,280
+and we fell in love with the solution, which is actually based on human development.
+
+124
+00:10:05,280 --> 00:10:12,280
+A lot, a lot, a lot of work that comes from my domain of expertise,
+
+125
+00:10:12,280 --> 00:10:15,280
+and we entered there, of course, the topic of AI.
+
+126
+00:10:15,280 --> 00:10:19,280
+We built a unique platform that actually ran on the smart phone
+
+127
+00:10:19,280 --> 00:10:28,280
+and knows in real time, immediately, to translate all the non-standard speech of people with verbal difficulty.
+
+128
+00:10:28,280 --> 00:10:33,280
+This speech is perhaps familiar to a close family that understands the translation,
+
+129
+00:10:33,280 --> 00:10:36,280
+but everyone around him does not understand what he is saying.
+
+130
+00:10:36,280 --> 00:10:41,280
+We immediately translate it, he has his own personal language that he actually sits in the cloud,
+
+131
+00:10:41,280 --> 00:10:48,280
+and so he can actually manage to speak, to live the life, to act in all areas of life.
+
+132
+00:10:48,280 --> 00:10:54,280
+In fact, we are currently in a number of pilots with a number of organizations in Israel and private families.
+
+133
+00:10:54,280 --> 00:10:59,280
+In the United States we started with private families and now we are signing agreements with a large organization called ICDL.
+
+134
+00:10:59,280 --> 00:11:09,280
+Our vision is simply to allow anyone with a verbal difficulty to express himself, to be understood and to be appreciated by society.
+
+135
+00:11:09,280 --> 00:11:11,280
+Thank you very much.
+
+136
+00:11:11,280 --> 00:11:20,280
+To conclude, I would like to extend from here the signing of the 8th Akotizm.
+
+137
+00:11:20,280 --> 00:11:25,280
+Everyone is invited. We will also send the link to the signing.
+
+138
+00:11:25,280 --> 00:11:29,280
+A new return of volunteers is on its way. Stand by us.
+

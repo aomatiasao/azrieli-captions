@@ -1,0 +1,2692 @@
+1
+00:00:00,000 --> 00:00:04,000
+Okay, so thank you, Ilan, and it's really a pleasure and a privilege to be here.
+
+2
+00:00:04,000 --> 00:00:08,000
+So I will continue a little bit on what Ilan said.
+
+3
+00:00:08,000 --> 00:00:11,000
+I am a researcher at the Hebrew University, and because of being a researcher at the Hebrew University,
+
+4
+00:00:11,000 --> 00:00:14,000
+I was raised as a clinician. I am a clinical psychologist.
+
+5
+00:00:16,000 --> 00:00:18,000
+I am a clinical psychologist.
+
+6
+00:00:18,000 --> 00:00:22,000
+My education, my training, I did it abroad.
+
+7
+00:00:22,000 --> 00:00:28,000
+So this is a lecture on the research we are doing, but I assume you will hear
+
+8
+00:00:28,000 --> 00:00:36,300
+is very much in the perspective of all the clinical that is within me. I will also say that the lecture today
+
+9
+00:00:36,300 --> 00:00:43,500
+will be, there are resources from our research, some that came out, some that are far from being released,
+
+10
+00:00:43,500 --> 00:00:50,900
+research that we have just started, but it seems to me that most of the emphasis here and most of the importance
+
+11
+00:00:50,900 --> 00:00:57,700
+in my opinion of this lecture is just like trying to think about things that we are not used to thinking about
+
+12
+00:00:57,700 --> 00:01:01,240
+and also in a way that we are not used to thinking about them here.
+
+13
+00:01:01,600 --> 00:01:04,700
+So I am very, very happy that you asked in the middle,
+
+14
+00:01:05,040 --> 00:01:10,040
+really stopped me with something clear, with answers, with thoughts, questions.
+
+15
+00:01:11,060 --> 00:01:13,600
+Nick said that if you are talking, you are talking,
+
+16
+00:01:13,600 --> 00:01:16,360
+so you need to take the microphone, which I think is with Michal.
+
+17
+00:01:18,060 --> 00:01:20,140
+So that's it.
+
+18
+00:01:20,140 --> 00:01:23,060
+Okay, so I'm really happy to be here.
+
+19
+00:01:23,060 --> 00:01:27,700
+We will try to do a few things today.
+
+20
+00:01:27,700 --> 00:01:36,700
+When the whole focus of the lecture is actually on repetitive behaviors, the second criterion of autism within DSM-5.
+
+21
+00:01:36,700 --> 00:01:42,700
+So we'll start by not talking about what autism is, actually a little bit about what autism is, really,
+
+22
+00:01:42,700 --> 00:01:50,700
+directly from a formal and also from a material point of view, we'll talk about the most significant difficulty in the field,
+
+23
+00:01:50,700 --> 00:01:53,700
+which is the difference that exists within our world.
+
+24
+00:01:53,700 --> 00:01:59,700
+We are talking about some kind of mechanism that has kept us as an institution for many, many years,
+
+25
+00:01:59,700 --> 00:02:04,700
+and probably for many, many more years, which is a concept called family accommodation.
+
+26
+00:02:04,700 --> 00:02:11,700
+We enter it as some kind of way to try to understand and maybe do something with this change that I mentioned.
+
+27
+00:02:11,700 --> 00:02:15,700
+And then, really, I will present a few studies that we are doing now,
+
+28
+00:02:15,700 --> 00:02:23,700
+that have just been released last year, and there is still a lot of work to do in these studies.
+
+29
+00:02:23,700 --> 00:02:30,700
+So before I start, my style is to remind my partners of the way, partners.
+
+30
+00:02:30,700 --> 00:02:34,700
+So this is a picture of the exhibition just before, on the fifth day that passed,
+
+31
+00:02:34,700 --> 00:02:42,700
+like a party, like the end of the year, at home, and it is really important to remind all the students,
+
+32
+00:02:42,700 --> 00:02:48,700
+all the students, and there is also a student, I will say, in the work,
+
+33
+00:02:49,700 --> 00:02:54,200
+because what I will present, because I am willing to take partial credit,
+
+34
+00:02:54,400 --> 00:02:58,200
+but both the research and the thinking, it is really a group process.
+
+35
+00:02:58,700 --> 00:03:00,900
+So it is very important for me to say that this is really something
+
+36
+00:03:01,000 --> 00:03:03,700
+that comes from a group of people, not just from one person,
+
+37
+00:03:04,000 --> 00:03:07,700
+and these are the main partners in the work that I will present today,
+
+38
+00:03:07,700 --> 00:03:15,700
+Elie Leibovitz-Pierre, Mor Nahum at Repui B'Yisuk in Hebrew, and Dr. Tamar, Tal, Tobi and Shir.
+
+39
+00:03:15,700 --> 00:03:23,700
+So I really want to give credit, but also the criticism, I will continue with this statement until...
+
+40
+00:03:23,700 --> 00:03:25,700
+I'm dead, I will continue with this statement, period.
+
+41
+00:03:25,700 --> 00:03:28,700
+Because you know the jokes, right? They seem better with time.
+
+42
+00:03:28,700 --> 00:03:34,700
+So the good part of the presentation, what you liked, is mine, what you didn't like is theirs.
+
+43
+00:03:34,700 --> 00:03:43,700
+So let's really start with the difficulty in our field, the difficulty of Shoni.
+
+44
+00:03:43,700 --> 00:03:53,700
+We know that within the DSM, we are opening the DSM-5, which will be updated sometime in the next two years.
+
+45
+00:03:53,700 --> 00:04:01,700
+And we see a category that looks really like one and neat and organized, but we know that it is very far from reality.
+
+46
+00:04:01,700 --> 00:04:08,700
+We know that within the category and also the one and only determination, we see people, children,
+
+47
+00:04:08,700 --> 00:04:14,700
+adults, with abilities that are very, very, very low.
+
+48
+00:04:14,700 --> 00:04:21,700
+So if we take IQ as an example, people with a very, very deep psychological and developmental disability,
+
+49
+00:04:21,700 --> 00:04:27,700
+who do not understand that they are capable as creators, and they have the ability to communicate with their environment,
+
+50
+00:04:27,700 --> 00:04:36,200
+up to people with an IQ of 140 who are really, they study here at the university, they change the world in the world of high-tech and so on.
+
+51
+00:04:36,200 --> 00:04:45,200
+And a channel in all these areas, and this is just an example, so a channel in terms of sensory activity, theory of mind, language, money, and so on and so on and so on.
+
+52
+00:04:45,200 --> 00:04:53,700
+Which tells us that, like, it's fine, the DSM says one and only category, but this thing, without knowing the field at all, is not legal.
+
+53
+00:04:53,700 --> 00:04:58,860
+Right? And we understand that it is true, because it is the letter, but it is fictitious.
+
+54
+00:04:58,940 --> 00:05:03,860
+We understand that it is fictitious, we do not understand exactly how to fix this problem,
+
+55
+00:05:03,940 --> 00:05:12,860
+we try to take steps in the right direction, but there is definitely some mistake here in our definition.
+
+56
+00:05:12,940 --> 00:05:19,860
+In any case, if we look at, at least within the DSM, what turns a person into an autistic person,
+
+57
+00:05:19,860 --> 00:05:27,260
+So when a child comes to the lab or the center and we ask whether to identify or not to identify, we have to prove a few things.
+
+58
+00:05:27,260 --> 00:05:35,060
+The main thing we have to prove, I'm not renewing, I'm assuming no one here, but anyway, it looks like it's important to do the review,
+
+59
+00:05:35,060 --> 00:05:43,260
+is the lack of social media and interaction. And that's when we say autism, when we say someone is autistic, that's what we think, right?
+
+60
+00:05:43,260 --> 00:05:51,260
+It's hard for them to be with other people, they interact with other people in a way that is simply different from the norm.
+
+61
+00:05:51,260 --> 00:05:55,260
+This is what we have in mind when we think about autism.
+
+62
+00:05:55,260 --> 00:05:58,260
+Another thing we have in mind is sometimes this, right?
+
+63
+00:05:58,260 --> 00:06:06,260
+The handshakes that lead us to the second criterion, repetitive behaviors and other narrowed areas of interest.
+
+64
+00:06:06,260 --> 00:06:10,260
+And then we stop, right? But DSM does not stop.
+
+65
+00:06:10,260 --> 00:06:18,400
+Yes? So criterion C, which we won't go into today, says a few things, but it says that these symptoms,
+
+66
+00:06:18,400 --> 00:06:26,260
+these characteristics, must be present from an early age, and we do focus on that today,
+
+67
+00:06:26,260 --> 00:06:35,600
+it's a bit like the heart of our story. The DSM tells us that it's not enough that they interact with other people
+
+68
+00:06:35,600 --> 00:06:39,360
+in a way that is consistent, or different, or not typical,
+
+69
+00:06:39,440 --> 00:06:41,760
+it's not enough that there are these behaviors,
+
+70
+00:06:41,840 --> 00:06:44,160
+or these areas of interest,
+
+71
+00:06:44,240 --> 00:06:47,640
+we have to go on to the fourth criterion, D,
+
+72
+00:06:47,720 --> 00:06:52,680
+it has to influence the daily function of these people.
+
+73
+00:06:53,040 --> 00:06:55,600
+Okay? So that's the basics,
+
+74
+00:06:55,680 --> 00:06:57,560
+because it's written in the DSM,
+
+75
+00:06:57,640 --> 00:06:59,640
+and again, we call it the DSM with a tendency,
+
+76
+00:06:59,720 --> 00:07:03,080
+but anyway, we rely on the DSM.
+
+77
+00:07:03,080 --> 00:07:07,080
+And that's what's written in this book.
+
+78
+00:07:08,080 --> 00:07:11,080
+I want to refer to two studies that came out of this place,
+
+79
+00:07:11,080 --> 00:07:13,080
+really important studies,
+
+80
+00:07:13,080 --> 00:07:18,080
+my name appears here, but I didn't do much,
+
+81
+00:07:18,080 --> 00:07:23,080
+but I want to use these really important studies
+
+82
+00:07:23,080 --> 00:07:28,080
+to clarify a very significant challenge in the field
+
+83
+00:07:28,080 --> 00:07:31,080
+regarding the second criterion in particular.
+
+84
+00:07:31,080 --> 00:07:37,080
+So let's look at this statement, which was published once a day, and since it was published, it has been published, I don't know,
+
+85
+00:07:37,080 --> 00:07:46,080
+a hundred and something times, and this study, which I don't think I've ever met Nitzan, but which Nitzan led,
+
+86
+00:07:46,080 --> 00:07:53,080
+with Ilan and the whole group, and with Michal, right, I see there's a star next to Michal's name here,
+
+87
+00:07:53,080 --> 00:08:06,080
+This is important. This very significant research said that when children are diagnosed before the age of two and a half years, we outside the academic research world, we can be
+
+88
+00:08:06,080 --> 00:08:19,080
+more optimistic that they will benefit more from prehistoric civilizations. Yes? Tell me if I'm saying something wrong. Yes? Okay. And we say this on the basis of the data
+
+89
+00:08:19,080 --> 00:08:22,120
+who are really very, very strong in it, and very well-known,
+
+90
+00:08:22,240 --> 00:08:28,120
+that we saw in ADOS a very significant decrease in the symptoms,
+
+91
+00:08:28,240 --> 00:08:32,280
+in the different ones related to the A criterion of ADSM.
+
+92
+00:08:32,400 --> 00:08:34,840
+So the social and media department
+
+93
+00:08:34,960 --> 00:08:39,880
+simply increased by 65%
+
+94
+00:08:40,000 --> 00:08:42,160
+from children who were diagnosed before the age of two and a half years
+
+95
+00:08:42,280 --> 00:08:45,640
+to 23% who were diagnosed after the age of two and a half years,
+
+96
+00:08:45,760 --> 00:08:48,760
+which is really a remarkable statement and very, very important.
+
+97
+00:08:48,760 --> 00:08:53,360
+But what happens when we look at the repetitive behaviors here?
+
+98
+00:08:53,440 --> 00:08:57,870
+We see that they have deteriorated.
+
+99
+00:08:57,950 --> 00:09:02,030
+So the research says, and it's not just, really, the data says
+
+100
+00:09:02,110 --> 00:09:04,310
+that these children have improved significantly,
+
+101
+00:09:04,390 --> 00:09:09,070
+but when we look at the second criterion, it has gone in the other direction.
+
+102
+00:09:09,150 --> 00:09:12,990
+So if we think about real children in this story,
+
+103
+00:09:13,070 --> 00:09:17,990
+let's think of a child who was diagnosed two and a half years ago
+
+104
+00:09:17,990 --> 00:09:22,790
+and is in a kindergarten, and we see improvement in the skills of class A,
+
+105
+00:09:22,870 --> 00:09:24,990
+his social skills.
+
+106
+00:09:25,070 --> 00:09:30,070
+So he learns more, to get into social interactions,
+
+107
+00:09:30,150 --> 00:09:34,150
+to zoom, to respond, to be involved, to play,
+
+108
+00:09:34,590 --> 00:09:37,990
+all kinds of things related to the world of class A,
+
+109
+00:09:38,070 --> 00:09:41,350
+but in the same way, we see that the same child
+
+110
+00:09:41,430 --> 00:09:44,870
+uses more repetitive movements,
+
+111
+00:09:44,870 --> 00:09:48,630
+maybe more complex cognitive processes.
+
+112
+00:09:48,710 --> 00:09:51,630
+Okay? That's what this data says.
+
+113
+00:09:52,630 --> 00:09:55,430
+So, a question mark. What's going on here?
+
+114
+00:09:56,030 --> 00:09:58,630
+Michal's second study
+
+115
+00:10:00,710 --> 00:10:04,630
+checked something very similar, but in the educational world.
+
+116
+00:10:04,710 --> 00:10:07,830
+So what happens when we look at children who are in special education
+
+117
+00:10:07,910 --> 00:10:11,830
+instead of... not special education, comprehensive, expensive education,
+
+118
+00:10:11,830 --> 00:10:23,890
+what this is called. And here we also saw that, actually we saw something a bit disappointing, but we saw that it doesn't matter
+
+119
+00:10:23,890 --> 00:10:32,150
+if it's comprehensive education or special education, we see an improvement in category A, right? We saw that children
+
+120
+00:10:32,150 --> 00:10:38,950
+also in social media and interaction have improved over time, and it doesn't matter what the framework is. So that puts a pretty problematic
+
+121
+00:10:38,950 --> 00:10:44,350
+quite problematic about the Ministry of Education and what we are doing in these frameworks, but again, now let's
+
+122
+00:10:44,350 --> 00:10:51,750
+define our approach to Class B, and we see zero change. Zero. So nothing changes,
+
+123
+00:10:51,750 --> 00:10:57,750
+whether it's in special education, whether it's in regular, comprehensive, comprehensive education, nothing happens
+
+124
+00:10:57,750 --> 00:11:06,950
+with these repetitive behaviors. Okay? So again, it means that we don't really understand what is happening here
+
+125
+00:11:06,950 --> 00:11:12,990
+with repetitive behaviors. And I say repetitive behaviors that do not really
+
+126
+00:11:13,070 --> 00:11:17,510
+capture the whole subject, and we will get to this problem. There are all kinds of studies,
+
+127
+00:11:17,630 --> 00:11:22,470
+this one we have from a few years ago, this is something that is under review now,
+
+128
+00:11:22,590 --> 00:11:29,150
+in cooperation with Ditsa, and another, this is really a very small example,
+
+129
+00:11:29,230 --> 00:11:33,750
+of all kinds of studies that actually say that repetitive behaviors are related to
+
+130
+00:11:33,750 --> 00:11:38,750
+Cognitive performance, adaptive performance, but also in these studies, and also in other studies,
+
+131
+00:11:38,750 --> 00:11:46,750
+they say the opposite. So quite a lot of literature says that we don't know. We have no idea how the
+
+132
+00:11:46,750 --> 00:11:55,750
+characteristics that are within the second category of DSM, which is half, right, of the clinical characteristics
+
+133
+00:11:55,750 --> 00:12:00,750
+of this population, we don't understand how they are related to the well-being of autistic people,
+
+134
+00:12:00,750 --> 00:12:05,190
+how they are related to adaptive performance, to social performance, to cognitive performance,
+
+135
+00:12:05,310 --> 00:12:09,310
+to development, to development methods, we do not know the connection,
+
+136
+00:12:09,390 --> 00:12:15,590
+we do not understand the connection between everything that enters this category of criterion B,
+
+137
+00:12:16,310 --> 00:12:21,230
+and between these outcomes, which are ultimately what is important, right?
+
+138
+00:12:23,670 --> 00:12:25,870
+It's a bit exciting, I think.
+
+139
+00:12:25,870 --> 00:12:34,430
+And the result of this is that we have some kind of tool to support these women.
+
+140
+00:12:34,510 --> 00:12:37,430
+I work with young children, so I will mostly talk about children,
+
+141
+00:12:37,510 --> 00:12:40,430
+but most of what I say is not specific to children,
+
+142
+00:12:40,510 --> 00:12:44,430
+except for my research, which is really very specific to young children,
+
+143
+00:12:44,510 --> 00:12:50,030
+but we have some kind of tool that we have, what we call,
+
+144
+00:12:50,110 --> 00:12:55,070
+support for the autistic community, which is an empirical support.
+
+145
+00:12:55,070 --> 00:13:06,070
+we know that they work, yes, so there are all kinds of problems with this orgasm in any case, but in this orgasm there is almost no relation to the second criterion.
+
+146
+00:13:06,070 --> 00:13:17,070
+Almost all the interventions, all the support, all the insults, everything we do to improve the quality of life of this population is based on criterion A.
+
+147
+00:13:17,070 --> 00:13:47,070
+And we are pretty far from criterion B, which is what it actually causes, it causes some kind of reality that we meet parents, in my world we meet parents of children, young or old, and we say, come on, we know how to help your child. But in fact, we only know how to focus on part of the advantages and disadvantages of this population, and we know how to allow the parents and the institutions to deal with everything
+
+148
+00:13:47,070 --> 00:14:00,240
+entered into the second scenario, because we have no sun. And the main challenge here, I will explain later why
+
+149
+00:14:00,240 --> 00:14:07,240
+this is the case, because it is very clear why this is the case, but the main challenge here is that we cannot target
+
+150
+00:14:07,240 --> 00:14:14,240
+something in the world of support, on the other hand, we really really understand this thing, we understand
+
+151
+00:14:14,240 --> 00:14:21,680
+understand the meaning, the importance of this thing, what role it serves, how it serves,
+
+152
+00:14:21,800 --> 00:14:27,040
+at a really manganese level, and to whom, and when, and so on.
+
+153
+00:14:27,200 --> 00:14:31,440
+And these are things we don't know about repetitive behaviors.
+
+154
+00:14:32,520 --> 00:14:40,480
+I think it's possible to explain this, while explaining three or three questions,
+
+155
+00:14:40,480 --> 00:14:50,480
+Three? I knew. Three really difficult questions about our ability to understand
+
+156
+00:14:50,480 --> 00:14:58,480
+the repetitive behaviors that are less or more based on variability, on the language, on the measurement,
+
+157
+00:14:58,480 --> 00:15:06,480
+and on whether these things are good or not good. So the first thing is actually the continuation of what
+
+158
+00:15:06,480 --> 00:15:12,120
+This is what I developed with him. We know that in autism, we know that autism is not one thing, right?
+
+159
+00:15:12,120 --> 00:15:18,120
+We don't really understand the diversity that exists within autism, but even if we zoom in to these RRBs,
+
+160
+00:15:18,120 --> 00:15:24,120
+to the criterion, to the second group of identifiers, there is also a lot of diversity.
+
+161
+00:15:24,120 --> 00:15:36,120
+And to say that someone becomes an engineer, which I think of people I know who work in the field of engineering,
+
+162
+00:15:36,120 --> 00:15:47,120
+and they are very, very good at it, because they focus only on this very specific part, right? And they are autistic people, right?
+
+163
+00:15:47,120 --> 00:15:59,120
+It affects their daily life, but this thing really, really opens them doors, and allows them employment, and care, and all kinds of things that they are good at.
+
+164
+00:15:59,120 --> 00:16:07,120
+So to say that this thing, of this person, is the same thing, or coincides, or enters into the same group of variables,
+
+165
+00:16:07,120 --> 00:16:16,120
+like a 6-year-old girl, when she enters the school and the doors are locked, and they are too strong for her,
+
+166
+00:16:16,120 --> 00:16:25,120
+she enters the door and hits her head on the wall, so we, perhaps, the DSM says, yes, yes, fine, it's the same thing,
+
+167
+00:16:25,120 --> 00:16:28,480
+Because it is the same thing, we are concerned about this thing because it is the father,
+
+168
+00:16:28,560 --> 00:16:32,360
+it allows us to say that it is an autistic person,
+
+169
+00:16:32,480 --> 00:16:37,080
+and the degree of repetitive behaviors and areas of interest at the same level.
+
+170
+00:16:37,480 --> 00:16:42,520
+Okay? So we understand the problem that exists in this second,
+
+171
+00:16:42,600 --> 00:16:45,760
+and the second that does not come under expression in the thinking,
+
+172
+00:16:45,840 --> 00:16:49,680
+both clinical, I would say, and our research,
+
+173
+00:16:50,320 --> 00:16:54,680
+and this second is not only between people, it is also within children.
+
+174
+00:16:54,680 --> 00:17:02,180
+So certain children come with repetitive behaviors or specific areas of interest at the age of two,
+
+175
+00:17:02,180 --> 00:17:08,180
+and then they turn into something very, very different at the age of three, and three and a half is something else again.
+
+176
+00:17:08,180 --> 00:17:12,180
+So it's something that changes over time, it's something developmental.
+
+177
+00:17:12,180 --> 00:17:16,180
+It also changes at the very same point in time as the intercourse.
+
+178
+00:17:16,180 --> 00:17:21,180
+So an autistic person will not appear with the same behavior patterns at home
+
+179
+00:17:21,180 --> 00:17:26,580
+as they will appear with these things in the canyon, or at work, or in school,
+
+180
+00:17:26,940 --> 00:17:29,740
+then also within that person there is a lot of diversity.
+
+181
+00:17:31,020 --> 00:17:32,420
+So this is the first difficulty.
+
+182
+00:17:32,500 --> 00:17:35,380
+The first difficulty is actually heterogeneity,
+
+183
+00:17:35,460 --> 00:17:38,340
+again, the very non-legal,
+
+184
+00:17:38,700 --> 00:17:40,980
+which is included within the category,
+
+185
+00:17:41,060 --> 00:17:45,700
+possibly one and only, of repetitive behaviors.
+
+186
+00:17:47,220 --> 00:17:49,620
+Very, very related to this diversity
+
+187
+00:17:49,620 --> 00:17:55,260
+is the inability of us to measure these behaviors.
+
+188
+00:17:56,220 --> 00:17:58,100
+These phenomena.
+
+189
+00:17:58,180 --> 00:18:00,900
+There is a lot of work in the real world,
+
+190
+00:18:00,980 --> 00:18:03,380
+so here there is really cool and important work,
+
+191
+00:18:03,460 --> 00:18:06,380
+that uses machine learning and video editing,
+
+192
+00:18:06,460 --> 00:18:07,980
+which is very important, it doesn't capture...
+
+193
+00:18:08,060 --> 00:18:11,020
+I don't understand these works, really,
+
+194
+00:18:11,100 --> 00:18:13,380
+but if I understand them in an underground way,
+
+195
+00:18:13,460 --> 00:18:16,060
+they capture part of these behaviors, right?
+
+196
+00:18:16,060 --> 00:18:26,500
+the motor skills related to, like, motoring as a hobby, so it's really important and definitely a step in the right direction,
+
+197
+00:18:26,500 --> 00:18:34,900
+but in the clinical world we have two options in how to learn these things. So first I assume, maybe it's not good that I assume,
+
+198
+00:18:34,900 --> 00:18:45,300
+but anyway, I assume that everyone here knows the ADOS, yes, which is like the gold standard tool to identify autistic characteristics,
+
+199
+00:18:45,300 --> 00:18:48,100
+which is based on a game, or social interaction,
+
+200
+00:18:48,180 --> 00:18:51,740
+it's half-naturalistic, half-constructed,
+
+201
+00:18:51,820 --> 00:18:54,540
+and AIDS is a tool... I love AIDS very much,
+
+202
+00:18:54,620 --> 00:18:58,180
+I think it's impossible without AIDS, both scientifically and clinically,
+
+203
+00:18:58,260 --> 00:19:02,940
+but AIDS is 90% criterion A, right?
+
+204
+00:19:03,020 --> 00:19:08,500
+In the end, the claims we make and use in our studies
+
+205
+00:19:08,580 --> 00:19:12,020
+almost don't relate to the second criterion, right?
+
+206
+00:19:12,020 --> 00:19:22,400
+That's one quote, right? At least more. And this one quote is number two. So we say, Arabiz, two.
+
+207
+00:19:22,400 --> 00:19:29,400
+Great. It means something, it means something, but it doesn't tell me if it's this person, or this boy, who loves
+
+208
+00:19:29,400 --> 00:19:34,400
+his grandfather, who loves to sit down and to deal with the really, really small parts of the pop-up toy,
+
+209
+00:19:34,400 --> 00:19:39,400
+inside the house, or that it's a boy who went into the room and, like, once hit his head, like, in the street,
+
+210
+00:19:39,400 --> 00:19:45,900
+or the doorbell ringing again and again, and these are simply different things, one from the other.
+
+211
+00:19:45,900 --> 00:19:50,400
+So we emphasize a lot of nuance here, and the same criticism that can always be made
+
+212
+00:19:50,400 --> 00:19:55,400
+about any assessment we make at the clinic or in the lab, because it is not guaranteed that it is representative.
+
+213
+00:19:55,400 --> 00:19:59,400
+That's fine, so that's another point.
+
+214
+00:19:59,400 --> 00:20:05,400
+Second option, if we say that it is not representative, then who knows what really happens outside, right?
+
+215
+00:20:05,400 --> 00:20:12,400
+family. A family that the child really knows, right? So let's ask the parents. Again, in my head there are young children
+
+216
+00:20:12,400 --> 00:20:17,400
+between two, three, four years old, so let's ask the parents. And how do we ask the parents? In a way, we pass
+
+217
+00:20:17,400 --> 00:20:24,400
+questions to them, and there are a few options of questions that do not hurt to ask the parents.
+
+218
+00:20:24,400 --> 00:20:32,400
+Tell us in the two weeks, month, two months, the last three months, what did you see? What did you see at home?
+
+219
+00:20:32,400 --> 00:20:41,400
+home, okay? And this is a tool, I always push this argument, it's just like a study of parents' divorce, it seems like it's really important.
+
+220
+00:20:41,400 --> 00:20:51,400
+Parents are our opening into the real world. Now, of course, so I think it's true, but of course there is a lot of bias in this divorce, right?
+
+221
+00:20:51,400 --> 00:21:00,400
+Who are the parents? What is your mood? Did they eat breakfast now? Did they sleep more than four hours last night? And not only the
+
+222
+00:21:00,400 --> 00:21:07,400
+of the parents, also the characteristics of the child and the behavior of the child. If the child got up in the morning and was very, very relaxed,
+
+223
+00:21:07,400 --> 00:21:15,400
+right? And it was very easy for the parents to get out of the house and take him to kindergarten or her to kindergarten, then the parents have more
+
+224
+00:21:15,400 --> 00:21:21,400
+chances that he will talk. No, everything is fine, everything is fine. Although it does not exactly represent what happened in the last two months.
+
+225
+00:21:21,400 --> 00:21:29,400
+And of course the opposite, right? If the girl got up in the morning and said, I'm not ready to get in the car until you put the
+
+226
+00:21:29,400 --> 00:21:58,140
+the booster that I said I want, and it's not in the right direction, and it's not in the right angle, so of course I say, okay, I'll take like ten minutes to answer this question before I go to work, but wow, I'm really excited. Right? And it changes. It affects. So it's not that it's not right, or that it's not right, they're both right, but they both look from very, very different angles, and of course there's bias in each one of them.
+
+227
+00:21:59,400 --> 00:22:07,900
+So this is the second difficulty. So the first difficulty is the second difficulty is our ability to measure these things in a way that really tells us something
+
+228
+00:22:07,900 --> 00:22:21,900
+true as much as possible or meaningful. And the third difficulty, which seems to be the most challenging point, at least for me as a clinical researcher, is how
+
+229
+00:22:21,900 --> 00:22:34,900
+we know how to say that the behavior we put into this category is for the good of the person, or not for the good of the person.
+
+230
+00:22:34,900 --> 00:22:42,900
+Which opens up a lot of thoughts that are very abstract, and I think they are abstract from a good place.
+
+231
+00:22:42,900 --> 00:22:49,900
+We really have to stop ourselves and think, second, just because something allows us to sign a V and identify this person as autistic,
+
+232
+00:22:49,900 --> 00:22:59,900
+Is it automatically saying that the behavior, the symptom, the factor, must be something that we target in a support program?
+
+233
+00:22:59,900 --> 00:23:09,900
+And the answer, at least in this world, is very, very clear, no. We cannot assume that, and it is very dangerous to assume this thing.
+
+234
+00:23:09,900 --> 00:23:13,900
+And here I refer us to the fourth criterion of the DSM.
+
+235
+00:23:13,900 --> 00:23:34,400
+So even the DSM, with all the criticism about the DSM, he tells us, if it doesn't hurt, then leave. Even at the level that he tells us, and I don't think it's a problem in the clinical business in the community, he tells us, if it doesn't hurt, don't go to the hospital. Right? But that's not what's happening.
+
+236
+00:23:34,400 --> 00:23:47,400
+Yes, of course, even in clinics, even in hospitals, we do of course think about it, but in the end we see a child, or a girl, who enters the unit,
+
+237
+00:23:47,400 --> 00:23:56,400
+waving her hands and engaging in certain actions, and even if I don't know at this moment that there is also a V next to a D,
+
+238
+00:23:56,400 --> 00:24:03,080
+me, I know we're going to identify this girl, right? And maybe it's based on some kind of
+
+239
+00:24:03,160 --> 00:24:08,400
+assumption that such behavior must be followed at some level, but I will say that I'm not
+
+240
+00:24:08,480 --> 00:24:18,120
+sure we take it seriously enough. So if we think about these people who are not
+
+241
+00:24:18,120 --> 00:24:27,960
+they are real people, they are GROK's inventions, everything we see here in a circle,
+
+242
+00:24:28,040 --> 00:24:34,440
+and I'm aware that I only put awards, which is not good, but I'm like, I'm looking for myself,
+
+243
+00:24:34,520 --> 00:24:39,960
+but each of the interactions we see in these very, very short clips
+
+244
+00:24:40,040 --> 00:24:45,320
+can be to the same extent adaptive or non-adaptive.
+
+245
+00:24:45,320 --> 00:24:52,280
+something that is really appropriate for a person, it could be something that helps this child
+
+246
+00:24:52,360 --> 00:24:58,320
+use this very organized organization of, I don't know, these cubes, in order to learn
+
+247
+00:24:58,400 --> 00:25:05,280
+to calculate, and in order to learn that one plus one is two. This person will just enjoy it,
+
+248
+00:25:05,360 --> 00:25:10,960
+and enjoying it is good, it's something we want in life, right? But it could be that if we take
+
+249
+00:25:10,960 --> 00:25:21,520
+this person, we can also say that he is so involved with his trains that he did not go out in the morning to work and they fired him.
+
+250
+00:25:21,520 --> 00:25:32,760
+Because it's already the fourth time this month that he is so happy that he managed to build this train set that he says that's what I'm going to do today and the rest is not important to me.
+
+251
+00:25:32,760 --> 00:25:40,840
+So we want to win, right? We want him to enjoy it, but we also want him to live his own life, right?
+
+252
+00:25:40,840 --> 00:25:48,840
+Even this scientist, right, he's probably the most adaptive person in the world, right?
+
+253
+00:25:48,840 --> 00:25:55,340
+He's a scientist, he sits, he stands in a stand, he does, I don't know, something, and that's fine, right?
+
+254
+00:25:55,340 --> 00:26:03,840
+But he might be so, so busy with this thing that he forgets that he has to leave the lab and pick up the kids.
+
+255
+00:26:03,840 --> 00:26:07,840
+Or forgets to go home to his cousin.
+
+256
+00:26:07,840 --> 00:26:24,040
+So the fact that it is good in one context does not necessarily mean that it is good or adaptive in another context, and the main point here is that it depends, it depends on all kinds of things that we do not see here, and in the end it is subjective.
+
+257
+00:26:25,960 --> 00:26:33,140
+And if we go back to our question or to this very controversial reality, which is why this group of
+
+258
+00:26:33,140 --> 00:26:38,300
+and that the symptoms don't exist at all in the clinical world,
+
+259
+00:26:38,380 --> 00:26:40,140
+it seems to me that this is the reason.
+
+260
+00:26:40,780 --> 00:26:45,180
+Because we don't really know how to distinguish
+
+261
+00:26:45,300 --> 00:26:49,740
+between a symptom that is natural, that is adaptive,
+
+262
+00:26:50,100 --> 00:26:54,220
+and between a symptom or behavior that is maladaptive,
+
+263
+00:26:54,300 --> 00:26:57,140
+that affects a person's function,
+
+264
+00:26:57,980 --> 00:27:02,420
+in a way that allows us to feel safe, that we are not hurting.
+
+265
+00:27:03,140 --> 00:27:08,640
+And so, as a field, we just took a step back and said, we don't know, we don't understand
+
+266
+00:27:08,640 --> 00:27:21,770
+until the end, so let's leave it for now. So to sum up this little part, we know
+
+267
+00:27:21,770 --> 00:27:29,770
+that these different behaviors, these different symptoms, these different behaviors,
+
+268
+00:27:29,770 --> 00:27:35,770
+they are different between people, they are different between relationships, they are different chronologically,
+
+269
+00:27:35,770 --> 00:27:42,270
+we know that we don't know how to measure these things in a way that really violates reality,
+
+270
+00:27:42,270 --> 00:27:48,270
+and we also don't know if and how they change for each individual.
+
+271
+00:27:48,270 --> 00:27:55,270
+And I would like to argue that perhaps the time has come for us to slightly change our perspective.
+
+272
+00:27:55,270 --> 00:28:01,770
+And if we do want to move forward on this line, because it seems that there are things in the scientific world
+
+273
+00:28:01,770 --> 00:28:05,930
+also in the clinical world, where we raise our hands and say, we don't know.
+
+274
+00:28:06,010 --> 00:28:09,210
+But here, it looks like it's dangerous to do that.
+
+275
+00:28:09,290 --> 00:28:13,130
+It's really to indicate a lot of behaviors
+
+276
+00:28:14,410 --> 00:28:18,730
+and symptoms that people with autism can, to that extent,
+
+277
+00:28:18,810 --> 00:28:20,650
+hurt or even help.
+
+278
+00:28:20,730 --> 00:28:24,570
+We might also miss the opportunity not only to support and integrate,
+
+279
+00:28:24,650 --> 00:28:26,970
+but also to strengthen and encourage.
+
+280
+00:28:27,050 --> 00:28:30,250
+Because we really don't know how to make this difference.
+
+281
+00:28:30,250 --> 00:28:36,410
+So I think we have to, when we think about every child we work with or with her,
+
+282
+00:28:36,490 --> 00:28:40,250
+change our perspective to something that is a little, not a little,
+
+283
+00:28:40,330 --> 00:28:45,770
+that in a meaningful way comes out of being stuck only in looking at the child itself.
+
+284
+00:28:45,850 --> 00:28:50,690
+We have to look at it in a way that is really contextual,
+
+285
+00:28:50,770 --> 00:28:55,330
+that puts the child in the context, in the different contexts that he exists in,
+
+286
+00:28:55,410 --> 00:28:59,130
+whether it's parents, whether it's siblings, whether it's home, whether it's school,
+
+287
+00:28:59,130 --> 00:29:05,690
+which is a community, a society and so on, we have to think about these children
+
+288
+00:29:05,770 --> 00:29:10,930
+and the interaction between the child and the environment that exists within them
+
+289
+00:29:11,010 --> 00:29:13,130
+as something that really, I don't know the word in Hebrew,
+
+290
+00:29:13,210 --> 00:29:17,170
+so transactional, it's a foreign language, transactional,
+
+291
+00:29:17,250 --> 00:29:19,850
+because we know that the child influences the environment,
+
+292
+00:29:19,930 --> 00:29:22,570
+and they influence it, and it's not something one-sided,
+
+293
+00:29:22,650 --> 00:29:24,690
+it's not something that's also point-based,
+
+294
+00:29:24,770 --> 00:29:28,010
+we know that this process is a process of development, right?
+
+295
+00:29:28,010 --> 00:29:33,410
+So to think about a child in different contexts, to think about the fact that the child affects and is affected by,
+
+296
+00:29:33,410 --> 00:29:37,450
+and to think about the fact that it is something that is really going on with time.
+
+297
+00:29:37,450 --> 00:29:44,650
+And if we think hypothetically, because it is much easier to say than to do,
+
+298
+00:29:44,650 --> 00:29:49,850
+then maybe we will be able to understand what the meaning of all behaviors and certain characteristics are,
+
+299
+00:29:49,850 --> 00:29:53,290
+in its own context, in a specific way, and to understand what the meaning is,
+
+300
+00:29:53,290 --> 00:29:58,690
+If we have to think about it in a different way, or do something with it, in general.
+
+301
+00:29:59,890 --> 00:30:03,530
+So maybe I'll stop for a minute, before I move on to the next part,
+
+302
+00:30:04,570 --> 00:30:07,730
+to ask questions about what I've said so far.
+
+303
+00:30:11,780 --> 00:30:14,940
+I mainly want to drink, so I don't have to, like...
+
+304
+00:30:21,610 --> 00:30:26,410
+Part of the Arab world is being independent from it.
+
+305
+00:30:28,430 --> 00:30:32,430
+That within the Arab world there are many different types of symptoms
+
+306
+00:30:32,510 --> 00:30:36,030
+that are not even related to each other and can...
+
+307
+00:30:36,030 --> 00:30:44,030
+really. So in the simplest way, we won't go into that today, but there are all kinds of divisions of the Arabs.
+
+308
+00:30:44,030 --> 00:30:52,030
+The most basic and basic division, which is old but still very correct, is what is called lower order and higher order.
+
+309
+00:30:52,030 --> 00:30:57,030
+Lower order is physiological and higher order is cognitive. So there are all kinds of more complex divisions, like
+
+310
+00:30:57,030 --> 00:31:04,030
+within higher order and within lower order. But yes, something physiological is very different from some kind of
+
+311
+00:31:04,030 --> 00:31:09,430
+a way of thinking, or a way of thinking, or to be stuck in a narrow field of interest.
+
+312
+00:31:09,430 --> 00:31:17,030
+So really, and one can be like this with time, and one can be like this with time,
+
+313
+00:31:17,030 --> 00:31:22,030
+and they are not connected to each other, as we know that the A and B criterion are not connected to each other.
+
+314
+00:31:22,030 --> 00:31:34,530
+Okay, I've missed, so I can continue. So it brings me to the concept that has really occupied me for many years,
+
+315
+00:31:34,530 --> 00:31:46,530
+I can already say that, since 2012, which is a term called family accommodation, family accommodation, and the term accommodation is a problematic term
+
+316
+00:31:46,530 --> 00:32:01,530
+because we think of accommodation as something good, we want to fit in, so here it is maybe, so let's give a very specific definition of family accommodation in our context,
+
+317
+00:32:01,530 --> 00:32:06,030
+but family accommodation is a way in which close family members,
+
+318
+00:32:06,130 --> 00:32:09,130
+who in my world so far are the parents,
+
+319
+00:32:10,130 --> 00:32:14,230
+actually change their behavior or their daily activities
+
+320
+00:32:14,530 --> 00:32:19,830
+in order to help the child to eliminate or reduce the stress the child experiences
+
+321
+00:32:20,230 --> 00:32:22,330
+that is related to some kind of anxiety disorder,
+
+322
+00:32:22,430 --> 00:32:25,130
+psoriasis, psychopathology, and so on.
+
+323
+00:32:25,630 --> 00:32:28,730
+This concept has been studied for decades in the world of OCD.
+
+324
+00:32:28,730 --> 00:32:38,730
+It started in 1984, and in the world of OCD, we know, based on a lot of research,
+
+325
+00:32:38,730 --> 00:32:44,730
+that the more parents do these accommodations, the more symptoms they have,
+
+326
+00:32:44,730 --> 00:32:49,730
+the less adaptive performance, the more stress both for the child and the parents,
+
+327
+00:32:49,730 --> 00:32:56,730
+and also for the family system, children react less well to support and intervention, etc.
+
+328
+00:32:56,730 --> 00:33:08,730
+And we also understand the mechanism in the world of OCD. We know that a child needs, or feels that he has to perform some kind of ritual,
+
+329
+00:33:08,730 --> 00:33:19,730
+right? So he feels unbalanced, right? And he needs it, he needs it, he says, mom, give me the blue plate, I can't eat breakfast
+
+330
+00:33:19,730 --> 00:33:24,730
+until there is the blue plate, placed exactly where I am on the table, right? So he is not unbalanced.
+
+331
+00:33:24,730 --> 00:33:38,090
+The mother, even though she is pregnant, and sits in the living room with all the pregnant women, says, okay, and even though she has a lot of things to do, she says, okay, he won't eat, right?
+
+332
+00:33:38,090 --> 00:33:53,090
+So I'll stop everything I do, I'll stop the, I don't know, the order of the bedroom, and I'll go into the kitchen, I'll take out the salad, I'll wash the salad, I'll wash the salad, I'll put it exactly the way he wants it,
+
+333
+00:33:53,090 --> 00:34:03,850
+And she does it, and now she's pregnant, right? So you can think, and it's true that what I described now comes from the place of love, right?
+
+334
+00:34:03,850 --> 00:34:16,450
+It's a mother who sees the lack of fertility in her child, and if we really, really zoom in on those seconds, she wants to help her child feel pregnant and feel good.
+
+335
+00:34:16,450 --> 00:34:23,450
+So she washes and puts the towel on him, and he eats, right? So the hunger, the lack of nutrition, goes down.
+
+336
+00:34:23,450 --> 00:34:34,450
+He feels good now. What happens tomorrow? The level of hunger and the level of lack of nutrition that he feels is even more significant than it was yesterday.
+
+337
+00:34:34,450 --> 00:34:42,450
+Because he really learned in this interaction that he can't without. And he also understands that mom agrees that he can't without.
+
+338
+00:34:42,450 --> 00:34:47,970
+eat without, because she created everything and shared it with her daughter-in-law, so mom, where is the blue
+
+339
+00:34:47,970 --> 00:34:54,930
+daughter-in-law? And this is some kind of cycle that goes on with time. And we understood this dynamic, this mechanism
+
+340
+00:34:54,930 --> 00:35:00,690
+so well, we didn't understand it, because we understood it, this mechanism so fundamentally in the world of OCD and
+
+341
+00:35:00,690 --> 00:35:07,010
+cancer that developed an environment called space, excuse me, which also exists in Israel, which is actually
+
+342
+00:35:07,010 --> 00:35:15,610
+It is based, it is an intervention by parents, where they treat, sit with parents and help them understand what these accommodations are,
+
+343
+00:35:15,610 --> 00:35:25,010
+how they affect, in the specific case of their child, and let's think together how to feed, or breastfeed, or breastfeed these accommodations,
+
+344
+00:35:25,010 --> 00:35:35,010
+not to be rude and say, like, one day, no, there's no need for a yellow one, I threw it away, no, slowly, let's take steps in the right direction,
+
+345
+00:35:35,010 --> 00:35:43,410
+And let's also think about if there are other things that can help him expand and we see a very, very important study
+
+346
+00:35:43,410 --> 00:35:52,450
+By Space, five or six years ago, they did some kind of random research, if it's for me, then, no, wait,
+
+347
+00:35:52,450 --> 00:36:03,610
+Random random research that Space, which is an intervention that does not require the presence or involvement
+
+348
+00:36:03,610 --> 00:36:08,410
+of children who don't ask the children to come,
+
+349
+00:36:08,490 --> 00:36:11,370
+don't ask the children to change their behavior.
+
+350
+00:36:11,450 --> 00:36:15,370
+It's 101% of the parents, which is equivalent,
+
+351
+00:36:15,450 --> 00:36:17,410
+the results of this intervention are equivalent
+
+352
+00:36:17,490 --> 00:36:20,370
+to the standard CBT for children with OCD.
+
+353
+00:36:20,850 --> 00:36:23,450
+And this is a crazy statement, okay?
+
+354
+00:36:23,530 --> 00:36:26,370
+All of this in the world of OCD and cancer.
+
+355
+00:36:26,450 --> 00:36:29,930
+Let's take a moment to zoom in on the accommodations and what they are,
+
+356
+00:36:30,010 --> 00:36:32,410
+because there are different types of accommodations,
+
+357
+00:36:32,410 --> 00:36:43,850
+as I have already started to say. So I will not go into each and every one of them, maybe I will give two examples.
+
+358
+00:36:43,850 --> 00:36:54,970
+So the first example is like routine changes, right? So there is a four-year-old girl who wants to go to kindergarten or school,
+
+359
+00:36:54,970 --> 00:37:01,970
+to the kindergarten, because she's four years old, every day on a certain route, and it's not the shortest route, it's just a route that's there
+
+360
+00:37:01,970 --> 00:37:07,970
+because they do training on the street, and it means that they will be stuck for a quarter of an hour in the parking lot on the way to the kindergarten
+
+361
+00:37:07,970 --> 00:37:16,970
+just because she has to pass through this gate and see this sign that she has to see every day. So the accommodation here is for parents who say,
+
+362
+00:37:16,970 --> 00:37:23,010
+they say, okay, we'll go to work later, or we'll get up a quarter of an hour earlier every day,
+
+363
+00:37:23,130 --> 00:37:28,010
+but I'll let you do your thing so you can get to the kindergarten,
+
+364
+00:37:28,130 --> 00:37:30,970
+it's complicated. That's one example.
+
+365
+00:37:31,770 --> 00:37:36,810
+Another example, avoidance, yes?
+
+366
+00:37:36,930 --> 00:37:40,330
+So a child who is very, very difficult with strangers at home,
+
+367
+00:37:40,930 --> 00:37:45,010
+by the way, these two examples, which is part of the difficulty here,
+
+368
+00:37:45,010 --> 00:37:48,770
+they can be autistic children or autistic children, it works for both of them, right?
+
+369
+00:37:48,850 --> 00:37:51,810
+Because there is a partial difference between the different ones.
+
+370
+00:37:52,610 --> 00:37:55,810
+So if Manut is a boy who can't deal with strangers
+
+371
+00:37:55,890 --> 00:37:57,650
+who he doesn't know who come into the house,
+
+372
+00:37:59,250 --> 00:38:01,330
+and the parents know that,
+
+373
+00:38:01,570 --> 00:38:05,490
+and so they never invite the parents to the house,
+
+374
+00:38:05,650 --> 00:38:11,090
+and if they need someone to fix the heater or do some work at home,
+
+375
+00:38:11,170 --> 00:38:14,050
+then they have to make sure that it's when the boy isn't there
+
+376
+00:38:14,050 --> 00:38:18,250
+and build all their walls around this thing that, okay, we'll have two hours
+
+377
+00:38:18,330 --> 00:38:22,250
+where the child won't be here, and we'll live at home and not at work,
+
+378
+00:38:22,330 --> 00:38:25,330
+and then we'll invite the person, but we'll tell them that they really have to finish
+
+379
+00:38:25,410 --> 00:38:30,530
+within two hours, because otherwise he'll lose his temper and won't be good to anyone.
+
+380
+00:38:31,850 --> 00:38:38,250
+Okay. So we really, more than a decade ago, started asking a few questions
+
+381
+00:38:38,330 --> 00:38:41,890
+in the world of accommodation. So first of all we asked,
+
+382
+00:38:41,890 --> 00:38:44,690
+Is accommodation, as it exists in the world of OCD,
+
+383
+00:38:44,770 --> 00:38:48,290
+does it exist in the autistic world?
+
+384
+00:38:48,370 --> 00:38:50,290
+Do autistic children's parents
+
+385
+00:38:50,370 --> 00:38:53,530
+do accommodations to eliminate the stress
+
+386
+00:38:53,610 --> 00:38:56,170
+that comes from their children's stress,
+
+387
+00:38:56,250 --> 00:39:00,250
+that comes from these repetitive behaviors?
+
+388
+00:39:00,930 --> 00:39:02,050
+We wanted to know if it matters,
+
+389
+00:39:02,130 --> 00:39:05,650
+so even if it happens, is it meaningful in some way?
+
+390
+00:39:05,730 --> 00:39:09,850
+And in the end, is it something that can be a basis
+
+391
+00:39:09,850 --> 00:39:16,050
+to support and help and improve the quality of life of both children and families.
+
+392
+00:39:16,250 --> 00:39:21,050
+So the first question, we've been asked about it several times in different interviews,
+
+393
+00:39:21,250 --> 00:39:24,250
+so I won't go into details here,
+
+394
+00:39:25,650 --> 00:39:28,850
+but autistic parents do a lot of accommodation,
+
+395
+00:39:28,930 --> 00:39:34,450
+it's something that happens, I don't know if we can see the picture here,
+
+396
+00:39:34,850 --> 00:39:39,450
+but at least once a week, almost 80% of families
+
+397
+00:39:39,450 --> 00:39:44,610
+Almost half of our families say they do it at least once a day,
+
+398
+00:39:44,690 --> 00:39:46,410
+which is a significant statement,
+
+399
+00:39:46,490 --> 00:39:54,410
+and almost 30% do it, or more than one,
+
+400
+00:39:54,490 --> 00:39:56,410
+on a daily basis.
+
+401
+00:39:56,490 --> 00:40:02,210
+Other than that, we saw that it affects, and it changes.
+
+402
+00:40:02,290 --> 00:40:05,210
+So I assume that the numbers are a bit smaller here,
+
+403
+00:40:05,210 --> 00:40:10,770
+But... So parents do all kinds of different types of accommodation,
+
+404
+00:40:10,850 --> 00:40:17,770
+and in this article, Parent Distress, it says that 40% of other companies,
+
+405
+00:40:17,850 --> 00:40:21,650
+these are higher numbers, say it's not good for them, even if they do it,
+
+406
+00:40:21,730 --> 00:40:26,210
+because they know it will affect the child, they pay for it, even at the moment,
+
+407
+00:40:26,290 --> 00:40:30,370
+and of course we know they pay for it in the long run,
+
+408
+00:40:30,370 --> 00:40:36,130
+And in terms of the reaction of the children when they receive or do not receive the accommodations,
+
+409
+00:40:36,210 --> 00:40:42,130
+So children who are used to certain things, when the parents stop doing the accommodations,
+
+410
+00:40:42,210 --> 00:40:45,130
+Of course, the children do not like it, they do not feel good about it,
+
+411
+00:40:45,210 --> 00:40:50,130
+They are even more uncomfortable, they have tantrums, and so on.
+
+412
+00:40:50,210 --> 00:40:57,610
+We also saw that, both in a short period of time, and also during,
+
+413
+00:40:57,610 --> 00:41:03,610
+after children at the time of the year, it is consistent with things that are challenging.
+
+414
+00:41:03,610 --> 00:41:08,610
+So at one point, and also over time, parents who perform more accommodations,
+
+415
+00:41:08,610 --> 00:41:14,610
+they have children with more support needs, with more autism symptoms,
+
+416
+00:41:14,610 --> 00:41:18,610
+and note that I'm not saying that one causes it, that it causes it.
+
+417
+00:41:18,610 --> 00:41:24,610
+I was a little confused, and I'm not sure I know if it's really, if there is a direction,
+
+418
+00:41:24,610 --> 00:41:28,610
+because, of course, we enter the life of a family after there are already
+
+419
+00:41:28,610 --> 00:41:31,610
+patterns that exist, and this is something that has really developed
+
+420
+00:41:31,610 --> 00:41:35,610
+from the age of adoption, but from a statistical point of view,
+
+421
+00:41:35,610 --> 00:41:38,610
+they are related, one to the other, in a very significant way,
+
+422
+00:41:38,610 --> 00:41:42,610
+both to adaptive performance, both to autistic symptoms,
+
+423
+00:41:42,610 --> 00:41:46,610
+both to emotional dysfunction, both to behavioral change,
+
+424
+00:41:46,610 --> 00:41:49,610
+both to stress, etc., etc., etc., etc.
+
+425
+00:41:49,610 --> 00:41:53,610
+So, without talking about causes, this is something that,
+
+426
+00:41:53,610 --> 00:42:01,110
+apparently is part of some kind of development story here that is very connected to all kinds of things that we would like to think about
+
+427
+00:42:01,110 --> 00:42:13,170
+how we can improve them and help these children and these families. This is a slightly different kind of research, but it is a really cool research
+
+428
+00:42:13,170 --> 00:42:21,670
+that seems to further strengthen the significance of these accommodations, so we did a research on some kind of concept
+
+429
+00:42:21,670 --> 00:42:30,670
+that we found, which is called a quadrupedal atom. A quadrupedal atom is actually the atom of the parent towards the atom of the child. So how much
+
+430
+00:42:30,670 --> 00:42:40,670
+this parent can understand how the world looks through the eyes of his child, and without going into too much detail, we saw that as
+
+431
+00:42:40,670 --> 00:42:46,870
+excuse me, that the more the parents do more accommodation, it significantly reduces their accuracy,
+
+432
+00:42:46,870 --> 00:42:57,470
+to convey the child's taste, it was clear, yes? And I think why or how it works, it seems that it is a significant statement,
+
+433
+00:42:57,470 --> 00:43:06,070
+even though it is an assertion, when I do the accommodation, I prevent the parent from seeing my child as he really is.
+
+434
+00:43:06,070 --> 00:43:14,570
+I protect him, I don't see if he can handle it, if he can't handle it, I build a wall around him, around her,
+
+435
+00:43:14,570 --> 00:43:22,070
+and I don't see his real abilities, and it affects, it affects, and it also affects the child,
+
+436
+00:43:22,070 --> 00:43:30,070
+because I don't allow him or her to develop these abilities, and I also don't allow myself to show them how they really are.
+
+437
+00:43:30,070 --> 00:43:35,510
+Another point, which I simply didn't have a place to put it, so I put it on this shelf,
+
+438
+00:43:35,630 --> 00:43:42,510
+but it's significant in our opinion, is that accommodation is something much more stable than we thought.
+
+439
+00:43:42,630 --> 00:43:47,830
+We decided to extend accommodation during the trial, because that's our challenge,
+
+440
+00:43:47,950 --> 00:43:53,110
+we go to the lab during the trial, and then we follow them for half a year and another half a year, a year later.
+
+441
+00:43:53,230 --> 00:43:59,750
+So we decided that accommodation in T1 will be what it will be, but then it will change.
+
+442
+00:43:59,750 --> 00:44:08,750
+Because the parents will understand that, okay, my children are autistic, right? So maybe we need to act differently, to understand it differently.
+
+443
+00:44:08,750 --> 00:44:13,750
+I also, I get the parenting certificate, I go to kindergarten, I'm like all sorts of things. But it didn't change much.
+
+444
+00:44:13,750 --> 00:44:20,750
+So of course it doesn't mean like everyone, it's not a big deal, but it was much more consistent than we thought.
+
+445
+00:44:20,750 --> 00:44:31,750
+Which requires some thinking. Okay, so to sum up this part, before we move on.
+
+446
+00:44:31,750 --> 00:44:37,750
+So what do we know about accommodation in autism? So accommodation is something that happens,
+
+447
+00:44:37,750 --> 00:44:43,750
+it happens a lot, it creates this thing that the child is isolated, the parents do accommodation,
+
+448
+00:44:43,750 --> 00:44:57,350
+And then in the long run ... sorry, accommodation, we come to a conclusion, and this of course creates some kind of cycle that is not good for anyone at the end of the day,
+
+449
+00:44:57,350 --> 00:45:08,550
+even though I put a star on this statement, and we know that accommodation is really written statistically with all kinds of things that I have already noted and do not need to go back to them.
+
+450
+00:45:08,550 --> 00:45:22,550
+Okay, so what? So what do we do with this thing? I will say that the difficulty when we started to think about what we do with it, and for that
+
+451
+00:45:22,550 --> 00:45:30,550
+because I started the very first studies because it was just then, it is the difficulty that we started with it.
+
+452
+00:45:30,550 --> 00:45:41,930
+This is the difficulty we started with. Commodation is also not one thing, we said, right? There are many forms of accommodation.
+
+453
+00:45:41,930 --> 00:45:49,930
+RRBs are not one thing, right? And every child comes with his own world, his own individual characteristics, his own family, his own,
+
+454
+00:45:49,930 --> 00:45:57,930
+his own different relationships. So the chance that we will ever be able to say, this is how you should act in the context of accommodations,
+
+455
+00:45:57,930 --> 00:46:02,530
+about relationships between children and autistic children is a failure, right?
+
+456
+00:46:02,630 --> 00:46:06,930
+So we understood at some point that we won't get there, because that's not the goal.
+
+457
+00:46:07,130 --> 00:46:09,930
+So something like space, the interaction I mentioned,
+
+458
+00:46:10,030 --> 00:46:14,130
+the interaction between parents, which helps parents understand
+
+459
+00:46:14,230 --> 00:46:17,730
+what accommodation is and how accommodation can be stopped,
+
+460
+00:46:18,930 --> 00:46:21,530
+is irrelevant to our world.
+
+461
+00:46:21,630 --> 00:46:24,930
+There have never been any guidelines for all these families.
+
+462
+00:46:24,930 --> 00:46:36,370
+What was clear that we had to do was to start with some kind of measurement that more reflects or reflects the reality.
+
+463
+00:46:36,370 --> 00:46:43,170
+Because without measuring the repetitive behaviors, we can't do anything.
+
+464
+00:46:43,170 --> 00:46:49,890
+And without measuring them in a way that allows me to understand on a subjective, individual level,
+
+465
+00:46:49,890 --> 00:47:00,890
+This girl who is sitting with me in the room right now, this repetitive behavior, in her favor, with everything I know about her, is for the good of you.
+
+466
+00:47:00,890 --> 00:47:06,890
+And it actually strengthens her daily function, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun.
+
+467
+00:47:06,890 --> 00:47:12,530
+There are people who might have a hard time with the fact that she is from Nefnefet Yadayim, but they managed, right?
+
+468
+00:47:12,530 --> 00:47:20,250
+But my ability to know this is based on a very, very basic and very, very individual data collection.
+
+469
+00:47:20,250 --> 00:47:26,090
+This specific girl. There will never be a group data that allows me to say this thing.
+
+470
+00:47:26,090 --> 00:47:32,090
+So it was clear that this was the first idea that put me in trouble because I'm not a person who is like,
+
+471
+00:47:32,090 --> 00:47:35,450
+you will understand, I couldn't do it alone.
+
+472
+00:47:35,450 --> 00:47:44,890
+And if we manage to do this, then we can really think about some kind of intervention or support program,
+
+473
+00:47:45,010 --> 00:47:52,050
+individually, subjectively, that we can help if we lose this child, but there is another repetitive behavior
+
+474
+00:47:52,170 --> 00:48:01,370
+that does affect her daily life, how can we help her parents change their behavior patterns
+
+475
+00:48:01,370 --> 00:48:11,050
+in the context of this repetitive behavior in certain contexts in order to help this girl improve her quality of life,
+
+476
+00:48:11,290 --> 00:48:23,990
+improve her ability to speak, which is better in short. So the first step, as I said, I can't do it alone, I couldn't do it alone.
+
+477
+00:48:23,990 --> 00:48:28,990
+I work with Prof. Morna Chum, who is a researcher at the Hebrew University of Israel,
+
+478
+00:48:28,990 --> 00:48:35,990
+and she is an expert, and she does a lot of research, not on autism,
+
+479
+00:48:35,990 --> 00:48:41,990
+a lot of things on schizophrenia, mental health, all kinds of things, mental states,
+
+480
+00:48:41,990 --> 00:48:47,990
+but she uses technology from all kinds of different directions,
+
+481
+00:48:47,990 --> 00:48:50,990
+but within her toolbox there is a approach called EMA,
+
+482
+00:48:50,990 --> 00:48:59,990
+EMA is a rigid ecological measurement. And what is EMA? What is a rigid ecological assessment?
+
+483
+00:48:59,990 --> 00:49:07,990
+It's basically these pings that you get in the SMS once a day, twice a day, how do you feel now?
+
+484
+00:49:07,990 --> 00:49:15,990
+So it's not like what your child did in the last two weeks, but what your child did now,
+
+485
+00:49:15,990 --> 00:49:27,990
+now, in the previous half of the day, like a hour ago now, and the idea is to develop some kind of approach, or to reach some kind of understanding of the
+
+486
+00:49:27,990 --> 00:49:35,990
+characteristic, of the subjective, individual profile of the repetitive behaviors of every child.
+
+487
+00:49:35,990 --> 00:49:43,990
+So really, it's not really an application, it's some kind of platform, it doesn't matter, I don't understand either, so I can't
+
+488
+00:49:43,990 --> 00:49:53,630
+I can't even explain what I would like. It's a platform that sends these parents a message twice a day for two weeks, and every time they
+
+489
+00:49:53,630 --> 00:50:05,990
+read this ping, we say, in the 12 hours that have passed now, what was it? What were the repetitive behaviors, what accommodations did you make, and how
+
+490
+00:50:05,990 --> 00:50:10,390
+all of this will be written with your child's well-being.
+
+491
+00:50:11,430 --> 00:50:15,590
+We did it on a smaller scale,
+
+492
+00:50:15,670 --> 00:50:18,230
+just to see if it's possible,
+
+493
+00:50:18,310 --> 00:50:21,870
+because it's a population that's really limited and not active,
+
+494
+00:50:21,950 --> 00:50:24,630
+and we see that it's not suitable for everyone,
+
+495
+00:50:25,270 --> 00:50:26,950
+but it allows something like that.
+
+496
+00:50:27,710 --> 00:50:30,590
+So we divide the activities into six parts,
+
+497
+00:50:30,670 --> 00:50:32,790
+six different types.
+
+498
+00:50:32,870 --> 00:50:35,590
+We won't get into that now, because that's less the point.
+
+499
+00:50:35,590 --> 00:50:38,070
+And here we see stereotypical behavior,
+
+500
+00:50:38,990 --> 00:50:41,590
+stereotypical, compulsive and ritualistic behavior,
+
+501
+00:50:41,670 --> 00:50:44,230
+and these are two different children, okay?
+
+502
+00:50:44,310 --> 00:50:47,830
+And what we see here are 24 points in time,
+
+503
+00:50:47,910 --> 00:50:51,150
+because it's Shabbat, we don't do data on Shabbat.
+
+504
+00:50:51,230 --> 00:50:54,270
+It's not Shabbat, we don't do data on Shabbat.
+
+505
+00:50:54,990 --> 00:51:00,830
+So we see very different patterns between these children, right?
+
+506
+00:51:00,910 --> 00:51:04,470
+So in some of the things we see a lot of continuity, right?
+
+507
+00:51:04,470 --> 00:51:08,230
+So here there was something, not even in the day, right?
+
+508
+00:51:08,310 --> 00:51:14,230
+In the middle of the day there was something that led to stereotypical behavior,
+
+509
+00:51:14,310 --> 00:51:18,030
+or that the parent simply pressed the wrong number, that's also an option.
+
+510
+00:51:18,110 --> 00:51:22,470
+But apart from that, this child has no stereotypical behavior,
+
+511
+00:51:22,550 --> 00:51:25,310
+at least not in the period that we identified here, right?
+
+512
+00:51:25,390 --> 00:51:28,950
+On the other hand, this child, they're all over the place, right?
+
+513
+00:51:29,030 --> 00:51:33,470
+One day yes, the other day no, less, more, they don't understand what's going on here.
+
+514
+00:51:33,470 --> 00:51:38,230
+And that child, if we look at the compulsive and ritualistic behaviors,
+
+515
+00:51:38,310 --> 00:51:41,430
+there was never a zero, except for the last point,
+
+516
+00:51:41,510 --> 00:51:45,030
+right, in the ritualistic graph, at the end,
+
+517
+00:51:45,110 --> 00:51:50,110
+but it's something that is stable. It exists, it is stable, and it is significant.
+
+518
+00:51:50,190 --> 00:51:54,110
+The point is that we take this data and combine it
+
+519
+00:51:54,190 --> 00:51:58,950
+with parallel graphs that describe the adaptive function
+
+520
+00:51:59,030 --> 00:52:01,430
+of these children at those points in time,
+
+521
+00:52:01,430 --> 00:52:05,790
+and with the accommodations that the parents made at those points in time,
+
+522
+00:52:05,870 --> 00:52:24,750
+and it allows us to see, wait a minute, there are
+
+523
+00:52:24,750 --> 00:52:30,350
+these are relatively global groups, right? We know, maybe there were a lot of
+
+524
+00:52:30,430 --> 00:52:34,510
+compulsive behaviors, but maybe it was a different behavior, right?
+
+525
+00:52:34,590 --> 00:52:38,830
+At different points in time. So there is a lot of data that is still missing from us,
+
+526
+00:52:38,910 --> 00:52:42,070
+and of course what we don't find here is the connection, right?
+
+527
+00:52:42,150 --> 00:52:45,670
+So we do ask a little about the connection, but really to understand for a second,
+
+528
+00:52:45,750 --> 00:52:48,950
+when you talked about it, what was it like on that day?
+
+529
+00:52:49,070 --> 00:52:53,870
+Like, explain what was going on around those two you were talking about.
+
+530
+00:52:53,870 --> 00:53:02,070
+So this is the starting point, but it's not enough. We take this and we turn it into something called SIMBA,
+
+531
+00:53:02,070 --> 00:53:09,070
+which is a name, I will say that it's a really nice name. SIMBA is actually a system that,
+
+532
+00:53:09,070 --> 00:53:16,070
+SIMBA is a Systematic Identification of Maladaptive Behaviors in Autism.
+
+533
+00:53:16,070 --> 00:53:28,870
+It's basically a set to help us understand, for every child, whether their behavior is for their own good, or whether they are not for their own good.
+
+534
+00:53:28,870 --> 00:53:42,870
+So it's actually divided into two parts, when the first part is this, the data that I described now, and the second part, excuse me, the second part is this.
+
+535
+00:53:42,870 --> 00:53:51,370
+is to sit with the parents after the weeks and say, come on, this is the data, really to give them the graphs that I showed you now,
+
+536
+00:53:51,370 --> 00:53:59,870
+this is what you told us, this is what you saw in those weeks, let's explain what was here, why does it look so different,
+
+537
+00:53:59,870 --> 00:54:08,870
+tell me more about your angle, about your behavior, about these accommodations, also about the behavior of the children,
+
+538
+00:54:08,870 --> 00:54:16,310
+what was it, was it a bad day in the garden, someone came from outside that changed everything, etc. So it really gives us more
+
+539
+00:54:16,310 --> 00:54:29,190
+the connection around these data points, and it allows us, in the pursuit, it allows us to say, okay, based on all the data
+
+540
+00:54:29,190 --> 00:54:35,570
+we have, the quantitative data we have about this family, and also the qualitative data, the perspective, the
+
+541
+00:54:35,570 --> 00:54:42,390
+subjectivity of these parents, let's try to agree on some kind of
+
+542
+00:54:42,390 --> 00:54:48,650
+one, really one, that around it you make a lot of accommodation, that in the end
+
+543
+00:54:48,650 --> 00:54:53,930
+this interaction is not good. It's not good for your child. We see, we understand
+
+544
+00:54:54,190 --> 00:55:00,230
+together with the parents why it's not good for them, and the moment there is this, then we
+
+545
+00:55:00,230 --> 00:55:05,150
+can move on to what we call space for our babies, which is basically
+
+546
+00:55:05,150 --> 00:55:09,750
+we take this protocol, and after a lot of trial and error,
+
+547
+00:55:09,830 --> 00:55:13,270
+and the majority of the two students, Shir and Tal,
+
+548
+00:55:13,350 --> 00:55:16,030
+who did this work,
+
+549
+00:55:16,110 --> 00:55:19,350
+in cooperation with many professional men and women,
+
+550
+00:55:19,430 --> 00:55:23,630
+both with autistic adults and with autistic parents for autistic children,
+
+551
+00:55:23,710 --> 00:55:26,430
+and also non-autistic parents for autistic children,
+
+552
+00:55:28,110 --> 00:55:30,750
+so now there is a protocol that is subjective,
+
+553
+00:55:30,830 --> 00:55:34,590
+based on this, we say,
+
+554
+00:55:34,590 --> 00:55:40,750
+Okay, we are very, very poor, but we agree that this really has to be a target.
+
+555
+00:55:40,830 --> 00:55:45,150
+We want to change that, so let's go out of the way.
+
+556
+00:55:46,190 --> 00:55:48,030
+And that's what we're doing now.
+
+557
+00:55:50,230 --> 00:55:52,790
+Space for RB is actually a collaborative protocol
+
+558
+00:55:53,230 --> 00:55:59,230
+that includes three plus months of weekly meetings online.
+
+559
+00:55:59,310 --> 00:56:01,670
+It doesn't have to be online, but it is built to be online,
+
+560
+00:56:01,670 --> 00:56:10,070
+2026 anyway, with parents, like the original space, there is no connection of children, so we don't...
+
+561
+00:56:10,150 --> 00:56:14,790
+We do see the children, because some of them are from the lab, so they are also identified with us,
+
+562
+00:56:14,870 --> 00:56:20,550
+but we also, as I will explain later, there is a stream of this research that occurs in the community,
+
+563
+00:56:20,630 --> 00:56:28,310
+we never see these children, and we, as part of the integration, we help the parents understand
+
+564
+00:56:28,310 --> 00:56:31,990
+What is accommodation? What is accommodation in their lives,
+
+565
+00:56:32,070 --> 00:56:36,510
+Subjectively, how does it affect their children and their lives,
+
+566
+00:56:36,590 --> 00:56:40,790
+And of course how to change, and to give other things instead.
+
+567
+00:56:43,190 --> 00:56:46,830
+So this is the integration protocol, and right now what's running is this.
+
+568
+00:56:46,910 --> 00:56:49,550
+Pay attention to the size of the competition.
+
+569
+00:56:50,550 --> 00:56:56,230
+The demand was, maybe even more, 80,
+
+570
+00:56:56,230 --> 00:56:59,670
+that in each cell it is an N of 40.
+
+571
+00:57:00,070 --> 00:57:04,190
+This is a randomized research that ran in the lab,
+
+572
+00:57:04,430 --> 00:57:06,150
+where some get the intervention
+
+573
+00:57:06,230 --> 00:57:10,150
+and some get some kind of psycho-educational protocol.
+
+574
+00:57:10,710 --> 00:57:13,830
+We took a picture, and it came out really nice and cool.
+
+575
+00:57:14,670 --> 00:57:17,950
+But it's supposed to be like 2020,
+
+576
+00:57:18,150 --> 00:57:20,950
+and here, also 2020, when we work with the LUT,
+
+577
+00:57:21,190 --> 00:57:23,230
+they are really fascinating in a way.
+
+578
+00:57:23,230 --> 00:57:31,990
+They made efforts and funds, and we gathered a group of volunteers in their gardens,
+
+579
+00:57:32,070 --> 00:57:34,990
+and the organization gathers the families,
+
+580
+00:57:35,070 --> 00:57:37,990
+despite these children are specifically suited to this,
+
+581
+00:57:38,070 --> 00:57:44,590
+and we give the guidance, I, Kiltal and Shir, give the guidance to the volunteers,
+
+582
+00:57:44,670 --> 00:57:50,390
+who do not transmit the education to the parents in the gardens of Alut.
+
+583
+00:57:50,390 --> 00:57:55,790
+So there, too, the goal is 2020, we hope for the best.
+
+584
+00:57:56,550 --> 00:58:00,550
+There are all kinds of challenges in this world.
+
+585
+00:58:01,430 --> 00:58:03,150
+So that's it. So I will conclude,
+
+586
+00:58:04,190 --> 00:58:06,190
+and I will briefly conclude on what we said.
+
+587
+00:58:06,270 --> 00:58:08,950
+So autism is apparently something complex.
+
+588
+00:58:09,310 --> 00:58:14,390
+It's another thing, with a lot of differences in every direction and level,
+
+589
+00:58:14,390 --> 00:58:41,390
+And this is only about this group of individuals, the multidisciplinary behaviors, but I am very, it is not a matter of faith, we have data to show that accommodation can be a mechanism that will help us understand these multidisciplinary behaviors, and in the end, to act in order to help and improve the quality of life of autistic children and their families.
+
+590
+00:58:41,390 --> 00:58:48,630
+And it seems that in the bottom row, I think that in the context of what I just said,
+
+591
+00:58:48,750 --> 00:58:53,150
+but also as a field, we need to do a better job at it.
+
+592
+00:58:53,270 --> 00:58:56,310
+In understanding children, they are not alone.
+
+593
+00:58:56,430 --> 00:59:00,150
+And if we think about trying to understand their motivation,
+
+594
+00:59:00,270 --> 00:59:06,150
+and also to try to support them, we have to not look at it this way,
+
+595
+00:59:06,150 --> 00:59:09,430
+rather than looking at it in a more contextual,
+
+596
+00:59:09,510 --> 00:59:13,670
+more transactional, and more developmental way.
+
+597
+00:59:14,710 --> 00:59:25,140
+And that's it. Who would like to ask questions or thoughts?
+
+598
+00:59:33,780 --> 00:59:36,700
+Hi. At the beginning of the lecture you also talked about
+
+599
+00:59:36,780 --> 00:59:39,820
+the different categories that children are in,
+
+600
+00:59:39,900 --> 00:59:42,580
+whether it's appropriate education
+
+601
+00:59:42,660 --> 00:59:48,740
+or with a combination of the environment of a regular school.
+
+602
+00:59:48,740 --> 00:59:54,140
+How does this really relate to the educational environment, the issue of accommodations?
+
+603
+00:59:54,140 --> 00:59:59,300
+It's an amazing question. We don't know. We've collected data about it.
+
+604
+00:59:59,300 --> 01:00:03,380
+So the families that came to the lab, we also asked a question,
+
+605
+01:00:03,380 --> 01:00:07,180
+because we submitted the question to a question called Teacher Accommodation,
+
+606
+01:00:07,180 --> 01:00:13,980
+and what we found is that they do a lot of accommodations,
+
+607
+01:00:13,980 --> 01:00:17,220
+in the same degree as parents, but it doesn't include anything.
+
+608
+01:00:17,220 --> 01:00:24,720
+now it is not written with anything, I think because like every hour of the data was a survey of students or of the lab.
+
+609
+01:00:24,720 --> 01:00:30,720
+I assume that if we were passing a set of questions to the students, we would say that it is indeed written with something.
+
+610
+01:00:30,720 --> 01:00:36,720
+I will say, as people here at Heller know, it is a bit difficult to collect data from my educational staff,
+
+611
+01:00:36,720 --> 01:00:42,720
+but it is a fascinating question and really, really correct and important, and it is also a criticism,
+
+612
+01:00:42,720 --> 01:00:46,720
+because it's my own criticism, right? Because I'm talking about the connection,
+
+613
+01:00:46,720 --> 01:00:49,720
+but I'm not talking about, like, educational frameworks.
+
+614
+01:00:49,720 --> 01:00:56,930
+So you're absolutely right.
+
+615
+01:01:03,030 --> 01:01:06,030
+Well, thank you for the introduction.
+
+616
+01:01:06,030 --> 01:01:09,030
+It was fascinating in the most part that I was.
+
+617
+01:01:09,030 --> 01:01:13,030
+Maybe you talked about it, so you can go over it.
+
+618
+01:01:13,030 --> 01:01:19,030
+How do you actually manage to determine what is, in general,
+
+619
+01:01:19,030 --> 01:01:22,030
+What is good accommodation and what is bad accommodation?
+
+620
+01:01:22,030 --> 01:01:28,030
+For example, I'm trying to think of a non-verbal child
+
+621
+01:01:28,030 --> 01:01:33,030
+who snores a lot or who does something else repetitively,
+
+622
+01:01:33,030 --> 01:01:37,030
+and how do you decide, together with the parents,
+
+623
+01:01:37,030 --> 01:01:40,030
+whether it is good accommodation or bad accommodation?
+
+624
+01:01:40,030 --> 01:01:56,030
+And if you can also say in two words what you have already decided that accommodation is less good than adaptive, what are you doing, what is the integration itself?
+
+625
+01:01:56,030 --> 01:02:02,030
+Okay, so the first question, you have to remember the second question because I will not remember.
+
+626
+01:02:02,030 --> 01:02:14,790
+The first question, it seems that this is the answer. There will never be a statement that like, apart from, of course, I would have had to say this, self-harm. Self-harm is always not good, right?
+
+627
+01:02:14,790 --> 01:02:25,390
+And there are behaviors that are self-harm, which is not physical, right? But every behavior of self-harm is never good, there is no question, right?
+
+628
+01:02:25,390 --> 01:02:29,390
+But I would also say that most of the time we don't see accommodation there, right?
+
+629
+01:02:29,390 --> 01:02:44,390
+So that seems to me to be the answer to your first question, that there is no way to say if something is adaptive or not adaptive.
+
+630
+01:02:44,390 --> 01:02:52,390
+On the other hand, I use a measure that reflects reality, that I really understand what is happening at home and it is also better to understand what is happening outside the home, in the garden.
+
+631
+01:02:52,390 --> 01:03:00,390
+And I understand all the connection around this behavior. If it's something that's good, if it's something that's
+
+632
+01:03:00,390 --> 01:03:06,390
+And of course it's not so clean, right? Because usually it will be something that is based on the price you pay for it.
+
+633
+01:03:06,390 --> 01:03:14,390
+So how do we know? So the system we built, and I'm very excited about it here, I hope it will work.
+
+634
+01:03:14,390 --> 01:03:32,390
+I'll be back in a year, but the system we built allows us to put quantitative data together with the perspective of parents and connect all this data to understand if for this child it is something that is valid or not valid.
+
+635
+01:03:32,390 --> 01:03:35,390
+The second question was?
+
+636
+01:03:35,390 --> 01:03:43,730
+Okay, so I'll give an example. We really, at the beginning of the journey, we were four children so far, I think.
+
+637
+01:03:43,730 --> 01:03:49,730
+And I don't transmit culture either. Shir and Tal transmit, and others too.
+
+638
+01:03:49,730 --> 01:03:57,730
+But let's take something sensory, right? Because the interaction is not, we stop the accommodation.
+
+639
+01:03:57,730 --> 01:04:01,730
+Because it's not the interaction. It's part of the interaction.
+
+640
+01:04:01,730 --> 01:04:07,130
+But let's say something sensory, which we thought a lot about, and Tali too, from Rapa B'Yisuk,
+
+641
+01:04:07,130 --> 01:04:10,730
+who put a lot of importance into all this speech.
+
+642
+01:04:10,730 --> 01:04:16,230
+So, sensory is something that doesn't exist in OCD, like in this whole world.
+
+643
+01:04:16,230 --> 01:04:22,730
+And it could actually be, for the good of the person, even if it's something that affects to some extent
+
+644
+01:04:22,730 --> 01:04:25,730
+his daily routine.
+
+645
+01:04:25,730 --> 01:04:36,730
+So if a family is prevented from going out to a restaurant, to the park, to the community, to the synagogue, to the mosque, whatever it will be.
+
+646
+01:04:36,730 --> 01:04:44,730
+Because the child does not suffer the anger, he just does not suffer, and he said, I will not go out, I will stay at home, in the room, whatever it will be.
+
+647
+01:04:44,730 --> 01:04:52,730
+So we do want to teach the parents how to go out, so to stop the accommodation of closing at home, because it is not good to close at home.
+
+648
+01:04:52,730 --> 01:04:59,730
+but we will also help them to bring it to the child, we really work with them on how you will sit one day and say
+
+649
+01:04:59,730 --> 01:05:04,730
+we know it's really hard for you, we know and we also believe that you can do it
+
+650
+01:05:04,730 --> 01:05:11,730
+and to get out you will see we bought you like noise cancelling headphones, it's new for you
+
+651
+01:05:11,730 --> 01:05:16,730
+or we go to the store and you choose the color and the style that suits you
+
+652
+01:05:16,730 --> 01:05:24,730
+So we try to give something that replaces the need, because we do believe that most of these things serve something for the person.
+
+653
+01:05:24,730 --> 01:05:30,730
+So we don't want to take this thing without understanding if we can give something in return.
+
+654
+01:05:30,730 --> 01:05:38,730
+So that's the pattern, and of course in the end it's really individual for the girl and the family.
+
+655
+01:05:38,730 --> 01:05:47,840
+Thank you for the questions.
+
+656
+01:05:47,840 --> 01:05:52,840
+I've forgotten about you. First of all, this is an amazing proposal, thank you.
+
+657
+01:05:52,840 --> 01:05:53,840
+Thank you.
+
+658
+01:05:55,840 --> 01:06:00,840
+Maybe you've missed it, but the perspective of the parents, how do you position them?
+
+659
+01:06:00,840 --> 01:06:04,840
+Are they questions, or are they purely questions?
+
+660
+01:06:04,840 --> 01:06:07,840
+So all of this is the perspective of the parents, right?
+
+661
+01:06:07,840 --> 01:06:10,840
+We don't have an objective view of the child or the girl.
+
+662
+01:06:10,840 --> 01:06:12,840
+So the EMA...
+
+663
+01:06:12,840 --> 01:06:15,840
+Is based solely on the perspective of the parents.
+
+664
+01:06:15,840 --> 01:06:26,840
+Right. Right. Again, in our lab, these are families we know. So we saw the child, we did a cognitive development assessment,
+
+665
+01:06:26,840 --> 01:06:33,840
+we have a lot of data on these families, and also data on the child himself, because they were with us, but we don't build
+
+666
+01:06:33,840 --> 01:06:40,840
+the integration for families who were in some lab. We build something that hopefully will be relevant in the community.
+
+667
+01:06:40,840 --> 01:06:52,840
+And for young adults, the idea that there was some, not just, yes, this is a good question, which is also very relevant to your work, right?
+
+668
+01:06:52,840 --> 01:07:00,840
+Because it is logical that there will be some technology that can be implemented at home, or in the garden, or like, right, in the neighborhood,
+
+669
+01:07:00,840 --> 01:07:08,840
+that will somehow establish the function, the behavior, both of the parent and the child, and then it can be based on it.
+
+670
+01:07:08,840 --> 01:07:13,440
+Right now, we don't have this technology, at least not in this project.
+
+671
+01:07:14,480 --> 01:07:17,640
+So we're really focusing almost exclusively on the parents.
+
+672
+01:07:20,160 --> 01:07:27,200
+Thank you.
+
+673
+01:07:27,920 --> 01:07:28,920
+Thank you very much.
+

@@ -1,0 +1,1204 @@
+1
+00:00:00,000 --> 00:00:02,000
+Hello, good morning.
+
+2
+00:00:02,000 --> 00:00:06,000
+Well, after food and music, we can listen to research.
+
+3
+00:00:06,000 --> 00:00:09,000
+My name is Leah Kaufman, I am a media scientist.
+
+4
+00:00:09,000 --> 00:00:15,000
+Professor Gal Meiri mentioned before that there is not much research in the field of minimal speech,
+
+5
+00:00:15,000 --> 00:00:20,000
+of children on the spectrum with minimal speech, it is true, but we came to change.
+
+6
+00:00:20,000 --> 00:00:24,000
+In the laboratory, we are studying this field in many aspects,
+
+7
+00:00:24,000 --> 00:00:28,000
+both in the field of reading perception and in the field of speech perception.
+
+8
+00:00:28,000 --> 00:00:31,500
+at the University of Tach and University of Riel.
+
+9
+00:00:31,500 --> 00:00:37,500
+I also represent the team that I worked with on this research,
+
+10
+00:00:37,500 --> 00:00:42,500
+Dr. Gatz Valdi, a Russian, and Prof. Lidia Gavis, who is not here today.
+
+11
+00:00:43,500 --> 00:00:46,500
+The name of the presentation is
+
+12
+00:00:46,500 --> 00:00:50,000
+The Discipline of Aspects of Autism, whether it will happen and when,
+
+13
+00:00:50,000 --> 00:00:56,000
+and really my goal is to shed light on this population that is less educated.
+
+14
+00:00:56,000 --> 00:01:03,000
+I really feel that sometimes when I read a research on them, they don't have a voice in the field of the research.
+
+15
+00:01:03,000 --> 00:01:10,000
+There isn't a lot of research in the international field, and certainly not in the Israeli field,
+
+16
+00:01:10,000 --> 00:01:18,780
+and the research that we are conducting here, I am very happy and proud of that.
+
+17
+00:01:18,780 --> 00:01:23,780
+Okay, so general memory for a moment regarding the autism population in Israel.
+
+18
+00:01:23,780 --> 00:01:29,780
+In Israel, we are talking about 1 in 167 here.
+
+19
+00:01:29,780 --> 00:01:32,780
+In the United States, we are talking about 1 in 36 children.
+
+20
+00:01:32,780 --> 00:01:35,780
+It is supposed to be a number between the numbers because the awareness is higher.
+
+21
+00:01:35,780 --> 00:01:40,780
+We assume that there are a lot of people of age who are not diagnosed,
+
+22
+00:01:40,780 --> 00:01:43,780
+so therefore there are quite large differences.
+
+23
+00:01:43,780 --> 00:01:45,780
+The probability is very, very high.
+
+24
+00:01:45,780 --> 00:01:51,780
+This is the figure of 1 in 36 children and this is the last figure that was released,
+
+25
+00:01:51,780 --> 00:01:54,780
+but it's something that goes up in time.
+
+26
+00:01:54,780 --> 00:01:57,780
+There is diversity in different countries,
+
+27
+00:01:57,780 --> 00:01:58,780
+in different generations,
+
+28
+00:01:58,780 --> 00:02:00,780
+also in Israel,
+
+29
+00:02:00,780 --> 00:02:04,780
+and we see a higher percentage of tests
+
+30
+00:02:04,780 --> 00:02:06,780
+in children and people
+
+31
+00:02:06,780 --> 00:02:09,780
+with a higher socioeconomic status.
+
+32
+00:02:23,600 --> 00:02:24,600
+Okay.
+
+33
+00:02:24,600 --> 00:02:26,600
+One moment.
+
+34
+00:02:26,600 --> 00:02:28,600
+Here she wants to present a graph
+
+35
+00:02:28,600 --> 00:02:29,600
+of the impact of the test
+
+36
+00:02:29,600 --> 00:02:31,600
+and the test result in Israel.
+
+37
+00:02:31,600 --> 00:02:33,600
+We see here data
+
+38
+00:02:33,600 --> 00:02:38,600
+on the annual market share of the statistics published in April 2024.
+
+39
+00:02:38,600 --> 00:02:42,600
+So we can see that we are talking about 18 years,
+
+40
+00:02:42,600 --> 00:02:46,600
+between 2000-2012, 2013-2018,
+
+41
+00:02:46,600 --> 00:02:50,600
+when actually each color represents the level,
+
+42
+00:02:50,600 --> 00:02:55,600
+when 0 is the lowest level and 1 is the highest level.
+
+43
+00:02:55,600 --> 00:02:57,600
+It is very interesting to see that,
+
+44
+00:02:57,600 --> 00:03:01,600
+if we see that there are many programs and a lot of thinking on this subject,
+
+45
+00:03:01,600 --> 00:03:05,360
+There is still an increase in the accuracy of the test.
+
+46
+00:03:05,440 --> 00:03:09,560
+This is due to the study of the estimated number of 1,000 people.
+
+47
+00:03:09,640 --> 00:03:15,960
+And we can see that there is still a stable figure of about 50%
+
+48
+00:03:16,040 --> 00:03:16,920
+in the estimated number.
+
+49
+00:03:17,000 --> 00:03:20,480
+We can see 13 and 15 here in the middle,
+
+50
+00:03:20,560 --> 00:03:22,280
+in the upper middle,
+
+51
+00:03:22,360 --> 00:03:26,120
+versus 9 and 7, and so in recent years,
+
+52
+00:03:26,200 --> 00:03:29,600
+15 and 15 versus 30.
+
+53
+00:03:29,600 --> 00:03:37,600
+In other words, we still do not have a very low rate of assessment among lower levels of the population.
+
+54
+00:03:38,600 --> 00:03:43,600
+Now, the research is trying to explain why there are actually differences between populations,
+
+55
+00:03:43,600 --> 00:03:47,600
+and we know that there is also higher awareness among women,
+
+56
+00:03:47,600 --> 00:03:52,600
+higher socioeconomic status, more social relationships, more sources of information,
+
+57
+00:03:52,600 --> 00:03:56,600
+and also the same sensitivity to private medical services.
+
+58
+00:03:56,600 --> 00:04:03,990
+Okay, here I want to show the change in maturity over time.
+
+59
+00:04:03,990 --> 00:04:05,990
+We know that there is a difference.
+
+60
+00:04:05,990 --> 00:04:12,990
+The graphs represent boys and girls in the Arab population and the general population.
+
+61
+00:04:12,990 --> 00:04:14,990
+We can see that there is a change in all of them.
+
+62
+00:04:14,990 --> 00:04:20,990
+We can see that there is a greater change among boys and girls in the Jewish population.
+
+63
+00:04:20,990 --> 00:04:24,990
+I will not go completely into this topic,
+
+64
+00:04:24,990 --> 00:04:30,990
+but we know that the issue of gender is something that we talk about a lot today,
+
+65
+00:04:30,990 --> 00:04:37,990
+that there are certainly not as few indicators as we don't know how to list them,
+
+66
+00:04:37,990 --> 00:04:39,990
+or that they don't get to be examined.
+
+67
+00:04:39,990 --> 00:04:48,260
+The reason for the increase in visibility, which is really for many years,
+
+68
+00:04:48,260 --> 00:04:52,260
+is also the issue of awareness, which is good,
+
+69
+00:04:52,260 --> 00:04:56,260
+and also the technical change of the DSM criteria,
+
+70
+00:04:56,260 --> 00:05:00,260
+and more and more people have entered the definition of autism.
+
+71
+00:05:03,890 --> 00:05:10,710
+Now, I won't go into it too much, but there are studies that try to understand
+
+72
+00:05:10,710 --> 00:05:15,710
+if there are any real environmental changes that actually lead to some kind of genetic change,
+
+73
+00:05:15,710 --> 00:05:20,710
+meaning that it is not only awareness, but also the fact that there are more diagnosed.
+
+74
+00:05:20,710 --> 00:05:23,710
+It is not something that is still insignificant, so I am not presenting it here,
+
+75
+00:05:23,710 --> 00:05:26,710
+but it is definitely a fascinating field and we are still learning it.
+
+76
+00:05:26,710 --> 00:05:39,540
+According to the Health Ministry's protocol, children's psychiatry and neuropsychology should be a medical cause,
+
+77
+00:05:39,540 --> 00:05:42,540
+as well as a psychological test.
+
+78
+00:05:42,540 --> 00:05:45,540
+We should follow the DSM criteria,
+
+79
+00:05:45,540 --> 00:05:46,540
+determine the level of the tumor,
+
+80
+00:05:46,540 --> 00:05:51,540
+and address the cognitive developmental level and the development of the neurotransmitters.
+
+81
+00:05:51,540 --> 00:05:55,540
+I emphasize this, because we will address this in the findings we have.
+
+82
+00:05:55,540 --> 00:06:02,540
+In short about the criteria, there are 5 criteria that are required to be in all of them.
+
+83
+00:06:02,540 --> 00:06:07,540
+When in the first and second criteria there is a number of symptoms that appear in DSM-5,
+
+84
+00:06:07,540 --> 00:06:14,540
+which must be in the number 2 or 3 of the symptoms that are mentioned.
+
+85
+00:06:14,540 --> 00:06:19,540
+Yes, it always needs to appear from a young age, because it is a neurological development,
+
+86
+00:06:19,540 --> 00:06:24,540
+and the symptoms must be consistent in the function during the day-to-day.
+
+87
+00:06:24,540 --> 00:06:28,540
+and I mentioned the last criterion because I will discuss it.
+
+88
+00:06:28,540 --> 00:06:32,540
+As mentioned before, we need to do a separate assessment.
+
+89
+00:06:32,540 --> 00:06:36,540
+Is the first assessment a developmental disability or autism?
+
+90
+00:06:36,540 --> 00:06:40,540
+We want to know that the assessment is not better explained by a developmental disability.
+
+91
+00:06:40,540 --> 00:06:44,540
+A little bit about the cognitive assessment.
+
+92
+00:06:44,540 --> 00:06:48,540
+We look at the age of 5 as a turning point
+
+93
+00:06:48,540 --> 00:06:50,540
+also in the field of language development.
+
+94
+00:06:50,540 --> 00:06:56,940
+After the age of 5, we usually move on to IQ, we know that then the intelligence is more stable,
+
+95
+00:06:56,940 --> 00:07:00,860
+it is more something that will probably remain on the long-term side.
+
+96
+00:07:00,860 --> 00:07:07,660
+We also usually define a global development trend, 5 years ago, and after that,
+
+97
+00:07:07,660 --> 00:07:11,260
+after 5 years, we define it as a limitation, as something permanent.
+
+98
+00:07:11,260 --> 00:07:17,500
+I have listed here a number of tests that are accepted today by psychologists,
+
+99
+00:07:17,500 --> 00:07:23,500
+who are usually used in the examination process when the examination is carried out 5 years ago.
+
+100
+00:07:23,500 --> 00:07:30,180
+Well, about language development, this is my field.
+
+101
+00:07:30,180 --> 00:07:36,180
+Generally, we know that there are many things that affect language development in the population
+
+102
+00:07:36,180 --> 00:07:38,180
+without connection to the autism population.
+
+103
+00:07:38,180 --> 00:07:41,180
+We know that there is a connection between parents' escalators for language development,
+
+104
+00:07:41,180 --> 00:07:44,180
+there is a connection between the number of children in the family for language development,
+
+105
+00:07:44,180 --> 00:07:49,180
+we also know that there is a connection between the adoption of developmental methods,
+
+106
+00:07:49,180 --> 00:07:55,180
+if there is a child with some kind of motor development, we have many times with a lot of research, and now that it has been done in Israel,
+
+107
+00:07:55,180 --> 00:08:01,180
+that we find more and more the connection between motor development and motor development.
+
+108
+00:08:01,180 --> 00:08:09,180
+Regarding the socio-economic situation, I will say a word about it, there is a research that we are very proud of,
+
+109
+00:08:09,180 --> 00:08:17,180
+a research published on the 3 million page, which actually showed that up to the age of 3 years, children with a low socio-economic situation
+
+110
+00:08:17,180 --> 00:08:23,180
+and by the way, less than 30 million words are exposed.
+
+111
+00:08:23,180 --> 00:08:28,180
+In other words, there really is a very significant social model that plays
+
+112
+00:08:28,180 --> 00:08:31,180
+and looking at social models is very important to us,
+
+113
+00:08:31,180 --> 00:08:33,180
+it is the only thing that we can change.
+
+114
+00:08:33,180 --> 00:08:39,020
+Language and autism.
+
+115
+00:08:39,020 --> 00:08:43,020
+Language is not considered as a mental model of autism,
+
+116
+00:08:43,020 --> 00:08:46,020
+that is, it does not have to be a language to stand in the auditoriums
+
+117
+00:08:46,020 --> 00:08:50,020
+to test autism, but we do know that there is a very high probability
+
+118
+00:08:50,020 --> 00:08:54,020
+of language disorders in children in autism spectrum.
+
+119
+00:08:54,020 --> 00:08:58,020
+I will point out a few things that we have seen.
+
+120
+00:08:58,020 --> 00:09:05,020
+We see, first of all, a reduced age of receiving words at a later age.
+
+121
+00:09:05,020 --> 00:09:08,020
+There are also difficulties related to the use of language,
+
+122
+00:09:08,020 --> 00:09:11,020
+such as pragmatism or illiterate language children,
+
+123
+00:09:11,020 --> 00:09:16,020
+which often in high school schools seems to be at a later age.
+
+124
+00:09:16,020 --> 00:09:19,020
+And there is a very, very large difference in language disorders,
+
+125
+00:09:19,020 --> 00:09:25,020
+can be from no language at all to a child who does not speak.
+
+126
+00:09:25,020 --> 00:09:30,020
+This means that there is the entire language spectrum within the autism spectrum.
+
+127
+00:09:30,020 --> 00:09:36,020
+We do know that over 85% of children with autism spectrum have language disorders,
+
+128
+00:09:36,020 --> 00:09:39,020
+and usually in child development work,
+
+129
+00:09:39,020 --> 00:09:44,020
+the first signs are very obvious, that a child does not speak,
+
+130
+00:09:44,020 --> 00:09:48,020
+or that a child stutters in speech, so usually we are the first to see them
+
+131
+00:09:48,020 --> 00:09:51,020
+and we will refer to her for professional services.
+
+132
+00:09:51,020 --> 00:09:58,900
+Well, about the population without voice or minimal verbal,
+
+133
+00:09:58,900 --> 00:10:03,900
+what is a child with minimal speech or non-speaker?
+
+134
+00:10:03,900 --> 00:10:07,900
+It is a very small circle of functional words or other words.
+
+135
+00:10:07,900 --> 00:10:12,900
+In large, it is a very large number between the ability to convey messages,
+
+136
+00:10:12,900 --> 00:10:15,900
+technical ability, and between my communication needs,
+
+137
+00:10:15,900 --> 00:10:17,900
+day by day.
+
+138
+00:10:17,900 --> 00:10:27,900
+We know that children with very high levels of hearing and early intervention is also very helpful for the development of a functional language.
+
+139
+00:10:27,900 --> 00:10:36,900
+And we know that some children with autism spectrum will remain with a range of speech over a long period of time.
+
+140
+00:10:36,900 --> 00:10:43,900
+There is a percentage in the study, between 20-30%, more or less 30% in the study,
+
+141
+00:10:43,900 --> 00:10:47,900
+that remained in a constant state of non-minimal speech.
+
+142
+00:10:47,900 --> 00:10:50,900
+I will just say that,
+
+143
+00:10:50,900 --> 00:10:52,900
+as with many of these studies,
+
+144
+00:10:52,900 --> 00:10:54,900
+there is a huge difference
+
+145
+00:10:54,900 --> 00:10:57,900
+in how each researcher defines what is minimal speech.
+
+146
+00:10:57,900 --> 00:10:59,900
+There are places where I found a sentence of 50 words,
+
+147
+00:10:59,900 --> 00:11:01,900
+there are places where they don't speak at all,
+
+148
+00:11:01,900 --> 00:11:04,900
+there are places where a sentence is between 0 and 50 words,
+
+149
+00:11:04,900 --> 00:11:07,900
+and there are places where they think
+
+150
+00:11:07,900 --> 00:11:10,900
+of speech in other means or don't think of it.
+
+151
+00:11:10,900 --> 00:11:16,400
+In fact, the analysis that was published showed that there is a light percentage of 3% to 100%,
+
+152
+00:11:16,400 --> 00:11:23,400
+so this is something that really challenges us to stand up for the accuracy of how minimal the speakers are.
+
+153
+00:11:23,400 --> 00:11:26,400
+And this is also one of our goals here in the research.
+
+154
+00:11:30,400 --> 00:11:34,400
+As I mentioned before, we have a relationship with a five-year-old.
+
+155
+00:11:34,400 --> 00:11:38,400
+We know that this is a very significant developmental process,
+
+156
+00:11:38,400 --> 00:11:41,920
+that usually have more or less specific abilities.
+
+157
+00:11:42,240 --> 00:11:45,720
+We do know of cases of children or even young people
+
+158
+00:11:45,800 --> 00:11:48,680
+who developed a language at a later age,
+
+159
+00:11:48,760 --> 00:11:50,560
+but this is quite rare and large.
+
+160
+00:11:50,920 --> 00:11:54,560
+Studies show that the ability to speak at the age of five
+
+161
+00:11:54,960 --> 00:11:57,320
+is usually the case with those who have acquired the ability to speak
+
+162
+00:11:57,400 --> 00:11:58,880
+even at a later age.
+
+163
+00:11:58,960 --> 00:12:00,320
+By the way, also in the general population,
+
+164
+00:12:00,400 --> 00:12:01,760
+not only in the ethnic spectrum,
+
+165
+00:12:01,840 --> 00:12:04,120
+this is something relatively stable and constant.
+
+166
+00:12:04,120 --> 00:12:19,620
+And really, from the references, we see that they continue to maintain the high levels of cyanide for a long time.
+
+167
+00:12:19,620 --> 00:12:22,620
+So, what exactly did we want to check in our study?
+
+168
+00:12:22,620 --> 00:12:27,620
+First of all, what is the probability of minimal speech before and after the age of 5 years?
+
+169
+00:12:27,620 --> 00:12:29,620
+Is there a change?
+
+170
+00:12:29,620 --> 00:12:33,620
+And what are the characteristics of children with autism spectrum?
+
+171
+00:12:33,620 --> 00:12:36,620
+with minimal speech, i.e. if we can,
+
+172
+00:12:36,620 --> 00:12:40,620
+I will use the word to describe,
+
+173
+00:12:40,620 --> 00:12:42,620
+but if we can know more about the risk
+
+174
+00:12:42,620 --> 00:12:44,620
+of remaining with minimal speech
+
+175
+00:12:44,620 --> 00:12:47,620
+when children are speaking.
+
+176
+00:12:47,620 --> 00:12:51,620
+The goal is to take a very large group of children
+
+177
+00:12:51,620 --> 00:12:54,620
+from the National Center for Autism Research,
+
+178
+00:12:54,620 --> 00:12:57,620
+data of 558 children,
+
+179
+00:12:57,620 --> 00:12:59,620
+a very large group,
+
+180
+00:12:59,620 --> 00:13:01,620
+in relation to autism research.
+
+181
+00:13:01,620 --> 00:13:07,620
+The class ratio was very similar to the ratio that we know in the world and in Israel,
+
+182
+00:13:07,620 --> 00:13:10,620
+which is 1 to 4, 431 boys and 116 girls.
+
+183
+00:13:10,620 --> 00:13:18,620
+In the research we took data of children who were tested between 2014 and 2023,
+
+184
+00:13:18,620 --> 00:13:25,620
+who were all tested on the same chain, and we had criteria that we also know
+
+185
+00:13:25,620 --> 00:13:29,620
+what their linguistic abilities are, that they are over 2.5 years old,
+
+186
+00:13:29,620 --> 00:13:33,620
+and that there is information about the diagnosis.
+
+187
+00:13:33,620 --> 00:13:38,620
+What we did is that we took each group of children and divided them into four groups.
+
+188
+00:13:38,620 --> 00:13:46,620
+Two groups of children below the age of 5 and two groups of children above the age of 5
+
+189
+00:13:46,620 --> 00:13:51,620
+and we divided them into a minimum number of speakers so that we can compare between them
+
+190
+00:13:51,620 --> 00:13:53,620
+and we can see the differences.
+
+191
+00:13:53,620 --> 00:13:56,620
+Here you can see the numbers of the children we had.
+
+192
+00:13:56,620 --> 00:14:00,120
+under the age of 5 there is a minimum of 200 children
+
+193
+00:14:00,120 --> 00:14:03,620
+under the age of 5 there are 107 children
+
+194
+00:14:03,620 --> 00:14:08,030
+and the numbers above the age of 5
+
+195
+00:14:08,030 --> 00:14:10,030
+I am already going to the results
+
+196
+00:14:10,030 --> 00:14:14,030
+and I think that the best graph we got
+
+197
+00:14:14,030 --> 00:14:16,030
+is this one
+
+198
+00:14:16,030 --> 00:14:19,030
+first of all to see that there is room for optimism
+
+199
+00:14:19,030 --> 00:14:23,030
+also children who had a minimum speech under the age of 5
+
+200
+00:14:23,030 --> 00:14:27,030
+there is a very good chance that they will start to develop speech later
+
+201
+00:14:27,030 --> 00:14:30,030
+Here we can see the deviation of the deviation.
+
+202
+00:14:30,030 --> 00:14:33,030
+In the right graph we see the children above 5 years of age,
+
+203
+00:14:33,030 --> 00:14:36,030
+the primary color with children with minimal speech,
+
+204
+00:14:36,030 --> 00:14:38,030
+and the blue color are children who speak.
+
+205
+00:14:38,030 --> 00:14:43,030
+We can see the difference of 65% of children with minimal speech
+
+206
+00:14:43,030 --> 00:14:45,030
+from 1 to 5 years of age.
+
+207
+00:14:45,030 --> 00:14:49,030
+And after 5 years of age, this unit drops to 17.5%,
+
+208
+00:14:49,030 --> 00:14:51,030
+which we did a proportion test,
+
+209
+00:14:51,030 --> 00:14:55,030
+we saw that it is really suitable for units that are in other studies.
+
+210
+00:14:55,030 --> 00:15:00,450
+There are other interesting findings.
+
+211
+00:15:00,450 --> 00:15:02,450
+We have studied even socio-demographics.
+
+212
+00:15:02,450 --> 00:15:04,450
+We have studied the relationship between
+
+213
+00:15:04,450 --> 00:15:06,450
+both their age and their age.
+
+214
+00:15:06,450 --> 00:15:08,450
+Wow!
+
+215
+00:15:08,450 --> 00:15:10,450
+The age of the father and the age of the mother.
+
+216
+00:15:10,450 --> 00:15:12,450
+And what we saw
+
+217
+00:15:12,450 --> 00:15:14,450
+is that one of the most significant
+
+218
+00:15:14,450 --> 00:15:16,450
+components
+
+219
+00:15:16,450 --> 00:15:18,450
+is the socio-economic situation.
+
+220
+00:15:18,450 --> 00:15:20,450
+Here in the graph, we see the average
+
+221
+00:15:20,450 --> 00:15:22,450
+of the situation among children who speak
+
+222
+00:15:22,450 --> 00:15:24,450
+in contrast to children with minimal speech.
+
+223
+00:15:24,450 --> 00:15:26,450
+These are very significant signs.
+
+224
+00:15:26,450 --> 00:15:29,450
+and think about such a large group of children
+
+225
+00:15:29,450 --> 00:15:32,450
+that the number is low,
+
+226
+00:15:32,450 --> 00:15:35,450
+we have defined it as a statistical equation
+
+227
+00:15:35,450 --> 00:15:38,450
+that 1 is the lowest and 10 is the highest
+
+228
+00:15:38,450 --> 00:15:40,450
+and we see the very significant differences
+
+229
+00:15:40,450 --> 00:15:42,450
+which is actually an environmental condition
+
+230
+00:15:42,450 --> 00:15:46,450
+that affects whether the child will speak or not
+
+231
+00:15:46,450 --> 00:15:48,450
+after the age of 5 years.
+
+232
+00:15:48,450 --> 00:15:51,450
+That is, the situation that is less or more remains constant.
+
+233
+00:15:51,450 --> 00:15:53,450
+Here, the difference is only between the children
+
+234
+00:15:53,450 --> 00:15:56,450
+who were in the group of children over the age of 5 years.
+
+235
+00:15:56,450 --> 00:16:01,150
+Another factor is the age of the initial stage.
+
+236
+00:16:01,150 --> 00:16:04,150
+I would like to point out that we also examined the performance of first words
+
+237
+00:16:04,150 --> 00:16:07,150
+as well as the initial stage and the beginning of the process.
+
+238
+00:16:07,150 --> 00:16:11,150
+Only the initial stage was significant in terms of the differences
+
+239
+00:16:11,150 --> 00:16:14,150
+if they started to speak at a later age.
+
+240
+00:16:14,150 --> 00:16:17,150
+The data of first words surprised us a bit
+
+241
+00:16:17,150 --> 00:16:20,150
+but because we know that there is a regressive autism phenomenon
+
+242
+00:16:20,150 --> 00:16:24,150
+so there could definitely be a phenomenon of children who started speaking first words
+
+243
+00:16:24,150 --> 00:16:29,150
+and then they actually stopped, and many times the symptoms are more severe,
+
+244
+00:16:29,150 --> 00:16:32,150
+that is, the possibility that there will be children who do not speak,
+
+245
+00:16:32,150 --> 00:16:35,150
+so the possibility that because of this there was no direct connection between the appearance of the first words
+
+246
+00:16:35,150 --> 00:16:38,150
+and whether the child will speak or not.
+
+247
+00:16:38,150 --> 00:16:44,520
+Well, cognitive disorders, which is one of the things that we always check,
+
+248
+00:16:44,520 --> 00:16:49,520
+not only in the media, but psychologists check during the assessment,
+
+249
+00:16:49,520 --> 00:16:54,520
+There is a huge difference between children who speak and those who speak minimally
+
+250
+00:16:54,520 --> 00:16:58,520
+in terms of the cognitive skills, which are the skills on a scale of 0 to 100.
+
+251
+00:16:58,520 --> 00:17:01,520
+We see a difference of almost 30 points.
+
+252
+00:17:01,520 --> 00:17:09,520
+I would like to point out that we are very careful about the subject of cognitive skills
+
+253
+00:17:09,520 --> 00:17:14,520
+because I wanted to check the differences in cognitive skills between children who speak minimally
+
+254
+00:17:14,520 --> 00:17:17,520
+and children who speak from below at the age of 5.
+
+255
+00:17:17,520 --> 00:17:21,520
+and I found out that single children had passed through cognitive tests
+
+256
+00:17:21,520 --> 00:17:25,520
+and then we started to ask questions, are the values of cognitive assessment
+
+257
+00:17:25,520 --> 00:17:29,520
+are they fully suitable for children with minimal speech
+
+258
+00:17:29,520 --> 00:17:33,520
+if it requires verbal abilities, if it requires abilities that they don't have at the same time
+
+259
+00:17:33,520 --> 00:17:37,520
+so it's something that lit up a lot of candles for us and that's how we started to think
+
+260
+00:17:37,520 --> 00:17:41,520
+why so few children actually passed these tests
+
+261
+00:17:41,520 --> 00:17:45,520
+especially in the group of children with minimal speech
+
+262
+00:17:45,520 --> 00:17:55,520
+Tautism, so there is a higher tautism rate in children and minors in a significant way.
+
+263
+00:17:55,520 --> 00:17:59,900
+I will summarize.
+
+264
+00:17:59,900 --> 00:18:06,900
+What we actually saw is that there is a good prognosis to develop language skills from the age of 5 years.
+
+265
+00:18:06,900 --> 00:18:09,900
+Also children who started to speak later.
+
+266
+00:18:09,900 --> 00:18:12,900
+We see that the socioeconomic situation affects a lot.
+
+267
+00:18:12,900 --> 00:18:15,900
+Age of maturity can be an indicator.
+
+268
+00:18:15,900 --> 00:18:20,900
+Cognitive Cyanics are lower and Autism is higher.
+
+269
+00:18:20,900 --> 00:18:24,900
+And what does this tell us? What can we do about it?
+
+270
+00:18:24,900 --> 00:18:28,900
+An advanced intervention is critical.
+
+271
+00:18:28,900 --> 00:18:32,900
+We know that advanced intervention is helpful
+
+272
+00:18:32,900 --> 00:18:35,900
+and we know that if we manage to bring the children
+
+273
+00:18:35,900 --> 00:18:39,900
+who are at higher risk to us earlier,
+
+274
+00:18:39,900 --> 00:18:43,900
+there are better chances that they will develop speech regularly during their life.
+
+275
+00:18:43,900 --> 00:18:50,900
+Yes, it is important that we have minimal speech and try to see how to take alternative communication tools into account
+
+276
+00:18:50,900 --> 00:18:54,900
+and also to identify cognitive and linguistic tools.
+
+277
+00:18:54,900 --> 00:18:59,900
+Even the language tests that exist are not always suitable for children with minimal speech
+
+278
+00:18:59,900 --> 00:19:01,900
+and we need to think about how we fit them,
+
+279
+00:19:01,900 --> 00:19:06,900
+how we can improve the tests that are also suitable for additional communication channels.
+
+280
+00:19:06,900 --> 00:19:12,900
+We know about the significance of advanced integration.
+
+281
+00:19:12,900 --> 00:19:17,900
+There is a lot of research on this, we know that age is an important factor in the socio-economic situation.
+
+282
+00:19:17,900 --> 00:19:21,900
+We know that this will allow a more advanced approach to appropriate services,
+
+283
+00:19:21,900 --> 00:19:26,900
+and it is clear that in Israel there is a very significant group of children who receive the examination.
+
+284
+00:19:26,900 --> 00:19:31,900
+And we see that a more advanced approach to independence,
+
+285
+00:19:31,900 --> 00:19:34,900
+reduces the burden on families, and also at the end of the day on the community,
+
+286
+00:19:34,900 --> 00:19:39,900
+it is the people who are more able to integrate and participate in the community.
+
+287
+00:19:39,900 --> 00:19:48,900
+The word is really for a supportive and alternative communication, which is basically the whole system that replaces speech.
+
+288
+00:19:48,900 --> 00:19:52,900
+We all use speech, we all write, we all use facial expressions and body movements.
+
+289
+00:19:52,900 --> 00:20:03,900
+But really, children, this is the best way to connect them to the gap that exists between their abilities and their needs.
+
+290
+00:20:03,900 --> 00:20:08,900
+There was a very interesting study that was published a few months ago
+
+291
+00:20:08,900 --> 00:20:13,000
+who have been told that the approach of integration that is in harmony with the Tach,
+
+292
+00:20:13,000 --> 00:20:15,000
+or the approach of integration that is not in harmony with the Tach,
+
+293
+00:20:15,000 --> 00:20:20,500
+their effect on speech and language is much more significant,
+
+294
+00:20:20,500 --> 00:20:24,500
+which is equivalent to those who were with the Tach and those who were without the Tach.
+
+295
+00:20:24,500 --> 00:20:28,500
+We know that babies can use the Tach at the age of 10 months
+
+296
+00:20:28,500 --> 00:20:31,500
+through technological communication,
+
+297
+00:20:31,500 --> 00:20:34,700
+we can say at a very early age to integrate with them,
+
+298
+00:20:34,700 --> 00:20:44,100
+and there is a critical importance, which is to give them the world, to give them the ability to express their needs and desires.
+
+299
+00:20:44,100 --> 00:20:52,100
+And I would like to thank John Kennedy, who said that not every child has the right skills and abilities,
+
+300
+00:20:52,100 --> 00:20:58,100
+but he has the right to develop his skills and abilities.
+
+301
+00:20:58,100 --> 00:21:00,100
+Thank you very much.
+

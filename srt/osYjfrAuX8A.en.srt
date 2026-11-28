@@ -1,0 +1,1124 @@
+1
+00:00:00,110 --> 00:00:04,110
+Okay, you don't, please sit down.
+
+2
+00:00:06,750 --> 00:00:08,830
+So, yes, my name is Segifman.
+
+3
+00:00:08,970 --> 00:00:12,110
+I'm from the Hebrew University of Jerusalem,
+
+4
+00:00:12,810 --> 00:00:16,470
+and I'm very interested in autism, neurodevelopmental disorders,
+
+5
+00:00:16,470 --> 00:00:27,810
+mainly from the, starting from the genetics to try and understand the biology of autism.
+
+6
+00:00:28,890 --> 00:00:30,090
+And what I want to do,
+
+7
+00:00:30,110 --> 00:00:39,870
+today as start with a brief introduction to the genetics of autism, some of the major
+
+8
+00:00:39,870 --> 00:00:46,430
+findings. I have also ADHD, so it's very hard for me to concentrate when
+
+9
+00:00:46,430 --> 00:00:53,570
+people are going in all the time. But so I'll have a brief introduction and then I'll
+
+10
+00:00:53,570 --> 00:00:59,810
+talk about some of the major questions that we are working on in the lab.
+
+11
+00:01:00,110 --> 00:01:06,830
+So I'll start with a brief timeline in the genetic discovery of autism.
+
+12
+00:01:07,470 --> 00:01:21,550
+As you all know, before 1943 there were no autism, and it took quite a lot of time to understand that there is a very strong genetic basis based on twin studies.
+
+13
+00:01:23,010 --> 00:01:25,270
+But this is something very vague.
+
+14
+00:01:25,270 --> 00:01:36,530
+but in 2003 there was a major breakthrough where specific genes and specific pathway was linked to autism
+
+15
+00:01:36,530 --> 00:01:49,470
+and I'm talking about the findings that mutations in neuroligens like synaptic genes like shank 3 or other shunks that you all know
+
+16
+00:01:49,470 --> 00:01:55,030
+this was a major as I say major breakthrough and we all thought that autism
+
+17
+00:01:55,030 --> 00:02:02,030
+is a disorder that involved synaptic dysregulation.
+
+18
+00:02:02,030 --> 00:02:07,030
+Other major breakthrough in the field were,
+
+19
+00:02:07,030 --> 00:02:10,030
+with the advancing technology,
+
+20
+00:02:10,030 --> 00:02:13,030
+the screening whole genomes,
+
+21
+00:02:13,030 --> 00:02:15,030
+first copy number variations,
+
+22
+00:02:15,030 --> 00:02:18,030
+then single nucleotide variants.
+
+23
+00:02:18,030 --> 00:02:22,030
+One of the major findings was that
+
+24
+00:02:22,030 --> 00:02:25,030
+in the genetics of autism was the contribution of
+
+25
+00:02:25,030 --> 00:02:29,710
+de novo mutations, which are very important and was surprising,
+
+26
+00:02:29,710 --> 00:02:31,090
+in a sense.
+
+27
+00:02:31,090 --> 00:02:34,750
+And there is an estimates, in 2012,
+
+28
+00:02:34,750 --> 00:02:36,770
+there were estimates that there hundreds of genes that
+
+29
+00:02:36,770 --> 00:02:39,110
+are involved in autism.
+
+30
+00:02:39,110 --> 00:02:44,410
+And only in 2019, we have a large genome-wide association
+
+31
+00:02:44,410 --> 00:02:48,530
+study that detected reliable common variants
+
+32
+00:02:48,530 --> 00:02:50,350
+that are associated with autism.
+
+33
+00:02:50,350 --> 00:02:53,150
+And we also use this to generate what we call
+
+34
+00:02:53,150 --> 00:02:55,010
+polygenic risk, or that
+
+35
+00:02:55,030 --> 00:02:59,530
+quantify the polygenic contribution to autism.
+
+36
+00:02:59,530 --> 00:03:05,450
+And for me, you saw the title about transcription regulation.
+
+37
+00:03:05,450 --> 00:03:09,290
+The change of focusing on transcription regulation
+
+38
+00:03:09,290 --> 00:03:18,410
+was after 2013, where we've studied mutations in autism.
+
+39
+00:03:18,410 --> 00:03:21,390
+And what we found, this is work, Yal Ben David,
+
+40
+00:03:21,390 --> 00:03:25,010
+was at the time a PhD student, was that a large population
+
+41
+00:03:25,030 --> 00:03:44,190
+portion of denovo mutations affect chromatin and transcription regulation, and those genes are active during brain development, and so we've kind of shifted into studying transcription regulation in autism. This was what made the change.
+
+42
+00:03:44,190 --> 00:03:54,790
+So just a brief slide of what I think we currently know about autism from the genetic studies.
+
+43
+00:03:55,030 --> 00:04:05,050
+So, as already mentioned, we know that ASD risk reflects the contribution of both common, polygenic, and rare variants.
+
+44
+00:04:06,370 --> 00:04:10,210
+And they can work even additively.
+
+45
+00:04:11,830 --> 00:04:17,890
+We have roughly 100 high confidence, ASD genes, high confidence.
+
+46
+00:04:18,130 --> 00:04:22,190
+It depends on the statistical threshold that you use.
+
+47
+00:04:22,190 --> 00:04:30,790
+and many of them are enriched with chromat, or actually majority are chromatin and transcription regulators.
+
+48
+00:04:31,030 --> 00:04:33,450
+Of course, there are also the synaptic genes still there.
+
+49
+00:04:34,870 --> 00:04:45,190
+There is, most of the evidence for those 100 or so genes comes largely from deno protein truncating variants.
+
+50
+00:04:45,190 --> 00:04:51,450
+So this is a mutation that really are expected to destroy the protein.
+
+51
+00:04:52,190 --> 00:05:05,570
+We see that females typically require higher genetic burden, both of the polygenic and for the rare variants, to receive the diagnosis.
+
+52
+00:05:05,570 --> 00:05:15,430
+So this goes along with some kind of female protection or lower penitence in females.
+
+53
+00:05:15,430 --> 00:05:26,790
+And then we have the, what I would call it in the Hebrew, the Balagand, the variability in phenotypes.
+
+54
+00:05:26,790 --> 00:05:44,190
+So even if we take the most severe type of mutations, we see many different outcomes with different penitrance and all the genes that we have for autism also associated with other type of nerve developmental disorders.
+
+55
+00:05:44,190 --> 00:05:57,670
+So this is a big challenge in the field, and this includes, for example, differences between autism and developmental delay, and also things that I will talk about, like, effects on brain size.
+
+56
+00:05:59,350 --> 00:06:13,930
+So, and last one is that we can actually use human genetics data to quantify what is the likelihood for the different type of symptoms, phenotypes, and diagnosis.
+
+57
+00:06:14,190 --> 00:06:25,610
+So the major question that I'm really interested in are, first, what are the biological mechanism that underlie the male bias in ASD prevalence?
+
+58
+00:06:26,230 --> 00:06:29,990
+And I'm talking about from a biological point of view.
+
+59
+00:06:31,150 --> 00:06:43,170
+Second is how mutations in those chromatin regulators or transcription regulators disrupt the brain and produce those ASD-related phenotypes.
+
+60
+00:06:43,170 --> 00:06:56,250
+And a third question is why do mutation in some genes are preferentially associated with ASD, while others are more likely to result in developmental delay?
+
+61
+00:06:57,050 --> 00:07:03,290
+And similarly, why some of those genes may result in changes in brain size.
+
+62
+00:07:03,790 --> 00:07:12,710
+So what I want to now to do is briefly describe two type of approaches to study those questions.
+
+63
+00:07:13,170 --> 00:07:22,750
+And we'll start with a gene that we are studying, demonstrating the issues.
+
+64
+00:07:22,750 --> 00:07:27,610
+So in poxie, this is a gene that we've been studying for some time.
+
+65
+00:07:27,610 --> 00:07:33,070
+The mutations in these genes are associated with variety of phenotypes.
+
+66
+00:07:33,070 --> 00:07:35,890
+Some of them are with almost complete penitrance.
+
+67
+00:07:35,890 --> 00:07:42,110
+So almost all the people with disrupting mutations in poxie will have mild to severe
+
+68
+00:07:42,110 --> 00:07:43,150
+developmental delay.
+
+69
+00:07:43,170 --> 00:08:13,150
+almost all will have speech delay. But then there is a list of other phenotypes that some will, some will not have. For this is a, for example, microcephaly, a small brain size, around half will have a diagnosis of autism. But there is also some maybe surprising phenotype like overly friendly behavior. And so sometimes ago we started to work on
+
+70
+00:08:13,170 --> 00:08:16,230
+this gene using a mouse model.
+
+71
+00:08:16,230 --> 00:08:19,570
+This was published in 2022 work of pen title
+
+72
+00:08:19,570 --> 00:08:22,030
+and Ruth Zuliman.
+
+73
+00:08:22,030 --> 00:08:25,030
+And we wanted to understand through POG-Z
+
+74
+00:08:25,030 --> 00:08:28,710
+how chromatin regulators cause the deficits observed
+
+75
+00:08:28,710 --> 00:08:29,230
+in ISD.
+
+76
+00:08:29,230 --> 00:08:33,670
+I'm not going to tell you much about the published work.
+
+77
+00:08:33,670 --> 00:08:40,630
+But just to tell you that we see, this is the mouse,
+
+78
+00:08:40,630 --> 00:08:43,150
+that we see social deficits.
+
+79
+00:08:43,170 --> 00:08:50,730
+and surprisingly this is similar to what was observed in humans we see overly
+
+80
+00:08:50,730 --> 00:08:56,970
+friendly kind of behavior we see increased social engagement we see it both when
+
+81
+00:08:56,970 --> 00:09:02,130
+we look at social approach it we've used I didn't say that a conditional
+
+82
+00:09:02,130 --> 00:09:06,990
+knockout mice so we can have a complete knockout of the of this protein
+
+83
+00:09:06,990 --> 00:09:12,690
+specifically in the nervous system I don't know if you can see here but this is
+
+84
+00:09:12,690 --> 00:09:18,190
+like the this is the wild type heterozygotes and complete knockout and we see
+
+85
+00:09:18,190 --> 00:09:23,410
+increase in the time they spend with the stranger mice relative to the empty
+
+86
+00:09:23,410 --> 00:09:31,770
+chamber some might say that this is a social reward I don't know also if we
+
+87
+00:09:31,770 --> 00:09:37,490
+give them to just walk around freely in the cage and we monitor their
+
+88
+00:09:37,490 --> 00:09:42,670
+behavior we see increase in anogenital sniffing okay this is
+
+89
+00:09:42,690 --> 00:09:46,590
+something that mice do.
+
+90
+00:09:46,590 --> 00:09:52,570
+And we can actually take all this kind of complex behavior
+
+91
+00:09:52,570 --> 00:09:57,510
+and reduce it to just giving mice a swab
+
+92
+00:09:57,510 --> 00:10:03,930
+with social smell and look at the time they smell it.
+
+93
+00:10:03,930 --> 00:10:07,290
+So what we did was what is called the obituation
+
+94
+00:10:07,290 --> 00:10:09,810
+disabituation paradigm.
+
+95
+00:10:09,810 --> 00:10:12,670
+This is with non-social smell when it's
+
+96
+00:10:12,690 --> 00:10:15,270
+new, they smell more than it decreases,
+
+97
+00:10:15,270 --> 00:10:18,610
+and you introduce a new smell, it increases again
+
+98
+00:10:18,610 --> 00:10:20,550
+the time of sniffing.
+
+99
+00:10:20,550 --> 00:10:24,030
+And then we gave them a social smell, first urine,
+
+100
+00:10:24,030 --> 00:10:29,250
+and then a cage swipes.
+
+101
+00:10:29,250 --> 00:10:32,910
+It's just we collect all the smell that you have
+
+102
+00:10:32,910 --> 00:10:35,610
+from a stranger mice.
+
+103
+00:10:35,610 --> 00:10:41,690
+And we saw increase in the time they sniff this swab.
+
+104
+00:10:41,690 --> 00:10:44,670
+swab and this I'm showing you here.
+
+105
+00:10:44,670 --> 00:10:46,670
+This is both males and females together
+
+106
+00:10:46,670 --> 00:10:49,790
+because we didn't see any differences.
+
+107
+00:10:49,790 --> 00:10:57,530
+But then we've moved to look at heterozygot mutations.
+
+108
+00:10:57,530 --> 00:10:59,330
+Oops, something wrong here.
+
+109
+00:10:59,330 --> 00:11:01,630
+I don't know what.
+
+110
+00:11:01,630 --> 00:11:02,430
+Now it's OK.
+
+111
+00:11:02,430 --> 00:11:06,050
+You want me to move it like this?
+
+112
+00:11:06,050 --> 00:11:09,290
+We moved to look at heterozygot mutants.
+
+113
+00:11:09,290 --> 00:11:11,670
+This is now done by no one.
+
+114
+00:11:11,690 --> 00:11:16,430
+PhD student norm, Tifiori, Reut Suleiman Lavi,
+
+115
+00:11:16,430 --> 00:11:18,450
+is already now a postdoc.
+
+116
+00:11:18,450 --> 00:11:23,730
+And here, surprisingly, we see this increase
+
+117
+00:11:23,730 --> 00:11:26,750
+in social engagement only in the males.
+
+118
+00:11:26,750 --> 00:11:31,010
+And actually, so this is from the three chamber paradigm.
+
+119
+00:11:31,010 --> 00:11:34,850
+You can actually see here an increase in social engagement
+
+120
+00:11:34,850 --> 00:11:35,450
+in the males.
+
+121
+00:11:35,450 --> 00:11:39,110
+And actually, in the females, you see reduction.
+
+122
+00:11:39,110 --> 00:11:41,670
+And same when we look.
+
+123
+00:11:41,690 --> 00:11:44,590
+look at anogenital sniffing.
+
+124
+00:11:44,590 --> 00:11:51,530
+And also when we give them to sniff the social swab,
+
+125
+00:11:51,530 --> 00:11:55,990
+again, with non-social behaviors, social smells,
+
+126
+00:11:55,990 --> 00:12:01,310
+there's a decrease in increase, like you should see normally.
+
+127
+00:12:01,310 --> 00:12:06,890
+But with the cage swipes, we see increase in time of sniffing
+
+128
+00:12:06,890 --> 00:12:08,550
+only in the males.
+
+129
+00:12:08,550 --> 00:12:10,950
+So we moved from complete knockout.
+
+130
+00:12:10,950 --> 00:12:18,630
+of this gene, you could say a very strong perturbation.
+
+131
+00:12:18,630 --> 00:12:21,730
+We see in both males and females are the same behavior.
+
+132
+00:12:21,730 --> 00:12:25,170
+We move to a heterozygote, only one copy is missing.
+
+133
+00:12:25,170 --> 00:12:28,890
+We see the effect only in the males.
+
+134
+00:12:28,890 --> 00:12:34,710
+So we decided to work on this model as a model of this male bias
+
+135
+00:12:34,710 --> 00:12:36,670
+of autism.
+
+136
+00:12:36,670 --> 00:12:40,510
+So the first question we ask is what brain regions are involved.
+
+137
+00:12:40,510 --> 00:12:50,890
+and so we used CFOS labeling in the brain after exposing the mice with to social smell.
+
+138
+00:12:51,690 --> 00:12:57,390
+And the most, I'm not going to show you the whole brain, but the most significant part of the brain where we see
+
+139
+00:12:57,390 --> 00:13:03,170
+increase in cells that are labeled was in the amygdala.
+
+140
+00:13:03,810 --> 00:13:06,970
+This is here quantified, probably you cannot see this.
+
+141
+00:13:07,050 --> 00:13:10,350
+I don't know if you can see it, but this is quantified here.
+
+142
+00:13:10,510 --> 00:13:22,150
+You can see the increase in C-FOS-positive cells in the entire amygdala, specifically in male heterozygut mice.
+
+143
+00:13:22,150 --> 00:13:28,570
+So then we wanted to be able to study those cells in a better way.
+
+144
+00:13:28,870 --> 00:13:40,070
+So we've moved to a trap strategy, so you can use trap to permanently label those cells with TIFT.
+
+145
+00:13:40,510 --> 00:13:46,570
+D-D-T tomato. This is the way it looks. I don't know again if you can see, but there is a lot of
+
+146
+00:13:46,570 --> 00:13:54,670
+labeled cells specifically in the heterozygotes in the amygdala and specifically in the BLA.
+
+147
+00:13:54,670 --> 00:14:05,270
+And so we decided to focus on the BLA, the basolateral amygdala. And what we are doing now is both,
+
+148
+00:14:05,270 --> 00:14:10,190
+first of all, electrophysiology in the BLA. This is work
+
+149
+00:14:10,190 --> 00:14:17,750
+that noise doing together with my good friend and collaborator, Yossier-Rome.
+
+150
+00:14:18,610 --> 00:14:23,910
+So she's using a patch clamp to record from both the labeled and the unlabeled
+
+151
+00:14:23,910 --> 00:14:32,430
+principal neurons in the BLA, in the different genotypes, males, females, et cetera.
+
+152
+00:14:32,430 --> 00:14:47,010
+And the first thing that she saw is that she can actually separate the cells, both the labeled and the unlabled neurons, into two types based on their behavior.
+
+153
+00:14:47,010 --> 00:14:52,690
+There are the type 1, what we call are with kind of regular spiking behavior.
+
+154
+00:14:52,930 --> 00:15:01,890
+The type 2 are more, you can see they start with this kind of spike burst at the onset of the depolarization.
+
+155
+00:15:02,430 --> 00:15:07,410
+And they're also with higher firing rate and they are less adapting.
+
+156
+00:15:07,870 --> 00:15:14,830
+And here there are all kind of properties of those neurons, but I don't know if we have time to go over it,
+
+157
+00:15:14,910 --> 00:15:18,730
+but this is summarizing the results.
+
+158
+00:15:19,230 --> 00:15:25,810
+And then we look to see what is the composition of type 1 and type 2 in the different genotypes.
+
+159
+00:15:25,810 --> 00:15:35,450
+And this is our finding, as you can see, we divided here to the cells into those that are unlabeled and labeled.
+
+160
+00:15:36,110 --> 00:15:39,130
+Those are with C-FOS labeling, those without C-FOS labeling.
+
+161
+00:15:40,490 --> 00:15:47,590
+We see just big differences between the wild type and heterozygote mice, both males and females, the same.
+
+162
+00:15:48,990 --> 00:15:53,750
+Decrease in type 2 only in the unlabel neurons.
+
+163
+00:15:53,750 --> 00:15:58,270
+When we look at the label neurons, it looks quite the same.
+
+164
+00:16:00,030 --> 00:16:07,930
+When we compare their electrophysiology between the groups, in type 1, we don't see any differences.
+
+165
+00:16:08,770 --> 00:16:17,170
+And in type 2, in some properties like firing rates, we see increase in both males, heterozygothan wild type.
+
+166
+00:16:17,230 --> 00:16:20,230
+So there is a fact of sex here.
+
+167
+00:16:20,230 --> 00:16:49,170
+And for other properties like tau, the action potential amplitude, and others, we see sex by genotype interaction that is, let's say, similar to what we see in the behavior, this gene by sex interaction, but this is only an association.
+
+168
+00:16:49,170 --> 00:16:59,390
+To try and understand this more, what we're doing now is we're doing single cell or single nuclei transcriptomics from the BLA.
+
+169
+00:16:59,690 --> 00:17:01,990
+We have some initial work.
+
+170
+00:17:02,110 --> 00:17:03,630
+This is Reut is doing.
+
+171
+00:17:04,950 --> 00:17:10,090
+Of course, we see all the different cell type clusters in the BLA.
+
+172
+00:17:10,990 --> 00:17:16,990
+And just to share with you some preliminary data here, but this is ongoing.
+
+173
+00:17:16,990 --> 00:17:27,130
+So when we look at the composition of different here, you have a list of different type of cell types in the BLA.
+
+174
+00:17:27,550 --> 00:17:30,230
+First of all, we see differences between males and females.
+
+175
+00:17:30,910 --> 00:17:34,350
+Okay, so the females and males are here in different colors.
+
+176
+00:17:34,910 --> 00:17:35,630
+Blue is males.
+
+177
+00:17:36,150 --> 00:17:37,790
+This kind of orange is for females.
+
+178
+00:17:38,250 --> 00:17:39,890
+So we have a lot of differences.
+
+179
+00:17:40,430 --> 00:17:46,350
+But it looks like in the mutants, the differences become kind of more extreme.
+
+180
+00:17:46,990 --> 00:17:52,230
+But this is, as I said, an ongoing project.
+
+181
+00:17:53,590 --> 00:18:05,670
+Now I want to move to a series of the other two questions and give you a glimpse of another unpublished work.
+
+182
+00:18:05,670 --> 00:18:16,970
+So the questions were how chromatin regulators affect the brain and may produce specific phenotypes or autism in more.
+
+183
+00:18:16,990 --> 00:18:22,750
+general and why we have some genes that
+
+184
+00:18:22,750 --> 00:18:25,630
+are preferentially associated with autism
+
+185
+00:18:25,630 --> 00:18:30,230
+or with brain size phenotypes.
+
+186
+00:18:30,230 --> 00:18:36,010
+So this is work done by a PhD student, Elad DeVir.
+
+187
+00:18:36,010 --> 00:18:38,950
+This is all done in collaboration with the Rahn Mechroel
+
+188
+00:18:38,950 --> 00:18:40,610
+in our institute.
+
+189
+00:18:40,610 --> 00:18:45,490
+And what Al-Ad is doing is looking at many genes
+
+190
+00:18:45,490 --> 00:18:54,130
+together using pertubcic, so it's pertubing 39 autism genes.
+
+191
+00:18:54,130 --> 00:18:57,730
+We selected them both of that by the fact
+
+192
+00:18:57,730 --> 00:18:59,590
+that all of them are high-confidence genes,
+
+193
+00:18:59,590 --> 00:19:02,230
+and there are all the high-confidence genes
+
+194
+00:19:02,230 --> 00:19:04,610
+that are involved in transcription regulation
+
+195
+00:19:04,610 --> 00:19:09,610
+that we identified in a specific, in one of the studies
+
+196
+00:19:09,610 --> 00:19:11,510
+that will publish recently.
+
+197
+00:19:11,510 --> 00:19:15,470
+The methodology is that we are using human
+
+198
+00:19:15,490 --> 00:19:26,250
+embryonic stem cells, transfect them with guide RNAs that perturb one of those 39 ASD genes.
+
+199
+00:19:26,250 --> 00:19:30,610
+We have also non-targeting control guide RNAs.
+
+200
+00:19:30,610 --> 00:19:37,530
+Then we take those cells, we put them through a differentiation protocol into cortical neurons.
+
+201
+00:19:37,530 --> 00:19:44,890
+But we look at very early stages of this differentiation after seven days and after 21 days.
+
+202
+00:19:44,890 --> 00:19:49,210
+And then we sequence them in a single cell way.
+
+203
+00:19:49,210 --> 00:19:52,750
+And so for each cell, we know the gene expression of the cell,
+
+204
+00:19:52,750 --> 00:19:55,210
+but we also have the guide RNA, so we know what
+
+205
+00:19:55,210 --> 00:19:59,170
+is pertruped in those cells.
+
+206
+00:19:59,170 --> 00:20:04,070
+And we get, of course, many different cells.
+
+207
+00:20:04,070 --> 00:20:07,810
+Majority are our neural stem cells.
+
+208
+00:20:07,810 --> 00:20:11,170
+But some of them are more mature.
+
+209
+00:20:11,170 --> 00:20:14,450
+For example, we have what we say here, VLMC,
+
+210
+00:20:14,450 --> 00:20:18,390
+These are vascular and elyptomeningeal cells.
+
+211
+00:20:19,690 --> 00:20:22,290
+There are oligodendrocyte-like cells.
+
+212
+00:20:22,430 --> 00:20:23,650
+There are some neurons here.
+
+213
+00:20:24,730 --> 00:20:28,690
+But mostly there are neurostem cells in different stages.
+
+214
+00:20:29,430 --> 00:20:30,090
+Five minutes.
+
+215
+00:20:30,310 --> 00:20:30,450
+Okay.
+
+216
+00:20:31,810 --> 00:20:34,990
+And the more mature neurons are on day 21.
+
+217
+00:20:35,410 --> 00:20:39,590
+The less mature ones are identified in day seven.
+
+218
+00:20:39,750 --> 00:20:40,610
+These are all together.
+
+219
+00:20:40,610 --> 00:20:44,430
+So, and we could reconstruct their
+
+220
+00:20:44,450 --> 00:20:50,390
+lineage, but I have only five minutes, so I'm going to move on and tell you that, of course,
+
+221
+00:20:50,430 --> 00:20:57,150
+the question was what the perturbation of those autism genes due to the cell composition,
+
+222
+00:20:57,930 --> 00:21:06,710
+and what we see is that we see promotion of differentiation, especially to neurons, and reduction in
+
+223
+00:21:06,710 --> 00:21:13,690
+those VLMCs. I'm not going to get into exactly the method we're using here. This is a type of
+
+224
+00:21:13,690 --> 00:21:22,690
+sampling, randomization, which shows decrease in VLMCs, and increase in neurons.
+
+225
+00:21:22,690 --> 00:21:28,690
+And this I must say, this is across all those 39 genes, okay?
+
+226
+00:21:28,690 --> 00:21:34,690
+But and maybe I'll skip the fact that we did some validation for that.
+
+227
+00:21:34,690 --> 00:21:42,690
+But of course for each one of those genes, sometimes we see specific effects.
+
+228
+00:21:42,690 --> 00:21:53,690
+So here I'm showing you changes in cell composition of specific genes that were significant.
+
+229
+00:21:53,690 --> 00:21:59,690
+Maybe somebody here in the audience will like to see that in ADNP, for example, we see
+
+230
+00:21:59,690 --> 00:22:03,690
+increase in oligodendrocyte cells.
+
+231
+00:22:03,690 --> 00:22:12,670
+For some of the genes we see in like the general theme of increased neurons, decrease VLMCs, but
+
+232
+00:22:12,690 --> 00:22:19,050
+some show specific changes in cell composition and we can take now all the cells
+
+233
+00:22:19,050 --> 00:22:25,710
+and cluster them based on this cell composition changes the specific for a gene
+
+234
+00:22:25,710 --> 00:22:30,510
+and so this is the clustering again I'm not going to get go into the details
+
+235
+00:22:30,510 --> 00:22:38,130
+of how we do it but it's mainly influenced by the by the rare cells like
+
+236
+00:22:38,130 --> 00:22:42,670
+neurons and oligodendro sites and what is very interesting to me
+
+237
+00:22:42,690 --> 00:22:48,090
+was that this is associated with brain phenotypes.
+
+238
+00:22:48,090 --> 00:22:53,170
+So you can see, for example, in this cluster number two,
+
+239
+00:22:53,170 --> 00:22:56,190
+most of the genes are not known to be associated
+
+240
+00:22:56,190 --> 00:22:59,710
+with brain phenotypes.
+
+241
+00:22:59,710 --> 00:23:02,970
+And one in four, where we have increased
+
+242
+00:23:02,970 --> 00:23:08,090
+in oligodendro sites like cells, we see more genes
+
+243
+00:23:08,090 --> 00:23:10,870
+that are associated with microcephaly.
+
+244
+00:23:10,870 --> 00:23:14,110
+And this cluster where we see only increase in neurons,
+
+245
+00:23:14,110 --> 00:23:16,130
+no effect on the ligodendrocyte.
+
+246
+00:23:16,130 --> 00:23:19,810
+We see more genes that are affected,
+
+247
+00:23:19,810 --> 00:23:25,370
+that are associated with macrocephaly, in large brain size.
+
+248
+00:23:25,370 --> 00:23:29,750
+We also used a linear discriminant analysis.
+
+249
+00:23:29,750 --> 00:23:31,030
+It's called LDA.
+
+250
+00:23:31,030 --> 00:23:35,590
+It's similar to PCA in a sense that we reduce dimension,
+
+251
+00:23:35,590 --> 00:23:40,850
+but we try to actually increase the variance between groups.
+
+252
+00:23:40,870 --> 00:23:49,510
+We used it to try and identify factors that will distinguish between genes that are predominantly cause autism,
+
+253
+00:23:49,850 --> 00:23:53,930
+those that are predominantly cause developmental delay.
+
+254
+00:23:53,930 --> 00:23:58,810
+This is the analysis that I did, and we have different factors.
+
+255
+00:23:59,050 --> 00:24:10,850
+For example, frequency of VMCs is a factor that can be used to predict whether a gene will be more likely causing autism.
+
+256
+00:24:10,870 --> 00:24:17,570
+than developmental delay. Another thing that we see is that when the gene is
+
+257
+00:24:17,570 --> 00:24:23,050
+expressed, whether it's expressed after highly expressed after seven days or after 21
+
+258
+00:24:23,050 --> 00:24:32,890
+days, is also very predicted of predicting the differences between developmental delay
+
+259
+00:24:32,890 --> 00:24:39,370
+and autism in a way that if you're expressed more early, you're more likely to cause
+
+260
+00:24:39,370 --> 00:24:46,150
+developmental delay if you're expressed more late in the differentiation to neurons, you're more
+
+261
+00:24:46,150 --> 00:24:58,330
+likely to be predominantly an autism genes. This is also validated by a different
+
+262
+00:24:58,330 --> 00:25:04,930
+data set and I will skip this also because of the time. So my take-home message here is
+
+263
+00:25:04,930 --> 00:25:09,070
+that as you all know, genetics of autism is very complex.
+
+264
+00:25:09,370 --> 00:25:17,430
+Even if we have loss of function variants, it leads only to probabilistic outcome.
+
+265
+00:25:17,630 --> 00:25:18,670
+So we have outcomes.
+
+266
+00:25:18,790 --> 00:25:30,050
+We can give different probability for each one of them, autism, some kind of probability to some other symptoms, some other probabilities, so in different penetrants.
+
+267
+00:25:30,770 --> 00:25:39,350
+But if we start understanding the biology, maybe we could more likely anticipate the symptoms and the brain development.
+
+268
+00:25:39,370 --> 00:25:41,570
+developmental trajectories.
+
+269
+00:25:41,570 --> 00:25:45,150
+Just want to, so I mentioned the people doing the work.
+
+270
+00:25:45,150 --> 00:25:49,550
+I want to thank again all the people in my lab.
+
+271
+00:25:49,550 --> 00:25:51,730
+Also our collaborators, which I mentioned,
+
+272
+00:25:51,730 --> 00:25:55,150
+they're on Meshore and Yossi at Rome.
+
+273
+00:25:55,150 --> 00:26:06,930
+And all our funding agencies, thank you.
+
+274
+00:26:06,930 --> 00:26:20,890
+But not something very hard, yeah.
+
+275
+00:26:20,890 --> 00:26:25,150
+So again, in the amygdala, in the males, in the males,
+
+276
+00:26:25,150 --> 00:26:29,350
+what we see are changes, first of all, we see more
+
+277
+00:26:29,370 --> 00:26:37,690
+cells that are labeled, which goes along with the increased sniffing time and with
+
+278
+00:26:37,690 --> 00:26:40,050
+the increase in males in social engagement.
+
+279
+00:26:40,950 --> 00:26:48,270
+We also see, I didn't go into all the details, I wanted to go kind of give more
+
+280
+00:26:48,270 --> 00:26:58,290
+overview, but we do see the kind of decrease in inhibitory neurons and more excitations.
+
+281
+00:26:58,290 --> 00:27:01,350
+So, but this is still ongoing.
+
