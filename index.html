@@ -11,12 +11,15 @@ body{margin:0;font:15px system-ui,sans-serif;display:flex;height:100vh;color:#22
 #main{flex:1;display:flex;flex-direction:column;padding:12px;box-sizing:border-box;min-width:0}
 #pw{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;background:#000}
 #pw iframe,#player{position:absolute;inset:0;width:100%;height:100%}
+#cap2{display:none;position:absolute;left:50%;transform:translateX(-50%);bottom:64px;max-width:90%;padding:6px 14px;background:rgba(0,0,0,.75);color:#fff;font-size:28px;line-height:1.3;text-align:center;border-radius:6px;pointer-events:none;z-index:5}
+#pw:fullscreen{max-width:none;aspect-ratio:auto}#pw:fullscreen #cap2.has{display:block}
+#fs{margin-top:8px;padding:6px 12px;font:inherit;cursor:pointer}
 #cap{max-width:960px;min-height:3.2em;margin-top:8px;padding:10px 14px;background:#111;color:#fff;font-size:18px;text-align:center;border-radius:6px}
 #note{max-width:960px;margin-top:10px;color:#666;font-size:13px}
 @media(max-width:800px){body{flex-direction:column-reverse;height:auto}#list{width:auto;height:40vh;border:0}}
 </style></head><body>
 <div id="list"><h1>Captions (English) · <span id="n"></span> videos</h1></div>
-<div id="main"><div id="pw"><div id="player"></div></div><div id="cap">Pick a video from the list.</div>
+<div id="main"><div id="pw"><div id="player"></div><div id="cap2"></div></div><button id="fs">⛶ Fullscreen (with captions)</button><div id="cap">Pick a video from the list.</div>
 <div id="note">Unofficial machine-generated English captions (Whisper). Hebrew videos are machine-translated, so errors are possible. Videos are played from the original YouTube channel; nothing is re-uploaded.</div></div>
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
@@ -30,8 +33,10 @@ async function load(id){cur=id;
  history.replaceState(0,'','#'+id);
  cues=parse(await (await fetch('srt/'+id+'.en.srt')).text());$('#cap').textContent='';
  if(!ready)return;
- if(yt&&yt.loadVideoById)yt.loadVideoById(id);else yt=new YT.Player('player',{videoId:id,playerVars:{cc_load_policy:0,rel:0},events:{onReady:e=>e.target.playVideo()}});}
-setInterval(()=>{if(!yt||!yt.getCurrentTime||!cues.length)return;const t=yt.getCurrentTime();const c=cues.find(c=>t>=c.a&&t<c.e);$('#cap').textContent=c?c.t:''},200);
+ if(yt&&yt.loadVideoById)yt.loadVideoById(id);else yt=new YT.Player('player',{videoId:id,playerVars:{cc_load_policy:0,fs:0,rel:0},events:{onReady:e=>e.target.playVideo()}});}
+$('#fs').onclick=()=>{const e=$('#pw');document.fullscreenElement?document.exitFullscreen():e.requestFullscreen()};
+document.addEventListener('keydown',e=>{if(e.key==='f'&&!e.ctrlKey&&!e.metaKey)$('#fs').click()});
+setInterval(()=>{if(!yt||!yt.getCurrentTime||!cues.length)return;const t=yt.getCurrentTime();const c=cues.find(c=>t>=c.a&&t<c.e);const x=c?c.t:'';$('#cap').textContent=x;$('#cap2').textContent=x;$('#cap2').classList.toggle('has',!!x)},200);
 fetch('videos.json').then(r=>r.json()).then(v=>{vids=v;$('#n').textContent=v.length;
  const L=$('#list');v.forEach(x=>{const d=document.createElement('div');d.className='item';d.dataset.id=x.id;
  d.innerHTML=`<small>${x.date.slice(0,4)}-${x.date.slice(4,6)} · ${x.min} min</small><br>`;d.append(x.title);d.onclick=()=>load(x.id);L.append(d)});
