@@ -1,18 +1,18 @@
 1
 00:00:06,510 --> 00:00:17,510
-I would like to invite our next speaker, who I hope I am saying her name correctly, Dr. Ornella Dacauar-Cauar.
+I would like to invite our next speaker, whose name I hope I am saying correctly, Dr. Ornella Dakwar-Kawar.
 
 2
 00:00:17,510 --> 00:00:25,510
-Soon she will say her name. But Ornella is also a media expert, and I am really proud of the representation of media experts today.
+She will say it in a moment. Ornella is also a speech-language clinician, and I am really proud of the representation of speech clinicians today.
 
 3
 00:00:25,510 --> 00:00:33,510
-I am also a media expert, and she is a post-doctorate in brain research at the University of Siena Toscana in Italy,
+I am a clinician too. She is a post-doctoral researcher in brain research at the University of Siena, Tuscany, in Italy,
 
 4
 00:00:33,510 --> 00:00:38,510
-and today she will share with us her research findings from her doctorate at the Hebrew University.
+and today she will share with us the research findings from her doctorate at the Hebrew University.
 
 5
 00:00:39,510 --> 00:00:41,510
@@ -20,15 +20,15 @@ Well, thank you for the introduction.
 
 6
 00:00:41,510 --> 00:00:45,510
-Today I will share with you insights from the last decade
+Today I will actually share with you insights from the last decade
 
 7
 00:00:45,510 --> 00:00:49,510
-that we studied during my doctorate at the Hebrew University,
+that we learned during my doctorate at the Hebrew University,
 
 8
 00:00:49,510 --> 00:00:51,510
-in the School of Treatment and Care.
+at the School of Occupational Therapy.
 
 9
 00:00:51,510 --> 00:00:57,510
@@ -36,11 +36,11 @@ Today I will present to you three studies that were carried out in cooperation w
 
 10
 00:00:57,510 --> 00:01:01,510
-with a company called Innospher, and little by little you will see how the product was born.
+with a company called Innosphere, and little by little you will see how a product is born.
 
 11
 00:01:01,510 --> 00:01:03,510
-was born. There is a new product today.
+There is a new product today.
 
 12
 00:01:03,510 --> 00:01:05,510
@@ -52,11 +52,11 @@ with my mentors,
 
 14
 00:01:07,510 --> 00:01:09,510
-Prof. Mohar Nahum,
+Prof. Mor Nahum,
 
 15
 00:01:09,510 --> 00:01:11,510
-Prof. Itay Berger,
+Prof. Itai Berger,
 
 16
 00:01:11,510 --> 00:01:13,510
@@ -64,11 +64,11 @@ and all the research was carried out in cooperation
 
 17
 00:01:13,510 --> 00:01:15,510
-with Prof. Roy Cohen-Kaddosh
+with Prof. Roi Cohen Kadosh
 
 18
 00:01:15,510 --> 00:01:17,510
-from the University of Britain.
+from Surrey, in the UK.
 
 19
 00:01:17,510 --> 00:01:19,510
@@ -84,23 +84,23 @@ in the last decade
 
 22
 00:01:23,510 --> 00:01:25,510
-on the subject of
+on a topic that examined
 
 23
 00:01:25,510 --> 00:01:27,510
-the influence of non-verbal
+the effect of non-invasive
 
 24
 00:01:27,510 --> 00:01:29,510
-brain radiation
+brain stimulation
 
 25
 00:01:29,510 --> 00:01:32,510
-on behavioral disorders, and also on cognitive and sensory disorders
+on executive functions, and also on attention symptoms
 
 26
 00:01:32,510 --> 00:01:35,510
-in children with cognitive and sensory disorders,
+in children with ADHD,
 
 27
 00:01:35,510 --> 00:01:38,510
@@ -108,11 +108,11 @@ what we call non-invasive electrical brain stimulation.
 
 28
 00:01:38,510 --> 00:01:44,510
-So, for those of us who suffer from cognitive and sensory disorders,
+So, for those of us who struggle a bit with short attention spans,
 
 29
 00:01:44,510 --> 00:01:47,510
-and today I think that in our present age, 20-26,
+and today I think that in our present age, 2026,
 
 30
 00:01:47,510 --> 00:01:50,510
@@ -136,7 +136,7 @@ for most of them, the most prominent clinical symptoms are
 
 35
 00:02:02,510 --> 00:02:07,510
-symptoms that show very, very low levels of ADHD.
+symptoms that show very, very short attention spans.
 
 36
 00:02:07,510 --> 00:02:10,510
@@ -144,15 +144,15 @@ In the behavioral aspect, we usually see
 
 37
 00:02:10,510 --> 00:02:14,510
-some difficulties in the behavioral functions,
+some difficulties in executive functions,
 
 38
 00:02:14,510 --> 00:02:17,510
-that is, difficulty in managing or responding to non-verbal reactions,
+that is, difficulty managing or inhibiting unwanted responses,
 
 39
 00:02:17,510 --> 00:02:20,510
-a relatively low level of memory,
+relatively limited working memory,
 
 40
 00:02:20,510 --> 00:02:24,510
@@ -160,35 +160,35 @@ and what is called processing speed, which is also relatively low.
 
 41
 00:02:24,510 --> 00:02:33,510
-So let's ask the second question. We know so well about all the clinical elements and behavioral elements, but what happens in the case of neurone?
+So the question arises. We know so well all the clinical elements and the behavioral elements, but what happens at the neuronal level?
 
 42
 00:02:33,510 --> 00:02:42,510
-What do we understand? It's one. And two, do we really have a biomarker in recent years, a neural marker, that we can say,
+What do we understand? That's one. And two, do we really have, in recent years, some biomarker, some neural marker, that we can
 
 43
 00:02:42,510 --> 00:02:51,510
-okay, put a finger on it and say, we can target it. So in the case of neurone in recent years, literature has begun to focus on the fact that,
+put a finger on and say, we can target it? So at the neuronal level, in recent years, the literature has begun to report that
 
 44
 00:02:51,510 --> 00:02:55,510
-In general, it has nothing to do with or without the identification of ADHD.
+in general, regardless of whether or not there is a diagnosis of ADHD,
 
 45
 00:02:55,510 --> 00:02:58,510
-When we are in a state of delusion,
+when we are in a state of rest,
 
 46
 00:02:58,510 --> 00:03:00,510
-delusions, delusions, thoughts,
+wondering, staring, thinking,
 
 47
 00:03:00,510 --> 00:03:02,510
-delusions of any kind,
+some kind of daydreaming,
 
 48
 00:03:02,510 --> 00:03:04,510
-we may think at the moment or not,
+maybe listening to me right now or not,
 
 49
 00:03:04,510 --> 00:03:06,510
@@ -196,7 +196,7 @@ we in general activate what is called
 
 50
 00:03:06,510 --> 00:03:08,510
-a default mode network,
+the Default Mode Network,
 
 51
 00:03:08,510 --> 00:03:09,510
@@ -204,27 +204,27 @@ the network in the red color.
 
 52
 00:03:09,510 --> 00:03:11,510
-I don't know how to describe it,
+I can't point at it,
 
 53
 00:03:11,510 --> 00:03:13,510
-so I would like you to pay attention to it.
+so I'd be glad if you would follow along.
 
 54
 00:03:13,510 --> 00:03:15,510
-And if suddenly someone happens to us,
+And if suddenly someone calls us,
 
 55
 00:03:15,510 --> 00:03:17,510
-someone happens on our behalf,
+someone calls our name,
 
 56
 00:03:17,510 --> 00:03:19,510
-or that we are forced or pass into a state
+or we have to, or move into a state
 
 57
 00:03:19,510 --> 00:03:23,110
-where we are involved in any kind of transaction that requires cash,
+where we are engaged in some task that requires attention,
 
 58
 00:03:23,190 --> 00:03:24,870
@@ -236,7 +236,7 @@ where we operate a different neural network,
 
 60
 00:03:27,510 --> 00:03:29,110
-the network in the yellow color,
+the network in the orange color,
 
 61
 00:03:29,190 --> 00:03:32,110
@@ -252,11 +252,11 @@ when we actually want to go from a situation of transfer
 
 64
 00:03:40,190 --> 00:03:41,990
-to a situation that requires cash,
+when we are asked to move from a state of rest
 
 65
 00:03:42,070 --> 00:03:45,190
-we automatically move from activations or from the operation
+to a state that requires attention,
 
 66
 00:03:45,270 --> 00:03:48,710
@@ -264,11 +264,11 @@ of the default mode network to the second network, to FPN,
 
 67
 00:03:48,710 --> 00:03:51,750
-And yes, it starts to appear, or appear a little bit,
+And there is indeed quite a bit of evidence accumulating
 
 68
 00:03:51,830 --> 00:03:54,950
-that children or people with disabilities
+that children or people with ADHD
 
 69
 00:03:55,030 --> 00:03:57,510
@@ -276,11 +276,11 @@ find it difficult to make these transitions.
 
 70
 00:03:57,590 --> 00:04:00,790
-Some of them might make such a transition in an easy way,
+Some of them might make such a transition slowly,
 
 71
 00:04:00,870 --> 00:04:04,350
-and that's why we see that child listening to a delay call
+and so we see that child responding with some delay
 
 72
 00:04:04,430 --> 00:04:06,870
@@ -296,15 +296,15 @@ they will listen to us, but automatically
 
 75
 00:04:12,590 --> 00:04:14,790
-and in a very, very fast way,
+and very, very quickly,
 
 76
 00:04:14,870 --> 00:04:17,990
-they will return it to the default mode.
+they will go back to activating the default mode network.
 
 77
 00:04:17,990 --> 00:04:22,270
-So this phenomenon, and this ping-pong between the two,
+So this activation, and this ping-pong between the two networks,
 
 78
 00:04:22,350 --> 00:04:24,630
@@ -312,15 +312,15 @@ this is the general form at the macro level.
 
 79
 00:04:24,710 --> 00:04:28,830
-And we ask the question, okay, how can we check, how can we evaluate,
+And we ask the question, okay, how can we test it, how can we isolate it,
 
 80
 00:04:28,910 --> 00:04:32,710
-and if for a moment we are dealing with all the pharmacological solutions on the side,
+and if for a moment we put all the pharmacological solutions aside,
 
 81
 00:04:32,790 --> 00:04:37,590
-good and bad, can we think of innovative treatment approaches
+for better or worse, can we think of innovative treatment approaches
 
 82
 00:04:37,670 --> 00:04:40,430
@@ -328,11 +328,11 @@ that can target these goals?
 
 83
 00:04:40,950 --> 00:04:47,230
-In general, the neuronal symptoms that did attract the attention of many brain researchers
+In general, the neuronal markers that did attract the attention of many brain researchers
 
 84
 00:04:47,230 --> 00:04:50,510
-there were so-called periods. What does that mean?
+were so-called periodic markers. What does that mean?
 
 85
 00:04:50,590 --> 00:04:53,830
@@ -340,7 +340,7 @@ It's a periodic brain activity, it repeats itself.
 
 86
 00:04:53,910 --> 00:04:57,870
-And we know for so many years, it's a basic knowledge,
+And we have known for so many years, it is well-established knowledge,
 
 87
 00:04:57,950 --> 00:05:01,670
@@ -348,15 +348,15 @@ that when we're in a resting state,
 
 88
 00:05:01,750 --> 00:05:04,630
-when we're in a state of drowsiness and so on,
+when we're at rest, daydreaming and so on,
 
 89
 00:05:04,710 --> 00:05:07,870
-we usually have what we call high FETA,
+we usually have what we call high theta,
 
 90
 00:05:07,950 --> 00:05:10,270
-that is, neuronal activity in the name of FETA,
+that is, neuronal activity called theta,
 
 91
 00:05:10,350 --> 00:05:14,990
@@ -376,11 +376,11 @@ Any researcher who asked this question will come to this conclusion.
 
 95
 00:05:23,070 --> 00:05:26,510
-People or children with low levels of money and concentration
+People or children with short attention spans
 
 96
 00:05:26,590 --> 00:05:28,390
-will show a high score.
+will show high theta.
 
 97
 00:05:28,470 --> 00:05:30,270
@@ -392,7 +392,7 @@ And then we ask the question,
 
 99
 00:05:31,630 --> 00:05:34,030
-well, when we are in a state of extra awareness,
+well, when we are in a state of heightened arousal,
 
 100
 00:05:34,110 --> 00:05:35,110
@@ -400,11 +400,11 @@ when we are focused,
 
 101
 00:05:35,190 --> 00:05:38,430
-when we are actively participating in any subject in the class,
+when we are actively participating in some task, in class,
 
 102
 00:05:38,510 --> 00:05:41,150
-no matter where, or when we are in the middle of an interview,
+no matter where, or when we are in the middle of speaking,
 
 103
 00:05:41,150 --> 00:05:45,750
@@ -436,11 +436,11 @@ There are researchers who have found high beta in children
 
 110
 00:06:06,630 --> 00:06:09,190
-with a lack of money and concentration in the control group,
+with ADHD compared to the control,
 
 111
 00:06:09,270 --> 00:06:10,750
-in the control group,
+compared to the control group,
 
 112
 00:06:10,750 --> 00:06:13,830
@@ -468,7 +468,7 @@ there began to be...
 
 118
 00:06:26,510 --> 00:06:31,390
-actually, there began to be rumors about a voice measure that is not periodic,
+evidence began to accumulate around some measure that is not periodic,
 
 119
 00:06:31,470 --> 00:06:33,910
@@ -480,7 +480,7 @@ And this measure, until really four or five years ago,
 
 121
 00:06:36,110 --> 00:06:38,550
-we thought it was a kind of rage, we did not accept it,
+we thought it was a kind of noise, we did not analyze it,
 
 122
 00:06:38,630 --> 00:06:40,590
@@ -492,7 +492,7 @@ What we did start to understand, of course, from research in other clinical popu
 
 124
 00:06:45,030 --> 00:06:52,350
-is that this is actually a science that can teach us about the relationship between
+is that this is actually a measure that can show some sensitivity, and can teach us about the ratio between
 
 125
 00:06:52,430 --> 00:06:57,350
@@ -504,15 +504,15 @@ And from here, we were among the first groups of researchers who tried to test
 
 127
 00:07:01,910 --> 00:07:05,190
-the aperiodic measurements in children with autism.
+the aperiodic measures in children with ADHD,
 
 128
 00:07:05,270 --> 00:07:08,590
-And in order to answer the question, okay, there is a situation that this is the marker,
+in order to ask: okay, maybe this is the marker,
 
 129
 00:07:08,590 --> 00:07:12,950
-There is a situation where if we try to influence it,
+maybe if we aim at it and try to influence it,
 
 130
 00:07:13,030 --> 00:07:15,990
@@ -524,11 +524,11 @@ and these are the things that can explain the clinical changes.
 
 132
 00:07:19,750 --> 00:07:21,550
-So, in the first study,
+So, as part of the first study,
 
 133
 00:07:21,630 --> 00:07:27,430
-we identified 33 children with a disability in the ages of 6 to 12,
+we recruited 33 children with ADHD aged 6 to 12,
 
 134
 00:07:27,790 --> 00:07:29,750
@@ -540,31 +540,31 @@ of course, a classic clinical profile,
 
 136
 00:07:31,710 --> 00:07:33,150
-with a reduced disability,
+with short attention spans,
 
 137
 00:07:33,230 --> 00:07:36,150
-with a high level of disability, and with a beta-neuronal disorder,
+with difficulties in executive functions, and in the neuronal aspect,
 
 138
 00:07:36,150 --> 00:07:40,150
-we saw that the periodic figures were in this direction,
+we saw that the periodic measures were in this direction,
 
 139
 00:07:40,150 --> 00:07:44,150
-in the direction of high-feta, but also high-beta.
+in the direction of high theta, but also high beta.
 
 140
 00:07:44,150 --> 00:07:47,150
-And in terms of the periodic figures,
+And in terms of the aperiodic measures,
 
 141
 00:07:47,150 --> 00:07:49,150
-we see that for children with ADHD,
+we saw that children with ADHD
 
 142
 00:07:49,150 --> 00:07:53,150
-they have a high periodic figure compared to the jury.
+have a high aperiodic measure compared to the control group.
 
 143
 00:07:53,150 --> 00:07:57,150
@@ -584,7 +584,7 @@ the entire sample together, all the children,
 
 147
 00:08:04,150 --> 00:08:08,310
-we saw that children who presented a high periodic scale,
+we saw that children who presented a high aperiodic measure,
 
 148
 00:08:08,390 --> 00:08:11,990
@@ -592,11 +592,11 @@ they were actually, it was in some kind of correlation
 
 149
 00:08:12,070 --> 00:08:13,950
-with processing speed relative to ET,
+with relatively slow processing speed,
 
 150
 00:08:14,030 --> 00:08:17,750
-that is, they were ET in subjects that require response.
+that is, they were slow in tasks that require response inhibition.
 
 151
 00:08:17,830 --> 00:08:18,830
@@ -612,7 +612,7 @@ okay, who tried to do something with all these scales,
 
 154
 00:08:24,390 --> 00:08:27,110
-and we saw that in the non-invasive world,
+and we saw that in the world of non-invasive
 
 155
 00:08:27,190 --> 00:08:28,590
@@ -620,7 +620,7 @@ electrical brain stimulation,
 
 156
 00:08:28,670 --> 00:08:31,750
-what is called non-verbal electrical brain radiation,
+what is called non-invasive electrical brain stimulation,
 
 157
 00:08:31,750 --> 00:08:42,250
@@ -640,11 +640,11 @@ Literature or meta-analysis have shown that the effect is largely around a minor
 
 161
 00:09:00,750 --> 00:09:05,350
-and did not really succeed in promoting or improving executive roles for their children.
+and did not really succeed in promoting or improving executive functions in those children.
 
 162
 00:09:05,350 --> 00:09:12,950
-And the truth is that we, as a group of researchers, were the first to try to determine the impact of radiation or a random electric current, okay?
+And the truth is that we, as a group of researchers, were the first to examine the effect of stimulation with a random electric current, okay?
 
 163
 00:09:12,950 --> 00:09:19,150
@@ -652,7 +652,7 @@ And the first thing we did in our experiment was to make the comparison really h
 
 164
 00:09:19,150 --> 00:09:25,550
-We tried to determine and check whether radiation from a type of direct electric current, okay,
+We tried to examine whether stimulation with a direct electric current, okay,
 
 165
 00:09:25,550 --> 00:09:30,150
@@ -672,7 +672,7 @@ which developed a device that includes two electrodes.
 
 169
 00:09:39,150 --> 00:09:43,150
-With the electrodes, we target certain mental areas.
+with two electrodes.
 
 170
 00:09:43,150 --> 00:09:47,150
@@ -680,7 +680,7 @@ And the child, when he receives the electric shock,
 
 171
 00:09:47,150 --> 00:09:50,150
-he is an active partner, he must be an active partner,
+And the child, while receiving the electrical stimulation itself,
 
 172
 00:09:50,150 --> 00:09:53,150
@@ -688,11 +688,11 @@ and he is actually involved in a cognitive game,
 
 173
 00:09:53,150 --> 00:09:58,150
-something that aims to improve four measures of behavioral functions.
+and is actually engaged in a computerized cognitive game
 
 174
 00:09:58,150 --> 00:10:02,150
-We took the cognitive training from the University of Yale.
+that aims to improve measures of executive functions.
 
 175
 00:10:04,150 --> 00:10:08,150
@@ -708,51 +708,51 @@ along with the cognitive training compared to the direct current,
 
 178
 00:10:14,150 --> 00:10:15,150
-showed improvement.
+showed improvement,
 
 179
 00:10:15,150 --> 00:10:19,150
-Also in the clinical measurements, which we measured using parents' questions,
+both in the clinical measures, which we measured using parent questionnaires,
 
 180
 00:10:19,150 --> 00:10:22,150
-also in the work memory measurements, which are actually measured
+and in the working memory measures, which are actually measured
 
 181
 00:10:22,150 --> 00:10:25,150
-by what is called a Digit Pants Test,
+by what is called a Digit Span Test,
 
 182
 00:10:25,150 --> 00:10:29,150
-and also in the Processing Speech, which was measured by the MOXO test.
+and also in processing speed, which we measured with the MOXO test.
 
 183
 00:10:29,150 --> 00:10:33,150
-Okay, so after we understood that a more efficient or more random light beam
+Okay, so after we understood that random current is much more effective
 
 184
 00:10:33,150 --> 00:10:35,150
-compared to a direct beam,
+than direct current,
 
 185
 00:10:35,150 --> 00:10:39,150
-the next step was to test the random beam compared to a placebo beam.
+the next step was to test random stimulation compared to placebo.
 
 186
 00:10:39,150 --> 00:10:42,150
-We conducted 23 tests during the last study,
+We recruited 23 participants for the last study,
 
 187
 00:10:42,150 --> 00:10:47,150
-and the tests were asked to go through 10 sessions for two weeks,
+and the participants were asked to go through 10 sessions over two weeks,
 
 188
 00:10:47,150 --> 00:10:52,150
-when we actually tested the TRNS for a placebo beam.
+where we compared TRNS with placebo.
 
 189
 00:10:52,150 --> 00:10:55,750
-And here we saw the same clinical, behavioral and neuronal measurements
+And here we ran the same clinical, behavioral and neuronal measures
 
 190
 00:10:55,830 --> 00:10:58,750
@@ -768,11 +768,11 @@ The findings here showed not only an improvement in the clinical measurements
 
 193
 00:11:07,430 --> 00:11:10,550
-in the group that actually received the randomized dose
+in the group that actually received the random current
 
 194
 00:11:10,630 --> 00:11:12,830
-in contrast to the SHAN, in contrast to the placebo,
+compared to sham, compared to placebo,
 
 195
 00:11:12,910 --> 00:11:15,710
@@ -780,15 +780,15 @@ but what actually surprised us,
 
 196
 00:11:15,790 --> 00:11:18,550
-we saw a decrease in the periodic measurement.
+we saw a decrease in the aperiodic measure.
 
 197
 00:11:18,630 --> 00:11:21,390
-The group that actually saw, the children's group with ADHD,
+The group that showed, the group of children with ADHD
 
 198
 00:11:21,390 --> 00:11:25,430
-where the periodic rate was high, we saw a significant decrease
+that showed a high aperiodic measure, we saw a very significant decrease
 
 199
 00:11:25,510 --> 00:11:28,110
@@ -800,15 +800,15 @@ three weeks after the end of the treatment.
 
 201
 00:11:30,270 --> 00:11:32,310
-And in the macro beta, in the beta of the networks,
+And at the macro level, at the level of the networks,
 
 202
 00:11:32,390 --> 00:11:35,150
-we saw additional neuronal changes, periodical changes,
+we saw additional periodic neuronal changes,
 
 203
 00:11:35,230 --> 00:11:38,030
-both in the beta and in the beta, in the default network
+in both theta and beta, in the default mode network
 
 204
 00:11:38,110 --> 00:11:39,910
@@ -816,23 +816,23 @@ and in the second network we talked about,
 
 205
 00:11:39,990 --> 00:11:41,510
-in fronto-period networks.
+the fronto-parietal network.
 
 206
 00:11:41,590 --> 00:11:46,990
-And from here, we can assume that a random electric shock
+And from here we can conclude that random electrical stimulation
 
 207
 00:11:47,070 --> 00:11:50,790
-will occur in comparison to a shock from a direct electric current.
+is more effective than direct current stimulation.
 
 208
 00:11:50,790 --> 00:11:54,390
-she did manage to show any clinical improvement,
+It did manage to show some clinical improvement,
 
 209
 00:11:54,470 --> 00:11:58,350
-but we didn't manage to show any improvement in her functionalities,
+but note, we did not manage to show any improvement in executive functions,
 
 210
 00:11:58,430 --> 00:12:01,750
@@ -840,19 +840,19 @@ and we think it's either a matter of treatment time
 
 211
 00:12:01,830 --> 00:12:04,790
-or she just needs to visit other areas of the brain.
+or that we simply need to stimulate other areas of the brain.
 
 212
 00:12:04,870 --> 00:12:07,150
-The story is a joy to those who are interested in it.
+The good news, for those who are interested:
 
 213
 00:12:07,230 --> 00:12:10,750
-Today, the Innosphere Society has three RCTs,
+today, the company Innosphere is heading towards three RCTs,
 
 214
 00:12:10,830 --> 00:12:14,470
-three clinical trials in the United States, one of them in Mayo Clinic,
+three clinical trials in the United States, one of them at the Mayo Clinic,
 
 215
 00:12:14,550 --> 00:12:16,750
@@ -864,11 +864,11 @@ and the third in Harvard,
 
 217
 00:12:18,790 --> 00:12:22,510
-and they are in the process of receiving the FDA approval,
+and they are on the path to obtaining FDA approval,
 
 218
 00:12:22,590 --> 00:12:26,590
-I wish everyone good luck, both to them and to all of us here in Israel.
+and I wish everyone good luck, both to them and to all of us here in Israel.
 
 219
 00:12:27,670 --> 00:12:28,670
