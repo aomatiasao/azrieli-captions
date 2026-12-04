@@ -1,18 +1,18 @@
 1
 00:00:00,020 --> 00:00:10,020
-So, of course we know that autism is a neurodevelopmental disorder that affects the course of life.
+So, of course we know that autism is a neurodevelopmental disorder or disability that is lifelong
 
 2
 00:00:10,020 --> 00:00:13,020
-In most cases, it affects the child's adulthood.
+in most cases; it accompanies the child into adulthood.
 
 3
 00:00:13,020 --> 00:00:17,020
-Autism is very common, the frequency increases and increases,
+Autism is very common, its prevalence keeps rising,
 
 4
 00:00:17,020 --> 00:00:27,020
-and it affects the quality of life and all aspects of life of the child, of the family, of his environment.
+and it greatly affects quality of life and all aspects of life of the child, of the family, of their environment.
 
 5
 00:00:27,020 --> 00:00:36,020
@@ -20,63 +20,63 @@ And even though we are talking about something so significant, there is no defin
 
 6
 00:00:36,020 --> 00:00:42,020
-They said, in my opinion, that it is possible to determine if treatment is necessary and what is the significance of it,
+It was rightly said here before me that one can debate whether treatment is needed and what that means,
 
 7
 00:00:42,020 --> 00:00:52,020
-but what I mean is that there is no treatment for autism in the heart rate, there is no therapeutic treatment for autism in the heart rate.
+but what I mean is that today there is no treatment for the core symptoms of autism, there is no drug treatment for the core symptoms of autism.
 
 8
 00:00:52,020 --> 00:00:58,020
-Again, a lot has been said before me about the diversity, about the order of autism,
+Again, much has been said before me about the diversity, about the autism spectrum,
 
 9
 00:00:58,020 --> 00:01:03,020
-about the fact that we are talking here about an order from many aspects,
+about the fact that we are talking here about a spectrum in many respects,
 
 10
 00:01:03,020 --> 00:01:07,020
-both from a cognitive point of view and from a language point of view,
+both cognitively and in terms of language,
 
 11
 00:01:07,020 --> 00:01:10,020
-also from the point of view of the function of the human being, the substance of autism,
+and also in terms of daily functioning; the severity of autism,
 
 12
 00:01:10,020 --> 00:01:13,020
-each one manifests differently for each child.
+each is expressed differently in each child.
 
 13
 00:01:13,020 --> 00:01:19,020
-And also from the point of view of the complex, which we have already talked enough about the definitions,
+And also in terms of comorbidity, and I'm glad we have already talked enough about the definitions.
 
 14
 00:01:19,020 --> 00:01:27,020
-Children with autism, or two children with autism, with the same level of homeratism, the same level of cognition,
+So a child with autism, or two children with autism, with the same level of autism severity, the same cognitive level,
 
 15
 00:01:27,020 --> 00:01:32,020
-can see completely differently if one of them will have additional anxiety and anxiety disorder,
+can look completely different if one of them also has attention disorder and anxiety,
 
 16
 00:01:32,020 --> 00:01:35,020
-and the other will have sleep disorder and eating disorder.
+and the other has sleep disorders and eating disorders.
 
 17
 00:01:35,020 --> 00:01:38,020
-In the end, the function of the day-to-day will be different.
+In the end, day-to-day functioning will look different.
 
 18
 00:01:38,020 --> 00:01:48,020
-And in fact, when we talk about autism, it is really more of a linear line
+And in fact, when we talk about autism,
 
 19
 00:01:48,020 --> 00:01:53,020
-of beginning and end and high and low, something much more complex than that,
+about the autism spectrum, it is really not a linear line of beginning and end and high and low,
 
 20
 00:01:53,020 --> 00:01:58,020
-and this complexity also includes the subject of...
+but something much more complex than that, and this complexity also includes the subject of comorbidity.
 
 21
 00:01:58,020 --> 00:01:59,020
@@ -132,23 +132,23 @@ the symptoms are 62% versus 7% in the population,
 
 34
 00:02:40,020 --> 00:02:42,020
-more or less.
+more or less,
 
 35
 00:02:42,020 --> 00:02:46,480
-that we are also talking about the symptoms of short-term and long-term income
+when we are talking both about the symptoms of short attention span and distractibility
 
 36
 00:02:46,480 --> 00:02:50,020
-and also about the symptoms of hyperactivity and impulsivity.
+and about the symptoms of hyperactivity and impulsivity.
 
 37
 00:02:50,020 --> 00:02:54,520
-That is, in the two categories of short-term and long-term income,
+That is, in these two subcategories of ADHD,
 
 38
 00:02:54,520 --> 00:02:59,520
-we see a much higher probability in children with a disability.
+and we see a much higher prevalence in children with the communication disorder.
 
 39
 00:02:59,520 --> 00:03:08,060
@@ -156,15 +156,15 @@ I will not get into the reasons that the two...
 
 40
 00:03:08,060 --> 00:03:17,060
-We've already talked about the reasons for the changes that can happen.
+We've already talked about the various possible reasons.
 
 41
 00:03:17,060 --> 00:03:25,610
-I can't manage with the... we're not concluding.
+I can't manage with the... we're not at the summary.
 
 42
 00:03:25,610 --> 00:03:30,940
-And it wasn't that easy.
+And it wasn't like that until today.
 
 43
 00:03:30,940 --> 00:03:40,140
@@ -232,19 +232,19 @@ we call them stereotypies, that are typical of children on the spectrum.
 
 59
 00:04:38,500 --> 00:04:42,020
-Of course, not everyone in the group has criteria.
+Of course, each of these groups has criteria.
 
 60
 00:04:42,020 --> 00:04:48,020
-On the other hand, when it comes to weight loss, we divide it into three groups.
+By contrast, in ADHD we actually divide it into three groups:
 
 61
 00:04:48,020 --> 00:04:53,020
-The group of the inattention, the short weight, the fragility, the difficulty in organizing,
+the group of inattention, the short attention span, the distractibility, the difficulty getting organized,
 
 62
 00:04:53,020 --> 00:04:58,020
-and the group of hyperactivity and impulsivity, the children who find it difficult to sit,
+and the group of hyperactivity and impulsivity, the children who find it hard to sit,
 
 63
 00:04:58,020 --> 00:05:03,020
@@ -264,55 +264,55 @@ if you put them one next to the other, it's hard to understand why there is conf
 
 67
 00:05:17,520 --> 00:05:25,020
-If we look at ADHD, it's not about the difficulty in social interactions,
+Looking at ADHD, there is no mention here of difficulty in social interactions,
 
 68
 00:05:25,020 --> 00:05:30,020
-it's not about the difficulty in intimacy, it's not about the difficulty in eye contact,
+no mention of difficulty in reciprocity, no difficulty in eye contact,
 
 69
 00:05:30,020 --> 00:05:35,020
-it's not about the behavioral patterns that separate the criteria of autism.
+no mention of the behavior patterns detailed in the criteria for autism.
 
 70
 00:05:35,020 --> 00:05:40,020
-On the other hand, we do not see in the dry criteria the vast imagination.
+And the reverse too: in the dry criteria we do not see the great similarity.
 
 71
 00:05:40,020 --> 00:05:42,020
-But there is a lot of imagination.
+But there is a lot of similarity.
 
 72
 00:05:42,020 --> 00:05:44,020
-First of all, as we said, these are two of our developments,
+First of all, as we said, these are the two most common
 
 73
 00:05:44,020 --> 00:05:46,020
-the developmental changes that occur in the population.
+neurodevelopmental disorders in the population.
 
 74
 00:05:46,020 --> 00:05:52,020
-If you are confused why there is a different perception in each lecture,
+If you are confused why every lecture here gives a different prevalence,
 
 75
 00:05:52,020 --> 00:05:56,020
-then really, 1 in 54, if we look in the United States,
+then really, it is 1 in 54, if we look in the United States,
 
 76
 00:05:56,020 --> 00:06:03,020
-1 in 36, if we look according to the WHO, it is 1 in 100.
+1 in 36; if we look according to the WHO, it is 1 in 100.
 
 77
 00:06:03,020 --> 00:06:09,620
-we are somewhere nearer to the higher rates.
+We are somewhere closer to the higher rates.
 
 78
 00:06:10,860 --> 00:06:15,900
-And the rate of disability is of course very high in the general population,
+And the prevalence of ADHD is of course very high in the general population,
 
 79
 00:06:15,980 --> 00:06:20,220
-so naturally we see many children who have both.
+so naturally we will see many children who have both.
 
 80
 00:06:20,940 --> 00:06:22,180
@@ -320,51 +320,51 @@ But it's not just that.
 
 81
 00:06:22,260 --> 00:06:26,940
-We know that children who have a family member with autism
+We know that children who have one family member with autism
 
 82
 00:06:27,020 --> 00:06:30,700
-have a higher rate of disability than those with disability in the family.
+have a higher rate of ADHD cases in the family.
 
 83
 00:06:30,700 --> 00:06:36,420
-On the other hand, when there is a child with autism in the family,
+And the reverse: when there is one child with ADHD in the family,
 
 84
 00:06:36,500 --> 00:06:41,300
-they found that there is a higher risk of autism in the family.
+it was found that there is a higher risk of an autism diagnosis in the family.
 
 85
 00:06:42,140 --> 00:06:48,220
-These two symptoms are similar to many neurological disorders,
+These two disabilities, like many neurological disorders,
 
 86
 00:06:48,300 --> 00:06:50,260
-they are more common in children.
+are more common in boys.
 
 87
 00:06:50,340 --> 00:06:54,380
-It is true that it is known today that the prevalence of children
+It is true that it is known today that the prevalence in girls,
 
 88
 00:06:54,460 --> 00:06:58,780
-with both autism and autism is probably much higher
+in both ADHD and autism, is probably much higher
 
 89
 00:06:58,780 --> 00:07:07,080
-from what we knew until today, and we talked about it earlier, that in both cases we have the same
+than what we knew until today, and this was discussed earlier: in both cases we have
 
 90
 00:07:07,080 --> 00:07:15,080
-diagnosis, because we, also the criteria, they were actually built according to the male phenotype,
+under-diagnosis, because the criteria were actually built according to the male phenotype,
 
 91
 00:07:15,080 --> 00:07:23,480
-also the diagnostic tools, they were created for boys, and we are less aware and less aware of
+and the diagnostic tools were also created for boys, and we are less aware and less able to diagnose girls.
 
 92
 00:07:23,480 --> 00:07:34,480
-Of course, this is changing, the awareness has increased and the ability to identify has improved.
+Of course, this is changing: awareness has increased a lot and diagnostic abilities have improved accordingly.
 
 93
 00:07:34,480 --> 00:07:44,480
@@ -372,11 +372,11 @@ Both of these conditions, autism and ADHD, are disorders that often appear at a 
 
 94
 00:07:44,480 --> 00:07:48,480
-but you can't always put your finger on it.
+but you can't always really put your finger on it.
 
 95
 00:07:48,480 --> 00:07:52,480
-In other words, the early signs are already present.
+In other words, the early symptoms are already present.
 
 96
 00:07:52,480 --> 00:07:56,480
@@ -388,15 +388,15 @@ will probably have it too. Many parents with one child on the spectrum
 
 98
 00:08:03,480 --> 00:08:09,480
-who already recognize all kinds of early signs in younger children.
+already recognize all kinds of very early signs in the young, younger children.
 
 99
 00:08:09,480 --> 00:08:15,480
-But in both cases, many times, only with age, when the symptoms arise,
+But in both cases, many times, only with age, as the demands increase,
 
 100
 00:08:15,480 --> 00:08:21,880
-the change is actually intensified and the full change can be clearly determined.
+does the diagnosis take shape, and the full diagnosis can be made clearly.
 
 101
 00:08:22,880 --> 00:08:30,680
@@ -416,19 +416,19 @@ and in the daily life of the child.
 
 105
 00:08:43,480 --> 00:08:46,480
-and it affects the quality of life.
+and they harm quality of life.
 
 106
 00:08:48,480 --> 00:08:57,480
-What is more common to these two tests is that none of them have a tool or objective for determining the test.
+What else these two diagnoses have in common is that neither of them has an objective tool for making the diagnosis.
 
 107
 00:08:57,480 --> 00:09:01,480
-So we have Gold Standard, we have the ADOS and we have the ADI,
+So we have a gold standard, we have the ADOS and we have the ADI,
 
 108
 00:09:01,480 --> 00:09:08,480
-but we don't have an MRI that will say whether the child has a stroke or not,
+but we don't have an MRI that will say whether the child has ADHD or not,
 
 109
 00:09:08,480 --> 00:09:12,080
@@ -436,19 +436,19 @@ we don't have an MRI that will tell if the child has a communication disorder or
 
 110
 00:09:12,080 --> 00:09:15,880
-there is no blood test that will tell this in a one-off manner.
+there is no blood test that will say this unequivocally.
 
 111
 00:09:15,880 --> 00:09:22,480
-As we said, even if we find some kind of gene, without the clinic we don't give the diagnosis.
+As we said, even if we find some gene, without the clinical picture we don't give the diagnosis.
 
 112
 00:09:22,480 --> 00:09:28,680
-In fact, the diagnosis is based on the two cases, on the DSM-5 criteria that I mentioned earlier,
+In fact, in both cases the diagnosis is based on the DSM-5 criteria that I presented earlier,
 
 113
 00:09:28,680 --> 00:09:35,680
-it is based on the discussions of the parents, of the professionals, of the teachers or the nurses,
+it relies a lot on reports from the parents, the professionals, the teachers or kindergarten teachers,
 
 114
 00:09:35,680 --> 00:09:40,680
@@ -456,15 +456,15 @@ and the observations that the clinicians make on the child.
 
 115
 00:09:40,680 --> 00:09:48,680
-So, to my satisfaction, Prof. Meiri explained very well the issue of
+So, happily, Prof. Meiri explained very nicely the issue of
 
 116
 00:09:48,680 --> 00:09:51,680
-differential assessment, and there are several examples, really,
+differential diagnosis, and here are several examples
 
 117
 00:09:51,680 --> 00:09:55,680
-of all kinds of assumptions that parents often come up with,
+of all kinds of symptoms that parents often come with,
 
 118
 00:09:55,680 --> 00:09:59,680
@@ -508,43 +508,43 @@ where one thought chases another and it's hard for us to keep up,
 
 128
 00:10:48,680 --> 00:10:54,680
-And sometimes associativity is really derived from what we call a problem in the theory of mind,
+And sometimes this associativity really stems from what we call a problem in theory of mind:
 
 129
 00:10:54,680 --> 00:11:01,680
-to understand that the other person is not in my head, does not understand exactly what I think and how I feel,
+understanding that the other person is not inside my head, does not understand exactly what I think and how I feel,
 
 130
 00:11:01,680 --> 00:11:05,680
-and this is something that affects children with autism.
+and this is something that characterizes children on the autism spectrum.
 
 131
 00:11:05,680 --> 00:11:15,440
-Also the calmness, the psychomotorism, which is typical of every child who is diagnosed with hyperactive impulsive
+Also the psychomotor restlessness
 
 132
 00:11:15,440 --> 00:11:17,440
-hyperactive, impulsive, right?
+that is typical of every child diagnosed with hyperactive, impulsive
 
 133
 00:11:17,440 --> 00:11:19,440
-These children, who have an impulsive behavior,
+ADHD, right?
 
 134
 00:11:19,440 --> 00:11:21,440
-do not stop moving.
+These children who have a motor in their bottom,
 
 135
 00:11:21,440 --> 00:11:23,440
-On the other hand, many children with
+they can't stop moving.
 
 136
 00:11:23,440 --> 00:11:25,440
-a communication disorder are in a
+On the other hand, many children with a communication disorder
 
 137
 00:11:25,440 --> 00:11:27,440
-psychomotor restlessness
+also have psychomotor restlessness
 
 138
 00:11:27,440 --> 00:11:29,440
@@ -552,31 +552,31 @@ as a result of the core symptoms of autism,
 
 139
 00:11:29,440 --> 00:11:31,440
-due to the fact that they
+from the fact that they
 
 140
 00:11:31,440 --> 00:11:33,440
-live in a different environment,
+experience the environment differently,
 
 141
 00:11:33,440 --> 00:11:35,440
-experience the environment differently,
+the environment is not always suited to them,
 
 142
 00:11:35,440 --> 00:11:37,440
-all the emotional issues
+all the sensory issues
 
 143
 00:11:37,440 --> 00:11:39,440
-all the sensory issues
+that arouse them,
 
 144
 00:11:39,440 --> 00:11:41,440
-many times anxiety, many times we see
+often the anxieties,
 
 145
 00:11:41,440 --> 00:11:43,440
-many times anxiety. Often we see
+and often we see
 
 146
 00:11:43,440 --> 00:11:47,880
@@ -604,51 +604,51 @@ So I put here a few findings from different papers that seemed important and int
 
 152
 00:12:24,360 --> 00:12:37,360
-A few years ago we did a study on a large number of children who were diagnosed with autism.
+A few years ago we did a study on a large number of children who were diagnosed with autism,
 
 153
 00:12:37,360 --> 00:12:44,360
-We found a group of people with autism and breast cancer,
+and as part of it we compared a group with autism and ADHD
 
 154
 00:12:44,360 --> 00:12:47,360
-in contrast to autism without breast cancer.
+with autism only, without ADHD.
 
 155
 00:12:47,360 --> 00:12:49,360
-I will return to this research later.
+I will return to this study later.
 
 156
 00:12:49,360 --> 00:12:54,360
-But what I wanted to say here is that one of the results of this research
+But what I wanted to say here is that one of the by-products of this study
 
 157
 00:12:54,360 --> 00:12:55,360
-was very important.
+was very important:
 
 158
 00:12:55,360 --> 00:13:00,360
-We looked back at what was the previous diagnosis when the child arrived.
+we looked back at what previous diagnosis the child had arrived with,
 
 159
 00:13:00,360 --> 00:13:03,360
-At different ages, from 5 to 12.
+at different ages, between 5 and 12,
 
 160
 00:13:03,360 --> 00:13:08,360
-and we saw that actually a third of the children received a previous diagnosis of ADHD.
+and we saw that in fact a third of the children had received a previous diagnosis of ADHD.
 
 161
 00:13:08,360 --> 00:13:15,360
-So, does this ADHD really exist and only later will they be diagnosed with a communication disorder?
+So, did this ADHD really exist, and only later was the communication disorder diagnosed?
 
 162
 00:13:15,360 --> 00:13:20,360
-Did the child go through a diagnosis with a wrong diagnosis of autism,
+Did the child go around with a wrong diagnosis of ADHD,
 
 163
 00:13:20,360 --> 00:13:24,360
-which prevents a clear and accurate diagnosis of autism?
+which prevented a clear continuation and an accurate diagnosis of the autism?
 
 164
 00:13:24,360 --> 00:13:28,360
@@ -656,19 +656,19 @@ There are such cases and such cases, of course.
 
 165
 00:13:28,360 --> 00:13:38,360
-Another study by Davidovich found a finding that complies with what I just talked about.
+Another study, by Davidovitch, found a finding that complements what I just talked about.
 
 166
 00:13:38,360 --> 00:13:48,360
-He looked at the children who were diagnosed eventually and examined those who were diagnosed with autism and stroke,
+He looked at the children who were eventually diagnosed, and compared those diagnosed with autism and ADHD
 
 167
 00:13:48,360 --> 00:13:54,360
-in contrast to those who were diagnosed with autism only, and he found that the early diagnosis of stroke
+with those diagnosed with autism only, and he found that the early diagnosis of ADHD
 
 168
 00:13:54,360 --> 00:13:57,660
-the definition of autism in two years.
+delayed the autism diagnosis by two years.
 
 169
 00:13:57,660 --> 00:14:02,360
@@ -676,11 +676,11 @@ That is, we really see how important it is to make the distinction between them,
 
 170
 00:14:02,360 --> 00:14:05,360
-to understand what is the distinction, what is morbidity.
+to understand what the differential diagnosis is and what the comorbidities are.
 
 171
 00:14:05,360 --> 00:14:07,860
-It has a lot of meaning to it.
+It has a lot of significance.
 
 172
 00:14:07,860 --> 00:14:10,360
@@ -688,7 +688,7 @@ And if I talk about this meaning,
 
 173
 00:14:10,360 --> 00:14:14,360
-oh, it looks so beautiful.
+oh, it came out so nicely.
 
 174
 00:14:14,360 --> 00:14:15,360
@@ -696,39 +696,39 @@ Okay.
 
 175
 00:14:15,360 --> 00:14:23,690
-Okay, I see that what happened here is that it didn't...
+Okay, I see that what happened here is that
 
 176
 00:14:23,690 --> 00:14:27,190
-it didn't include the changes in the presentation.
+it didn't bring in my changes to the presentation.
 
 177
 00:14:27,190 --> 00:14:41,190
-Another slide that I entered here was a long-term study conducted by Professor Zohor who manages our center together with Professor Ben Yitzhak.
+Another slide I added here was of a long-term study conducted by Professor Zachor, who manages our center, together with Professor Ben-Itzchak.
 
 178
 00:14:41,190 --> 00:14:54,190
-A study that looked at children from the age of 3 to later ages, from 11 to 12,
+A study that also looked over time at children from age 3 to later ages, 11-12,
 
 179
 00:14:54,190 --> 00:15:01,790
-and how, really, the development over the years of autism and what is found there,
+and at how ADHD is really expressed over the years, and what was found there,
 
 180
 00:15:01,870 --> 00:15:08,990
-and when we talk about this clinical development of the combination of autism and autism,
+when we talk about this clinical expression of the combination of ADHD and autism,
 
 181
 00:15:09,070 --> 00:15:19,110
-is that, really, autism stimulates, that is, the group of children with autism and autism,
+is that ADHD really makes things worse: the group of children with autism and ADHD,
 
 182
 00:15:19,110 --> 00:15:21,510
-in contrast to the group of children with autism only,
+compared with the group of children with autism only,
 
 183
 00:15:21,670 --> 00:15:25,030
-it is characterized by higher autism,
+was characterized by higher autism severity,
 
 184
 00:15:25,150 --> 00:15:27,350
@@ -736,19 +736,19 @@ more cognitive difficulties,
 
 185
 00:15:27,470 --> 00:15:29,470
-and in a more complex behavior,
+and in adaptive behavior,
 
 186
 00:15:29,550 --> 00:15:31,790
-in other words, in a day-to-day function that is lower.
+that is, lower daily functioning.
 
 187
 00:15:31,910 --> 00:15:36,270
-So we see that the clinical development
+So we see that the clinical expression
 
 188
 00:15:36,350 --> 00:15:39,030
-of the combination of these two factors together,
+of the combination of these two disorders together,
 
 189
 00:15:39,110 --> 00:15:40,230
@@ -756,11 +756,11 @@ when they appear together,
 
 190
 00:15:41,630 --> 00:15:47,990
-is significant and causes another difficulty.
+is significant and causes additional difficulty.
 
 191
 00:15:49,110 --> 00:15:59,110
-Here I refer to the previous study that I told you about, where we were in two groups,
+This refers to the previous study I told you about, where we compared the two groups,
 
 192
 00:15:59,110 --> 00:16:06,110
@@ -776,7 +776,7 @@ they experience the child with a higher level of autism.
 
 195
 00:16:17,110 --> 00:16:24,110
-In other words, the parents who are not professionals, they only experience the child and how difficult it is to deal with him on a daily basis,
+In other words, the parents, who are not professionals, only experience the child and how hard it is to manage with them day to day,
 
 196
 00:16:24,110 --> 00:16:29,110
@@ -784,47 +784,47 @@ they really feel that this combination adds more difficulty.
 
 197
 00:16:29,110 --> 00:16:33,110
-Even if they do not know how to put their finger on what the root of the difficulty is,
+Even if they do not know how to put their finger on the source of the difficulty,
 
 198
 00:16:33,110 --> 00:16:38,110
-whether it is autism or disability, but they, statistically speaking,
+whether it is from the autism or the ADHD, they, statistically significantly,
 
 199
 00:16:38,110 --> 00:16:44,110
-have dealt with them with a more difficult set of symptoms.
+rated them with more severe symptoms.
 
 200
 00:16:44,110 --> 00:16:54,110
-And this is contrary to professional people who raised the children and there were no differences between the two groups.
+And this is in contrast to the professionals who evaluated the children, and found no differences between the two groups.
 
 201
 00:16:54,110 --> 00:17:09,110
-This is what I mentioned earlier regarding the lower employment compared to the children's group with ASD only.
+This is what I mentioned earlier regarding the lower adaptive functioning compared with the group of children with ASD only.
 
 202
 00:17:09,110 --> 00:17:25,890
-Okay, so basically we understand how important it is, that is, what is the significance.
+Okay, so we understand how important this is, that is, what the implication is.
 
 203
 00:17:25,890 --> 00:17:34,890
-We can have a child who is actually going through one diagnosis as a sign, a child who is going through a diagnosis of a broken leg,
+We can have a child who goes around with one diagnosis as a heading, a child with a diagnosis of ADHD,
 
 204
 00:17:34,890 --> 00:17:40,890
-and the parents, in their view, have done what they needed and the child does not receive the appropriate treatment
+and the parents, from their point of view, have done what they needed, and the child does not receive the precise treatment,
 
 205
 00:17:40,890 --> 00:17:45,450
-who have been treated for years without any improvement,
+and is treated for years for ADHD
 
 206
 00:17:46,410 --> 00:17:51,330
-and we should always remember to think.
+and the difficulties do not improve, and we really need to remember to always think,
 
 207
 00:17:51,730 --> 00:17:56,170
-If things don't work out in the appropriate way
+that is, if things do not work out in the usual way
 
 208
 00:17:56,250 --> 00:17:57,690
@@ -832,7 +832,7 @@ for the treatment of ADHD,
 
 209
 00:17:58,290 --> 00:18:01,410
-we should think about other options.
+to really think about additional options.
 
 210
 00:18:01,650 --> 00:18:06,690
@@ -856,43 +856,43 @@ does improve functioning.
 
 215
 00:18:22,670 --> 00:18:28,170
-And if we do not know how to treat the symptoms of autism, we can treat the fetus
+And if we do not know how to treat the core symptoms of autism, we can treat the comorbidity
 
 216
 00:18:28,170 --> 00:18:32,170
-and thus ease the child and improve his quality of life.
+and thus make things easier for the child and improve their quality of life.
 
 217
 00:18:32,170 --> 00:18:35,170
-So it shows here that I have less than two minutes left.
+They're signaling to me that I have less than two minutes left.
 
 218
 00:18:35,170 --> 00:18:44,170
-I will say that the treatment for children with autism and autism-related disabilities is similar.
+I will say that treatment for a child with ADHD and autism,
 
 219
 00:18:44,170 --> 00:18:53,170
-Here we are also talking about breastfeeding, we are talking about all the paramedical treatments that can help with autism and autism-related disabilities.
+compared with a child with ADHD only, is similar: here too we talk about maintaining lifestyle habits and the whole set of paramedical therapies that can help with ADHD.
 
 220
 00:18:53,170 --> 00:19:09,170
-And we also talk about drug treatment in many of the cases that we do know about some of the drugs that have been examined in research that the effect is less,
+And we also talk about drug treatment in many cases, although we know that for some of the drugs tested in research the effect is smaller.
 
 221
 00:19:09,170 --> 00:19:19,170
-that is, if we take the example of Ritalin, which is the most famous, with 80% of children who develop cancer react positively to Ritalin,
+That is, take for example Ritalin, the best known: about 80% of typically developing children respond positively to Ritalin;
 
 222
 00:19:19,170 --> 00:19:21,730
-In children with autism, it goes down by 50%.
+in children with autism it drops to 50%.
 
 223
 00:19:21,810 --> 00:19:26,850
-We also know that children with autism are more prone to side-effects.
+We also know that children with autism are more sensitive to side effects.
 
 224
 00:19:26,930 --> 00:19:30,770
-But all of this is not a reason to try and treat,
+But none of this is a reason not to try and treat,
 
 225
 00:19:30,850 --> 00:19:33,450
@@ -940,27 +940,27 @@ and a high rate of comorbidity, so it is very important that every child diagnos
 
 236
 00:20:18,370 --> 00:20:24,370
-will undergo regular treatment for infertility and in case of need, appropriate treatment will also be provided
+will undergo an orderly evaluation for comorbidities, and if needed receive appropriate treatment,
 
 237
 00:20:24,370 --> 00:20:32,370
-and this part will not be neglected because there is a more central disease of autism
+and this part will not be neglected because there is a more central disorder, autism.
 
 238
 00:20:32,370 --> 00:20:42,370
-And like I said, the fact that parents also experience their children with more severe symptoms
+And also the finding I spoke about, that parents too experience their children with more severe symptoms
 
 239
 00:20:42,370 --> 00:20:44,370
-when they also have a financial disability,
+when they also have ADHD,
 
 240
 00:20:44,370 --> 00:20:48,370
-it is advisable that parents should also receive appropriate parental guidance,
+so it is highly recommended that parents also receive parent training adapted
 
 241
 00:20:48,370 --> 00:20:50,370
-both for autism and infertility.
+both to autism and to the comorbidity.
 
 242
 00:20:50,370 --> 00:20:52,370
