@@ -4,7 +4,7 @@ Good morning everyone
 
 2
 00:00:02,020 --> 00:00:05,520
-I would like to ask the last to sit
+I would like to ask those at the back to sit down
 
 3
 00:00:05,520 --> 00:00:08,520
@@ -20,23 +20,23 @@ basically in the first room
 
 6
 00:00:17,380 --> 00:00:19,380
-for the morning
+for the morning.
 
 7
 00:00:19,380 --> 00:00:21,380
-This is the room that will give
+This is the session that will give
 
 8
 00:00:21,380 --> 00:00:23,380
-medical centers
+medical aspects
 
 9
 00:00:23,380 --> 00:00:25,380
-for symptoms
+to the symptoms
 
 10
 00:00:25,380 --> 00:00:27,380
-of autism
+accompanying autism,
 
 11
 00:00:27,380 --> 00:00:31,380
@@ -48,15 +48,15 @@ we
 
 13
 00:00:33,380 --> 00:00:35,380
-from the point of view
+due to constraints,
 
 14
 00:00:35,380 --> 00:00:51,380
-The last presentation will be presented by Prof. Gal Meiri, who will speak in the third room, and Nadav Davidovich will speak in the third room.
+The last presentation: we made a switch. It will be given by Prof. Gal Meiri, who was scheduled to speak in the third session, and Nadav Davidovich will speak in the third session.
 
 15
 00:00:51,380 --> 00:00:56,380
-The first two presentations in this room will be as described in the program.
+The first two presentations in this session will be as written in the program.
 
 16
 00:00:56,380 --> 00:01:00,380
@@ -68,7 +68,7 @@ who is from the Soroka Medical Center and from the Ben-Gurion University in Nege
 
 18
 00:01:08,380 --> 00:01:17,380
-Aryeh is a veteran geneticist, and he will talk about the genetic difference between autism and HIV.
+Aryeh is a veteran geneticist, and he will talk about the genetic workup in autism, present and future.
 
 19
 00:01:17,380 --> 00:01:23,480
@@ -76,7 +76,7 @@ Good morning.
 
 20
 00:01:23,480 --> 00:01:32,480
-It was a great pleasure this morning to meet a lot of old and true friends, and I'm mainly excited about the families here.
+It was a great pleasure this morning to meet a lot of old friends and colleagues, and I'm mainly excited about the families here.
 
 21
 00:01:32,480 --> 00:01:36,480
@@ -84,11 +84,11 @@ So, the day starts well.
 
 22
 00:01:36,480 --> 00:01:46,480
-Every time I give a lecture, I hope I can remove this mask, but unfortunately not yet, so I'll start with that.
+Every time I give a lecture, I hope I will be able to remove this slide, but unfortunately not yet, so I'll start with that.
 
 23
 00:01:46,480 --> 00:01:59,480
-And I will try as much as I can, in the easiest way possible, to try to explain our small part in this complexity that we call the changes in the autistic spectrum
+And I will try as much as I can, in the easiest way possible, to try to explain our small part in this complexity that we call disorders on the autism spectrum,
 
 24
 00:01:59,480 --> 00:02:05,480
@@ -100,7 +100,7 @@ So, when we talk about the action on the spectrum, there are many things that ev
 
 26
 00:02:18,480 --> 00:02:28,480
-We know about the fragility in the community, and we know about the relationship between boys and girls, and we know about the family influences that started talking here this morning,
+We know about the prevalence in the population, and we know about the ratio between boys and girls, and we know about the familial influences that were discussed here this morning,
 
 27
 00:02:28,480 --> 00:02:31,480
@@ -108,7 +108,7 @@ which is very nice, and I'm sure they will continue to do so.
 
 28
 00:02:31,480 --> 00:02:36,480
-The establishment of consortiums in order to research and gather all the data and so on.
+The establishment of consortiums in order to research and pool all the data and so on.
 
 29
 00:02:36,480 --> 00:02:42,480
@@ -128,7 +128,7 @@ and there is a constant change in the field,
 
 33
 00:02:54,480 --> 00:03:00,880
-and therefore it is something we deal with, we as clinicians and as geneticists, we deal with it.
+and therefore it is something people work on; we as clinicians and as geneticists work on it.
 
 34
 00:03:00,880 --> 00:03:06,920
@@ -140,11 +140,11 @@ And why do we even ask this question? Like, why does this question rise?
 
 36
 00:03:11,720 --> 00:03:19,880
-This question rises because, it seems, there are other thoughts, like, if it was very clear to him,
+This question rises because, it seems, there are other thoughts, like, if it was very obvious,
 
 37
 00:03:19,880 --> 00:03:22,920
-then it's all the same, so you don't have to ask these questions.
+then it's all obvious, so you don't have to ask these questions.
 
 38
 00:03:23,000 --> 00:03:25,760
@@ -156,15 +156,15 @@ And of course, when we talk about complex situations,
 
 40
 00:03:29,520 --> 00:03:34,480
-and I'll be a geneticist, and I'm a real expert,
+and I'll be a genetics purist for a second, and I apologize, I really apologize,
 
 41
 00:03:34,560 --> 00:03:38,760
-I think using the word mutation in this context is not so accurate.
+I think using the word syndrome in this context is not so accurate.
 
 42
 00:03:38,840 --> 00:03:41,120
-Because with genetics, a mutation is something,
+Because for geneticists, a syndrome is something,
 
 43
 00:03:41,200 --> 00:03:44,280
@@ -176,11 +176,11 @@ that have a single genetic explainer.
 
 45
 00:03:47,840 --> 00:03:53,480
-It doesn't matter if it's a baromutant mutation, the gene, the chromosome, it doesn't matter, but it has one explanation.
+It doesn't matter if it's a point mutation, the gene, chromosomal, it doesn't matter, but it has one explanation.
 
 46
 00:03:53,480 --> 00:03:59,280
-And it's not the case here, and so, I'm a little confused about the word mutation, but it doesn't matter.
+And that's not the case here, and so I have some reservations about the word syndrome, but it doesn't matter.
 
 47
 00:03:59,280 --> 00:04:06,240
@@ -196,11 +196,11 @@ they rise in popularity, they fall in popularity,
 
 50
 00:04:14,960 --> 00:04:18,360
-drugs, exposure, environmental,
+medications, exposures, environmental ones,
 
 51
 00:04:18,360 --> 00:04:20,560
-vaccination, air pollution,
+smoking, air pollution,
 
 52
 00:04:20,560 --> 00:04:24,560
@@ -240,7 +240,7 @@ And so, the question is whether it's genetic or not,
 
 61
 00:04:46,560 --> 00:04:49,560
-because there are all kinds of questions here, which are either right or wrong.
+because there are all kinds of questions here that keep popping up.
 
 62
 00:04:49,560 --> 00:04:53,560
@@ -252,23 +252,23 @@ when there are a lot of answers to something,
 
 64
 00:04:55,560 --> 00:05:00,560
-it's because there isn't an answer that's good enough for all this good.
+it's because there probably isn't an answer that's good enough for all this good.
 
 65
 00:05:00,560 --> 00:05:11,160
-And when they started to get a little more involved, and to separate the sources in a more organized study,
+And when they started to dig a little deeper, and to break down the factors in a more organized study,
 
 66
 00:05:11,160 --> 00:05:15,800
-and return to studies, and to collect data, and so on, and so forth,
+and replication of studies, and accumulating data, and so on and so forth,
 
 67
 00:05:15,800 --> 00:05:21,880
-this gap between genetics and the environment, went and led to genetics.
+this balance between genetics and the environment shifted toward genetics.
 
 68
 00:05:21,880 --> 00:05:26,560
-There are more and more evidences that this situation has some kind of genetic gap.
+There are more and more evidences that this condition has some kind of genetic background.
 
 69
 00:05:26,560 --> 00:05:30,160
@@ -276,11 +276,11 @@ You will soon see that we don't really know the whole story,
 
 70
 00:05:30,240 --> 00:05:35,200
-but the environmental impacts are increasing in their significance.
+but the environmental influences are becoming less and less significant.
 
 71
 00:05:35,280 --> 00:05:38,680
-I don't think anyone can completely ignore them.
+I don't think there is anyone who can completely rule them out.
 
 72
 00:05:38,760 --> 00:05:42,160
@@ -288,7 +288,7 @@ Especially when there are full fields in genetics
 
 73
 00:05:42,240 --> 00:05:45,120
-that deal with the relative relationships between the environment and genetics,
+that deal with the mutual relationships between the environment and genetics,
 
 74
 00:05:45,200 --> 00:05:47,360
@@ -320,7 +320,7 @@ but we won't get into that now.
 
 81
 00:06:07,480 --> 00:06:11,480
-So let's just say that the cause is more in the direction of genetics
+So let's just say that the balance tilts more in the direction of genetics
 
 82
 00:06:11,480 --> 00:06:16,480
@@ -340,19 +340,19 @@ into a division that I can do something with it in the clinic, something that I 
 
 86
 00:06:39,480 --> 00:06:49,480
-And the simplest division that we try to do is between things that are asymptomatic,
+And the simplest division that we try to make is between things that are syndromic,
 
 87
 00:06:49,480 --> 00:06:55,480
-syndromatic, and situations that are not like that, that we don't need to get to the diagnosis.
+and conditions that are not like that, where we don't manage to reach a diagnosis.
 
 88
 00:06:55,480 --> 00:07:02,480
-And when we look at numbers, it's a ridiculous number, but it's something like 15% of all
+And when we look at numbers, it's a rough estimate, but it's something like 15% of all
 
 89
 00:07:02,480 --> 00:07:07,480
-the cases of the autistic spectrum are asymptomatic.
+the cases of the autism spectrum are syndromic.
 
 90
 00:07:07,480 --> 00:07:12,480
@@ -360,7 +360,7 @@ And there are a few examples here.
 
 91
 00:07:12,480 --> 00:07:16,480
-For every picture here, there is a known genetic test
+For every picture here, there is a known genetic diagnosis
 
 92
 00:07:16,480 --> 00:07:19,480
@@ -376,11 +376,11 @@ With these and other tests,
 
 95
 00:07:22,480 --> 00:07:25,480
-a test can be reached for each of these samples.
+a diagnosis can be reached for each of these syndromes.
 
 96
 00:07:25,480 --> 00:07:29,480
-The geneticists, the experts and the experts,
+The veteran and excellent geneticists,
 
 97
 00:07:29,480 --> 00:07:32,480
@@ -388,23 +388,23 @@ who were my teachers and so on,
 
 98
 00:07:32,480 --> 00:07:35,480
-would reach this test without genetic tests.
+would reach this diagnosis without genetic tests.
 
 99
 00:07:35,480 --> 00:07:41,960
-There was a visit, there were tests, there were tests, there were assessments, there were this and that, and they would get to the test.
+There was a visit, they would examine, they would measure, they would assess, they would do this and that, and they would reach the diagnosis.
 
 100
 00:07:41,960 --> 00:07:51,240
-Slowly, with time, the ability to get to this test grew, and it didn't remain at the level of the clinical test,
+Slowly, with time, the ability to reach this diagnosis grew, and it didn't remain at the level of the clinical diagnosis,
 
 101
 00:07:51,240 --> 00:07:57,240
-it remained at the molecular-based test, and so on and so forth, but with known symptoms.
+it became a molecular-based diagnosis, and so on and so forth, but of known syndromes.
 
 102
 00:07:57,240 --> 00:08:05,880
-But still, even after I do this, it remains a part of the system that I don't have an answer to.
+But still, even after I do this, there remains a not insignificant part of cases that I don't have an answer for.
 
 103
 00:08:05,880 --> 00:08:06,880
@@ -412,27 +412,27 @@ What does that mean?
 
 104
 00:08:06,880 --> 00:08:11,840
-A child comes in with an aspector operation, we examine him, diagnose him,
+A child comes in on the autism spectrum, we examine him, assess him,
 
 105
 00:08:11,840 --> 00:08:15,680
-we make it clear to him, and he returns to normal.
+we do the workup for him, and it comes back normal.
 
 106
 00:08:15,680 --> 00:08:19,440
-It's not that, clinically speaking, it violates the diagnosis.
+It's not that, clinically speaking, this rules out the diagnosis.
 
 107
 00:08:19,440 --> 00:08:20,640
-Of course it doesn't violate the diagnosis.
+Of course it doesn't rule out the diagnosis.
 
 108
 00:08:20,640 --> 00:08:22,840
-The diagnosis is obvious in the clinical trial, and that's how it will remain forever.
+The diagnosis is first and foremost the clinical one, and that's how it will remain forever.
 
 109
 00:08:22,840 --> 00:08:30,520
-but part of the time I can use them as syndromic disorders or as syndromic situations
+but some of these things I can establish as syndromic disorders or as syndromic conditions
 
 110
 00:08:30,520 --> 00:08:36,520
@@ -464,7 +464,7 @@ Because until, let's say, I don't know, 15 years, 16 years, something like that,
 
 117
 00:09:08,360 --> 00:09:13,360
-most of the children or adults who come to us to be diagnosed with the question of the autism spectrum,
+most of the children or adults who come to us to be assessed with the question of the autism spectrum,
 
 118
 00:09:13,360 --> 00:09:16,360
@@ -492,7 +492,7 @@ And then a very exciting process began, really exciting, of using technological 
 
 124
 00:09:41,360 --> 00:09:49,360
-not only did they develop as technological tools, they developed in their invitation to clinicians and families,
+not only did they develop as technological tools, they developed in their availability to clinicians and families, of course,
 
 125
 00:09:49,360 --> 00:09:54,360
@@ -500,7 +500,7 @@ and the patients, because their price dropped, and it was something that could s
 
 126
 00:09:54,360 --> 00:09:58,360
-something that had never been mentioned before.
+something that had not been available at all before.
 
 127
 00:09:58,360 --> 00:10:05,360
@@ -524,15 +524,15 @@ where the first layer was just a test of a number of chromosomes,
 
 132
 00:10:19,360 --> 00:10:25,360
-which is their structure, and if we zoom in a bit,
+which is their structure, and if we zoom in a bit more,
 
 133
 00:10:25,360 --> 00:10:29,360
-the first test that you find in the use and recommendations
+the first test that is in use today and in the recommendations
 
 134
 00:10:29,360 --> 00:10:33,360
-of any developmental doctor, children's doctor, genetic doctor,
+of any developmental pediatrician, pediatrician, or medical geneticist,
 
 135
 00:10:33,360 --> 00:10:36,360
@@ -544,43 +544,43 @@ is to do a test called CMA, or genetic chip test.
 
 137
 00:10:42,360 --> 00:10:47,360
-A genetic chip test examines deficiencies and additives that can be identified in the microscope,
+A genetic chip test examines deletions and duplications that cannot be identified under the microscope,
 
 138
 00:10:47,360 --> 00:10:51,360
-but these are deficiencies, these are chunks that are missing in our chromosomes.
+but these are deletions, these are chunks that are missing in our chromosomes.
 
 139
 00:10:51,360 --> 00:10:58,360
-On the other hand, tests that have been used extensively in recent years,
+On the other hand, tests that have also come into extensive use in recent years,
 
 140
 00:10:58,360 --> 00:11:05,360
-which are more fluid, massive, that is, they are changing at the level of a test nucleotide,
+which are more massive sequencing, that is, changes at the level of a single nucleotide,
 
 141
 00:11:05,360 --> 00:11:07,360
-of a change in a single cell.
+of a change in a single letter.
 
 142
 00:11:07,360 --> 00:11:16,800
-That is, if I want to put it in a scale, the minimum genetic chip change that it detects is 150,000 cells, at its minimum.
+That is, if I want to put it in orders of magnitude, the minimum change the genetic chip detects is 150,000 letters, at its minimum.
 
 143
 00:11:16,800 --> 00:11:20,960
-It can reach more, but 150,000 cells, less than that, it doesn't detect.
+It can reach more, but 150,000 letters, less than that, it doesn't detect.
 
 144
 00:11:20,960 --> 00:11:25,760
-In these advanced methods, I can make a change in a single nucleotide.
+In these advanced methods, I can detect a change in a single nucleotide.
 
 145
 00:11:25,760 --> 00:11:32,960
-So, there are differences in scale here, that we can do this, and these two tools exist and are in use,
+So there are differences of orders of magnitude here, and these two tools exist and are in use,
 
 146
 00:11:32,960 --> 00:11:42,960
-also a clinical study, of course, but what entered the field and was recommended and is in the formal recommendations of the organizations,
+clinically and of course in research, but what entered the national health basket, is available, and is in the formal recommendations of the associations,
 
 147
 00:11:42,960 --> 00:11:46,960
@@ -592,11 +592,11 @@ So these are the two tools that lead or guide the change in the perception of ge
 
 149
 00:11:56,960 --> 00:12:04,960
-The change of perception is not related to the diagnosis, okay?
+The change of perception does not relate only to diagnosis, okay?
 
 150
 00:12:04,960 --> 00:12:09,960
-Because the paradigm of genetic behavior, in many ways, for many years,
+Because the paradigm of the genetic workup, in many ways, for many years,
 
 151
 00:12:09,960 --> 00:12:14,960
@@ -604,7 +604,7 @@ for a really long time, okay, was that geneticists arrive at the end of the proc
 
 152
 00:12:14,960 --> 00:12:21,960
-They do this, and they do that, and they do EG, and they do this, and they do that,
+They do this, and they do imaging, and they do EEG, and they do this, and they do that,
 
 153
 00:12:21,960 --> 00:12:25,960
@@ -620,11 +620,11 @@ And then the geneticists, if they were doing their tests,
 
 156
 00:12:31,960 --> 00:12:33,960
-if they were looking at the earwax,
+they look at the angle of the ear,
 
 157
 00:12:33,960 --> 00:12:35,960
-if they were looking at this and that, they would try to get to the diagnosis.
+they look at this and that, and they try to get to the diagnosis.
 
 158
 00:12:35,960 --> 00:12:38,960
@@ -640,15 +640,15 @@ that says that genetics needs to come first.
 
 161
 00:12:46,960 --> 00:12:50,960
-Because genetics, we can put much more forward,
+Because genetics, we can put much further forward,
 
 162
 00:12:50,960 --> 00:12:53,960
-at a much earlier stage in our understanding,
+at a much earlier stage in our workup,
 
 163
 00:12:53,960 --> 00:12:59,520
-Because these tests, both the genetic chip and the advanced cells,
+Because these tests, both the genetic chip and the advanced sequencing,
 
 164
 00:12:59,520 --> 00:13:01,960
@@ -660,19 +660,19 @@ all of these methods,
 
 166
 00:13:03,960 --> 00:13:08,960
-they slightly limit the visit of the geneticist to the beginning.
+they somewhat make the prior visit to the geneticist unnecessary.
 
 167
 00:13:08,960 --> 00:13:13,960
-This means that it's not a specific test, you're not doing a test per what you find.
+This means that it's not a specific test, you're not doing a test according to what you find.
 
 168
 00:13:13,960 --> 00:13:16,960
-It's full of other questions, we'll discuss them, but
+It raises other questions, we'll discuss them, but
 
 169
 00:13:16,960 --> 00:13:20,960
-in the first place, it changes the paradigm a little bit, all of this.
+in principle, it changes the paradigm a little bit, all of this.
 
 170
 00:13:20,960 --> 00:13:31,460
@@ -680,23 +680,23 @@ And when we looked at it, we began to look a little deeper into the stages that 
 
 171
 00:13:31,460 --> 00:13:36,460
-and a concept was added here that I think is important for us to understand, something called copy-numb-variant.
+and a concept comes in here that I think is important for us to understand, something called copy number variant.
 
 172
 00:13:36,460 --> 00:13:43,960
-Copy-numb-variant means that I, the variation is that I subtract from the ratio of two cells.
+Copy number variant means that the variation is that I deviate from the ratio of two copies.
 
 173
 00:13:43,960 --> 00:13:48,560
-For example, I have one of my parents, one of my mother's, and I doubt this relationship.
+Right, I have one copy from dad, one from mom, and I deviate from this ratio.
 
 174
 00:13:48,560 --> 00:13:52,960
-I have names that are more or less, and so on, but the general name that we gave it is
+I have segments that are more or fewer, and so on, but the general name that we gave it is
 
 175
 00:13:52,960 --> 00:13:57,960
-Copenhagen Variant, and suddenly we treat it as a variant.
+copy number variant, and suddenly we treat them as variants.
 
 176
 00:13:57,960 --> 00:13:59,960
@@ -708,7 +708,7 @@ Because the variant means that it's different.
 
 178
 00:14:04,960 --> 00:14:08,960
-So it doesn't mean that it's an etiology, it doesn't mean that it causes something.
+So it doesn't necessarily mean that it's an etiology, it doesn't necessarily mean that it causes something.
 
 179
 00:14:08,960 --> 00:14:15,960
@@ -716,15 +716,15 @@ That is, if I, in a completely random way, make a genetic chip for everyone sitt
 
 180
 00:14:15,960 --> 00:14:19,960
-will it be possible for me to find a copy number variance?
+will I find a copy number variant?
 
 181
 00:14:19,960 --> 00:14:21,960
-Probably not even a few.
+Probably quite a few.
 
 182
 00:14:21,960 --> 00:14:26,960
-Does this say something about the expression, or will it do something?
+Does this say something about whether there will be an expression, or will it do something?
 
 183
 00:14:26,960 --> 00:14:28,960
@@ -740,11 +740,11 @@ and we started collecting information,
 
 186
 00:14:35,960 --> 00:14:42,680
-and a large number of people who did this test began to get information about the Copinab and Varian,
+and a large number of people did this test, and information began to accumulate
 
 187
 00:14:42,680 --> 00:14:46,400
-and we managed to begin to understand what their meaning was.
+on copy number variants, and we managed a bit to begin to understand what their meaning was.
 
 188
 00:14:46,400 --> 00:14:51,120
@@ -752,7 +752,7 @@ And the first meaning that we began to understand was that we are talking about 
 
 189
 00:14:51,120 --> 00:14:52,960
-Dominant doesn't need to be derived from the word.
+No need to be alarmed by the word.
 
 190
 00:14:52,960 --> 00:14:59,240
@@ -760,19 +760,19 @@ Dominant means that there is a change in one of the two aspects of that area.
 
 191
 00:14:59,240 --> 00:15:05,920
-And one of the characteristics of dominant situations is that there is a very large difference in expression,
+And one of the characteristics of dominant conditions
 
 192
 00:15:05,920 --> 00:15:07,920
-does it come under expression at all?
+is that there is very large variability in expression, if it is expressed at all.
 
 193
 00:15:07,920 --> 00:15:11,920
-In other words, what is the risk that a person who has a change
+In other words, penetrance: what is the chance that a person who has a change
 
 194
 00:15:11,920 --> 00:15:13,920
-will indeed give it up?
+will indeed express it?
 
 195
 00:15:13,920 --> 00:15:16,920
@@ -788,19 +788,19 @@ as rare as it may be,
 
 198
 00:15:21,920 --> 00:15:23,920
-and its accuracy is 30%,
+and its penetrance is 30%,
 
 199
 00:15:23,920 --> 00:15:27,920
-which means that only 30% of people who have this change
+which means that only in 30% of people who have this change
 
 200
 00:15:27,920 --> 00:15:29,920
-will come under expression,
+will it be expressed,
 
 201
 00:15:29,920 --> 00:15:32,920
-then does it advance me to a decision or not?
+so does it advance me toward a diagnosis or not?
 
 202
 00:15:32,920 --> 00:15:36,920
@@ -808,11 +808,11 @@ These are fairly open questions that we are dealing with.
 
 203
 00:15:36,920 --> 00:15:43,920
-And something quite similar happened with the advanced cells.
+And something quite similar happened with the advanced sequencing.
 
 204
 00:15:43,920 --> 00:15:49,920
-Also there, quite predictably, because we went through the resolution of the test,
+Also there, quite predictably, because we increased the resolution of the test,
 
 205
 00:15:49,920 --> 00:15:54,920
@@ -836,7 +836,7 @@ And the significance, once again, of the two technologies that came in is, in fa
 
 210
 00:16:17,920 --> 00:16:20,920
-I'll take a second to explain this picture.
+I'll pause for a second to explain this picture.
 
 211
 00:16:20,920 --> 00:16:24,920
@@ -860,11 +860,11 @@ But what this actually did to genetics was take the clarity that was in genetics
 
 216
 00:16:49,920 --> 00:16:53,920
-fix it or not fix it, and turned it into something else.
+normal, not normal, and turned it into something else.
 
 217
 00:16:53,920 --> 00:16:56,920
-And turned everything into a mess, okay?
+And turned everything very blurry,
 
 218
 00:16:56,920 --> 00:16:59,920
@@ -876,7 +876,7 @@ or how we relate to them.
 
 220
 00:17:01,920 --> 00:17:05,920
-Suddenly, there is no answer that will fix it or not fix it.
+Suddenly, there is no answer that is normal or not normal.
 
 221
 00:17:05,920 --> 00:17:08,920
@@ -884,11 +884,11 @@ There are a lot of results that are, I don't know,
 
 222
 00:17:08,920 --> 00:17:11,920
-in between, that cause a risk to something,
+in between, that are risk factors for something,
 
 223
 00:17:11,920 --> 00:17:15,920
-but not necessarily cause this risk to come from an expression in some way,
+but not necessarily is the factor for this risk expressed in some way,
 
 224
 00:17:15,920 --> 00:17:18,920
@@ -916,11 +916,11 @@ This is the relationship or correlation that we can make between genetics and cl
 
 230
 00:17:49,400 --> 00:17:56,400
-The fact that we are able to find things in genetics, yes, relatively easily.
+The fact that we manage to find things in genetics, yes, relatively easily.
 
 231
 00:17:56,400 --> 00:18:02,400
-Relatively easily, there is a computer, we generate DNA, we insert, everything is fine.
+Relatively easily: there is a machine, we extract DNA, we insert it, everything is fine.
 
 232
 00:18:02,400 --> 00:18:07,400
@@ -936,43 +936,43 @@ How do we translate this into something that can contribute to us in terms of fi
 
 235
 00:18:18,400 --> 00:18:20,400
-starting early treatment, and so on?
+starting treatment earlier, and so on?
 
 236
 00:18:20,400 --> 00:18:28,400
-These are questions that are extremely complex, and we don't need to break down this barrier yet.
+These are questions that are extremely complex, and we have not yet managed to cross this barrier.
 
 237
 00:18:28,400 --> 00:18:30,400
-There are more questions, there are more questions.
+There are too many questions, there are too many variables
 
 238
 00:18:30,400 --> 00:18:36,400
-that we find here, and when we find it, it is only a very small amount of the objects and so on.
+here, and when we qualify it, it is really only very few of the variables and so on.
 
 239
 00:18:36,400 --> 00:18:42,400
-Once again, there is the meaning of objects that we do not even know what they do.
+Once again, there is the meaning of findings where we don't even know what they do.
 
 240
 00:18:42,400 --> 00:18:47,400
-We find all kinds of things in objects that we know what they do, in objects that we do not know what they do.
+We find all kinds of things, in genes where we know what they do, in genes where we don't know what they do.
 
 241
 00:18:47,400 --> 00:18:50,400
-We find everything, because it is not a specific study.
+We find everything, because it is not a specific test.
 
 242
 00:18:50,400 --> 00:18:57,400
-Do we relate to... Once again, I talked about this, what happens in places of mosaics?
+Do we relate to... once again, penetrance, I talked about this. What happens in cases of mosaicism?
 
 243
 00:18:57,400 --> 00:18:59,900
-we all have some kind of mosaic. What is a mosaic?
+Most of us are some kind of mosaic. What is a mosaic?
 
 244
 00:18:59,900 --> 00:19:03,400
-It's like there are all kinds of cells that are located in our body.
+It's like there are all kinds of cell populations going around in our body.
 
 245
 00:19:03,400 --> 00:19:07,900
@@ -984,7 +984,7 @@ except for skin doctors, but if it's in the brain, it could be a bit different.
 
 247
 00:19:11,900 --> 00:19:13,900
-But how do you prove that there is a mosaic?
+But how do you prove that there is mosaicism?
 
 248
 00:19:13,900 --> 00:19:16,400
@@ -996,7 +996,7 @@ It's very problematic, okay?
 
 250
 00:19:18,400 --> 00:19:21,400
-How do I decide on these variants?
+How do I even analyze these variants?
 
 251
 00:19:21,400 --> 00:19:24,400
@@ -1004,7 +1004,7 @@ What am I supposed to do? How do I talk about this and so on?
 
 252
 00:19:24,400 --> 00:19:31,840
-diseases that occur at a later age, and so on and so forth, things that greatly affect the interpretation of this thing, okay?
+diseases that appear at a later age, and so on and so forth, things that make the interpretation of this very difficult for us, okay?
 
 253
 00:19:35,600 --> 00:19:43,680
@@ -1016,7 +1016,7 @@ Does it come from the father? Does it come from the mother? Does it come from th
 
 255
 00:19:46,720 --> 00:19:54,560
-From the grandfather, excuse me, I'm not, I'm sorry, so, but if it's inherited, okay?
+From the grandfather, excuse me, I'm not... but is it inherited, okay?
 
 256
 00:19:54,560 --> 00:19:56,420
@@ -1028,11 +1028,11 @@ The simplest example I can give is, of course,
 
 258
 00:19:58,380 --> 00:19:59,420
-Tismo-Nedown, right?
+Down syndrome, right?
 
 259
 00:19:59,420 --> 00:20:00,620
-Because Tismo-Nedown is a genetic disease,
+Because Down syndrome is a genetic disease,
 
 260
 00:20:00,620 --> 00:20:02,240
@@ -1040,11 +1040,11 @@ there's no question about it, okay?
 
 261
 00:20:02,240 --> 00:20:05,240
-It's easy to diagnose, but it doesn't cause it, okay?
+It's easy to diagnose, but it is not inherited, okay?
 
 262
 00:20:05,240 --> 00:20:07,460
-It doesn't cause it in any of the parents.
+It is not inherited from either of the parents.
 
 263
 00:20:07,460 --> 00:20:09,060
@@ -1052,7 +1052,7 @@ So it's an important question, okay?
 
 264
 00:20:09,060 --> 00:20:12,320
-And when you come, and you come to solve this thing,
+And when you come to analyze this thing,
 
 265
 00:20:12,320 --> 00:20:15,680
@@ -1060,11 +1060,11 @@ then you say, okay, I also need to pay attention
 
 266
 00:20:15,680 --> 00:20:18,920
-to the feasibility of the means that I'm finding,
+to the frequency of the findings that I'm finding,
 
 267
 00:20:18,920 --> 00:20:22,320
-and whether they at all mean that it causes something.
+and whether they constitute any risk factor for something at all.
 
 268
 00:20:22,320 --> 00:20:23,520
@@ -1072,15 +1072,15 @@ Okay?
 
 269
 00:20:23,520 --> 00:20:29,960
-But when we look at it, we have all the variants that are, so to speak, new.
+But when we look at it, we have all the variants that are what is called new (de novo).
 
 270
 00:20:29,960 --> 00:20:37,920
-They are not native, they only appear in our patients, and so on, and these are relatively rare, okay?
+They are not inherited, they only appear in our patient, and so on, and these are very rare,
 
 271
 00:20:37,920 --> 00:20:44,440
-But they are much more likely to cause risk for the emergence of certain clinical conditions.
+but they are much more likely to be risk factors for creating certain clinical conditions.
 
 272
 00:20:44,440 --> 00:20:51,200
@@ -1092,7 +1092,7 @@ that I find in all sorts of things, whether it's in exomes or in genomes, we see
 
 274
 00:21:01,200 --> 00:21:08,200
-And as long as what I find in a chip is somewhere there, and in fact what I find in the GWAS studies,
+And what I find in a chip is somewhere there, and in fact what I find in GWAS studies,
 
 275
 00:21:08,200 --> 00:21:15,200
@@ -1100,19 +1100,19 @@ is in fact the large studies that collect very large groups of people who have t
 
 276
 00:21:15,200 --> 00:21:24,200
-What is there in common with people who have, I don't know what, short hair, and you're looking for it.
+What do people have in common who have, I don't know, curly hair, and you're looking for it.
 
 277
 00:21:24,200 --> 00:21:32,200
-So these are very, very, very rare. The changes that I find are very, very rare in the population, with a very small impact.
+So these are very, very, very common. The changes that I find are very, very common in the population, with a very small effect.
 
 278
 00:21:32,200 --> 00:21:43,200
-So in order to try to understand the mechanisms, we need to do some research on this thing and understand which of our variants are more rare.
+So in order to try to understand the mechanisms, we need to do some mapping of this thing and understand which of our variants are more common
 
 279
 00:21:43,200 --> 00:21:49,200
-but unfortunately we don't do much, and we don't influence much, or everyone contributes a small part,
+but probably don't do much and don't influence much, or each one contributes a small part,
 
 280
 00:21:49,200 --> 00:21:57,200
@@ -1132,23 +1132,23 @@ So when I look at the challenges it gives us, I divided it into four.
 
 284
 00:22:12,200 --> 00:22:21,200
-So, first of all, how do we analyze, in the form of informatics, how do we take the data that the device gives us about genetics and analyze it?
+So, first of all, how do we analyze, bioinformatics: how do we take the data that the machine gives us about genetics and analyze it?
 
 285
 00:22:21,200 --> 00:22:24,200
-So, there are all the stages of the surgery, I won't get into that.
+So, there are all the stages of the analysis, I won't get into that.
 
 286
 00:22:24,200 --> 00:22:30,200
-I would like once again to emphasize that we once dealt with varanthine as a supplement instead of a pathogen,
+I would just like once again to illustrate that we once treated variants as normal versus pathogenic,
 
 287
 00:22:30,200 --> 00:22:32,200
-a building instead of a pathogen.
+benign versus pathogenic.
 
 288
 00:22:32,200 --> 00:22:34,200
-Today, it is much more complex.
+Today, it is much more varied.
 
 289
 00:22:34,200 --> 00:22:38,200
@@ -1156,15 +1156,15 @@ There is this, and support, and less support, and so on and so forth.
 
 290
 00:22:38,200 --> 00:22:45,200
-So you can't come up with one simple answer, you have to come up with something of a very different dimension.
+So you can't come up with one unambiguous answer, you come up with something on a very different spectrum.
 
 291
 00:22:45,200 --> 00:22:50,200
-The second thing is time. How much time does it take us to solve every case?
+The second thing is time. How much time does it take us to process every case?
 
 292
 00:22:50,200 --> 00:22:59,200
-This is work from Israel, which checked how much time it takes a geneticist or geneticist to solve one case of genetics.
+This is a study from Israel, which checked how much time it takes a geneticist or genetic counselor to manage one genetic case.
 
 293
 00:22:59,200 --> 00:23:02,200
@@ -1172,7 +1172,7 @@ From the moment of intake until they come up with an answer.
 
 294
 00:23:02,200 --> 00:23:05,200
-To calculate this is something like 8 hours.
+I'll spare you: it's something like 8 hours.
 
 295
 00:23:05,200 --> 00:23:09,200
@@ -1180,7 +1180,7 @@ It's something like 8 hours. It's a lot of time.
 
 296
 00:23:09,200 --> 00:23:16,200
-Take a look at the number of people who need a genetic test and need a genetic test to understand where their problem is.
+Multiply it by the number of people who need genetic counseling and a genetic diagnosis, and you'll understand where our difficulty is.
 
 297
 00:23:16,200 --> 00:23:19,200
@@ -1188,15 +1188,15 @@ So this is something we have to think about.
 
 298
 00:23:19,200 --> 00:23:27,200
-Ethical matters that we have to think about, because when we turn our tests into tests that are diagnostic,
+Ethical matters that we have to think about, because when we turn our tests from tests that are diagnostic
 
 299
 00:23:27,200 --> 00:23:35,200
-In fact, these are tests that are closed, they are not intentional, they are tests that can be done for the general population.
+into, in fact, screening tests, they are non-targeted tests, tests that can be done for the general population.
 
 300
 00:23:35,200 --> 00:23:39,200
-Think about what happens in Israel, have you already done this in Israel?
+Think about what happens with this in pregnancy. They already do this in Israel in pregnancy.
 
 301
 00:23:39,200 --> 00:23:43,700
@@ -1208,11 +1208,11 @@ This is a very difficult question that we will need more and more in this time.
 
 303
 00:23:49,700 --> 00:23:57,700
-And of course there are more broad meanings, of course, of how we give equal treatment.
+And of course there is the broader meaning of how we give equal care,
 
 304
 00:23:57,700 --> 00:24:01,700
-How do we present these tests to those who do not have these tests, who are not in the field?
+how we offer the tests to those who can't afford these tests that are not in the health basket,
 
 305
 00:24:01,700 --> 00:24:06,700
@@ -1232,7 +1232,7 @@ There are, of course, diagnoses that are pre-symptomatic.
 
 309
 00:24:17,700 --> 00:24:23,700
-If you diagnose it as something that there are no symptoms, there is nothing, what do you do with it?
+You diagnose something for which there are no symptoms yet, nothing, what do you do with it?
 
 310
 00:24:23,700 --> 00:24:27,700
@@ -1248,7 +1248,7 @@ So, all genetics has changed under our eyes in recent times,
 
 313
 00:24:38,700 --> 00:24:49,700
-and changes in the spectrum represent something that represents it in a very precise way.
+and disorders on the spectrum are something that represents it in a very precise way,
 
 314
 00:24:49,700 --> 00:24:55,700
@@ -1256,11 +1256,11 @@ because the range is huge, and because the range of the symptoms is very, very w
 
 315
 00:24:55,700 --> 00:25:04,700
-So we are really in the center of the uncertainty that is found in genetic errors around this matter.
+So we are really at the epicenter of the uncertainty that exists in genetic workups around this matter.
 
 316
 00:25:04,700 --> 00:25:08,700
-So, do we need to do a genetic test? Yes, without a doubt.
+So, do we need to do a genetic workup? Yes, without a doubt.
 
 317
 00:25:08,700 --> 00:25:15,700
@@ -1268,7 +1268,7 @@ Is it possible for genetics to give unambiguous answers?
 
 318
 00:25:15,700 --> 00:25:20,700
-In most cases, 85% of the answer is no,
+In most cases, 85%, the answer is no,
 
 319
 00:25:20,700 --> 00:25:26,700
