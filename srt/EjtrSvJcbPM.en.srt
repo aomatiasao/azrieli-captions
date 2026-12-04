@@ -3144,23 +3144,23 @@ No resources, or support, or services.
 
 787
 00:51:55,000 --> 00:51:59,000
-Expectations of a way about this.
+"Expectations of a way about autism".
 
 788
 00:52:01,000 --> 00:52:08,000
-I know that I am repeating myself a little bit in these data, but again, we see that from all directions it is correct for us.
+Risk factors for suicidality and self-harm in autism: I know that I am repeating myself a little with these data, but again, we see that it is crying out to us from all directions.
 
 789
 00:52:08,000 --> 00:52:13,000
-The minister took the population of Ontario, Canada from 1988 to 2018.
+Here they took the population of Ontario, Canada from 1988 to 2018.
 
 790
 00:52:13,000 --> 00:52:18,000
-Today the population of Canada is more than 14 million, that is, it is a large cohort.
+Today the population of Canada is about 14 million, that is, it is a large cohort.
 
 791
 00:52:18,000 --> 00:52:23,000
-And the minister counted autistic and non-autistic in age and gender, 1 to 4.
+And they compared autistic and non-autistic people, age- and sex-matched, 1 to 4.
 
 792
 00:52:23,000 --> 00:52:27,000
@@ -3168,19 +3168,19 @@ And then they counted the two cohorts they had in the past.
 
 793
 00:52:27,000 --> 00:52:32,000
-In the US, in the study I did, I learned about the concept of piggybacking.
+In the US, in a study I did, I learned the term piggybacking.
 
 794
 00:52:32,000 --> 00:52:37,000
-That is, you take a specific study and put on it to create a new study,
+Of course, you take a previous study and build on it to create a new study,
 
 795
 00:52:37,000 --> 00:52:40,000
-which is very important and useful.
+which is very important and worthy,
 
 796
 00:52:40,000 --> 00:52:45,000
-With a grant that is ten years old, for example.
+without need, with a grant that is... for that matter.
 
 797
 00:52:45,000 --> 00:52:47,000
@@ -3188,15 +3188,15 @@ Self-harm events.
 
 798
 00:52:47,000 --> 00:52:52,000
-You see, they took the person who was assigned to a post-self-harm therapy.
+You see, they took those who needed urgent inpatient care due to self-harm.
 
 799
 00:52:52,000 --> 00:52:57,000
-In the events of self-harm, the autistic people were half the age to be diagnosed for 9 years.
+In self-harm events, for the autistic people the median age at diagnosis was 9 years.
 
 800
 00:52:57,000 --> 00:53:04,350
-This means that we see that a diagnosis at a later age causes a risk.
+This means that we see that diagnosis at a later age is a risk factor.
 
 801
 00:53:04,350 --> 00:53:10,350
@@ -3204,19 +3204,19 @@ And the wise among us will say, no, it could be that until then his mainstreamin
 
 802
 00:53:10,350 --> 00:53:16,350
-But we have already said that those who are more vulnerable to self-harm are more harmful to self-harm and to self-harm.
+But we have already said that those who are higher functioning are more vulnerable to suicidality and suicide attempts.
 
 803
 00:53:16,350 --> 00:53:23,350
-It could be that in terms of the economic resources and the connection to the child,
+It could be that, in terms of economic resources and the relationship with the child,
 
 804
 00:53:23,350 --> 00:53:28,350
-no one looked at him before he was 9 years old when his teacher picked him up in grade 9 and said,
+no one looked at him before age 9, when his 4th grade teacher caught it and said,
 
 805
 00:53:28,350 --> 00:53:30,350
-listen to him, and so on and so forth.
+listen, and so on and so forth.
 
 806
 00:53:30,350 --> 00:53:31,350
@@ -3232,19 +3232,19 @@ This is statistically significant.
 
 809
 00:53:38,350 --> 00:53:41,350
-Things, even though it's 1.7, it's not statistically significant,
+Things... even though it's 1.07, it's not statistically significant,
 
 810
 00:53:41,350 --> 00:53:45,350
-but we see that they need to be treated differently.
+but we see that they need more inpatient care
 
 811
 00:53:45,350 --> 00:53:52,350
-after a self-harm, and this was also after they were adjusted to the entry level of rurality, rurality,
+due to self-harm, and this was also after they adjusted for income level, rurality,
 
 812
 00:53:52,350 --> 00:53:56,350
-I don't know how to translate this, to mental disability and psychiatric examinations.
+intellectual disability and psychiatric diagnoses.
 
 813
 00:53:56,350 --> 00:53:57,350
@@ -3252,11 +3252,11 @@ Okay?
 
 814
 00:53:57,350 --> 00:54:02,350
-They took the number of people who died from disability, okay?
+They also took the number of people who died by suicide, okay?
 
 815
 00:54:02,350 --> 00:54:04,350
-The middle age for the examination was 10 years.
+The median age at diagnosis was 10 years.
 
 816
 00:54:04,350 --> 00:54:11,350
@@ -3264,7 +3264,7 @@ In women, the relative risk was 1.98, in men, 1.34.
 
 817
 00:54:11,350 --> 00:54:16,350
-The risk was significantly related to psychiatric intervention in both sexes.
+The risk was significantly related to psychiatric diagnoses in both sexes.
 
 818
 00:54:16,350 --> 00:54:21,350
@@ -3272,11 +3272,11 @@ We are talking about a paper published in the JAMA Open Network.
 
 819
 00:54:21,350 --> 00:54:23,350
-All places are good.
+All the places and visits...
 
 820
 00:54:23,350 --> 00:54:25,350
-What, do I have 10 points?
+What, do I have 10 minutes?
 
 821
 00:54:25,350 --> 00:54:26,350
@@ -3284,7 +3284,7 @@ Okay.
 
 822
 00:54:26,350 --> 00:54:29,350
-Cognitive ability is high as a risk factor for disability.
+High cognitive ability as a risk factor for suicidality.
 
 823
 00:54:29,350 --> 00:54:30,350
@@ -3292,11 +3292,11 @@ Okay.
 
 824
 00:54:30,350 --> 00:54:36,350
-They did a survey of children in a clinic in Noor al-Mukunan
+They did a parent questionnaire in the research clinic at Nur, Machon (institute),
 
 825
 00:54:36,350 --> 00:54:41,350
-and in the research of SPARC, which is doing a lot of good research lately,
+and in the SPARK study, which has really been doing a lot of nice research lately,
 
 826
 00:54:41,350 --> 00:54:45,350
@@ -3304,51 +3304,51 @@ they talked about 6.8% compared to non-autistic children.
 
 827
 00:54:45,350 --> 00:54:53,350
-In Johns Hopkins, in a neurodevelopmental clinic in Asherhem,
+At Johns Hopkins, in the neurodevelopmental clinic there,
 
 828
 00:54:53,350 --> 00:55:00,350
-38% of the questions that were sent by the nurses were for psychological treatment
+38% on screening questionnaires administered by nurses were identified and referred to mental health care,
 
 829
 00:55:00,350 --> 00:55:05,350
-out of 5-7, 2.5% were for acute psychiatric treatment
+of whom 7, 2.5%, were referred to acute psychiatric care,
 
 830
 00:55:05,350 --> 00:55:12,460
-even if you weren't a questioner, you wouldn't know, you wouldn't go home
+which, had you not asked and checked, you would not have known; it would not have occurred to you.
 
 831
 00:55:12,460 --> 00:55:21,460
-autism in foreign hospitals in Sweden, here they took 63 new patients and did a screening
+Autism in an adult outpatient clinic in Sweden: here they took 63 new adult patients and screened them.
 
 832
 00:55:21,460 --> 00:55:26,460
-31% were diagnosed with mental health issues in the last month and 86% in the long run.
+31% reported suicidal thoughts in the last month and 86% over their lifetime.
 
 833
 00:55:26,460 --> 00:55:30,460
-25% were diagnosed with one mental illness at least.
+25% reported at least one suicide attempt.
 
 834
 00:55:30,460 --> 00:55:32,460
-44% were diagnosed with NSSI.
+44% reported NSSI.
 
 835
 00:55:32,460 --> 00:55:36,460
-Risk factors for a mental illness are alcohol, drugs and addiction.
+Risk factors for suicidality: drugs and alcohol and severity of depression.
 
 836
 00:55:36,460 --> 00:55:44,460
-Risk factors for a mental illness are a woman, a past of mental health programs and a social personality disorder.
+Risk factors for NSSI: being a woman, a history of suicide plans, and a personality and social diagnosis.
 
 837
 00:55:44,460 --> 00:55:50,460
-Another thing they emphasized is a lack of interest in the needs of men and women with autism and women in particular.
+Another thing they emphasized is the neglect of drugs and alcohol in autistic people in general and in women in particular.
 
 838
 00:55:50,460 --> 00:55:59,460
-There is an organization of autistic doctors, International Doctors...
+Experiences of autistic doctors: there is an organization of autistic doctors, "Autistic Doctors International".
 
 839
 00:55:59,460 --> 00:56:00,460
@@ -3356,7 +3356,7 @@ What?
 
 840
 00:56:00,460 --> 00:56:01,460
-International Doctors.
+"Autistic Doctors".
 
 841
 00:56:01,460 --> 00:56:02,460
@@ -3368,71 +3368,71 @@ That's why I put up this picture.
 
 843
 00:56:04,460 --> 00:56:07,460
-The service was not bad, for the sake of this population.
+It did quite a service for this population.
 
 844
 00:56:07,460 --> 00:56:10,460
-The age of the trial is 36.
+The average age at diagnosis is 36.
 
 845
 00:56:10,460 --> 00:56:13,460
-Now, I didn't put up a half article in the bulletins,
+Now, I couldn't resist and put half a paper here in bullets,
 
 846
 00:56:13,460 --> 00:56:17,460
-because I knew that this subject is a hot topic.
+because I knew that this subject is usually a hot topic.
 
 847
 00:56:17,460 --> 00:56:29,460
-But, 82% of them are working as doctors, 77% have committed suicide, 24% tried to commit suicide, 49% committed suicide.
+But 82% are employed, 77% considered suicide, 24% attempted suicide, 49% harmed themselves.
 
 848
 00:56:29,460 --> 00:56:41,030
-Okay, now look, 64% want to meet an autistic doctor, 83% perceive autism as different,
+Okay, now look, 64% want to meet an autistic doctor, 83% perceive autism as a difference;
 
 849
 00:56:41,030 --> 00:56:49,030
-The idea of autism as a discrimination with autism, instead of calling doctors with autism and doing random experiments.
+perceiving autism as a disorder, saying "with autism", was linked to preferring to meet a doctor with autism and to suicide attempts.
 
 850
 00:56:49,030 --> 00:56:54,030
-That is, how you call yourself is part of your identity, and that is what makes you an autistic person.
+That is, how you call yourself is part of your identity, and it is a risk factor.
 
 851
 00:56:54,030 --> 00:56:57,030
-Why did you decide to try to talk about autism?
+"Why do you distinguish between planning to commit suicide and committing suicide?"
 
 852
 00:56:57,030 --> 00:57:02,230
-He tried to talk about it himself.
+"Not true, not true."
 
 853
 00:57:02,230 --> 00:57:03,230
-Why?
+Take, for example,
 
 854
 00:57:03,230 --> 00:57:04,230
-He tried to talk about it himself.
+borderline, okay?
 
 855
 00:57:04,230 --> 00:57:10,230
-No, no, no. I will not go into the details of the borderline, okay?
+(Let me explain.)
 
 856
 00:57:10,230 --> 00:57:16,230
-Women with borderline personality disorder, who are running long, long rooms with the dead, okay?
+People with borderline personality disorder, who conduct long, stormy romances with death, okay?
 
 857
 00:57:16,230 --> 00:57:20,230
-But sometimes, in order to kill them, they take and cut themselves.
+But sometimes, in order to calm down, they grab and cut themselves.
 
 858
 00:57:20,230 --> 00:57:22,230
-They don't intend to and it's not true.
+They don't intend (to die), and it's repeated.
 
 859
 00:57:22,230 --> 00:57:25,230
-But it reduces their mental stress.
+But it reduces their mental pain.
 
 860
 00:57:26,230 --> 00:57:28,230
@@ -3440,7 +3440,7 @@ I will be brief.
 
 861
 00:57:28,230 --> 00:57:30,230
-Let's say that...
+Let's say that my little finger is hit by the table, okay?
 
 862
 00:57:30,230 --> 00:57:35,230
@@ -3448,23 +3448,23 @@ Let's say that my little finger is hit by a knife, okay?
 
 863
 00:57:35,230 --> 00:57:41,230
-Now, the C-shape, pain. I know that the pain is rising, because the C-shape is something innate.
+Now, C fibers: pain. I know that the pain is about to rise, because C fibers are something slow.
 
 864
 00:57:41,230 --> 00:57:44,230
-But if I touch the finger, it's the B-shape.
+But if I touch the finger, that's B fibers,
 
 865
 00:57:44,230 --> 00:57:46,230
-I feel no less pain.
+it will hurt less.
 
 866
 00:57:46,230 --> 00:57:49,230
-This is the B-shape of gratitude.
+These are the B fibers, the large ones.
 
 867
 00:57:49,230 --> 00:57:52,230
-This is to cover up the pain in the same way.
+This is to mask a pain that is much, much less.
 
 868
 00:57:52,230 --> 00:57:53,230
@@ -3472,7 +3472,7 @@ Okay?
 
 869
 00:57:53,230 --> 00:57:58,010
-A person with autism is autistic.
+(About terminology:)
 
 870
 00:57:58,010 --> 00:58:00,010
@@ -3504,11 +3504,11 @@ In this guidance, the terms are used interchangeably...
 
 877
 00:58:32,800 --> 00:58:35,800
-...or in other words, I don't mean to argue not with these and not with these.
+And, not intending to get into trouble with either side,
 
 878
 00:58:35,800 --> 00:58:38,800
-I will read them both in this and in this.
+I will call them both this and that.
 
 879
 00:58:38,800 --> 00:58:39,800
@@ -3516,7 +3516,7 @@ All right?
 
 880
 00:58:39,800 --> 00:58:42,800
-Signs of disability for disability in the general population.
+Warning signs for suicidality in the general population.
 
 881
 00:58:42,800 --> 00:58:44,800
@@ -3528,23 +3528,23 @@ All right?
 
 883
 00:58:45,800 --> 00:58:47,800
-Now, what do we do with signs of disability?
+Now, what do we do with warning signs?
 
 884
 00:58:47,800 --> 00:58:51,800
-But pay attention, there is a difference between risk factors and signs of disability.
+But pay attention, there is a difference between risk factors and warning signs.
 
 885
 00:58:51,800 --> 00:58:54,800
-There are not few studies on risk factors.
+There is quite a lot of research on risk factors.
 
 886
 00:58:54,800 --> 00:58:57,800
-In the case of signs of disability, we have much less research.
+On warning signs, we have much less research.
 
 887
 00:58:57,800 --> 00:59:01,800
-A sudden or sudden accident, okay?
+Sudden, increased withdrawal, okay?
 
 888
 00:59:01,800 --> 00:59:04,800
@@ -3560,7 +3560,7 @@ The computer crashed, okay?
 
 891
 00:59:11,800 --> 00:59:13,800
-Adjust words to communicate the acute stress.
+Lack of words to communicate acute distress.
 
 892
 00:59:13,800 --> 00:59:15,800
@@ -3568,11 +3568,11 @@ You need to teach them how to communicate,
 
 893
 00:59:15,800 --> 00:59:18,800
-to recognize themselves and to communicate this stress.
+to recognize it in themselves and to communicate this distress.
 
 894
 00:59:18,800 --> 00:59:20,800
-A traumatic event that is present
+A current traumatic event,
 
 895
 00:59:20,800 --> 00:59:24,800
@@ -3580,19 +3580,19 @@ or that is perceived as traumatic for this specific person.
 
 896
 00:59:24,800 --> 00:59:27,800
-A significant increase in the rate or quantity of self-harm,
+A significant increase in the rate or severity of self-harm,
 
 897
 00:59:27,800 --> 00:59:29,800
-anxiety or depression,
+worsening anxiety or depression,
 
 898
 00:59:29,800 --> 00:59:31,800
-a new focus on issues related to death,
+a new focus on topics related to death,
 
 899
 00:59:31,800 --> 00:59:33,800
-which is not a special area of interest,
+which is not a special interest;
 
 900
 00:59:33,800 --> 00:59:35,800
@@ -3600,27 +3600,27 @@ there are those whose special interest is death.
 
 901
 00:59:35,800 --> 00:59:37,800
-Perseverance and emotional ruminations,
+Suicidal perseverations and ruminations,
 
 902
 00:59:37,800 --> 00:59:39,800
-search for means, planning plans,
+seeking means, making plans,
 
 903
 00:59:39,800 --> 00:59:40,800
-return to the point of extinction,
+rehearsing for suicide,
 
 904
 00:59:40,800 --> 00:59:42,800
-complaints that there is no reason to live
+statements that there is no reason to live,
 
 905
 00:59:42,800 --> 00:59:44,800
-and there is no sense of meaning to life and lack of hope,
+no sense of meaning and hopelessness.
 
 906
 00:59:44,800 --> 00:59:46,800
-this is Morgan and Cassidy's point of view,
+This is what Morgan and Cassidy
 
 907
 00:59:46,800 --> 00:59:48,800
@@ -3628,7 +3628,7 @@ they said,
 
 908
 00:59:48,800 --> 00:59:49,800
-this is it.
+said.
 
 909
 00:59:49,800 --> 00:59:51,800
@@ -3636,11 +3636,11 @@ Since then, not enough has come out.
 
 910
 00:59:51,800 --> 01:00:02,800
-So, the sudden and complex approach is that you can't see and you can't perceive for yourself and those around you what's happening inside you.
+So, the sudden and increased withdrawal is because you can't see and can't put into words, to yourself and those around you, what's happening inside you.
 
 911
 01:00:02,800 --> 01:00:13,800
-Here it's about empathy, but it's also about what society thinks I can feel, like a little rock, what I actually feel.
+Here it's about alexithymia, but it's also beautiful: "What society thinks I can feel, like a little rock; what I actually feel."
 
 912
 01:00:13,800 --> 01:00:14,800
@@ -3648,67 +3648,67 @@ Okay?
 
 913
 01:00:15,840 --> 01:00:18,440
-Retrospective assessment of disability and NSSI,
+Retrospective assessment of suicidality and NSSI,
 
 914
 01:00:18,520 --> 01:00:20,520
-self-discovery versus clinical assessment
+self-report versus clinician assessment.
 
 915
 01:00:20,600 --> 01:00:23,240
-is a very important take-home message in the sense of disability.
+This is a very important take-home message regarding suicidality,
 
 916
 01:00:23,320 --> 01:00:25,720
-One of the more important perspectives in this presentation.
+one of the more important slides in this presentation.
 
 917
 01:00:25,800 --> 01:00:27,560
-The question is, who are young adults?
+The SBQ questionnaire, in young adolescents, we know it.
 
 918
 01:00:27,640 --> 01:00:31,280
-We know, they took 138 autistic people, 101 non-autistic people.
+They took 138 autistic people, 101 non-autistic people.
 
 919
 01:00:31,360 --> 01:00:33,320
-Autistic people will have a higher level of education
+Autistic people reported a higher rate
 
 920
 01:00:33,400 --> 01:00:34,800
-of thinking and behavioral disabilities
+of suicidal thoughts and behaviors
 
 921
 01:00:34,880 --> 01:00:36,560
-and self-harm and non-disability.
+and non-suicidal self-harm.
 
 922
 01:00:36,640 --> 01:00:38,920
-The extent of the difference between self-discovery
+The degree of agreement between self-report
 
 923
 01:00:39,000 --> 01:00:41,960
-and the question of the clinical word that asked it,
+and the questionnaire filled in by a clinician who asked them:
 
 924
 01:00:41,960 --> 01:00:49,960
-we are so full of ourselves that we think that the question of the clinician is the gold standard, right?
+we are so full of ourselves that we think the clinician's questionnaire is the gold standard, right?
 
 925
 01:00:49,960 --> 01:00:53,960
-In non-autistic people, there is a bias, but in autistic people, one out of five
+In non-autistic people there is agreement, but in autistic people, one out of five
 
 926
 01:00:53,960 --> 01:00:57,960
-has a bias in self-discovery and not in the question of Colombia.
+reported suicidality in self-report and not on the Columbia questionnaire.
 
 927
 01:00:57,960 --> 01:01:02,960
-That is, when he comes and says to you, I am not a victim, and you think he is not a victim,
+That is, when they come and tell you "I'm not suicidal", and you think they're not suicidal,
 
 928
 01:01:02,960 --> 01:01:07,960
-let's add a question to that, okay? And a bit of arrogance.
+add a questionnaire to that, okay? And a bit of humility.
 
 929
 01:01:07,960 --> 01:01:08,960
@@ -3720,27 +3720,27 @@ There was no gender difference.
 
 931
 01:01:13,160 --> 01:01:17,520
-Here, too, in the CEO report, there are also the risks.
+Here too, in the Director General's circular, there are also the risks.
 
 932
 01:01:17,600 --> 01:01:19,200
-In general, if you want to make a good assessment,
+In general, if you want to do a good assessment,
 
 933
 01:01:19,280 --> 01:01:20,760
-just take the CEO report,
+just take the Director General's circular,
 
 934
 01:01:20,840 --> 01:01:22,440
-make a copy of the documents for the officers
+copy-paste the sections
 
 935
 01:01:22,520 --> 01:01:24,640
-and fill them one by one in the database.
+and fill them in one by one, thoroughly.
 
 936
 01:01:26,200 --> 01:01:29,920
-Stanley Brown's security plan.
+Stanley and Brown's safety plan.
 
 937
 01:01:30,920 --> 01:01:32,240
@@ -3756,11 +3756,11 @@ Of course he knows everything.
 
 940
 01:01:36,040 --> 01:01:37,400
-What about assistance signs?
+What are the warning signs,
 
 941
 01:01:37,400 --> 01:01:47,400
-Warning signs, internal coping strategies, things I can do that take my mind off my problems
+what are the internal coping strategies: things I can do that take my mind off my problems
 
 942
 01:01:47,400 --> 01:01:51,400
@@ -3768,19 +3768,19 @@ without contacting another person.
 
 943
 01:01:51,400 --> 01:01:59,400
-People and social situations that give me relief, with a name and how I deal with them.
+People and social settings that provide distraction, with a name and how I reach them.
 
 944
 01:01:59,400 --> 01:02:03,400
-People who can be asked for help in a crisis.
+People I can ask for help in a crisis.
 
 945
 01:02:03,400 --> 01:02:05,960
-Businessmen for creating a connection in a crisis.
+Professionals and agencies to contact in a crisis.
 
 946
 01:02:06,040 --> 01:02:08,640
-You see here, suicide, pervation, hot-light phones.
+You see here: suicide prevention hotline phones.
 
 947
 01:02:08,720 --> 01:02:10,880
@@ -3796,19 +3796,19 @@ All right.
 
 950
 01:02:15,400 --> 01:02:19,760
-This is excellent and good for the general population,
+This is excellent, long-established and good for the general population,
 
 951
 01:02:19,840 --> 01:02:22,920
-but what happens to Stanley Brown and autists?
+but what happens with Stanley-Brown and autistic people?
 
 952
 01:02:23,880 --> 01:02:26,480
-Well, it's not appropriate.
+Well, it's not accessible.
 
 953
 01:02:26,560 --> 01:02:28,960
-I tried to make it less...
+I tried to make it more accessible...
 
 954
 01:02:31,000 --> 01:02:33,440
@@ -3832,19 +3832,19 @@ Okay?
 
 959
 01:02:45,440 --> 01:02:48,440
-Lack of focus on social interactions,
+Reducing the focus on social interactions:
 
 960
 01:02:48,440 --> 01:02:50,440
-will people benefit from it?
+"turn to people for help"?
 
 961
 01:02:50,440 --> 01:02:52,440
-No, not at all.
+No, definitely not.
 
 962
 01:02:52,440 --> 01:02:55,440
-But objects or animals?
+But objects or animals,
 
 963
 01:02:55,440 --> 01:02:56,440
@@ -3860,15 +3860,15 @@ but we need to check and try.
 
 966
 01:03:00,440 --> 01:03:05,440
-To add reasons to live, like there are some modifications to Stanley Brown.
+To add reasons to live, as in some modifications of Stanley-Brown.
 
 967
 01:03:05,440 --> 01:03:09,440
-Unfortunately, it is not proven to help with spectrum autism in the meantime.
+Unfortunately, it has not yet been proven to help on the autism spectrum.
 
 968
 01:03:09,440 --> 01:03:12,440
-To add color to the meaning.
+Adding a meaningful color.
 
 969
 01:03:12,440 --> 01:03:14,440
@@ -3876,27 +3876,27 @@ Okay.
 
 970
 01:03:14,440 --> 01:03:17,440
-And to wait for the phone of the insurance companies.
+And removing the emergency services' phone number.
 
 971
 01:03:17,440 --> 01:03:21,610
-To wait. Why?
+Removing it. Why?
 
 972
 01:03:21,610 --> 01:03:23,610
-The insurance companies are not built to deal with it.
+Emergency services are not built to cope with this;
 
 973
 01:03:23,610 --> 01:03:25,610
-It will only increase the pressure and pressure.
+it will only increase the pressure and stress.
 
 974
 01:03:25,610 --> 01:03:27,610
-There is no point in the insurance companies.
+There is no point in emergency services
 
 975
 01:03:27,610 --> 01:03:29,610
-They will establish such insurance companies.
+unless such (adapted) emergency services are established.
 
 976
 01:03:29,610 --> 01:03:31,610
@@ -3904,7 +3904,7 @@ Okay?
 
 977
 01:03:31,610 --> 01:03:35,450
-Lack of focus on social interactions, I'm talking a bit about anthropomorphism,
+Reducing the focus on social interactions: I'm talking a bit about anthropomorphism,
 
 978
 01:03:35,530 --> 01:03:39,850
@@ -3912,7 +3912,7 @@ the picture here didn't come out very well, but you know,
 
 979
 01:03:39,930 --> 01:03:48,550
-the
+attributing human qualities, anthropomorphism of animals and inanimate objects.
 
 980
 01:03:48,550 --> 01:03:52,650
@@ -3920,31 +3920,31 @@ This is something that needs to be taken into account, and a separate study shou
 
 981
 01:03:52,650 --> 01:04:01,050
-This is a very small study, which is more a reading of the activity of Autism and Adulthood in 2019,
+This is a really small study, more of a call to action, from Autism in Adulthood in 2019.
 
 982
 01:04:01,050 --> 01:04:05,550
-It's only 8 ideas for 8 autistic people and 8 non-autistic people
+It's only 8 recorded interviews, with 8 autistic and 8 non-autistic people,
 
 983
 01:04:05,550 --> 01:04:09,050
-that were based on the phenomenon of anthropomorphism.
+who reported on their experience of anthropomorphism,
 
 984
 01:04:09,050 --> 01:04:10,550
-And a theme therapy.
+and a thematic analysis.
 
 985
 01:04:10,550 --> 01:04:14,550
-This could be positive or negative.
+This can go positive or negative.
 
 986
 01:04:14,550 --> 01:04:17,550
-Friendship, security, friendship, empathy,
+Comfort, security, friendship, empathy,
 
 987
 01:04:17,550 --> 01:04:20,550
-importance in the age of adolescence, ok?
+importance, especially in adolescence, ok?
 
 988
 01:04:20,550 --> 01:04:24,050
@@ -3960,11 +3960,11 @@ Worrying about feelings and the object's safety.
 
 991
 01:04:28,050 --> 01:04:31,650
-if the only object he would connect to at home is the dog,
+take the case where the only object they connect with at home is the dog:
 
 992
 01:04:31,730 --> 01:04:35,250
-taking the dog for a walk would be a terrible trauma.
+now taking the dog to be hospitalized is a terrible trauma.
 
 993
 01:04:35,890 --> 01:04:36,970
@@ -3972,35 +3972,35 @@ Okay?
 
 994
 01:04:37,050 --> 01:04:41,010
-Or taking the puppy from a 3-year-old when he's 15 years old.
+Or getting rid of the stuffed toy they've had since age 3, when they're 15.
 
 995
 01:04:42,130 --> 01:04:45,650
-Okay? It's treated as a burden, it causes more stress.
+Okay? It's perceived as intrusive, it causes more stress.
 
 996
 01:04:46,850 --> 01:04:50,370
-The effects of autism, I think you can discuss this at INSAR,
+Suicidality in autism: in my opinion you can recite INSAR on this,
 
 997
 01:04:50,450 --> 01:04:52,930
-but it was important for me to mention as many as possible.
+but it was important for me to make as much of this accessible as possible.
 
 998
 01:04:52,930 --> 01:05:00,430
-At least in the Autism Community Priorities for Suicide Prevention in 2021 by INSA,
+At least in "Autism community priorities for suicide prevention", 2021, by INSAR,
 
 999
 01:05:00,430 --> 01:05:05,130
-they talked about the fact that autistic people are at a 7% chance of dying from autism,
+they talked about autistic people being at 7 times the risk of dying by suicide,
 
 1000
 01:05:05,130 --> 01:05:08,730
-6% to try to commit suicide, and the risk is higher for me because I'm not young.
+6 times of attempting suicide, and the risk increases with... because it's not small.
 
 1001
 01:05:08,730 --> 01:05:13,430
-Autistic women are at a 13% chance of dying from autism compared to non-autistic people.
+Autistic women are at 13 times the risk of dying by suicide compared to non-autistic women.
 
 1002
 01:05:13,430 --> 01:05:15,930
@@ -4012,15 +4012,15 @@ Okay.
 
 1004
 01:05:17,430 --> 01:05:21,630
-There are no tools for assessing mental and behavioral behavior in autistic people.
+There are no validated tools for assessing suicidal thoughts and behaviors in autistic people.
 
 1005
 01:05:21,630 --> 01:05:26,230
-Again, another reading of the action, if you didn't have enough in the last hour.
+Again, another call to action, if you didn't have enough in the last hour.
 
 1006
 01:05:26,230 --> 01:05:33,630
-Autists are not admitted to services, and the services provide them with a lack of safety and tools in treatment and treatment, especially in the case of disability.
+Autistic people don't access services, and service providers feel a lack of confidence and tools in assessment and treatment, especially of suicidality.
 
 1007
 01:05:33,630 --> 01:05:35,630
@@ -4028,31 +4028,31 @@ I wouldn't know where to start.
 
 1008
 01:05:35,630 --> 01:05:38,630
-Camouflage makes it difficult to assess the true extent of depression.
+Camouflaging makes it difficult to assess the true level of distress.
 
 1009
 01:05:38,630 --> 01:05:44,630
-Autists are not included in the study of political documents in the field of disability, and the reading of the action needs to be changed as well.
+Autistic people are not included in research and policy documents on suicidality,
 
 1010
 01:05:44,630 --> 01:05:48,630
-One size fits all, we all know the nature of autism.
+and this too, a call to action, needs to change. "One size fits all", we know it well in autism.
 
 1011
 01:05:48,630 --> 01:05:51,270
-The health system's barriers to support the crisis.
+Barriers of the mental health system to crisis support.
 
 1012
 01:05:51,350 --> 01:05:53,150
-The system can't cope with it.
+The system is not equipped to cope.
 
 1013
 01:05:53,230 --> 01:05:54,590
-It can't.
+Not equipped.
 
 1014
 01:05:54,670 --> 01:05:58,030
-Very little research, no clinical guidelines in the consensus.
+Very little research, no consensus clinical guidelines.
 
 1015
 01:05:58,110 --> 01:05:59,950
@@ -4060,19 +4060,19 @@ What do I do?
 
 1016
 01:06:00,030 --> 01:06:02,470
-Okay, I don't have a clinical experience, I don't have the guts,
+Okay, there isn't; the clinician's experience of "I have no backing,
 
 1017
 01:06:02,550 --> 01:06:06,150
-I don't have anyone to learn about this, okay?
+I have no one to learn about this from", okay?
 
 1018
 01:06:06,230 --> 01:06:09,630
-Clinical providers who can't cope with mental illnesses and the risk of illness,
+Providers report that they are not equipped to cope with mental health difficulties and suicide risk;
 
 1019
 01:06:09,710 --> 01:06:13,670
-are now lacking in training, knowledge and the sense of accessibility.
+there is a lack of training, knowledge and sense of self-efficacy.
 
 1020
 01:06:13,750 --> 01:06:15,750
@@ -4080,11 +4080,11 @@ It's important to improve communication between the health system
 
 1021
 01:06:15,750 --> 01:06:17,750
-between the systems for treatment of disabilities,
+and the systems that treat disabilities,
 
 1022
 01:06:17,750 --> 01:06:19,750
-such as pregnancy and education,
+such as welfare and education,
 
 1023
 01:06:19,750 --> 01:06:22,750
@@ -4112,11 +4112,11 @@ it's hard for me to explain to you how...
 
 1029
 01:06:35,160 --> 01:06:38,160
-how sad it is.
+how much distress that is.
 
 1030
 01:06:38,160 --> 01:06:40,160
-Two views at the end.
+Two slides to the end.
 
 1031
 01:06:40,160 --> 01:06:42,160
@@ -4124,23 +4124,23 @@ Well, what are INSAR's recommendations?
 
 1032
 01:06:42,160 --> 01:06:45,160
-You know, what can we do?
+After you've explained to us
 
 1033
 01:06:45,160 --> 01:06:50,160
-that the information we are based on is not relevant and not on time,
+that the information we rely on is not relevant and not timely,
 
 1034
 01:06:50,160 --> 01:06:57,160
-that our way of identifying the elderly and following them is very problematic in terms of disability,
+that our way of diagnosing, certainly adults, and following them up is very problematic regarding suicidality,
 
 1035
 01:06:57,160 --> 01:07:01,160
-because we rarely ask the right questions in the right way,
+because we often don't ask the right questions in the right way,
 
 1036
 01:07:01,160 --> 01:07:07,160
-and that we have a few partners in the way of other disciplines,
+and that we have few partners from other disciplines,
 
 1037
 01:07:07,160 --> 01:07:10,160
@@ -4152,7 +4152,7 @@ So a few things.
 
 1039
 01:07:11,160 --> 01:07:14,160
-First, the definition of autistic people as a group with high risk.
+First, defining autistic people as a high-risk group.
 
 1040
 01:07:14,160 --> 01:07:16,160
@@ -4164,47 +4164,47 @@ Okay.
 
 1042
 01:07:17,160 --> 01:07:20,160
-Promoting a policy to prevent disease and prevent clinical trials.
+In formulating suicide prevention policy and clinical guidelines.
 
 1043
 01:07:20,160 --> 01:07:24,160
-Developing clinical research and cooperation with autists and their support systems
+Developing research and clinical partnerships with autistic people and their support systems
 
 1044
 01:07:24,160 --> 01:07:27,160
-to ensure that future strategies for education, integration and prevention are appropriate.
+to ensure that future strategies for training, intervention and prevention are appropriate.
 
 1045
 01:07:27,160 --> 01:07:29,160
-Is this a national program?
+The message: a national program.
 
 1046
 01:07:29,160 --> 01:07:32,160
-A plan that requires mental health services to provide autists with,
+Legislation that requires mental health services to provide autistic people,
 
 1047
 01:07:32,160 --> 01:07:35,160
-if or without restriction, services to the affected situations,
+with or without disability, services for the range of co-occurring conditions,
 
 1048
 01:07:35,160 --> 01:07:38,160
-including coverage and prevention of disease.
+including screening and suicide prevention.
 
 1049
 01:07:38,160 --> 01:07:43,160
-Now, there is a group of patients that spread, for the sake of interest,
+Now, there is some health fund that distributed, for this purpose,
 
 1050
 01:07:43,160 --> 01:07:52,160
-reaching out, saying if you need help, and stop it, because there is no way to solve this problem after an accident.
+a reaching-out hotline, "tell me if you need help", and it stopped it, because it has no way to respond to this after the Swords of Iron war.
 
 1051
 01:07:52,160 --> 01:08:00,160
-You need to think well how to build the integration so that it can be simplified and the integration will be effective.
+How do we build the intervention so that we can really bring relief, and it is as effective and efficient as possible?
 
 1052
 01:08:00,160 --> 01:08:07,160
-Improving practices for the identification and identification of autism in children, adults and adults, including the assessment of mental health after identification.
+Improving systems for identifying and diagnosing autism in children, adolescents and adults, including mental health assessment after diagnosis.
 
 1053
 01:08:07,160 --> 01:08:11,440
@@ -4220,7 +4220,7 @@ treatment routine, a balanced sensory environment,
 
 1056
 01:08:15,480 --> 01:08:17,400
-an alternative format for meeting drugs
+an alternative format for medication appointments
 
 1057
 01:08:17,480 --> 01:08:20,320
@@ -4228,7 +4228,7 @@ that do not include using the phone or meeting face-to-face,
 
 1058
 01:08:22,760 --> 01:08:25,120
-a personalized and personalized approach that will be successful for us,
+accessible and personalized; good luck to us,
 
 1059
 01:08:25,200 --> 01:08:27,800
@@ -4236,15 +4236,15 @@ and the development of methods to identify service providers in mental health
 
 1060
 01:08:27,880 --> 01:08:29,960
-who are interested in successful support for autists.
+who excel at successfully supporting autistic people.
 
 1061
 01:08:31,440 --> 01:08:34,080
-I remember that in my first month of employment,
+I remember that in my first month of residency,
 
 1062
 01:08:34,080 --> 01:08:37,720
-My mentor, Prof. Hanan Munitz, head of G-A-D-A-Z,
+My mentor, Prof. Hanan Munitz, the director of Geha at the time,
 
 1063
 01:08:39,720 --> 01:08:41,920
@@ -4252,11 +4252,11 @@ a dear man, told me,
 
 1064
 01:08:43,320 --> 01:08:46,960
-any good service to the mental health will eventually come to an end.
+every good mental health service is bound to collapse.
 
 1065
 01:08:49,010 --> 01:08:51,730
-There are many things that I love so much that he said,
+There are many things he said that I now recall,
 
 1066
 01:08:51,810 --> 01:08:54,090
@@ -4268,19 +4268,19 @@ Open one good clinic,
 
 1068
 01:08:57,130 --> 01:08:59,330
-you'll have a limited time of two or three years, right?
+you'll have a waiting list of two or three years, right?
 
 1069
 01:08:59,930 --> 01:09:01,370
-You'll see a doctor in Tel HaShomer who says,
+Look at the clinic at Tel HaShomer:
 
 1070
 01:09:01,450 --> 01:09:04,090
-start receiving a little bit again, but the time is two years,
+they started accepting a little again, but the waiting list is two years,
 
 1071
 01:09:04,090 --> 01:09:07,090
-And they just closed the jar, they're not capable of doing it anymore.
+and they just shut off the tap, they can't take more.
 
 1072
 01:09:07,090 --> 01:09:08,090
@@ -4288,9 +4288,9 @@ Okay?
 
 1073
 01:09:09,090 --> 01:09:11,090
-And the wheat grows again.
+And the wheat grows again. (Amen.)
 
 1074
 01:09:12,090 --> 01:09:14,090
-Questions? Requests?
+Questions? Queries?
 
