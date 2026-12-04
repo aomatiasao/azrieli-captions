@@ -1168,7 +1168,7 @@ Because these are net numbers.
 
 293
 00:17:32,570 --> 00:17:36,570
-And we know how the C.D.C. issue works in the United States,
+And we know how the CDC works, for our purposes,
 
 294
 00:17:36,570 --> 00:17:42,570
@@ -1176,19 +1176,19 @@ and we can talk about the relationship between the C.D.C. and Trump,
 
 295
 00:17:42,570 --> 00:17:43,570
-and so on, and so forth,
+and Trump, and so on,
 
 296
 00:17:43,570 --> 00:17:49,570
-which was closed quite a bit from the institutions there.
+who shut down quite a few of the units and institutions there.
 
 297
 00:17:49,570 --> 00:17:53,570
-Access deaths per 100,000.
+Excess deaths per 100,000, okay?
 
 298
 00:17:53,570 --> 00:17:57,570
-So here we have a picture of 100,000,
+So here we have the picture in excess deaths per 100,000,
 
 299
 00:17:57,570 --> 00:18:02,570
@@ -1196,7 +1196,7 @@ so we can differentiate between the countries.
 
 300
 00:18:02,570 --> 00:18:05,570
-And here, suddenly, there's a spread.
+And here suddenly Peru comes up, okay?
 
 301
 00:18:05,570 --> 00:18:07,570
@@ -1220,7 +1220,7 @@ the percentage of deaths per year
 
 306
 00:18:18,570 --> 00:18:23,570
-T is also a division, okay?
+as a percentage of annual deaths: Peru again, okay?
 
 307
 00:18:23,570 --> 00:18:27,570
@@ -1228,19 +1228,19 @@ And another way, again, each way gives us another point of view
 
 308
 00:18:27,570 --> 00:18:32,570
-on this pile, like the nine sages, who try to characterize it.
+on this elephant, like the wise men who try to characterize it.
 
 309
 00:18:32,570 --> 00:18:35,570
-Okay? And here, the ratio of theta to zero,
+Okay? And here, the undercount ratio,
 
 310
 00:18:35,570 --> 00:18:40,570
-that is, from a round shape to a regular shape,
+that is, excess mortality divided by official mortality:
 
 311
 00:18:40,570 --> 00:18:44,570
-how many in each meter, and how many of them are round shapes.
+how many died in total and how many of them are excess mortality.
 
 312
 00:18:44,570 --> 00:18:47,570
@@ -1248,7 +1248,7 @@ Are you with me? Like, okay.
 
 313
 00:18:47,570 --> 00:18:54,570
-Autism, the world record, we don't need to tell this excellent audience.
+Autism, a world prevalence map: I don't need to tell this excellent audience.
 
 314
 00:18:54,570 --> 00:18:58,570
@@ -1256,7 +1256,7 @@ We are talking about Age Standardized Prevalence Rate by Location.
 
 315
 00:18:58,570 --> 00:19:05,570
-And here we increased the area a bit, because the State of Israel is not yellow in this blue sea.
+And here we enlarged some of the areas, because the State of Israel is a tiny yellow island in this blue sea.
 
 316
 00:19:05,570 --> 00:19:10,570
@@ -1264,7 +1264,7 @@ This means that when you come from the CDC, from their network,
 
 317
 00:19:10,570 --> 00:19:17,570
-and they say that 1 in 36 children at age 20-23 are diagnosed as autistic.
+and they say that 1 in 36 children in 2023 was diagnosed as autistic.
 
 318
 00:19:17,570 --> 00:19:23,570
@@ -1272,23 +1272,23 @@ But listen, I don't know what, in South Africa there are no autistic people.
 
 319
 00:19:25,360 --> 00:19:32,360
-I remember that I went to the health records of each country and each year in the World Health Organization
+I remember that I went into the suicide data by country and year at the World Health Organization
 
 320
 00:19:32,360 --> 00:19:36,360
-and I wanted to see how many died in Jordan in 1973.
+and I wanted to see how many died by suicide in Jordan in 1973.
 
 321
 00:19:36,360 --> 00:19:39,830
-They didn't die.
+None did.
 
 322
 00:19:39,830 --> 00:19:42,830
-If you don't smoke, then you don't know.
+If you don't report, you don't know.
 
 323
 00:19:42,830 --> 00:19:47,660
-and causes of death in autism.
+Excess mortality and causes of death in autism.
 
 324
 00:19:47,660 --> 00:19:50,660
@@ -1296,7 +1296,7 @@ Now, notice that this study is from 2013.
 
 325
 00:19:50,660 --> 00:19:53,660
-That is, our goal is to move with the years
+That is, our target moves over the years
 
 326
 00:19:53,660 --> 00:19:55,660
@@ -1308,7 +1308,7 @@ in the definitions, in the treatments, and so on.
 
 328
 00:19:58,660 --> 00:20:03,660
-So here, at least, in a study by a community from Utah and UCLA,
+So here, at least, in a population study from Utah and UCLA,
 
 329
 00:20:03,660 --> 00:20:06,660
@@ -1316,15 +1316,15 @@ the Autism Epidemiologic Study,
 
 330
 00:20:06,660 --> 00:20:09,660
-out of 305 children in the 80s,
+out of 305 people born in the 1980s,
 
 331
 00:20:09,660 --> 00:20:12,660
-9.5% died during pregnancy,
+9.5% died during the follow-up period,
 
 332
 00:20:12,660 --> 00:20:15,660
-mainly because of respiratory disease, leprosy and epilepsy.
+mainly from respiratory disease, heart disease and epilepsy.
 
 333
 00:20:15,660 --> 00:20:19,660
@@ -1332,7 +1332,7 @@ This means that our patients, at least according to this study,
 
 334
 00:20:19,660 --> 00:20:23,660
-do not die from disability, but die from chronic diseases
+do not die from suicidality, but die with chronic diseases,
 
 335
 00:20:23,660 --> 00:20:27,660
@@ -1344,31 +1344,31 @@ with autism in one way or another.
 
 337
 00:20:31,660 --> 00:20:36,660
-Okay, so we're talking about a hazard rate ratio of 9.9.
+Okay, so we're talking about a hazard ratio of 9.9.
 
 338
 00:20:36,660 --> 00:20:45,660
-There, in 2013, they wrote that there is a risk of an incurable disease related to a medical disability and mental disability, and not to autism itself.
+There, in 2013, they wrote that the risk of excess mortality is related to medical comorbidity and intellectual disability, and not to autism itself.
 
 339
 00:20:45,660 --> 00:20:50,660
-I was forbidden to discuss this definition, but again, the publication is from 2013.
+Allow me to disagree with this conclusion, but again, the publication is from 2013.
 
 340
 00:20:50,660 --> 00:20:55,660
-Incurable disease in people with autism.
+Excess mortality in people with autism.
 
 341
 00:20:55,660 --> 00:21:03,660
-Here we are talking about Taiwan and the funeral ceremony taking place in Taiwan, in the background.
+Here we are talking about Taiwan, with a Taiwanese burial ceremony for a suicide in the background.
 
 342
 00:21:03,660 --> 00:21:08,660
-The National Institute for Health Safety in Taiwan
+The Taiwan National Health Insurance database
 
 343
 00:21:08,660 --> 00:21:15,660
-conducted a lot of research on what we have in other countries regarding autism.
+has produced a great many studies for us, compared with what we have from other countries regarding autism.
 
 344
 00:21:15,660 --> 00:21:21,660
@@ -1376,15 +1376,15 @@ They took a cohort of about 76,000 autistic people,
 
 345
 00:21:21,660 --> 00:21:25,660
-despite not being identified one by one, age, gender, income,
+against non-diagnosed people matched one to one by age, sex and income,
 
 346
 00:21:25,660 --> 00:21:31,660
-and estimated the rate of infertility and the effect of gender and developmental disability on the risk of infertility.
+and compared mortality rates and the effect of sex and intellectual developmental disability on mortality risk.
 
 347
 00:21:31,660 --> 00:21:36,260
-Well, autists are at risk of death for any reason that is not to be considered.
+Well, autistic people are at risk of death from any cause you can think of.
 
 348
 00:21:36,260 --> 00:21:40,660
@@ -1392,11 +1392,11 @@ Adjusted Hazard Ratio is 1.64.
 
 349
 00:21:40,660 --> 00:21:45,660
-At least in Taiwan, a disability should be associated with an increase in the risk of death, especially in women.
+At least in Taiwan, intellectual disability is related to an increase in the risk of death, especially in women.
 
 350
 00:21:45,660 --> 00:21:55,660
-A higher rate of death from natural causes in the ASD population, with or without ASD.
+A higher rate of death from natural causes in the ASD population with intellectual disability compared with ASD without it.
 
 351
 00:21:55,660 --> 00:21:58,660
@@ -1404,63 +1404,63 @@ They are more physically ill.
 
 352
 00:21:58,660 --> 00:22:09,220
-Next, the life expectancy of autists in Britain, the database, a study that is based on the IQVA database,
+Next, the life expectancy of autistic people in Britain, a study based on the IQVIA database,
 
 353
 00:22:09,220 --> 00:22:18,420
-an international company, 86,000 employees, both in the Health Policy Department and in the Research Department.
+an international company, 86,000 employees, both in health policy consulting and in research consulting.
 
 354
 00:22:18,420 --> 00:22:23,920
-They conducted a test of 10 million people. In Britain, 17,000 autists were identified as non-Moses,
+They took a sample of 10 million people. In Britain, they identified 17,000 autistic people without intellectual disability,
 
 355
 00:22:23,920 --> 00:22:28,920
-6,450 autists were with Moses, and 1 in 10 were considered non-autists.
+6,450 autistic people with intellectual disability, and compared them 1 to 10 with non-autistic people.
 
 356
 00:22:28,920 --> 00:22:33,780
-A life sentence and a life sentence according to age, with or without a headscarf.
+Mortality rate and life years lost by age and sex, with or without intellectual disability.
 
 357
 00:22:33,780 --> 00:22:35,780
-What is a life sentence and a life sentence according to age, with or without a headscarf?
+What are "life years lost"?
 
 358
 00:22:35,780 --> 00:22:46,280
-In the end, in order to estimate how much the disease affects the population at the state level,
+In the end, when I come to assess how much a disease or disorder
 
 359
 00:22:46,280 --> 00:22:54,280
-I need some kind of tools to compare autism to epilepsy, to multiple sclerosis,
+affects the population at the state level,
 
 360
 00:22:54,280 --> 00:22:57,440
-in order to understand where it should be invested,
+(I need) some tools to compare autism to epilepsy, to multiple sclerosis,
 
 361
 00:22:57,520 --> 00:23:00,880
-what is most harmful to my community, okay?
+to understand where it is worth investing, what harms my population more, okay?
 
 362
 00:23:00,960 --> 00:23:01,960
-Now, it's a complicated picture.
+Now, excess mortality
 
 363
 00:23:02,040 --> 00:23:03,720
-It means that for every disease...
+means that for every disease...
 
 364
 00:23:05,160 --> 00:23:07,360
-For every disease in which there are dead life years,
+For every disease with life years lost,
 
 365
 00:23:07,440 --> 00:23:12,120
-there is a limit of how many years it has lost
+there is an average of how many years the person has lost,
 
 366
 00:23:12,200 --> 00:23:16,360
-either real life years or years of good health.
+either actual life years or years of good health.
 
 367
 00:23:16,440 --> 00:23:17,920
@@ -1472,7 +1472,7 @@ That's a long story for another lecture, okay?
 
 369
 00:23:21,480 --> 00:23:26,720
-But in non-Moses' autistics, we're talking about 1.71
+But in autistic people without intellectual disability, we're talking about 1.71
 
 370
 00:23:27,280 --> 00:23:31,400
@@ -1480,79 +1480,79 @@ in relative odds ratio.
 
 371
 00:23:31,480 --> 00:23:36,320
-A man actually lives up to 6.14 years, okay?
+A man actually loses 6.14 years, okay?
 
 372
 00:23:36,400 --> 00:23:38,120
-A woman lives up to 6.45.
+A woman, 6.45.
 
 373
 00:23:38,560 --> 00:23:41,640
-In autistics with Moses, it's 2.83.
+In autistic people with intellectual disability, 2.83.
 
 374
 00:23:42,280 --> 00:23:44,280
-A man lives up to 7.28.
+A man, 7.28,
 
 375
 00:23:44,360 --> 00:23:47,080
-And a woman lives up to 14.54.
+and a woman, 14.54.
 
 376
 00:23:47,080 --> 00:23:52,080
-That is to say, women with autism with a sexual disability
+That is to say, autistic women with intellectual disability
 
 377
 00:23:52,080 --> 00:23:58,080
-lose 14-15 years of their life.
+lose on average 14-15 years of life.
 
 378
 00:23:58,080 --> 00:24:04,080
-The research's limitations were determined by the level of the autistic person in the competition.
+The study's limitations: they did not account for the severity of difficulties of the autistic people in the sample.
 
 379
 00:24:04,080 --> 00:24:11,080
-At the end of the day, those who have more serious or more problematic problems
+In the end, those who get diagnosed are often those who have more serious or more multi-problem difficulties.
 
 380
 00:24:11,080 --> 00:24:16,080
-are determined by the level of women with autism with a sexual disability.
+There is under-diagnosis of women both in autism and in intellectual disability.
 
 381
 00:24:16,080 --> 00:24:20,890
-are found in people with autism.
+Predictors of mortality among women with autism.
 
 382
 00:24:20,970 --> 00:24:26,530
-A 20-year-old study, from 1998 to 2018,
+A 20-year study, but note that it is from 1998 to 2018,
 
 383
 00:24:26,610 --> 00:24:29,890
-found 406 adults in the community.
+among 406 adolescents and adults in the community.
 
 384
 00:24:29,970 --> 00:24:38,530
-During the study, 6.4% died at the age of 39 years old.
+During the study period, 6.4% died, at a mean age of 39.
 
 385
 00:24:38,610 --> 00:24:42,210
-Reasons. Chronic conditions, cancer, heart disease,
+Causes: chronic conditions, cancer, heart disease, accidents,
 
 386
 00:24:42,290 --> 00:24:45,370
-seizures, food poisoning, anorexia,
+choking on food, accidental poisoning,
 
 387
 00:24:45,450 --> 00:24:47,690
-a lot of suffocation and anorexia.
+a lot of suffocation and poisonings.
 
 388
 00:24:47,690 --> 00:24:50,490
-Disturbances in the presence of drugs.
+Complications from medication side effects.
 
 389
 00:24:50,570 --> 00:24:54,410
-This is about the doctors,
+This is for the doctors:
 
 390
 00:24:54,490 --> 00:24:56,930
@@ -1564,7 +1564,7 @@ I feel that in almost every patient
 
 392
 00:24:58,890 --> 00:25:02,890
-I write the book Psychopharmacology from scratch.
+I am writing the psychopharmacology book from scratch.
 
 393
 00:25:04,730 --> 00:25:06,090
@@ -1572,39 +1572,39 @@ It's not easy.
 
 394
 00:25:06,170 --> 00:25:09,770
-They point out that even in the treatment of age and health,
+They found that, even adjusting for age and health status,
 
 395
 00:25:11,730 --> 00:25:15,490
-they stated that the degree of social vulnerability in early childhood
+the degree of impairment in social reciprocity in early childhood
 
 396
 00:25:15,490 --> 00:25:18,890
-and the level of activity, which is low at the beginning of the study,
+and a low level of functioning at the start of the study
 
 397
 00:25:18,970 --> 00:25:22,690
-they indicate a deficiency, not a disability, but a deficiency.
+predict mortality; not suicidality, mortality.
 
 398
 00:25:23,330 --> 00:25:27,010
-That is to say, there is an importance of engagement,
+That is to say, engagement is important,
 
 399
 00:25:27,410 --> 00:25:30,570
-of social engagement and activity during life.
+social engagement and functional independence over the course of life.
 
 400
 00:25:32,940 --> 00:25:35,140
-Deficiency for natural and unnatural reasons.
+Mortality from natural and unnatural causes.
 
 401
 00:25:35,220 --> 00:25:38,020
-Listen, this is from JAMA Pediatrics, from 1922.
+Listen, this is from JAMA Pediatrics, from 2022.
 
 402
 00:25:38,100 --> 00:25:40,380
-I was quite surprised when I read it.
+I was quite alarmed when I read it,
 
 403
 00:25:40,860 --> 00:25:43,300
@@ -1620,7 +1620,7 @@ We're talking about Autism Spectrum Disorder, death of natural causes, RR 3.8,
 
 406
 00:25:51,620 --> 00:26:00,620
-and from unnatural causes, 2.5, ADHD 1.62, and unnatural 2.81.
+and from unnatural causes, 2.5; ADHD, 1.62, and unnatural, 2.81.
 
 407
 00:26:00,620 --> 00:26:02,620
@@ -1628,7 +1628,7 @@ That's a lot.
 
 408
 00:26:02,620 --> 00:26:09,620
-Abuse of substances, miscarriage and psychotropic diseases in autism.
+Substance use disorders, comorbidities and psychotropic medication in autism.
 
 409
 00:26:09,620 --> 00:26:13,620
@@ -1636,19 +1636,19 @@ I remember in 2018 Tony Atwood was in Israel.
 
 410
 00:26:13,620 --> 00:26:18,460
-He ran in Levinsky, in front of a large crowd,
+He lectured at Levinsky, in front of a large crowd,
 
 411
 00:26:18,460 --> 00:26:23,060
-and told every witness about his son, who, when he was 30,
+and told, with his voice trembling, about his son, who, when he was 30,
 
 412
 00:26:23,060 --> 00:26:26,340
-was diagnosed with the third stage of the disease,
+he diagnosed during his third round of drug rehab;
 
 413
 00:26:26,340 --> 00:26:28,500
-only then was he diagnosed with autism.
+only then did he diagnose him as autistic.
 
 414
 00:26:28,500 --> 00:26:31,380
@@ -1656,27 +1656,27 @@ Okay?
 
 415
 00:26:31,380 --> 00:26:38,500
-I can see, over time, that there can't be ADHD.
+I really see, over time: "it can't be that there is ADHD",
 
 416
 00:26:38,500 --> 00:26:40,500
-It's written in the book, in DSM-IV,
+so it was written in the book, in DSM-IV;
 
 417
 00:26:40,500 --> 00:26:42,020
-it can't be that they have OCD.
+"it can't be that they have OCD",
 
 418
 00:26:42,020 --> 00:26:44,900
-It's written in our manual, in DSM and ICD.
+it's written in our manual, in DSM and ICD.
 
 419
 00:26:44,900 --> 00:26:51,900
-After that, they don't have depression, they don't have anger, they don't have, they don't have, they don't have.
+After that: "what, they don't have depressive episodes, there's no anxiety", and there isn't, and isn't, and isn't.
 
 420
 00:26:51,900 --> 00:26:56,900
-Tell me, how many post-trauma, how many PTSD did you test in people with autism?
+Tell me, how many post-traumas, how many PTSD have you diagnosed in people with autism?
 
 421
 00:26:56,900 --> 00:27:01,080
@@ -1684,7 +1684,7 @@ What happened? They don't have it?
 
 422
 00:27:01,080 --> 00:27:04,080
-It's ours, I'll talk about it later.
+That's ours (our field), I'll talk about it shortly.
 
 423
 00:27:04,080 --> 00:27:07,080
@@ -1692,7 +1692,7 @@ Okay, but look, for the sake of the matter,
 
 424
 00:27:07,080 --> 00:27:12,080
-again, the National Institute of Health Safety Data Center in Taiwan,
+again, the Taiwan national health insurance database (I wish we had one),
 
 425
 00:27:12,080 --> 00:27:19,080
@@ -1700,7 +1700,7 @@ again, the National Institute of Health Safety Data Center in Taiwan,
 
 426
 00:27:19,080 --> 00:27:22,080
-12 to 77% of them are children,
+mean age 12, 77% boys,
 
 427
 00:27:22,080 --> 00:27:26,080
@@ -1712,11 +1712,11 @@ in terms of the risk of using drugs,
 
 429
 00:27:28,080 --> 00:27:30,080
-the risk of using bad alcohol,
+the risk of alcohol abuse,
 
 430
 00:27:30,080 --> 00:27:33,080
-the risk of using bad drugs at all.
+the risk of drug abuse in general.
 
 431
 00:27:33,080 --> 00:27:35,080
@@ -1728,51 +1728,51 @@ I think it should open the scope for clinicians to discuss this with their patie
 
 433
 00:27:44,740 --> 00:27:48,580
-It could be a bad use in clonics as well, okay?
+Abuse can also be of Klonopin, okay?
 
 434
 00:27:49,580 --> 00:27:56,320
-So, one psychiatric drug for autism was reduced by 40% to the risk of using drugs,
+So, taking one psychiatric drug to treat autism reduced by 40% the risk of developing a substance use disorder,
 
 435
 00:27:56,320 --> 00:28:02,320
-and the number of psychiatric drugs was reduced by 63% to the risk of using drugs.
+and taking several psychiatric drugs reduced by 63% the risk of developing a substance use disorder.
 
 436
 00:28:02,320 --> 00:28:09,320
-I wouldn't divide psychiatry drugs for everyone, but there is a reasonable chance that those who received psychiatry drugs
+I wouldn't hand out psychiatric drugs to everyone, but there is a reasonable chance, for example, that those who received psychiatric drugs
 
 437
 00:28:09,320 --> 00:28:16,820
-are more sensitive to assessment and treatment, and have higher compliance, of course, and have stronger families.
+are diagnosed, more accessible to assessment and treatment, with higher compliance of course, and stronger families.
 
 438
 00:28:16,820 --> 00:28:23,320
-Okay, in children with autism and misuse of drugs, the risk is very high, 3.17,
+Okay, in children with autism and substance use disorder, the risk of death is 3.17 times greater,
 
 439
 00:28:23,320 --> 00:28:26,320
-compared to children without autism and misuse of drugs.
+compared with children without autism and without substance use disorder.
 
 440
 00:28:26,320 --> 00:28:36,090
-As for whether or not, I remind you that there is a re-examination of autism in adults.
+Intellectual disability, yes or no: I remind you that there is a Director General's circular on diagnosing autism in adults.
 
 441
 00:28:36,090 --> 00:28:40,090
-I arrived when I took an active part of it in the committee,
+Which I took an active part in, in the committee,
 
 442
 00:28:40,090 --> 00:28:45,090
-and part of what was written is the subject of cognitive diagnosis, specific levels of learning,
+and part of what was written is to assess cognition, specific learning disabilities,
 
 443
 00:28:45,090 --> 00:28:50,090
-cognitive and cognitive control and management functions, and another thing below,
+attention and executive functions, and another thing below,
 
 444
 00:28:50,090 --> 00:28:54,090
-what is called caution, because this is a bit for the senses of the law,
+what is called "be careful", because this is a bit in the spirit of the law:
 
 445
 00:28:54,090 --> 00:29:00,090
@@ -1784,11 +1784,11 @@ you have to explain why and describe an effort to achieve it.
 
 447
 00:29:05,090 --> 00:29:09,090
-You don't rely only on the patient, for that matter.
+You don't rely only on the patient in this matter.
 
 448
 00:29:09,090 --> 00:29:14,090
-A bit more about autism, the subject of suicidality and elopement.
+A bit more about mortality and autism: the subject of suicidality and the subject of elopement.
 
 449
 00:29:14,090 --> 00:29:18,090
@@ -1796,31 +1796,31 @@ Especially in children, but also in adults, this is a problematic subject,
 
 450
 00:29:18,090 --> 00:29:21,090
-and children suffer from it.
+and children die from it.
 
 451
 00:29:21,090 --> 00:29:25,410
-Victims of accidental or fatal injuries are three times more likely to be autistic
+Mortality from accidental injuries is three times higher in autistic people
 
 452
 00:29:25,490 --> 00:29:28,490
-and are particularly high for people under the age of 15.
+and is particularly high under the age of 15.
 
 453
 00:29:28,570 --> 00:29:30,650
-About 80% of the victims are autistic children
+About 80% of the mortality in autistic children is from drowning, choking on substances
 
 454
 00:29:30,730 --> 00:29:34,450
-if a part of the substances, such as CO2, suffocation,
+such as CO2, suffocation,
 
 455
 00:29:34,530 --> 00:29:36,930
-or a part of the anti-inflammatory agent suffocation,
+or strangulation from blockage of the airway and oxygen supply;
 
 456
 00:29:37,010 --> 00:29:41,170
-which is why suffocation, asphyxion and drowning are written in the article,
+that is what "suffocation, asphyxiation and drowning" written in the article
 
 457
 00:29:41,250 --> 00:29:43,290
@@ -1832,7 +1832,7 @@ For those of us who are not doctors.
 
 459
 00:29:45,530 --> 00:29:47,650
-The initiative requires cooperation between the family,
+Prevention requires cooperation between the family,
 
 460
 00:29:47,730 --> 00:29:49,770
@@ -1848,19 +1848,19 @@ And the systems, each of them, in a way,
 
 463
 00:29:55,690 --> 00:29:57,690
-are used to getting involved within themselves
+are used to closing in on themselves
 
 464
 00:29:57,770 --> 00:30:00,250
-and not to share an action
+and not cooperating, sharing
 
 465
 00:30:00,330 --> 00:30:02,970
-and to divide the information,
+the information,
 
 466
 00:30:03,050 --> 00:30:05,690
-and to complement the actions.
+and coordinating actions.
 
 467
 00:30:06,770 --> 00:30:08,970
@@ -1868,11 +1868,11 @@ Unfortunately, in this study, only a third of the parents
 
 468
 00:30:09,050 --> 00:30:10,610
-were instructed by a professional
+received guidance from a professional
 
 469
 00:30:10,690 --> 00:30:11,930
-to be disciplined and disciplined.
+about methods and elopement.
 
 470
 00:30:12,010 --> 00:30:13,650
@@ -1880,7 +1880,7 @@ The most common source of information for parents
 
 471
 00:30:13,730 --> 00:30:16,850
-was a self-advocacy group for autism.
+was autism self-advocacy groups.
 
 472
 00:30:17,330 --> 00:30:18,130
@@ -1888,7 +1888,7 @@ That's not okay.
 
 473
 00:30:18,130 --> 00:30:22,730
-If you don't have a prescription or something on the website, you should have one.
+If you don't have a guidance sheet or something on the website about this, you should have one.
 
 474
 00:30:22,730 --> 00:30:28,650
@@ -1896,15 +1896,15 @@ Well, let's talk about Diagnostic Overshadowing, okay?
 
 475
 00:30:28,650 --> 00:30:32,050
-A situation in which the symptoms are associated with the first diagnosis as gonadism,
+A situation in which the symptoms are attributed to a primary disorder such as autism,
 
 476
 00:30:32,050 --> 00:30:36,250
-while the way they appear and their strength is determined by another diagnosis,
+while the way they appear and their intensity justify diagnosing an additional disorder,
 
 477
 00:30:36,250 --> 00:30:41,250
-such as a diagnosis of autism and not of depression or diabetes, which was added to it.
+such as attributing behavior problems to autism and not to depression or diabetes, which were added to it.
 
 478
 00:30:41,250 --> 00:30:46,750
@@ -1912,11 +1912,11 @@ Each diagnosis requires a separate relationship and then integration,
 
 479
 00:30:46,750 --> 00:30:52,390
-and then make a list of what to take care of and what not to take care of at the moment, okay?
+and then prioritizing what to treat, and also what not to treat at the moment, okay?
 
 480
 00:30:52,390 --> 00:30:55,830
-Sometimes the child needs to play in the kindergarten for a while
+Sometimes the child needs to play in the playground a bit
 
 481
 00:30:55,830 --> 00:31:00,670
@@ -1928,23 +1928,23 @@ He needs to be a child for a while.
 
 483
 00:31:02,070 --> 00:31:13,000
-Again, I remembered, about 15 years ago, at a breast cancer clinic in Sheba,
+Again, I remember, about 15 years ago, at the Keshet clinic at Sheba,
 
 484
 00:31:13,000 --> 00:31:16,480
-the family that came to me following the diagnosis of the 17-year-old child.
+a family that came to me following the diagnosis of their 17-year-old child.
 
 485
 00:31:16,480 --> 00:31:22,800
-The mother, from the health profession, brought her husband to my ear and said,
+The mother, from the health professions, dragged her husband in by the ear and said,
 
 486
 00:31:22,880 --> 00:31:27,040
-he hasn't been working for two years, he's a great technician,
+he hasn't been functioning for two years; he's an excellent technician,
 
 487
 00:31:27,120 --> 00:31:30,560
-a completely normal husband, he's not working.
+a perfectly fine husband, and he's not functioning.
 
 488
 00:31:30,640 --> 00:31:32,560
@@ -1964,31 +1964,31 @@ What don't you understand? What don't you understand?
 
 492
 00:31:41,840 --> 00:31:46,000
-The state of mind is fine, sleep is fine. What's going on here?
+Mood fine, sleep fine. What's going on here?
 
 493
 00:31:46,000 --> 00:31:53,000
-I gave him a Bec question. The truth is that the Bec-Depression-Inventory-2 question is relatively biased.
+I gave him the Beck questionnaire. The truth is that the Beck Depression Inventory-II is relatively validated,
 
 494
 00:31:53,000 --> 00:31:59,000
-Maybe one of the only questions that are biased to the psychiatric disorder associated with autism today.
+perhaps one of the few questionnaires validated for psychiatric comorbidity in autism today.
 
 495
 00:31:59,000 --> 00:32:08,040
-And I see the 46th of June. It's to get pregnant. What do I do with this?
+And I see a score of 46. That's hospitalization level. What do I do with this?
 
 496
 00:32:08,040 --> 00:32:12,040
-So to explain, and to make sure that there is no significant diagnosis, and to make sure again,
+So to explain, and to make sure there is no significant suicidality, and to make sure again,
 
 497
 00:32:12,040 --> 00:32:16,040
-and to explain to the woman on the other side, quietly, that in any way you will close your eyes.
+and to explain to the wife, quietly, on the side, to keep an eye out anyway.
 
 498
 00:32:16,040 --> 00:32:23,040
-And we started Ciprelex, and after two months, the man woke up from the cramps.
+And we started Cipralex, and after two months the man got back on his feet.
 
 499
 00:32:23,040 --> 00:32:32,040
@@ -2004,15 +2004,15 @@ And then she asked me, tell me, you still have to continue the diagnosis, right?
 
 502
 00:32:38,040 --> 00:32:41,040
-I don't have to tell you how much the diagnosis was, I told her,
+I don't have to tell you how expensive the diagnostic assessment is. I told her:
 
 503
 00:32:41,040 --> 00:32:45,880
-Have you done well so far? What do you want to get out of the fact that he was diagnosed as autistic?
+you've managed fine until now. What do you want to get out of
 
 504
 00:32:46,920 --> 00:32:49,200
-If so, I'll explain how to do it.
+him being diagnosed as an autistic father?
 
 505
 00:32:49,560 --> 00:32:53,200
@@ -2024,7 +2024,7 @@ It's a lot of money.
 
 507
 00:32:58,550 --> 00:33:04,070
-When I give a seminar on psychiatric disorder in the spectrum,
+When I give a seminar on psychiatric comorbidity on the spectrum,
 
 508
 00:33:04,150 --> 00:33:05,950
@@ -2032,11 +2032,11 @@ especially in adults,
 
 509
 00:33:07,110 --> 00:33:10,190
-I just look at this slide and say, okay, let's start cutting,
+I just show this slide and say, okay, let's start breaking it down,
 
 510
 00:33:10,190 --> 00:33:15,590
-Because the rule of this finger is that they have everything, more than everything, okay?
+because the rule of thumb is that they have everything, more than everyone, okay?
 
 511
 00:33:15,590 --> 00:33:19,590
@@ -2056,11 +2056,11 @@ We thought in the past that they don't have psychotic disorders,
 
 515
 00:33:32,190 --> 00:33:34,190
-they have a few more.
+they have several times more.
 
 516
 00:33:34,190 --> 00:33:38,190
-Aphrodisiac disorders, of course, bipolar disorder as well, there's a lot of information now.
+Depressive disorders, of course, bipolar disorder as well, there's a lot of information now.
 
 517
 00:33:38,190 --> 00:33:44,190
@@ -2068,39 +2068,39 @@ Although I take what is called with a grain of salt, because in the United State
 
 518
 00:33:44,190 --> 00:33:51,190
-I see that they identify bipolar with disorders that I would identify as schizophrenia, schizophrenia like that.
+I see that they diagnose bipolar in disorders that I would diagnose as psychosis, schizophrenia.
 
 519
 00:33:51,190 --> 00:33:55,190
-That is, there is also an area variation here, but there are more bipolar disorders.
+That is, there is also some area variation here, but there are more bipolar disorders.
 
 520
 00:33:55,190 --> 00:34:02,190
-Needsless to say, for us it is intuitive, obsessive-compulsive disorders,
+Anxiety disorders, needless to say; for us it is intuitive. Obsessive-compulsive disorders,
 
 521
 00:34:02,190 --> 00:34:06,190
-canals. Trauma-related disorders and stress.
+likewise. Trauma- and stress-related disorders:
 
 522
 00:34:06,190 --> 00:34:09,190
-They're not identified. They don't have that.
+not diagnosed. "They don't have that."
 
 523
 00:34:09,190 --> 00:34:11,190
-They don't have such a life, like they didn't have in the past,
+"There is no such animal", just as there wasn't with addictions,
 
 524
 00:34:11,190 --> 00:34:14,190
-and what's the difference, and so on and so forth.
+and "what do you mean, suicidality", and so on and so forth.
 
 525
 00:34:14,190 --> 00:34:16,190
-Illimination disorders, sleep-deprivation disorder,
+Elimination disorders, urination and defecation. Sleep-wake disorders,
 
 526
 00:34:16,190 --> 00:34:19,190
-and sleep-deprivation related disorders.
+disorders related to the sleep-wake cycle.
 
 527
 00:34:19,190 --> 00:34:22,190
@@ -2112,7 +2112,7 @@ in a fundamental way about sleep-deprivation?
 
 529
 00:34:25,190 --> 00:34:27,190
-And what a role...
+And what a role... That's why I got to Vogel (sleep).
 
 530
 00:34:27,190 --> 00:34:31,190
@@ -2120,15 +2120,15 @@ That's why I came here, Gal.
 
 531
 00:34:31,190 --> 00:34:35,690
-But that's it, adult psychiatrists, they learn about this, stage one,
+But that's it, adult psychiatrists learn about this in stage one;
 
 532
 00:34:35,690 --> 00:34:39,690
-because they test at stage two, we don't really ask about this.
+as an examiner in stage two, we don't really ask about this.
 
 533
 00:34:39,690 --> 00:34:42,690
-Come on, someone who has an aneurysm,
+Come on, someone who has an extreme lack of sleep
 
 534
 00:34:42,690 --> 00:34:45,690
@@ -2144,15 +2144,15 @@ Okay? That's one of the issues I focus on.
 
 537
 00:34:51,690 --> 00:34:53,690
-A good doctor, probably,
+Sleep well, and we'll probably
 
 538
 00:34:53,690 --> 00:34:57,690
-will take out more pills from the wheels of this wheel
+take more sticks out of the wheels of this wagon,
 
 539
 00:34:57,690 --> 00:35:00,690
-in order to beat her up in the mountains.
+in order to push it up the mountain.
 
 540
 00:35:01,690 --> 00:35:03,690
