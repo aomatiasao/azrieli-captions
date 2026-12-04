@@ -204,7 +204,7 @@ vaccination, air pollution,
 
 52
 00:04:20,560 --> 00:04:24,560
-money, vaccines, of course, with all the...
+mercury, vaccines, of course, with all the...
 
 53
 00:04:24,560 --> 00:04:29,160
