@@ -8,7 +8,7 @@ and this topic is very interesting.
 
 3
 00:00:14,720 --> 00:00:19,720
-And I thought, what we're going to do today is start by telling you a little bit about sleep in general,
+And I thought that what we'll do today is start by telling you a little bit about sleep in general,
 
 4
 00:00:19,720 --> 00:00:24,720
@@ -16,15 +16,15 @@ and I'll also remind you a little bit about some of the animals and how animals 
 
 5
 00:00:24,720 --> 00:00:27,720
-and then we'll get into the data on autism.
+and then we'll get into what is known about autism.
 
 6
 00:00:27,720 --> 00:00:34,040
-And during today's discussion, you will notice how there are differences
+And during today's talk, notice how there are gaps
 
 7
 00:00:34,120 --> 00:00:40,600
-between the parents' approach to what we learn about sleep in autism
+between the parts coming from parent reports and what we learn about sleep in autism
 
 8
 00:00:40,680 --> 00:00:43,160
@@ -44,11 +44,11 @@ and how we define sleep, and it's not so easy to know if a person is sleeping, r
 
 12
 00:01:02,000 --> 00:01:05,920
-We can work on others and make ourselves sleep.
+We can fool others and pretend to be asleep.
 
 13
 00:01:06,400 --> 00:01:10,880
-And sleep is also expressed in different ways in different people,
+And sleep is also expressed in different ways in different animals,
 
 14
 00:01:10,960 --> 00:01:13,280
@@ -64,11 +64,11 @@ that it's a reversible situation, we can wake up from sleep,
 
 17
 00:01:19,640 --> 00:01:24,280
-in contrast to catatonia or cognitive disorder or things like that,
+in contrast to catatonia or loss of consciousness or things like that,
 
 18
 00:01:24,280 --> 00:01:29,760
-so we do receive sensory recordings
+so we do receive sensory input
 
 19
 00:01:29,840 --> 00:01:32,480
@@ -104,15 +104,15 @@ and that's how it's defined...
 
 27
 00:01:54,040 --> 00:01:56,240
-Yes, that's the golden standard of the definition of sleep,
+Yes, that's the gold standard of the definition of sleep,
 
 28
 00:01:56,320 --> 00:01:58,000
-it's based on mental activity.
+it's based on brain activity.
 
 29
 00:01:58,080 --> 00:02:01,920
-Because we can do all the other things we want with them.
+Because all the other things we can imitate.
 
 30
 00:02:02,960 --> 00:02:05,960
@@ -124,11 +124,11 @@ do all animals sleep, by the way?
 
 32
 00:02:09,360 --> 00:02:12,240
-And I'm only talking about wild animals.
+And I'm only talking about vertebrates.
 
 33
 00:02:12,320 --> 00:02:15,320
-I'm not talking to you about raccoons and raccoons
+I'm not talking to you about spiders and insects
 
 34
 00:02:15,400 --> 00:02:16,720
@@ -136,7 +136,7 @@ and all kinds of other animals,
 
 35
 00:02:16,800 --> 00:02:22,560
-but do all animals sleep?
+but the vertebrates, do they all sleep?
 
 36
 00:02:22,560 --> 00:02:26,080
@@ -152,7 +152,7 @@ And there are interesting examples of animals that some of them...
 
 39
 00:02:35,000 --> 00:02:38,680
-You see, it's true that most wild animals sleep,
+You see, it's true that most vertebrates sleep,
 
 40
 00:02:38,760 --> 00:02:43,960
@@ -164,35 +164,35 @@ A giraffe sleeps for two hours a day,
 
 42
 00:02:46,800 --> 00:02:51,080
-and a fox sleeps for 20 hours a day.
+and the bat sleeps for 20 hours a day.
 
 43
 00:02:51,080 --> 00:02:55,080
-There are several animals here, especially interesting are the vultures.
+There are several animals here; especially interesting are whales.
 
 44
 00:02:55,080 --> 00:02:57,080
-Killer Whale is after birth.
+Killer whales, after birth:
 
 45
 00:02:57,080 --> 00:03:00,080
-The mother will not sleep for three months.
+the mother will not sleep for three months straight.
 
 46
 00:03:00,080 --> 00:03:04,080
-She will stay awake all the time to protect her baby.
+She will stay awake all the time to protect her newborn.
 
 47
 00:03:04,080 --> 00:03:08,080
-And there are all kinds of non-sleeping birds.
+And there are all kinds of migrating birds that don't sleep,
 
 48
 00:03:08,080 --> 00:03:10,080
-All kinds of examples, I don't remember the story of the carpenter,
+all kinds of examples; I don't remember the story of the toad,
 
 49
 00:03:10,080 --> 00:03:13,080
-but there is also a story that she didn't sleep.
+but there too there is a story that it doesn't sleep.
 
 50
 00:03:13,080 --> 00:03:17,080
@@ -200,11 +200,11 @@ And on the right side you can see the...
 
 51
 00:03:17,080 --> 00:03:20,840
-You know that some people sleep during the day
+You surely know that there are animals that sleep during the day
 
 52
 00:03:20,920 --> 00:03:24,080
-and others at night, they are nocturnal.
+and are awake at night, they are nocturnal.
 
 53
 00:03:24,440 --> 00:03:26,240
@@ -212,19 +212,19 @@ What is even more interesting to me
 
 54
 00:03:26,320 --> 00:03:29,600
-is that the frequency of sleep
+is that the continuity of sleep
 
 55
 00:03:29,680 --> 00:03:31,400
-also changes a lot between people.
+also varies a lot between animals.
 
 56
 00:03:31,480 --> 00:03:35,440
-What you see here, for example, about sussies,
+What you see here, for example, about horses,
 
 57
 00:03:35,520 --> 00:03:39,440
-is that they sleep in very short periods during the day,
+is that they sleep in very short portions during the day,
 
 58
 00:03:39,520 --> 00:03:43,120
@@ -232,7 +232,7 @@ for a few minutes, but they do it many times a day
 
 59
 00:03:43,200 --> 00:03:45,680
-and then they get along for a few good hours.
+and then it adds up to a few good hours.
 
 60
 00:03:45,680 --> 00:03:51,680
@@ -240,15 +240,15 @@ So when we think about the meaning of sleep, and what we sleep for,
 
 61
 00:03:51,680 --> 00:03:56,680
-and why we suddenly get so confused about the third part of our lives in sleep,
+and why we waste so much of our lives, a third of our lives, on sleep,
 
 62
 00:03:56,680 --> 00:04:01,680
-and why we need constant sleep, there are a lot of questions that don't have good answers
+and why we need continuous sleep, there are a lot of questions that don't have good answers
 
 63
 00:04:01,680 --> 00:04:07,680
-as to why a single person can get by without sleep, and why others have to.
+as to why one animal can get by without it and another must have it,
 
 64
 00:04:07,680 --> 00:04:10,680
@@ -276,31 +276,31 @@ What you see here on the right is a graph that represents a division of sleep ti
 
 70
 00:04:37,680 --> 00:04:40,320
-which are the parts in blue and black,
+which are the parts in blue and purple,
 
 71
 00:04:41,080 --> 00:04:44,120
-he divides them into the REM and non-REM years.
+it breaks them down into REM and non-REM sleep.
 
 72
 00:04:44,680 --> 00:04:48,120
-REM is a year of dreams, our eyes move.
+REM is dream sleep, our eyes move.
 
 73
 00:04:48,200 --> 00:04:52,640
-Usually, when you wake a person up from a REM year,
+Usually, when you wake a person up from REM sleep,
 
 74
 00:04:52,720 --> 00:04:56,320
-these are the parts that people dream of,
+these are the parts in which people report that they are dreaming,
 
 75
 00:04:56,400 --> 00:04:57,840
-unlike the non-REM year.
+unlike non-REM sleep.
 
 76
 00:04:58,400 --> 00:05:01,880
-The non-REM year is usually a deeper sleep,
+Non-REM sleep is usually a deeper sleep,
 
 77
 00:05:03,160 --> 00:05:05,200
@@ -308,7 +308,7 @@ very important, very restorative.
 
 78
 00:05:05,200 --> 00:05:12,200
-The beginning of the night is very deep sleep in non-REM levels called N3.
+The beginning of our night is very deep sleep in non-REM stages called N3.
 
 79
 00:05:12,200 --> 00:05:14,200
@@ -324,7 +324,7 @@ and no one knows exactly why.
 
 82
 00:05:24,080 --> 00:05:29,080
-The arrangement of sleep levels, and also what I just said, REM versus non-REM,
+The labeling of sleep stages, and also what I just said, REM versus non-REM,
 
 83
 00:05:29,080 --> 00:05:32,080
@@ -364,27 +364,27 @@ It also has an electrode on the center
 
 92
 00:05:56,200 --> 00:05:57,800
-in order to detect muscle tension,
+on the chin, to detect muscle tension,
 
 93
 00:05:57,880 --> 00:06:00,360
-because during REM, even if we're dreaming,
+because in REM sleep, even though we're dreaming,
 
 94
 00:06:00,640 --> 00:06:02,280
-we're completely isolated.
+we're completely paralyzed.
 
 95
 00:06:02,360 --> 00:06:05,120
-Maybe in order not to realize our dreams
+Maybe so that we don't act out our dreams
 
 96
 00:06:05,120 --> 00:06:09,960
-in a motorized way, so that's one of the features.
+physically, so that's one of the features.
 
 97
 00:06:10,040 --> 00:06:13,280
-Other than that, there are also measurements of heart rate
+Other than that, there are also measurements of oxygen saturation
 
 98
 00:06:13,360 --> 00:06:15,080
@@ -392,15 +392,15 @@ and all sorts of things, but the most important thing
 
 99
 00:06:15,160 --> 00:06:18,240
-is what comes out of the brain, and here you can see
+is what comes out of the brain, and here you can see that waking
 
 100
 00:06:18,320 --> 00:06:24,320
-that ERG is used in activities that are in very high frequencies,
+EEG is expressed in activity at very high frequencies,
 
 101
 00:06:24,400 --> 00:06:29,880
-very fast activity, whereas consider deep sleep for a moment,
+very fast activity, whereas compare that for a moment with deep sleep,
 
 102
 00:06:29,960 --> 00:06:32,680
@@ -408,11 +408,11 @@ which is also called slow wave activity,
 
 103
 00:06:32,680 --> 00:06:38,280
-these are very logical waves, which means that the brain in a perfect synchronicity
+these are very slow waves, which means that the whole brain, in a wonderful synchrony,
 
 104
 00:06:38,360 --> 00:06:43,920
-goes up and down in a very logical way, and the other stages are between them.
+goes up and down very slowly, and the other stages are between them.
 
 105
 00:06:44,000 --> 00:06:47,720
@@ -420,7 +420,7 @@ In the N2 stage there are all kinds of interesting phenomena of spindles,
 
 106
 00:06:47,800 --> 00:06:52,600
-which are squiggles of a slightly faster activity within a relatively logical activity,
+which are squiggles of slightly faster activity within relatively slow activity,
 
 107
 00:06:53,600 --> 00:06:56,600
@@ -476,23 +476,23 @@ and the cortex, specifically during these spindles.
 
 120
 00:07:38,320 --> 00:07:42,400
-So what you see here are examples of a 30-second sederball
+So what you see here are examples of
 
 121
 00:07:42,480 --> 00:07:46,880
-with EEG, and what happens in sleep centers
+30 seconds of a sleep recording with EEG, and what happens in sleep labs
 
 122
 00:07:46,960 --> 00:07:50,720
-is that there is a technical sleeper
+is that there is a sleep technician
 
 123
 00:07:50,800 --> 00:07:52,680
-who sits and looks at these things in the eyes
+who sits and looks at these things by eye
 
 124
 00:07:52,760 --> 00:07:57,120
-and calculates these epochs for different sleep stages
+and classifies these epochs into different sleep stages
 
 125
 00:07:57,200 --> 00:07:58,800
@@ -524,7 +524,7 @@ You see here a kind of cycle, of circles.
 
 132
 00:08:25,120 --> 00:08:30,520
-If you've heard of a cycle of two, usually it lasts for an hour and a half.
+If you've heard of sleep cycles, usually they're on the order of an hour and a half.
 
 133
 00:08:30,520 --> 00:08:36,120
@@ -540,19 +540,19 @@ Why? Because if you wake up in the middle of a deep sleep,
 
 136
 00:08:42,120 --> 00:08:45,120
-you will be complete, and if you wake up in the REM stage,
+you'll be wrecked, and if you wake up in the REM stage,
 
 137
 00:08:45,120 --> 00:08:48,120
-or closer to sleep, then it will be easier for you,
+or closer to wakefulness, then it will be easier for you,
 
 138
 00:08:48,120 --> 00:08:50,120
-and you will get more energy out of the bed.
+and you will get out of bed with more energy.
 
 139
 00:08:50,120 --> 00:09:04,120
-And this is the idea of these cycles, and note that at the end of the night in the cycles there is more REM sleep and more deep sleep.
+And this is the idea of these cycles, and note that in the cycles at the end of the night there is more REM sleep and more light sleep and less deep sleep.
 
 140
 00:09:04,120 --> 00:09:16,800
@@ -564,11 +564,11 @@ Here you can see the video with the EEG.
 
 142
 00:09:20,800 --> 00:09:25,800
-Later we will show you another clip where she is in a sedentary sleep.
+Later we will show you another clip where she is in light sleep.
 
 143
 00:09:25,800 --> 00:09:34,720
-Here she is in REM sleep, and her eyes are also on an electrode that you don't see in the video.
+Here she is in REM sleep, and her eyes are also moving, on an electrode that you don't see in the video.
 
 144
 00:09:34,720 --> 00:09:37,720
@@ -584,7 +584,7 @@ We all have sleep problems, and in our modern lives,
 
 147
 00:09:45,720 --> 00:09:50,720
-because we are surrounded by devices and artificial lighting and lighting and so on and so forth.
+because we are surrounded by devices and cheap electricity and lighting and so on and so forth.
 
 148
 00:09:50,720 --> 00:09:54,720
@@ -600,7 +600,7 @@ which shows that we sleep for about an hour, hour and a half less than what we a
 
 151
 00:10:06,720 --> 00:10:12,720
-And the impact of devices, yes, and the use of a telephone before bed,
+And the impact of devices, yes, and the use of a phone before sleep,
 
 152
 00:10:12,720 --> 00:10:18,360
@@ -608,7 +608,7 @@ which is also a severe, modern disease that takes the phone to bed
 
 153
 00:10:18,440 --> 00:10:22,440
-and then we lose another ear, and it also happens in children.
+and then we lose more sleep, and it is also common in children.
 
 154
 00:10:24,480 --> 00:10:27,880
@@ -616,11 +616,11 @@ And the idea is that when we move on to autism,
 
 155
 00:10:27,960 --> 00:10:31,280
-it all starts with parent discussions,
+it all started from parent reports,
 
 156
 00:10:31,360 --> 00:10:33,000
-that there are even more problems with the ear,
+that there are even more sleep problems,
 
 157
 00:10:33,080 --> 00:10:38,720
@@ -632,11 +632,11 @@ Here you see one of the first studies
 
 159
 00:10:40,520 --> 00:10:43,240
-who were dealing with parents' questions.
+that dealt with parent questionnaires.
 
 160
 00:10:44,200 --> 00:10:46,320
-The charge study at UC Davis,
+The CHARGE study at UC Davis,
 
 161
 00:10:46,400 --> 00:10:49,520
@@ -644,11 +644,11 @@ where they looked at hundreds of children
 
 162
 00:10:49,600 --> 00:10:51,520
-and the parents really answered
+and the parents really reported;
 
 163
 00:10:51,600 --> 00:10:54,760
-these silly questions,
+these are rather rough questions,
 
 164
 00:10:54,840 --> 00:10:57,280
@@ -672,15 +672,15 @@ there were more children with autism with problems
 
 169
 00:11:07,240 --> 00:11:09,240
-as opposed to children with...
+compared with
 
 170
 00:11:09,800 --> 00:11:12,360
-both children with disabilities and children with other problems,
+both control children and children with other problems,
 
 171
 00:11:12,440 --> 00:11:15,920
-such as harassment or verbal abuse or other things.
+such as intellectual disability or language difficulties or other things.
 
 172
 00:11:18,300 --> 00:11:21,660
@@ -692,27 +692,27 @@ Another interesting resource is the Autism Treatment Network,
 
 174
 00:11:26,700 --> 00:11:30,620
-which has collected questions from thousands of children.
+which has collected questionnaires from thousands of children.
 
 175
 00:11:32,500 --> 00:11:35,460
-Most of the work is done with this question,
+Most of the work is done with this questionnaire,
 
 176
 00:11:35,460 --> 00:11:38,820
-which is called CSHQ, which will lead us through the rest of today's discussion,
+which is called CSHQ, which will accompany us through the rest of today's talk,
 
 177
 00:11:39,300 --> 00:11:41,940
-which is a question that has 32 questions,
+which is a questionnaire that has 32 questions,
 
 178
 00:11:42,020 --> 00:11:43,460
-and specifically for children.
+and is meant for children.
 
 179
 00:11:43,540 --> 00:11:46,420
-People break down these boundaries,
+People stretch these age limits,
 
 180
 00:11:46,500 --> 00:11:50,900
@@ -720,15 +720,15 @@ they use it from 4 to 12, both above and below,
 
 181
 00:11:51,540 --> 00:11:55,220
-and there are questions that address the frequency,
+and there are questions that measure the frequency,
 
 182
 00:11:55,300 --> 00:11:58,420
-the probability of problems that are not like
+the prevalence of sleep problems, such as:
 
 183
 00:11:58,780 --> 00:12:01,740
-taking my child to the dentist for more than 20 minutes.
+"it takes my child more than 20 minutes to fall asleep",
 
 184
 00:12:01,740 --> 00:12:05,740
@@ -744,7 +744,7 @@ Once again, the frequency of things.
 
 187
 00:12:12,740 --> 00:12:17,740
-And the different questions you put into different scenarios that you see here.
+And the different questions are grouped into the different scales that you see here.
 
 188
 00:12:17,740 --> 00:12:22,740
@@ -752,11 +752,11 @@ Difficulties in going to bed, resistance, the child doesn't want to.
 
 189
 00:12:22,740 --> 00:12:28,740
-Difficulties in the recovery process, it takes a long time to recover.
+Difficulties in the process of falling asleep, it takes a long time to fall asleep.
 
 190
 00:12:28,740 --> 00:12:35,740
-The amount of sleep, the fever that leads to sleep apnea.
+The total amount of sleep, anxiety around going to sleep.
 
 191
 00:12:35,740 --> 00:12:41,740
@@ -772,7 +772,7 @@ You may know apnea, which is a situation in which there is some kind of blockage
 
 194
 00:12:52,740 --> 00:12:55,740
-For adults, it is usually for men who are tired,
+In adults, it is usually men who snore,
 
 195
 00:12:55,740 --> 00:12:58,740
@@ -780,11 +780,11 @@ because the tongue blocks the respiratory tract.
 
 196
 00:12:58,740 --> 00:13:00,740
-For children, it is often with swollen gums,
+In children, it is often swollen tonsils,
 
 197
 00:13:00,740 --> 00:13:03,740
-and then they go for a 10-gum surgery.
+and then they go for tonsil removal surgery.
 
 198
 00:13:03,740 --> 00:13:06,740
@@ -800,23 +800,23 @@ and then fatigue during the day.
 
 201
 00:13:12,740 --> 00:13:15,740
-So here you see data from our lab,
+So here you see data from our database,
 
 202
 00:13:15,740 --> 00:13:19,740
-and you see an evaluation of how many children
+and you see a comparison of several hundred children
 
 203
 00:13:19,740 --> 00:13:27,520
-There are a lot of children with autism who are in a small group of 60 children.
+with autism against a not-large sample of 60 control children.
 
 204
 00:13:27,600 --> 00:13:31,840
-And the YPO line is the reference to this question, the CSHQ.
+And the y-axis here is the score on this questionnaire, the CSHQ.
 
 205
 00:13:31,920 --> 00:13:33,480
-This is the whole picture,
+This is the total of everything,
 
 206
 00:13:33,560 --> 00:13:37,480
@@ -824,11 +824,11 @@ in terms of all the scales I mentioned earlier.
 
 207
 00:13:37,560 --> 00:13:39,640
-The maximum reference is 99.
+The maximum score is 99.
 
 208
 00:13:40,680 --> 00:13:46,600
-Anything above 41 or 45, depending on how much you consume,
+Anything above 41 or 45, depending on how strict you are,
 
 209
 00:13:47,120 --> 00:13:48,440
@@ -848,7 +848,7 @@ So here are a few things.
 
 213
 00:13:59,080 --> 00:14:03,320
-First, there are a lot of children with autism with autism above this level.
+First, there are a lot of children with autism with scores above this threshold.
 
 214
 00:14:03,880 --> 00:14:07,720
@@ -856,7 +856,7 @@ And there are also quite a few children without autism
 
 215
 00:14:07,800 --> 00:14:13,000
-whose parents have autism above the clinical level.
+whose parents report scores above the clinical threshold.
 
 216
 00:14:13,000 --> 00:14:26,000
@@ -864,7 +864,7 @@ And just to emphasize that the major problems with autism are less breathing pro
 
 217
 00:14:26,000 --> 00:14:33,000
-and more sleep deprivation and its consistency.
+and more the initiation of sleep and its consistency.
 
 218
 00:14:33,000 --> 00:14:40,000
@@ -872,7 +872,7 @@ This is an entry into sleep, a process that is very difficult for parents, and w
 
 219
 00:14:40,000 --> 00:14:49,380
-Here, instead of answering the question, we look at how much time the parents take to make sure the child is asleep.
+Here, instead of looking at questionnaire answers, we look simply at how long the parents report the child sleeps.
 
 220
 00:14:49,380 --> 00:14:52,380
@@ -880,7 +880,7 @@ Once again, how many children have autism?
 
 221
 00:14:52,380 --> 00:14:56,380
-On the right side here, you see that there are parents who make sure that the children sleep very little,
+On the right side here, you see that there are parents who report that the children sleep very little,
 
 222
 00:14:56,380 --> 00:14:58,380
@@ -900,11 +900,11 @@ You see that there are many children who sleep less.
 
 226
 00:15:10,380 --> 00:15:22,080
-at least. Okay, so these were parents' interviews. And then, right, we are scientists, we want to work
+Okay, so these were parent reports. And then, right, we are scientists, we want to work
 
 227
 00:15:22,080 --> 00:15:30,560
-directly with our testers and to learn the lesson directly. So, in general, there are two ways.
+directly with our participants and to measure sleep directly. So, in general, there are two ways.
 
 228
 00:15:30,560 --> 00:15:34,920
@@ -920,7 +920,7 @@ It's easier to send a child home with a watch and study there.
 
 231
 00:15:46,600 --> 00:15:51,880
-Right? So it's a very advanced device used in early research
+Right? So a very common device used in sleep research
 
 232
 00:15:51,960 --> 00:15:55,320
@@ -936,11 +936,11 @@ which is a sensor that is very sensitive to movements,
 
 235
 00:16:03,880 --> 00:16:05,520
-and it measures how much the child moves.
+and it measures how much the child moves,
 
 236
 00:16:05,600 --> 00:16:09,000
-From the assumption that if he doesn't move, he'll fall asleep.
+on the assumption that if he doesn't move, he's asleep.
 
 237
 00:16:09,600 --> 00:16:11,480
@@ -968,7 +968,7 @@ we see that largely the general data of the length of the sleep
 
 243
 00:16:35,480 --> 00:16:39,480
-and the duration of sleep during the night, which is this wazoo here,
+and wake time during the night, which is this WASO here,
 
 244
 00:16:39,480 --> 00:16:44,080
@@ -1004,7 +1004,7 @@ He will ask you how long it takes you to recover at night.
 
 252
 00:17:12,920 --> 00:17:19,920
-And the most difficult thing to define in situations is when you intended to go to sleep.
+And the most difficult thing to define in these situations is when you intended to go to sleep.
 
 253
 00:17:19,920 --> 00:17:23,920
@@ -1012,7 +1012,7 @@ Because entering the bed is not necessarily an indication, right?
 
 254
 00:17:23,920 --> 00:17:27,920
-You can go in and read a book for an hour and only then close your eyes and try to go to sleep.
+You can go in and read a book for an hour and only then turn off the light and try to go to sleep.
 
 255
 00:17:27,920 --> 00:17:29,920
@@ -1020,7 +1020,7 @@ You can go in with a telephone.
 
 256
 00:17:29,920 --> 00:17:37,920
-There are many events that emphasize the definition of when to start measuring sleep onset latency.
+There are many events that make it hard to define when to start measuring sleep onset latency.
 
 257
 00:17:37,920 --> 00:17:43,920
@@ -1032,7 +1032,7 @@ but it is a little easier than the intention.
 
 259
 00:17:46,920 --> 00:17:52,920
-What we often do in these studies is ask the parent to press the button.
+What we often do in these studies is ask the participant or the parent to press a button.
 
 260
 00:17:52,920 --> 00:17:58,540
@@ -1072,27 +1072,27 @@ But notice the numbers here.
 
 269
 00:18:32,540 --> 00:18:37,540
-here, quite small numbers, that children with autism usually sleep less than 15 minutes
+here, quite small numbers: children with autism sleep in total 15 minutes less,
 
 270
 00:18:37,540 --> 00:18:46,540
-and that it takes them 12 minutes more to wake up, which is different from the very dramatic
+and it takes them 12 minutes more to fall asleep, which is different from the very dramatic
 
 271
 00:18:46,540 --> 00:18:52,540
-results that were from parents' questions, I'll just go back here. Here, on average,
+results that came from parent questionnaires; I'll just go back here. Here, on average,
 
 272
 00:18:52,540 --> 00:18:56,540
-there was a couple of hours, an hour and a half, in the amount of sleep that the parents
+there was a gap of an hour to an hour and a half in the amount of sleep the parents reported.
 
 273
 00:18:56,540 --> 00:19:08,530
-We did a study of about 60 children with autism and 30 children with autism
+We did a study of about 60 children with autism and 30 control children
 
 274
 00:19:08,530 --> 00:19:12,530
-with Fitbit sensors, which we thought might be more accurate than the actigraphy.
+with Fitbit watches, which we thought might be more accurate than actigraphy.
 
 275
 00:19:12,530 --> 00:19:16,530
@@ -1116,7 +1116,7 @@ instead of being dependent only on the movement.
 
 280
 00:19:32,530 --> 00:19:35,530
-Because when we fall, not only do we not move,
+Because when we fall asleep, not only do we not move,
 
 281
 00:19:35,530 --> 00:19:38,530
@@ -1136,59 +1136,59 @@ regarding total sleep time,
 
 285
 00:19:47,530 --> 00:19:50,530
-and the wake-up calls during the night.
+and awakenings during the night.
 
 286
 00:19:50,530 --> 00:19:53,530
-You see that we find results
+You see that we find differences.
 
 287
 00:19:53,530 --> 00:19:57,530
-We've included another fact here, which is that it's a day off,
+We've included another measure here, which is a sleep diary,
 
 288
 00:19:57,610 --> 00:20:00,530
-which is another interesting phenomenon in parents' interviews,
+which is another interesting phenomenon in parent reports:
 
 289
 00:20:00,610 --> 00:20:04,370
-when they ask one question, once a day, the CSHQ receives answers
+when they ask one questionnaire, one time, the CSHQ, they receive answers
 
 290
 00:20:04,450 --> 00:20:06,530
-that are not necessarily overwhelming,
+that don't necessarily match
 
 291
 00:20:06,610 --> 00:20:11,290
-a situation in which parents are asked every night, specifically, what happened.
+a situation in which parents are required to fill in every night, specifically, what happened.
 
 292
 00:20:11,370 --> 00:20:17,650
-And part of the phenomenon is that things that come up in the one-time question
+And part of the phenomenon is that things that come up in a one-time questionnaire
 
 293
 00:20:17,650 --> 00:20:23,890
-the parents tend to talk about more serious issues
+the parents tend to report more severe problems
 
 294
 00:20:23,970 --> 00:20:27,730
-than what they actually have when they ask them to fill in a sleep question.
+than there actually are when asked to fill in a sleep questionnaire.
 
 295
 00:20:27,930 --> 00:20:31,570
-And you can see that here in the wake-up call
+And you can see that, for example, here in the measure of awakenings:
 
 296
 00:20:31,650 --> 00:20:36,850
-that those parents, when they filled in the daily question,
+those parents, when they filled in the daily questionnaire,
 
 297
 00:20:37,090 --> 00:20:40,850
-it didn't seem like there was a difference between the autistic and the autistic in red
+it didn't seem like there was a difference between the autistic and control groups, the autistic in red
 
 298
 00:20:40,930 --> 00:20:42,450
-and the autistic in blue.
+and the control in blue.
 
 299
 00:20:42,610 --> 00:20:45,650
@@ -1196,11 +1196,11 @@ On the other hand, in the CSHQ question, there were differences.
 
 300
 00:20:45,650 --> 00:20:53,650
-Total sleep time was limited due to the fact that children with autism sleep less.
+In total sleep time there were differences across all the types
 
 301
 00:20:53,650 --> 00:21:00,120
-But still, it's a little less. It's not an hour and a half, it's about 30 minutes.
+of information, in that children with autism sleep less.
 
 302
 00:21:00,120 --> 00:21:04,120
@@ -1228,7 +1228,7 @@ here are the measurements from the actigraphy, from the watch,
 
 308
 00:21:24,120 --> 00:21:28,120
-and I marked for you the correlations that you need to pay attention to,
+and I marked for you the correlations that you need to pay attention to.
 
 309
 00:21:28,120 --> 00:21:33,120
@@ -1236,7 +1236,7 @@ so here it's about the sleep latency, the sleep onset delay,
 
 310
 00:21:33,120 --> 00:21:38,760
-where there were events at night and during the night.
+here it's about awakenings during the night, and here it's total sleep time.
 
 311
 00:21:38,880 --> 00:21:43,440
