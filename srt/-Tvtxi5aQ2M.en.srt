@@ -2552,19 +2552,19 @@ Even the devices don't agree that much among themselves,
 
 639
 00:43:21,820 --> 00:43:23,820
-but they are in a better condition than the parents,
+but they are in a better position
 
 640
 00:43:23,820 --> 00:43:25,820
-who don't even know what's going on.
+than the parents, who don't know what's going on at all.
 
 641
 00:43:27,820 --> 00:43:29,820
-This is the situation when we're doing it at night.
+This is the situation when we do it night by night.
 
 642
 00:43:29,820 --> 00:43:31,820
-And here on the right, this square,
+And here on the right, this set of four
 
 643
 00:43:31,820 --> 00:43:34,820
@@ -2572,71 +2572,71 @@ describes what happens when we
 
 644
 00:43:34,820 --> 00:43:38,820
-we calculate the amount of time spent at night.
+compute the average across nights.
 
 645
 00:43:38,820 --> 00:43:42,820
-Let's say that each of the devices fizzles out a bit at night.
+Let's say that each of the devices missed a bit
 
 646
 00:43:42,820 --> 00:43:47,820
-The experiment, in terms of reading errors, will help us.
+on each night; then averaging, if these are random errors, will help us
 
 647
 00:43:47,820 --> 00:43:53,820
-It will create a greater agreement, because we get rid of nightly errors.
+and will create a greater agreement, because we get rid of nightly errors.
 
 648
 00:43:53,820 --> 00:43:56,820
-And this is really what you see here on the devices' sides.
+And this is really what you see here across the devices:
 
 649
 00:43:56,820 --> 00:44:01,820
-The correlations increase to enormous numbers.
+the correlations increase to amazing numbers.
 
 650
 00:44:01,820 --> 00:44:04,620
-how much the correlations with the environment are increasing.
+The correlations with the parents also go up a bit.
 
 651
 00:44:05,820 --> 00:44:09,820
-And what's important is that here we can also include the measurement from the question.
+And what's important is that here we can also include the measure from the questionnaire.
 
 652
 00:44:09,820 --> 00:44:12,820
-In the question we ask the parents about the pregnancy.
+In the questionnaire we actually ask the parents about the average:
 
 653
 00:44:12,820 --> 00:44:17,820
-When is your child going to sleep? When does he wake up?
+on average, when does your child go to sleep? When does he wake up?
 
 654
 00:44:17,820 --> 00:44:19,820
-And you see here a very interesting phenomenon,
+And you see here a very interesting phenomenon:
 
 655
 00:44:19,820 --> 00:44:23,820
-that once again the devices agree with each other very much,
+once again the devices agree with each other very much,
 
 656
 00:44:23,820 --> 00:44:28,820
-agree less with the parents on the day,
+agree less with the parents' diary,
 
 657
 00:44:28,820 --> 00:44:31,820
-and even less with the parents in the question.
+and even less with the parents' questionnaire.
 
 658
 00:44:31,820 --> 00:44:36,020
-And within the parents' measurements, between the circle and the question,
+And within the parent measures, between the diary and the questionnaire,
 
 659
 00:44:36,100 --> 00:44:38,220
-there is a stronger agreement.
+there is a somewhat stronger agreement.
 
 660
 00:44:39,420 --> 00:44:43,580
-Once again, waking up at night is the worst.
+Once again, night awakenings are the worst.
 
 661
 00:44:43,660 --> 00:44:45,900
@@ -2644,23 +2644,23 @@ There is no agreement at all, and what's interesting is that
 
 662
 00:44:45,980 --> 00:44:50,060
-between the question and the circle there is a very low agreement.
+And between the questionnaire and the diary too there is a very low agreement.
 
 663
 00:44:51,620 --> 00:44:54,420
-So the take-home message from this survey
+So the take-home message from this slide
 
 664
 00:44:55,380 --> 00:44:58,740
-is that the objective measurements are in the same range,
+is that the objective measures agree with each other,
 
 665
 00:44:58,740 --> 00:45:04,380
-Most of them are more complicated and...
+and most likely they are more accurate, and
 
 666
 00:45:05,700 --> 00:45:09,700
-One of them is EEG, which gives us ground truth, okay?
+remember that one of them is EEG, which gives us ground truth, okay?
 
 667
 00:45:09,780 --> 00:45:14,980
@@ -2668,23 +2668,23 @@ So, from these results,
 
 668
 00:45:15,060 --> 00:45:18,420
-There's a lot of reason to worry about all the literature
+there's a lot of reason to worry about all the literature
 
 669
 00:45:18,500 --> 00:45:21,100
-That has written things about the language of questions,
+that has reported things based on questionnaires,
 
 670
 00:45:21,180 --> 00:45:24,420
-And there's a clear need to study things objectively
+and there's a clear need to study things objectively
 
 671
 00:45:24,500 --> 00:45:29,620
-With tools like the ones we have here.
+with devices, as we did here.
 
 672
 00:45:29,620 --> 00:45:33,420
-So the bottom line is to see if there were...
+So the bottom line, what interests us, is to see if there were,
 
 673
 00:45:33,500 --> 00:45:34,860
@@ -2692,7 +2692,7 @@ Right, one of the first points is
 
 674
 00:45:34,940 --> 00:45:37,300
-if there was a difference between the autists and their brothers.
+if there were differences between the autistic children and their siblings.
 
 675
 00:45:37,380 --> 00:45:41,180
@@ -2700,11 +2700,11 @@ When we look at the three devices,
 
 676
 00:45:41,260 --> 00:45:44,820
-the EEG, the clock and the alarm clock,
+the EEG, the watch and the mattress sensor,
 
 677
 00:45:44,900 --> 00:45:48,100
-we don't see any difference at all in sleep onset
+we don't see any differences at all in sleep onset
 
 678
 00:45:49,140 --> 00:45:50,780
@@ -2720,31 +2720,31 @@ and woke up at the same time.
 
 681
 00:45:54,940 --> 00:45:59,940
-On the other hand, parents who were close to significantity here
+In contrast, the parent reports were close to significance here
 
 682
 00:45:59,940 --> 00:46:04,940
-and were significant in terms of wakefulness during the night
+and were significant in terms of awakenings during the night.
 
 683
 00:46:04,940 --> 00:46:10,940
-do not see any difference in the amount of time they sleep during the night
+We don't see differences in the total time they sleep during the night
 
 684
 00:46:10,940 --> 00:46:13,940
-and also not in their wakefulness.
+and also not in the number of their awakenings.
 
 685
 00:46:13,940 --> 00:46:21,790
-But they remember the ADHD, anxiety and depression and all the other things
+But remember the ADHD, anxiety and depression and all the other things
 
 686
 00:46:21,790 --> 00:46:23,790
-that exist in two groups.
+that exist in both groups.
 
 687
 00:46:23,790 --> 00:46:28,790
-things become much more interesting once you start looking at them as well.
+Things become much more interesting once you start looking at them as well.
 
 688
 00:46:28,790 --> 00:46:33,790
@@ -2760,19 +2760,19 @@ but here you see a situation where we separate the groups,
 
 691
 00:46:41,790 --> 00:46:45,790
-we do stratification according to IDHD.
+we do stratification according to ADHD.
 
 692
 00:46:45,790 --> 00:46:48,790
-So we have autists here with IDHD, without IDHD,
+So we have autistic children here with ADHD and without ADHD,
 
 693
 00:46:48,790 --> 00:46:51,790
-all according to a diagnosis study.
+all according to the parents' report of a diagnosis.
 
 694
 00:46:51,790 --> 00:46:57,790
-And the same goes for the brothers, and you can see here, consistently throughout the devices,
+And the same goes for the siblings, and you can see here, consistently throughout the devices,
 
 695
 00:46:57,790 --> 00:47:02,790
@@ -2784,7 +2784,7 @@ whether they are with autism or without autism.
 
 697
 00:47:05,790 --> 00:47:09,790
-Please note that this line in the middle is the half of the data,
+Note that this line in the middle is the median of the data,
 
 698
 00:47:09,790 --> 00:47:13,790
@@ -2796,27 +2796,27 @@ especially if we take the group that has both autism and ADHD,
 
 700
 00:47:19,790 --> 00:47:24,790
-than ADHD. In contrast to siblings who have nothing, there are significant differences
+compared with siblings who have nothing; there significant differences come out
 
 701
 00:47:24,790 --> 00:47:30,790
-along the way in all devices. So the combination of the two things is the most
+all the way, in all devices. So the combination of the two things is the most
 
 702
 00:47:30,790 --> 00:47:37,300
-critical to the issue of sleep. Another interesting point that Kozman
+damaging for sleep. Another interesting point that keeps
 
 703
 00:47:37,300 --> 00:47:43,300
-refers to is sleep onset latency. In this work, maybe we have a good way
+coming up is sleep onset latency. In this work, maybe we have a good way
 
 704
 00:47:43,300 --> 00:47:50,300
-to define this time as the duration from the moment the EEG device is activated
+to define this time as the duration from the moment the EEG device is turned on
 
 705
 00:47:50,300 --> 00:47:55,300
-and until they are cured, because we asked the families to inject the device
+and until they fall asleep, because we asked the families to turn on the device
 
 706
 00:47:55,300 --> 00:47:58,300
@@ -2828,7 +2828,7 @@ So this is what you see here, this is the calculation of the minutes
 
 708
 00:48:02,610 --> 00:48:05,610
-from the injection of the device and until the recovery according to the EEG,
+from turning on the device until falling asleep according to the EEG,
 
 709
 00:48:05,610 --> 00:48:10,610
@@ -2836,27 +2836,27 @@ which is the ground truth. Here you see that, once again,
 
 710
 00:48:10,610 --> 00:48:12,610
-the differences between the autistic and their brothers,
+between the autistic children and their siblings, the differences
 
 711
 00:48:12,610 --> 00:48:16,610
-they reduce the significance, perhaps, there are some differences here,
+are borderline significant; maybe there are some differences here,
 
 712
 00:48:16,610 --> 00:48:21,410
-And when we compare those immediately to those without,
+but once you compare those with ADHD to those without,
 
 713
 00:48:21,490 --> 00:48:25,330
-it will be significant, and we need to consider the combination
+then it is significant, and we need to consider the combination
 
 714
 00:48:25,970 --> 00:48:30,530
-of those who have both things, and those who have nothing.
+of those who have both things versus those who have nothing.
 
 715
 00:48:34,560 --> 00:48:39,520
-Okay. So far, all I've done is show you the categorical equations,
+Okay. So far, all I've done is show you categorical comparisons,
 
 716
 00:48:39,680 --> 00:48:44,280
@@ -2892,7 +2892,7 @@ I'll take my entire sample
 
 724
 00:49:19,440 --> 00:49:21,760
-and check if there is a specific sleep problem.
+and check whether a specific sleep problem,
 
 725
 00:49:21,840 --> 00:49:25,240
@@ -2900,27 +2900,27 @@ In this case, I'll show you the sleep onset latency
 
 726
 00:49:25,320 --> 00:49:27,720
-and the wake after sleep onset, the two numbers above,
+and the wake after sleep onset, these two measures,
 
 727
 00:49:27,800 --> 00:49:31,200
-which are the things that most affect families.
+which are the things that distill what most bothers families:
 
 728
 00:49:31,760 --> 00:49:36,840
-Difficulty in entering sleep and difficulty in sleeping together
+difficulty falling asleep and difficulty with continuous sleep,
 
 729
 00:49:36,920 --> 00:49:38,560
-or sleeping during the night.
+or maintaining sleep during the night.
 
 730
 00:49:39,560 --> 00:49:41,720
-If I compare these two things,
+If I take these two things,
 
 731
 00:49:41,800 --> 00:49:46,800
-to which symptoms these difficulties are related to.
+to which symptoms are these difficulties related.
 
 732
 00:49:46,880 --> 00:49:50,600
@@ -2928,11 +2928,11 @@ So what we have here is a correlation matrix
 
 733
 00:49:50,680 --> 00:49:55,520
-that provides the link between these two sleeping methods
+that expresses the relation between these two sleep measures
 
 734
 00:49:55,600 --> 00:49:58,040
-to each of these questions that the parents were asked,
+and each of these questionnaires that the parents filled in,
 
 735
 00:49:58,120 --> 00:50:03,840
@@ -2940,7 +2940,7 @@ which talk about, let's say, the CBCL is behavioral difficulties,
 
 736
 00:50:03,920 --> 00:50:06,240
-how much the child is depressed, depressed,
+how much the child is externalizing, internalizing,
 
 737
 00:50:06,320 --> 00:50:09,960
@@ -2956,11 +2956,11 @@ adaptive abilities of daily living skills,
 
 740
 00:50:17,760 --> 00:50:20,400
-social abilities, and here are the heart's symptoms.
+social abilities, and here at the bottom are the core symptoms,
 
 741
 00:50:20,480 --> 00:50:23,760
-These are the social ones and repetitive behavior.
+the social ones and the repetitive behavior.
 
 742
 00:50:24,440 --> 00:50:30,120
@@ -2968,35 +2968,35 @@ What we did here is we took the most reliable data we have,
 
 743
 00:50:30,200 --> 00:50:32,920
-EEG, and we analyzed it in two ways.
+the EEG, and we analyzed it in two ways.
 
 744
 00:50:33,000 --> 00:50:37,400
-We once took control of sleep levels,
+We once extracted the identification of sleep stages
 
 745
 00:50:37,400 --> 00:50:44,400
-and these parts, with the Dream algorithm, which is the device that comes with it,
+and wakefulness with the Dreem algorithm, which is what the device comes with,
 
 746
 00:50:44,400 --> 00:50:47,400
-which is a trading algorithm that we don't know how it works,
+which is a commercial algorithm that we don't know how it works,
 
 747
 00:50:47,400 --> 00:50:52,400
-but because we have the quantum data, we can take exactly the same data
+but because we have the raw data, we can take exactly the same data
 
 748
 00:50:52,400 --> 00:50:55,400
-and implement another algorithm that we know exactly how it works,
+and apply another algorithm that we know exactly how it works,
 
 749
 00:50:55,400 --> 00:51:00,400
-because it's open, it's from Harvard University, it's called POPs,
+because it's open, it's from Harvard University, it's called POPS,
 
 750
 00:51:00,400 --> 00:51:05,400
-it's part of a network that we can enter and change the code if we want,
+it's part of a package that we can enter and change the code if we want,
 
 751
 00:51:05,400 --> 00:51:09,640
@@ -3008,7 +3008,7 @@ each one according to its algorithm.
 
 753
 00:51:13,880 --> 00:51:18,880
-What you see here is a test of the accuracy of the results,
+What you see here is a test of the reliability of the results,
 
 754
 00:51:18,960 --> 00:51:21,800
@@ -3016,7 +3016,7 @@ whether we use the hypnograms
 
 755
 00:51:21,880 --> 00:51:25,720
-that define the problems that are not according to the Dream algorithm
+that define the sleep problems according to the Dreem algorithm
 
 756
 00:51:25,800 --> 00:51:27,000
@@ -3040,7 +3040,7 @@ With all sorts of behaviors, with sensory problems,
 
 761
 00:51:46,000 --> 00:51:52,000
-sensory sensitivity and disability from sensory disorders.
+sensory sensitivity and avoidance of sensory stimuli.
 
 762
 00:51:52,000 --> 00:51:56,000
@@ -3048,27 +3048,27 @@ We see a relatively strong connection.
 
 763
 00:51:56,000 --> 00:51:58,000
-Look, the contacts here are not crazy,
+Look, the correlations here are not huge,
 
 764
 00:51:58,000 --> 00:52:03,240
-but they are interesting due to the fact that they believe in different algorithms
+but they are interesting because they are reliable across different algorithms
 
 765
 00:52:04,360 --> 00:52:10,280
-and indicate a relationship between problems to be resolved and to enter the sleep process
+and indicate a relationship between problems falling asleep and entering the sleep process
 
 766
 00:52:10,880 --> 00:52:13,760
-and issues of emotional sensitivity,
+and issues of sensory sensitivity,
 
 767
 00:52:14,480 --> 00:52:17,760
-of depression, of the psychological state, of
+of depression, of the psychological state,
 
 768
 00:52:19,840 --> 00:52:22,400
-the symptoms of telecommunication in autism,
+of the core communication symptoms in autism,
 
 769
 00:52:22,400 --> 00:52:25,240
@@ -3088,7 +3088,7 @@ who have more severe symptoms in these areas,
 
 773
 00:52:34,360 --> 00:52:35,880
-it's more difficult for them to recover
+it's simply more difficult for them to fall asleep
 
 774
 00:52:35,960 --> 00:52:40,520
@@ -3108,19 +3108,19 @@ And it could also be the other way around,
 
 778
 00:52:47,840 --> 00:52:51,800
-that because it's difficult for them to recover,
+that because it's difficult for them to fall asleep,
 
 779
 00:52:51,880 --> 00:52:54,280
-they live in a sleep barrier
+they live with sleep deprivation
 
 780
 00:52:54,280 --> 00:52:58,680
-and they are more sensitive and more sensitive, and so on and so forth.
+and they are more sensitive and more irritable, and so on and so forth.
 
 781
 00:53:00,880 --> 00:53:06,720
-So this is the dimensional approach and its implications.
+So this is the dimensional approach and its conclusions.
 
 782
 00:53:06,800 --> 00:53:11,160
@@ -3144,7 +3144,7 @@ which is totally possible.
 
 787
 00:53:29,600 --> 00:53:33,880
-There are children here who received a regular month,
+There are children here who recorded for a month straight,
 
 788
 00:53:33,960 --> 00:53:35,400
@@ -3156,7 +3156,7 @@ So it's possible on much larger scales, I think.
 
 790
 00:53:41,000 --> 00:53:43,480
-The objective measurements are super important
+The objective measures are super important
 
 791
 00:53:43,560 --> 00:53:47,480
@@ -3164,15 +3164,15 @@ and tell a different story than the measurements given by parents.
 
 792
 00:53:47,960 --> 00:53:51,480
-And if we ever want to get to the stages of biology,
+And if we ever want to get to the realm of biology,
 
 793
 00:53:51,480 --> 00:53:54,400
-what are the biological aspects related to sleep disorders,
+of the biological things related to sleep problems,
 
 794
 00:53:54,480 --> 00:53:56,520
-we have to work with the objective aspects,
+we have to work with the objective measures,
 
 795
 00:53:56,600 --> 00:54:00,520
@@ -3192,7 +3192,7 @@ but the parental experience can be derived from all sorts of factors,
 
 799
 00:54:11,920 --> 00:54:14,920
-and the treatment for the change in the parental experience
+and the treatment for changing the parental experience
 
 800
 00:54:15,000 --> 00:54:18,720
@@ -3200,15 +3200,15 @@ is not necessarily related to the change in the child's sleep time.
 
 801
 00:54:18,720 --> 00:54:22,520
-It could be that the process of entering the room is very aggressive
+It could be that the process of getting into bed is very aggressive
 
 802
 00:54:22,600 --> 00:54:25,080
-and creates very difficult contradictions,
+and creates very difficult resistance,
 
 803
 00:54:25,160 --> 00:54:28,000
-but the treatment is different.
+but the treatment is for something else.
 
 804
 00:54:28,080 --> 00:54:32,080
@@ -3220,11 +3220,11 @@ You need to treat other things.
 
 806
 00:54:37,000 --> 00:54:40,320
-The differences in sleeping pills that we look at
+The differences in the raw sleep measures that we look at
 
 807
 00:54:40,400 --> 00:54:43,920
-seem to be quite similar between autistic people and their brother,
+seem to be quite similar between autistic children and their siblings,
 
 808
 00:54:43,920 --> 00:54:49,280
@@ -3256,11 +3256,11 @@ to differentiate between autists and non-autists
 
 815
 00:55:11,200 --> 00:55:16,600
-while the picture is more complex and probably made up of different combinations
+while the picture is more complex and probably built of different combinations
 
 816
 00:55:16,680 --> 00:55:22,680
-of types of sleep disorders and their connection to different types of sleep disorders,
+of types of sleep problems and their connection to different types of behavior problems,
 
 817
 00:55:22,760 --> 00:55:26,920
@@ -3272,15 +3272,15 @@ I'd like to thank this amazing group.
 
 819
 00:55:30,760 --> 00:55:35,120
-The person who mainly worked on the project in New York is Micha, Adas and Adam.
+Those who mainly worked on the project in New York are Micha, Adas and Adam.
 
 820
 00:55:38,000 --> 00:55:40,600
-Adas is now continuing as a second here.
+Adas has now continued to a master's degree here.
 
 821
 00:55:40,600 --> 00:55:43,000
-Adam is continuing his second year in London
+Adam continued to a master's degree in London
 
 822
 00:55:43,080 --> 00:55:47,200
@@ -3288,7 +3288,7 @@ and Micha has been with us for another year here in Ben Gurion.
 
 823
 00:55:47,280 --> 00:55:50,120
-There is a large team of the Baff Foundation
+There is a large computing team at the Foundation
 
 824
 00:55:50,200 --> 00:55:53,600
@@ -3296,7 +3296,7 @@ who helped establish all these systems of data transfer
 
 825
 00:55:53,680 --> 00:55:58,880
-and all these teams that run the big hub,
+and all these teams that also manage the big database,
 
 826
 00:55:58,960 --> 00:56:01,320
@@ -3312,23 +3312,23 @@ and Orna, who was with us on Shabbaton,
 
 829
 00:56:09,080 --> 00:56:15,080
-that maybe some of you remember, and also did a first project with us on questions, and that's it.
+that maybe some of you remember, and also did a first project with us on questionnaires, and that's it.
 
 830
 00:56:15,080 --> 00:56:23,310
-And to you, thank you. Yes, Mohari?
+And to you all, thank you. Yes, Mordi?
 
 831
 00:56:23,310 --> 00:56:25,310
-First of all, thank you.
+First of all, this is fascinating.
 
 832
 00:56:25,310 --> 00:56:33,310
-The second thing, did you take into account if the child takes a therapeutic treatment or not,
+The second thing, did you take into account whether the child takes any medication,
 
 833
 00:56:33,310 --> 00:56:38,310
-or if it is combined with a treatment or not, and the effect of the treatment on a good year?
+or whether he is in some treatment, and the effect of the treatment on a good sleep?
 
 834
 00:56:38,310 --> 00:56:39,310
@@ -3336,7 +3336,7 @@ That's the first thing.
 
 835
 00:56:39,310 --> 00:56:46,310
-The second question is that there is a small problem with the distribution of E instead of I.
+The second is a small error in the spelling on a slide, an E instead of an I.
 
 836
 00:56:46,310 --> 00:56:48,310
@@ -3344,51 +3344,51 @@ Thank you.
 
 837
 00:56:48,310 --> 00:56:59,310
-And one more thing, did you also check the RBB or the OCD or the genetic connection to the autism of the parents?
+And one more thing, did you also check the parents' own condition, or OCD, or the genetic link to autism of the parents?
 
 838
 00:56:59,310 --> 00:57:11,550
-Because it could be that their perception is that they are either causing problems for themselves or that it is simply an extension of a parent's approach,
+Because it could be that their perception actually stems from problems of their own,
 
 839
 00:57:11,550 --> 00:57:18,030
-just like we talked about in one of my lectures, about parental helicopters,
+or that it simply indicates a parenting pattern, like I talked about in my lectures,
 
 840
 00:57:18,030 --> 00:57:20,510
-that these parents are a bit hysterical,
+about helicopter parents,
 
 841
 00:57:20,590 --> 00:57:25,030
-they tend to want the child to sleep at a certain time
+that these slightly hysterical parents
 
 842
 00:57:25,110 --> 00:57:27,470
-and if that doesn't work for them, then there's an over...
+tend, for example, to want the child to sleep at a certain time,
 
 843
 00:57:29,110 --> 00:57:30,710
-How do I put it? Overdose.
+and if that doesn't work for them, then there's over-,
 
 844
 00:57:32,230 --> 00:57:33,350
-So great questions.
+how do I put it, over-reporting.
 
 845
 00:57:33,430 --> 00:57:37,030
-There's the information about the drugs they take,
+There's the information about the medications they take,
 
 846
 00:57:37,110 --> 00:57:41,270
-it's something the parents discussed as part of the daily question, the diary,
+it's something the parents reported as part of the daily questionnaire, the diary,
 
 847
 00:57:42,110 --> 00:57:44,830
-and we haven't gotten into it yet, but it's great.
+and we haven't gotten into it yet, but it's a great direction.
 
 848
 00:57:44,830 --> 00:57:51,430
-Regarding the story of child abuse, what is very evident in child abuse,
+Regarding the matter of parent report, what is very prominent in parent report,
 
 849
 00:57:51,510 --> 00:57:55,270
@@ -3396,63 +3396,63 @@ I didn't include it in the presentation, but if you were to look at correlations
 
 850
 00:57:55,350 --> 00:57:59,110
-between sleep disorders and behavioral disorders according to child abuse,
+between sleep problems and behavior problems according to parent reports,
 
 851
 00:57:59,190 --> 00:58:03,670
-you would see incredible numbers of correlations of 0.5,
+you would see crazy correlations of 0.5,
 
 852
 00:58:03,750 --> 00:58:10,310
-and I think that what happens in most cases is sometimes called the halo effect,
+and I think that what happens in a large part of the cases is sometimes called the halo effect:
 
 853
 00:58:10,310 --> 00:58:17,750
-is that when a child is treated as more difficult or problematic or something like that,
+when a child is perceived as more difficult or problematic or something like that,
 
 854
 00:58:17,870 --> 00:58:23,310
-the parents are perhaps forced to cross the board on everything they are asked
+the parents may tend to report across the board, on everything they are asked,
 
 855
 00:58:23,430 --> 00:58:27,630
-that the situation is not good and to give low or high ratings, depending on what they ask.
+that the situation is not good, and to give low or high ratings, depending on what is asked.
 
 856
 00:58:27,750 --> 00:58:30,190
-...in the case of the disabled, the rate is higher.
+[unclear]
 
 857
 00:58:30,310 --> 00:58:32,750
-In reality, this is a different matter.
+That is a different topic.
 
 858
 00:58:32,870 --> 00:58:39,030
-I think that the difficulty, one of the difficulties in working with parents with disabilities
+I think that one of the difficulties in working with parent reports
 
 859
 00:58:39,030 --> 00:58:48,030
-is that there is a lack of selectivity and that everything is discussed in a similar way.
+is that there is some lack of selectivity and everything gets reported
 
 860
 00:58:48,030 --> 00:58:53,030
-There is still a lot to do here.
+in a similar way. There is still a lot to do here.
 
 861
 00:58:53,030 --> 00:58:57,030
-Look, it is very important not to get carried away with parents' discussions, you know,
+Look, it is very important not to dismiss parent reports, you know,
 
 862
 00:58:57,030 --> 00:59:00,030
-I think it does indicate some kind of real tension among them,
+I think it does indicate some kind of real distress of theirs,
 
 863
 00:59:00,030 --> 00:59:05,030
-and yes, it could be that part of the treatment is really to help them change their perspective
+and it could be that part of the treatment is really to help them change their perspective
 
 864
 00:59:05,030 --> 00:59:30,980
-or to get bigger, or all sorts of things like that.
+or to be more flexible, or all sorts of things like that.
 
 865
 00:59:30,980 --> 00:59:32,980
@@ -3472,19 +3472,19 @@ I also think it's possible.
 
 869
 00:59:45,260 --> 00:59:49,260
-So, basically, what do we achieve with sleep apnea?
+So, basically, what do we achieve,
 
 870
 00:59:49,260 --> 00:59:56,260
-Great question, and part of the point of this study
+at the end of the question? Great question, and part of the point of this study
 
 871
 00:59:56,260 --> 01:00:00,260
-is that it's kind of a first step with a focus on sleep,
+is that it's a kind of first sign of things to come, with a focus on sleep,
 
 872
 01:00:00,260 --> 01:00:04,260
-But in general, and we have a lot of talks about this at the Foundation,
+but in general, there are now a lot of conversations about this at the Foundation,
 
 873
 01:00:04,260 --> 01:00:09,260
@@ -3492,35 +3492,35 @@ all kinds of thoughts about how we can use these devices and other devices,
 
 874
 01:00:09,260 --> 01:00:13,260
-or video recordings, audio recordings, all kinds of other forms of data collection
+or video recordings, audio recordings, all kinds of other forms of data collection,
 
 875
 01:00:13,260 --> 01:00:18,260
-in order to create objective measurements that will do exactly the same test
+in order to create objective measures that will do exactly the same test
 
 876
 01:00:18,260 --> 01:00:21,260
-for all the other questions that are here on the list,
+for all the other questionnaires here on the list,
 
 877
 01:00:21,260 --> 01:00:27,260
-about emotional behavior and even heart symptoms and all kinds of things like that,
+about irritable behavior and even core symptoms and all kinds of things like that,
 
 878
 01:00:27,260 --> 01:00:32,620
-in order to show, because of the fear,
+because of the concern
 
 879
 01:00:32,700 --> 01:00:36,260
-that those... I don't know how to put it,
+that these, I don't know if to call them distortions
 
 880
 01:00:36,340 --> 01:00:39,260
-the limitations or the lack of precision
+or inaccuracies,
 
 881
 01:00:39,340 --> 01:00:42,340
-that parents have when discussing sleep disorders
+that parents have when reporting sleep problems
 
 882
 01:00:42,420 --> 01:00:44,100
@@ -3556,15 +3556,15 @@ not to judge the parents,
 
 890
 01:01:02,020 --> 01:01:09,300
-but to help them communicate in a more natural way.
+but maybe to help them communicate a bit better.
 
 891
 01:01:09,380 --> 01:01:14,300
-So to help the media, and I think the parents will appreciate it,
+So to help communication, and I think the parents will appreciate it,
 
 892
 01:01:14,380 --> 01:01:18,740
-that sometimes it's hard for them to define the content of the things,
+since often it's hard for them to define the severity of things,
 
 893
 01:01:18,820 --> 01:01:21,140
@@ -3576,7 +3576,7 @@ Right, it's different between parents.
 
 895
 01:01:24,620 --> 01:01:32,980
-Another thing, when it comes to sleep, a lot of people also sleep less.
+And it also differs from parent to parent.
 
 896
 01:01:33,060 --> 01:01:35,940
@@ -3592,11 +3592,11 @@ but people who sleep less always have a different quality of sleep.
 
 899
 01:01:46,100 --> 01:01:50,580
-And it's important to understand that there can be significant differences
+It's important to understand that there can be significant differences
 
 900
 01:01:50,660 --> 01:01:56,260
-between the time and the objective measurements of sleep and its quality.
+between the times and the objective measures of sleep and its quality.
 
 901
 01:01:56,260 --> 01:02:00,860
@@ -3652,11 +3652,11 @@ And I know, Shaddai knows,
 
 914
 01:02:58,180 --> 01:03:02,620
-that the drugs can also be proprioceptive,
+that the stimuli can also be proprioceptive,
 
 915
 01:03:05,540 --> 01:03:07,460
-especially with the changes in the body,
+especially with sensory changes,
 
 916
 01:03:07,540 --> 01:03:09,380
@@ -3692,7 +3692,7 @@ But...
 
 924
 01:03:35,060 --> 01:03:37,940
-Yes, what we have is the result, right?
+Yes, what we have is the output, right?
 
 925
 01:03:38,020 --> 01:03:40,500
@@ -3700,19 +3700,19 @@ We have the movement, we have the...
 
 926
 01:03:40,580 --> 01:03:42,060
-maybe the lightness of this lightness,
+maybe this skin conductance,
 
 927
 01:03:42,140 --> 01:03:44,460
-information about some kind of pressure and changes in pressure,
+information about some kind of stress, and changes in pulse,
 
 928
 01:03:44,540 --> 01:03:45,540
-we can know that there is pressure,
+from which we can know that there is stress,
 
 929
 01:03:45,620 --> 01:03:49,100
-but it will be very difficult to deal with what caused these changes
+but it will be very difficult to infer from this what created these changes,
 
 930
 01:03:49,100 --> 01:03:53,100
@@ -3728,19 +3728,19 @@ Yes, it's hard to explain, but I'd like you to use some questions
 
 933
 01:04:05,790 --> 01:04:10,510
-that can give some clues about this.
+It's hard to separate that.
 
 934
 01:04:10,590 --> 01:04:11,950
-So, yes, there are...
+But I do see that you always used several questionnaires
 
 935
 01:04:12,030 --> 01:04:13,390
-Other than the questions you saw here,
+that can give some clues about this.
 
 936
 01:04:13,470 --> 01:04:16,030
-there's another interesting question about sleep hygiene,
+So yes, beyond the questionnaires you saw here,
 
 937
 01:04:16,110 --> 01:04:19,230
