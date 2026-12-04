@@ -1,10 +1,10 @@
 1
 00:00:06,740 --> 00:00:11,740
-So, I'm Guy, I'm a senior academician at the Faculty of Engineering,
+So, I'm Guy, I'm a senior academic faculty member at the Faculty of Engineering,
 
 2
 00:00:11,740 --> 00:00:20,740
-and I study our relationship with a quantum building, robots, and everything around them.
+and I study our relationship with artificial intelligence, robots, and everything around and between them.
 
 3
 00:00:20,740 --> 00:00:25,740
@@ -28,15 +28,15 @@ And today we are going to talk about social robots.
 
 8
 00:00:44,740 --> 00:00:49,740
-Ditsa has already started, she introduced me, but let's talk a little about what these robots are actually.
+Ditza has already started, she got ahead of me, but let's talk a little about what these robots actually are.
 
 9
 00:00:52,050 --> 00:00:59,050
-When we think of robots, many times we think of the sons and daughters of the social robots we work with,
+When we think of robots, many times we think of the cousins of the social robots we work with,
 
 10
 00:01:00,050 --> 00:01:03,050
-who are in all kinds of more industrial frameworks,
+which are in all kinds of more industrial settings,
 
 11
 00:01:03,050 --> 00:01:08,050
@@ -44,7 +44,7 @@ And some of us who already work in the fields of welfare and health
 
 12
 00:01:08,050 --> 00:01:12,050
-might have already been exposed to what we call computational robotics
+might have already been exposed to what we call rehabilitation robotics,
 
 13
 00:01:12,050 --> 00:01:19,050
@@ -52,7 +52,7 @@ all kinds of robotic tools that help people in daily activities
 
 14
 00:01:19,050 --> 00:01:22,050
-and actually deal with the barrier.
+and actually coping with the limitation.
 
 15
 00:01:22,050 --> 00:01:28,050
@@ -60,7 +60,7 @@ Social robots also help in different aspects
 
 16
 00:01:28,050 --> 00:01:40,050
-but in the more social aspects that require interaction and communication, and less to deal with a physical barrier, or at least less to provide physical assistance.
+but in the more social aspects that require interaction and communication, and less to deal with a physical limitation, or at least less to provide physical assistance.
 
 17
 00:01:40,050 --> 00:01:50,260
@@ -92,7 +92,7 @@ and sometimes robots with lower degrees of freedom
 
 24
 00:02:30,260 --> 00:02:35,260
-tend to perceive better, and later we will talk about why.
+tend to be perceived better, and later we will talk about why.
 
 25
 00:02:35,260 --> 00:02:38,260
@@ -108,27 +108,27 @@ they are also more complex, they have different logistical meanings, they are mo
 
 28
 00:02:50,260 --> 00:02:58,260
-they require a lot of tools, more computers, or computing power, but in the end, because they are so much more expressive,
+they require a lot of motors, more computers, or computing power, but accordingly, because they are so much more expressive,
 
 29
 00:02:58,260 --> 00:03:06,260
-they can also lead to tests or patients, which we are used to, also to some kind of sensory assessment.
+they can also cause the participants or patients we work with some kind of sensory overload.
 
 30
 00:03:06,260 --> 00:03:13,260
-On the other hand, the simplest robots, the minimalist ones, they are more flexible, more stable, more suitable for physical play.
+On the other hand, the simpler robots, the minimalist ones, are cheaper, more durable, suitable for physical play.
 
 31
 00:03:13,260 --> 00:03:17,260
-We can actually integrate them in different systems.
+We can actually integrate them in different settings.
 
 32
 00:03:17,260 --> 00:03:23,260
-They require less machines, less vehicles, less computing power many times.
+They require fewer motors, fewer components, often less computing power,
 
 33
 00:03:23,260 --> 00:03:28,260
-And sometimes they also sometimes reduce the emotional displacement.
+and accordingly they are also sometimes less sensorily overwhelming.
 
 34
 00:03:28,260 --> 00:03:34,660
@@ -144,7 +144,7 @@ about the test or whoever the robot is communicating with.
 
 37
 00:03:49,660 --> 00:03:57,660
-AI systems deploy the data, provide some kind of interpretation on the basis of different learning mechanisms
+AI systems decode the data, provide some kind of interpretation on the basis of different learning mechanisms,
 
 38
 00:03:57,660 --> 00:04:03,300
@@ -156,7 +156,7 @@ And we usually notice in the interactions that we build in the lab,
 
 40
 00:04:08,260 --> 00:04:11,260
-even different assessment mechanisms,
+different evaluation mechanisms,
 
 41
 00:04:11,260 --> 00:04:18,260
@@ -188,7 +188,7 @@ So, a study that I really like and that I think shows the uniqueness of this tec
 
 48
 00:04:51,400 --> 00:05:00,400
-So, as Ditsa said, the same significant difference that the physical body, we like to call it embodiment in the field,
+So, as Ditza said, that same significant difference of the physical body, we like to call it embodiment in the field,
 
 49
 00:05:00,400 --> 00:05:11,400
@@ -196,11 +196,11 @@ brings by expression in social interaction, is a research that came to show duri
 
 50
 00:05:11,400 --> 00:05:22,400
-how people managed to create a meaningful relationship with a robot for a long time and, in fact, to develop and share over a long period of time.
+how people managed to create a meaningful relationship with a robot over time and, in fact, to open up and share over a long period of time.
 
 51
 00:05:22,400 --> 00:05:28,400
-When we started this research, there was some kind of profit-making approach in the field.
+When we started this research, there was a prevailing assumption in the field.
 
 52
 00:05:28,400 --> 00:05:38,400
@@ -220,7 +220,7 @@ We actually came to test if we see a similar effect when we actually put a robot
 
 56
 00:06:02,780 --> 00:06:08,780
-for human interaction with people, in a time when they also have some kind of barrier in human communication.
+for human interaction with people, at a time when they also have some kind of deficit in human communication.
 
 57
 00:06:08,780 --> 00:06:18,280
@@ -232,15 +232,15 @@ talked to Pepper twice a week, about ten meetings, through video calls, because 
 
 59
 00:06:32,910 --> 00:06:43,910
-This was our setting, this is Peper, who was also mentioned by Ditsa, in front of the camera, I am here commenting on the issues at the exhibition.
+This was our setting, this is Pepper, which Ditza also mentioned, a camera facing it, I'm here supervising things in the lab,
 
 60
 00:06:43,910 --> 00:06:49,310
-And this is what it looked like from the inspection side.
+and this is what it looked like from the participant's side.
 
 61
 00:06:49,310 --> 00:07:02,310
-And if you remember the first assumption that I said we had, that it would actually be a very quick first excitement, and we actually saw the opposite.
+And if you remember the first assumption that I said we had, that there would be an initial excitement that would fade very quickly, we actually saw the opposite.
 
 62
 00:07:02,310 --> 00:07:08,310
@@ -252,11 +252,11 @@ In fact, we saw that per question, every question the robot asked in the first m
 
 64
 00:07:18,310 --> 00:07:27,310
-When we got to the tenth meeting, people spoke in less than a minute on average per question.
+When we got to the tenth meeting, people spoke for more or less a minute on average per question.
 
 65
 00:07:27,310 --> 00:07:35,310
-From my personal experience, when I sat down and looked at these meetings, to make sure that they are run properly,
+From my personal experience, sitting and supervising these meetings to make sure they were run properly,
 
 66
 00:07:35,310 --> 00:07:41,310
@@ -268,19 +268,19 @@ We will soon see some examples.
 
 68
 00:07:43,310 --> 00:07:52,310
-The second thing is that our investigators have also discovered that over time they have taken the robot as more and more social.
+The second thing is that our participants also reported that over time they perceived the robot as more and more social,
 
 69
 00:07:52,310 --> 00:08:05,310
-It is more competent in Hebrew, it has a higher ability, but in fact the robot did not change during the trial period, the same thing remained exactly.
+more competent, more capable, but in fact the robot did not change during the trial period, it stayed exactly the same.
 
 70
 00:08:05,310 --> 00:08:18,310
-It uses the same program. When we asked our testers why they think it changed here, what happened, they said the robot learned to recognize me, it recognizes me much better now.
+It uses the same program. When we asked our participants why they think something changed here, what happened, they said the robot learned to know me, it knows me much better now.
 
 71
 00:08:18,310 --> 00:08:33,290
-This, of course, did not happen, even in aspects of health and well-being, in fact, we saw that after each meeting and after each meeting, our tests showed improvement in the state of mind.
+This, of course, did not happen. Also in aspects of health and well-being, we saw that after each and every meeting our participants reported an improvement in mood.
 
 72
 00:08:33,290 --> 00:08:41,290
@@ -292,7 +292,7 @@ examples. In fact, the first example we will see is the first meeting of the
 
 74
 00:08:48,890 --> 00:08:55,290
-inspection, and then we will see an example of the seventh meeting out of ten meetings.
+participant, and then we will see an example from the seventh meeting out of ten meetings.
 
 75
 00:08:55,290 --> 00:09:07,530
@@ -316,15 +316,15 @@ That's about it really.
 
 80
 00:09:23,100 --> 00:09:32,550
-As you saw, the beginning is very monotonous.
+As you saw, the beginning is actually very monotonous.
 
 81
 00:09:32,550 --> 00:09:38,550
-There is some kind of agreement between how the inspector talks
+There is some lack of synchrony between how the participant talks
 
 82
 00:09:38,550 --> 00:09:41,550
-or what is expected from the robot.
+or what she perhaps expects from the robot.
 
 83
 00:09:41,550 --> 00:09:45,550
@@ -364,7 +364,7 @@ A very interesting aspect is that, again, we asked the testers what happened her
 
 92
 00:11:08,020 --> 00:11:11,020
-It seems that you opened up a bit.
+A very interesting aspect is that, again, we asked the participants what happened here.
 
 93
 00:11:11,020 --> 00:11:14,020
@@ -372,11 +372,11 @@ So again, they said, the robot learned to recognize us,
 
 94
 00:11:14,020 --> 00:11:18,020
-it suddenly responds in a way that is much more compatible with what we needed.
+So again, they said, the robot learned to know us,
 
 95
 00:11:18,020 --> 00:11:21,020
-But the robot's responses are like,
+it suddenly responds in a way that is much better adapted to what we needed.
 
 96
 00:11:21,020 --> 00:11:24,020
@@ -384,11 +384,11 @@ based on the mathematical structure that you know today,
 
 97
 00:11:24,020 --> 00:11:27,020
-there was no GPT, there were no language models,
+the AI that you know today did not exist, there was no GPT, there were no language models,
 
 98
 00:11:27,020 --> 00:11:31,020
-who are very old models, who work with very small words,
+these are very old models that work with a very limited vocabulary,
 
 99
 00:11:31,020 --> 00:11:33,020
@@ -396,7 +396,7 @@ every response here is really simple,
 
 100
 00:11:33,020 --> 00:11:40,020
-and somehow their tests gave meaning to every response in a more personal way,
+and somehow our participants gave meaning to every response in a more personal way,
 
 101
 00:11:40,020 --> 00:11:44,020
@@ -420,15 +420,15 @@ And as you know, I don't have to tell you, for children and adults on the autism
 
 106
 00:12:07,700 --> 00:12:16,700
-Many times it is very, very extensive, there are a lot of elements that come with expression, a lot of different signals that are lost together,
+Many times it is very, very overwhelming, there are a lot of elements that come into play, a lot of different signals that arrive together,
 
 107
 00:12:16,700 --> 00:12:23,700
-And many times it creates some kind of emotional burden, which sometimes also affects the communication,
+and many times it creates some kind of sensory overload, which sometimes also makes communication harder,
 
 108
 00:12:23,700 --> 00:12:30,700
-or if we put it in different environments, then also on social training and learning.
+or if we put it in different interventions, then also social training and learning.
 
 109
 00:12:30,700 --> 00:12:35,700
@@ -436,7 +436,7 @@ And with the robot we realized that we can probably reach some point of balance.
 
 110
 00:12:35,700 --> 00:12:43,700
-On the one hand, to reduce the anger, less signals, less emotional burden,
+On the one hand, to reduce the noise: fewer signals, less sensory overload;
 
 111
 00:12:43,700 --> 00:12:51,700
@@ -444,11 +444,11 @@ it is easier for us to control the movement, the content that is expressed, and 
 
 112
 00:12:51,700 --> 00:12:58,700
-a certain expectation, and to keep it, to help, in fact, to check, to understand what happens in the next step,
+a certain expectation, and to keep to it, to actually help the participant understand what happens in the next step,
 
 113
 00:12:58,700 --> 00:13:08,700
-in a simpler way. On the other hand, we can keep elements that are very important to us in social media.
+in a simpler way. On the other hand, we can keep elements that are very important to us in social communication.
 
 114
 00:13:08,700 --> 00:13:16,700
@@ -472,7 +472,7 @@ The same rapport that was created in human interaction, again, not at the same l
 
 119
 00:13:36,520 --> 00:13:41,120
-and we definitely have the right tools to work with them.
+but we definitely have the right markers to work with.
 
 120
 00:13:44,240 --> 00:13:49,040
@@ -480,11 +480,11 @@ And the role of the robot is never to replace the person in the equation,
 
 121
 00:13:49,240 --> 00:13:50,240
-but to act.
+but to mediate.
 
 122
 00:13:51,440 --> 00:13:54,440
-Again, it is a safe and predictable object,
+Again, it is a safe and predictable agent,
 
 123
 00:13:54,640 --> 00:13:58,240
@@ -496,11 +496,11 @@ that it is not a non-predictable human being,
 
 125
 00:14:04,240 --> 00:14:11,240
-but in an object that can be played with, understood, and in fact understood what the next step is.
+but rather an object that can be played with, understood, and whose next step can be predicted.
 
 126
 00:14:11,240 --> 00:14:21,240
-And at the end of the day, it can also change the way the child's heart is shaped or checked back into the human brain.
+And in the end it can also direct the child's or participant's attention back to the human companion.
 
 127
 00:14:21,240 --> 00:14:25,240
@@ -508,7 +508,7 @@ Also in terms of robot operation, this is something that we take into account.
 
 128
 00:14:25,240 --> 00:14:33,240
-It is very challenging to work in full autonomy with these robots.
+It is very tempting to work in full autonomy with these robots.
 
 129
 00:14:33,240 --> 00:14:43,240
@@ -524,7 +524,7 @@ we will prefer a solution that is semi-autonomous, we will not want to operate t
 
 132
 00:15:01,240 --> 00:15:11,240
-which can actually make a huge cognitive impact on the caregiver, and if we are talking about depression in the environment of service and real treatment,
+which can actually put a huge cognitive load on a therapist, and if we are talking about deployment in real service and treatment environments,
 
 133
 00:15:11,240 --> 00:15:19,240
@@ -532,7 +532,7 @@ as we did in the project with the Ministry of Welfare, it is not a practical sol
 
 134
 00:15:19,240 --> 00:15:22,240
-for the sake of the truth, is a light moderation.
+to tell the truth, with light moderation.
 
 135
 00:15:22,240 --> 00:15:25,240
@@ -552,11 +552,11 @@ that operate, offer solutions,
 
 139
 00:15:33,240 --> 00:15:36,240
-and even communicate without me,
+and even communicate on their own,
 
 140
 00:15:36,240 --> 00:15:40,240
-but will always take care that he takes the responsibility
+but there will always be a therapist who takes responsibility
 
 141
 00:15:40,240 --> 00:15:48,240
@@ -576,7 +576,7 @@ where the robot can be superior to them.
 
 145
 00:16:05,800 --> 00:16:11,800
-The fact that it is so predictable and we have a very high control ability
+The very fact that it is so predictable and we have a very high degree of control over it
 
 146
 00:16:11,800 --> 00:16:19,800
@@ -584,11 +584,11 @@ can really allow us to introduce concepts around the different training,
 
 147
 00:16:19,800 --> 00:16:27,240
-such as a joint fund, perhaps to work on the maintenance of various social acts,
+such as joint attention, perhaps to work on imitation of various social acts,
 
 148
 00:16:27,240 --> 00:16:32,840
-or to learn to alternate classes, many times in combination with other people or other children.
+or to learn turn-taking, many times in combination with other people or other children.
 
 149
 00:16:34,280 --> 00:16:39,560
@@ -596,19 +596,19 @@ And really, as I said at the beginning of the lecture, there is a place here tha
 
 150
 00:16:40,200 --> 00:16:44,760
-which is really very challenging to work with the most advanced robots,
+that it is really very tempting to work with the most advanced robots,
 
 151
 00:16:44,760 --> 00:16:48,840
-with those humanoid humans that look very human and have many degrees of freedom,
+with those humanoids that look very human and have many degrees of freedom,
 
 152
 00:16:48,840 --> 00:16:55,840
-But we need to think about what really suits our testers, the population we work with.
+but we need to think about what really suits our participants, the population we work with.
 
 153
 00:16:55,840 --> 00:17:01,840
-And in this case, many times with simpler robots that are limited in terms of freedom,
+And in this case, many times simpler robots that economize on degrees of freedom
 
 154
 00:17:01,840 --> 00:17:04,840
@@ -620,11 +620,11 @@ And I want to show you an example, the Casper robot.
 
 156
 00:17:07,840 --> 00:17:17,840
-It is one of the first that actually merged in these frameworks and in research with children with autism.
+It is one of the first that was actually integrated in these settings, and in research with children on the autism spectrum.
 
 157
 00:17:17,840 --> 00:17:22,600
-autistic
+It works.
 
 158
 00:17:22,880 --> 00:17:34,970
@@ -836,27 +836,27 @@ So you always had to pre-warn her, where now, as you see, it's much more spontan
 
 210
 00:20:28,320 --> 00:20:35,640
-Well, the next question I'm going to ask is actually, what is the context in which we interpret this?
+The next question I want to ask is actually: in what context are we interpreting this?
 
 211
 00:20:35,640 --> 00:20:40,440
-So, she has some kind of treatment, but what, is it going to replace the human therapist?
+It's very nice that there is some kind of treatment here, but is it going to replace the human therapist?
 
 212
 00:20:40,440 --> 00:20:43,680
-Is it a tool? Is it maybe just a joke?
+Is it a tool? Is it maybe just a toy?
 
 213
 00:20:43,680 --> 00:20:45,680
-Does it look a bit like one?
+It looks a bit like one.
 
 214
 00:20:45,680 --> 00:20:50,400
-And really, it comes as a criticism that repeats itself over and over again,
+And really, a concern that comes up again and again
 
 215
 00:20:50,400 --> 00:20:56,440
-is very sensitive to where, in fact, what is the place of this robot
+is: where, in fact, is the place of this robot
 
 216
 00:20:56,520 --> 00:20:58,200
@@ -880,15 +880,15 @@ which actually comes to answer exactly this,
 
 221
 00:21:13,200 --> 00:21:17,360
-it comes to see what treatment looks like with a robot,
+it comes to see what treatment looks like with a robot:
 
 222
 00:21:17,360 --> 00:21:21,000
-a standard treatment that involves a robot,
+a standard treatment accompanied by a robot,
 
 223
 00:21:21,080 --> 00:21:24,360
-alongside a standard treatment for the robot.
+alongside the standard treatment without the robot.
 
 224
 00:21:27,350 --> 00:21:28,790
@@ -904,7 +904,7 @@ and the second stage was a trial in the real world.
 
 227
 00:21:34,310 --> 00:21:38,830
-The lab was divided into different cameras,
+The lab was equipped with various cameras,
 
 228
 00:21:39,390 --> 00:21:44,510
@@ -924,11 +924,11 @@ And the system worked autonomously to the fullest,
 
 232
 00:22:01,670 --> 00:22:06,670
-cutting off the child's body, the screen, smiles, and so on,
+analyzing the child's posture, gaze, smiles, and so on,
 
 233
 00:22:06,670 --> 00:22:10,670
-but of course the therapist encouraged and kept everything under control.
+but of course the therapist supervised and made sure everything ran properly.
 
 234
 00:22:10,670 --> 00:22:12,670
@@ -940,7 +940,7 @@ So basically, with standard treatment,
 
 236
 00:22:15,670 --> 00:22:23,670
-they saw that there was a slight improvement in the treatment that took place on the robot's side,
+they saw that there was the same improvement as in the treatment carried out with the robot,
 
 237
 00:22:23,670 --> 00:22:27,670
@@ -952,7 +952,7 @@ In standard treatment, while the level of involvement of the child remained high
 
 239
 00:22:33,670 --> 00:22:39,670
-the involvement was measured with a smile and eye contact surgery.
+the engagement was measured by analyzing smiles and eye contact.
 
 240
 00:22:39,670 --> 00:22:53,460
@@ -960,7 +960,7 @@ It's probably not the perfect measure, but it's definitely an indication that he
 
 241
 00:22:53,460 --> 00:23:04,460
-In the second stage of the study, the robot was placed in a educational environment, in ten special schools, there were sixty-three children here,
+In the second stage of the study, the robot was placed in an educational environment, in ten special education schools; there were 63 children here,
 
 242
 00:23:04,460 --> 00:23:07,460
@@ -968,15 +968,15 @@ that their average age is almost 6.
 
 243
 00:23:07,460 --> 00:23:12,460
-This time, the robot was not autonomous at all,
+This time the robot was not completely autonomous,
 
 244
 00:23:12,460 --> 00:23:14,460
-it was much more passive.
+there was much more supervision.
 
 245
 00:23:14,460 --> 00:23:20,460
-And here, too, we saw that in terms of expressions,
+And here too they showed that in terms of performance,
 
 246
 00:23:20,460 --> 00:23:23,460
@@ -1028,7 +1028,7 @@ within complex social situations for which
 
 258
 00:25:05,000 --> 00:25:10,000
-inclusion, for example, in work environments
+integration, for example, in work environments
 
 259
 00:25:10,000 --> 00:25:13,000
@@ -1036,11 +1036,11 @@ or maybe going on dates,
 
 260
 00:25:13,000 --> 00:25:18,000
-these are things that are not necessarily clear to him,
+these are things that are not necessarily self-evident,
 
 261
 00:25:18,000 --> 00:25:33,280
-not for us either, by the way, and in addition, social communication is many times more complex, there is a cognitive advantage in all this,
+not for us either, by the way, and in addition, social communication is many times more complex, there is a cognitive load in all this,
 
 262
 00:25:33,280 --> 00:25:48,360
@@ -1056,7 +1056,7 @@ joint design, basically we wanted to see if we were able together to set the bas
 
 265
 00:25:58,600 --> 00:26:05,160
-for how we integrate robots and build interactions that will be useful for the elderly autistic population,
+for how we integrate robots and build interactions intended for the adult autistic population,
 
 266
 00:26:05,160 --> 00:26:08,160
@@ -1064,15 +1064,15 @@ and our findings showed this.
 
 267
 00:26:08,160 --> 00:26:13,600
-First of all, there is a certain danger of bias, and I think we all experience it,
+First of all, there is a certain danger, and I think we all experience it
 
 268
 00:26:13,600 --> 00:26:15,600
-where we use an artificial building.
+when we use artificial intelligence:
 
 269
 00:26:17,600 --> 00:26:19,600
-The building is too nice,
+the AI is too nice,
 
 270
 00:26:19,600 --> 00:26:22,600
