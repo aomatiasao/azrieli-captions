@@ -1252,15 +1252,15 @@ in relation to what you would want to do with it in such situations.
 
 314
 00:21:53,560 --> 00:21:56,560
-This means that the parents and the device
+do not agree on most of the variance in the data,
 
 315
 00:21:56,680 --> 00:22:00,120
-do not agree on the majority of the data.
+on the large majority of it.
 
 316
 00:22:00,120 --> 00:22:02,280
-Right? On a large scale.
+And then
 
 317
 00:22:03,680 --> 00:22:07,880
@@ -1288,23 +1288,23 @@ So, with all this knowledge,
 
 323
 00:22:22,480 --> 00:22:26,480
-two years ago I went out on a very nice Saturday
+two years ago I went on a sabbatical that was very nice,
 
 324
 00:22:26,480 --> 00:22:32,480
-And I went to New York to work in this place, these two buildings,
+and I went to New York to work at this place, these two buildings,
 
 325
 00:22:32,480 --> 00:22:34,480
-which will soon be a bridge between them.
+which will soon also have a bridge between them.
 
 326
 00:22:34,480 --> 00:22:36,480
-This is the statue.
+This is a rendering.
 
 327
 00:22:36,480 --> 00:22:39,480
-And this is the center of the Simons Foundation,
+And this was the center of the Simons Foundation,
 
 328
 00:22:39,480 --> 00:22:44,480
@@ -1320,7 +1320,7 @@ if you come to read about it,
 
 331
 00:22:48,480 --> 00:22:52,480
-he was an academic, he came from a poor family,
+he was an academic, he came from a modest home,
 
 332
 00:22:52,480 --> 00:22:55,480
@@ -1332,35 +1332,35 @@ and to understand how to invest money in the right places with mathematical mode
 
 334
 00:23:02,440 --> 00:23:04,400
-and become a billion-dollar billionaire.
+and became a crazy billionaire.
 
 335
 00:23:04,800 --> 00:23:09,160
-And his baby, because he's an academic, a mathematician and a physicist at the beginning,
+And his baby, because he's originally an academic, a mathematician and a physicist,
 
 336
 00:23:09,240 --> 00:23:14,360
-he created a research center that deals with everything that is quantum,
+he created a research center that deals with everything computational,
 
 337
 00:23:14,440 --> 00:23:19,040
-from astrophysics to quantum biology and all sorts of other fields.
+from astrophysics to computational biology and all sorts of fields like that.
 
 338
 00:23:19,760 --> 00:23:23,440
-So there are 450 people sitting in these two buildings,
+So there are some 450 people sitting in these two buildings,
 
 339
 00:23:23,440 --> 00:23:29,800
-and in one of the columns they also set up the Simons Autism Research Initiative,
+and on one of the floors they also set up the Simons Autism Research Initiative,
 
 340
 00:23:29,880 --> 00:23:33,440
-which is a center that is mainly philanthropic,
+which is a mainly philanthropic center
 
 341
 00:23:33,520 --> 00:23:35,560
-which trains a lot of autism researchers.
+that funds a lot of autism research.
 
 342
 00:23:36,760 --> 00:23:41,080
@@ -1368,7 +1368,7 @@ They have a daughter with autism, so they actually started from there.
 
 343
 00:23:42,040 --> 00:23:45,960
-And one of the most important things that the Sephardi did
+And one of the most important things that SFARI did
 
 344
 00:23:46,040 --> 00:23:51,560
@@ -1376,7 +1376,7 @@ was build cohorts of data, huge databases,
 
 345
 00:23:51,560 --> 00:23:57,760
-with different types of information about women with autism in the US.
+with different types of information about people with autism in the US.
 
 346
 00:23:58,520 --> 00:23:59,520
@@ -1424,7 +1424,7 @@ And what is very special about their position
 
 357
 00:24:39,280 --> 00:24:45,240
-is that they do genetic tests for anyone who is ready.
+is that they do genetic tests for anyone who is willing.
 
 358
 00:24:45,560 --> 00:24:48,280
@@ -1432,19 +1432,19 @@ So they send, it all happens remotely,
 
 359
 00:24:48,280 --> 00:24:50,760
-They are sent to the Diocese of Roque for medical examinations.
+saliva tests by mail,
 
 360
 00:24:51,360 --> 00:24:53,320
-Women are sent back to the Diocese of Roque.
+people send them back,
 
 361
 00:24:53,400 --> 00:24:55,880
-They are sent to the Broad Institute in Harvard.
+they send them to the Broad Institute at Harvard, sequence them,
 
 362
 00:24:55,960 --> 00:24:59,960
-They are trained and educated
+and they set up and are constantly growing a genetic database,
 
 363
 00:25:00,040 --> 00:25:03,240
@@ -1452,11 +1452,11 @@ and they are constantly increasing their genetic data collection,
 
 364
 00:25:03,640 --> 00:25:04,920
-which today is providing data
+which today contains information
 
 365
 00:25:05,000 --> 00:25:08,280
-for a population of more than 50,000-60,000 autists
+on more than 50,000-60,000 autistic people
 
 366
 00:25:08,360 --> 00:25:11,000
@@ -1468,11 +1468,11 @@ This is a wonderful effort.
 
 368
 00:25:15,240 --> 00:25:21,040
-What weakens it is the phenotype,
+What is weak in it is the characterization of the phenotype,
 
 369
 00:25:21,120 --> 00:25:24,520
-the behavior of the children, the amount of symptoms.
+the behavior of the children, the severity of symptoms.
 
 370
 00:25:24,600 --> 00:25:27,160
@@ -1488,19 +1488,19 @@ from whom they collected the genetics
 
 373
 00:25:34,480 --> 00:25:37,520
-is a series of questions, one at a time,
+is a series of one-time questionnaires, filled in
 
 374
 00:25:37,600 --> 00:25:39,480
-in the sample sample.
+when the sample is given.
 
 375
 00:25:39,560 --> 00:25:41,960
-These are questions like the Vineland,
+These are questionnaires like the Vineland,
 
 376
 00:25:42,040 --> 00:25:44,920
-where we collect the Abbas, this is the Abbas,
+where we, say, collect the ABAS; it's the same as the ABAS,
 
 377
 00:25:44,920 --> 00:25:47,040
@@ -1508,7 +1508,7 @@ is about adaptive behavior.
 
 378
 00:25:47,120 --> 00:25:49,400
-They have a question about heart symptoms,
+They have a questionnaire about core symptom severity,
 
 379
 00:25:49,480 --> 00:25:54,920
@@ -1524,7 +1524,7 @@ and motor problems, something like 6-7.
 
 382
 00:26:05,000 --> 00:26:09,960
-And the reason for the Shabbaton and the thinking
+And the reason for the sabbatical and the thinking
 
 383
 00:26:09,960 --> 00:26:13,400
@@ -1532,15 +1532,15 @@ was to try and see how we could use
 
 384
 00:26:13,480 --> 00:26:16,200
-the clothing technology in this situation.
+wearable technology in this situation.
 
 385
 00:26:16,280 --> 00:26:17,920
-Imagine that you have hundreds of thousands of people
+Imagine that you have thousands more people
 
 386
 00:26:18,000 --> 00:26:20,400
-in the United States who want to make science out of them.
+across the US that they want to do science on.
 
 387
 00:26:20,480 --> 00:26:22,920
@@ -1608,19 +1608,19 @@ and pick him for two or three weeks,
 
 403
 00:27:09,320 --> 00:27:13,520
-And the first focus will be to look at the issue of sleep problems.
+And the initial focus would be to look at the issue of sleep problems.
 
 404
 00:27:14,720 --> 00:27:16,040
-And after that, maybe think about it.
+And after that, maybe think about it:
 
 405
 00:27:16,120 --> 00:27:18,400
-There are other things you can learn from this data,
+there are more things you can learn from the data
 
 406
 00:27:18,480 --> 00:27:21,360
-about the machines, that are not just sleep.
+from these devices, which is not just sleep.
 
 407
 00:27:22,080 --> 00:27:25,880
@@ -1632,11 +1632,11 @@ because once you do things remotely
 
 409
 00:27:29,560 --> 00:27:31,680
-and you don't need people to bring you from work,
+and you don't require people to come to the lab,
 
 410
 00:27:31,760 --> 00:27:34,400
-you can send it to people with low socioeconomic status
+then you can send it to people with low socioeconomic status
 
 411
 00:27:34,480 --> 00:27:35,680
@@ -1688,23 +1688,23 @@ So what we did is we chose to work with three devices simultaneously at the same
 
 423
 00:28:17,160 --> 00:28:21,160
-The first one is Embrace Plus, which is an actigraph on steroids.
+The first one is EmbracePlus, which is an actigraph on steroids.
 
 424
 00:28:21,160 --> 00:28:30,160
-It measures not only the movement, it also measures the pressure with a light sensor called PPG, photoplethysmography.
+It measures not only movement, it also measures the pulse with a light sensor called PPG, photoplethysmography.
 
 425
 00:28:30,160 --> 00:28:34,160
-And the beauty of Embrace is that you get the general information.
+And the beauty of Embrace is that you get the raw data.
 
 426
 00:28:34,160 --> 00:28:38,160
-So in contrast to Fitbit, where you have to believe what they say,
+So in contrast to Fitbit, where you have to believe their report
 
 427
 00:28:38,160 --> 00:28:40,160
-that the frequency was this and that,
+that the pulse was this and that,
 
 428
 00:28:40,160 --> 00:28:44,160
@@ -1712,7 +1712,7 @@ here you can really do an analysis of the information that came out of the senso
 
 429
 00:28:44,160 --> 00:28:48,160
-at a speed of, let's say, 10 samples per second, 10 hertz,
+at a sampling rate of 10 samples per second, 10 hertz,
 
 430
 00:28:48,160 --> 00:28:51,160
@@ -1720,7 +1720,7 @@ which was very important to us,
 
 431
 00:28:51,160 --> 00:28:54,160
-so that there would be general data
+so that there would be raw data
 
 432
 00:28:54,160 --> 00:28:57,160
@@ -1736,27 +1736,27 @@ It's like GSR, galvanic skin response,
 
 435
 00:29:05,120 --> 00:29:08,920
-these are two electrodes that sit on the skin in the watch's chain
+these are two electrodes that sit on the skin in the watch strap
 
 436
 00:29:09,000 --> 00:29:10,800
-and they deal with light pollution.
+and measure skin conductance.
 
 437
 00:29:11,280 --> 00:29:14,240
-And for example, when we wash our hands,
+And for example, when we lie,
 
 438
 00:29:14,320 --> 00:29:17,160
-the truth meter is part of what it deals with.
+right, a lie detector, this is part of what it measures,
 
 439
 00:29:17,240 --> 00:29:19,280
-On both fingers there is light pollution
+on the two fingers there is skin conductance,
 
 440
 00:29:19,640 --> 00:29:22,360
-because when we get excited or wash our hands,
+because when we get excited or lie, we sweat, and the conductance changes.
 
 441
 00:29:22,440 --> 00:29:25,800
@@ -1772,7 +1772,7 @@ let's say things that are not related to sleep,
 
 444
 00:29:30,400 --> 00:29:35,120
-like blood clots, or all the emotional insensitivity
+like tantrums, or all the emotional dysregulation
 
 445
 00:29:35,200 --> 00:29:36,560
@@ -1792,11 +1792,11 @@ To make measurements at home,
 
 449
 00:29:47,160 --> 00:29:50,160
-we used a very special device called DREAM,
+we went for a very special device called DREEM,
 
 450
 00:29:50,240 --> 00:29:52,560
-it's a kind of pad that you just put on your head,
+it's a kind of headband that you just put on your head,
 
 451
 00:29:52,640 --> 00:29:54,640
@@ -1808,11 +1808,11 @@ Unlike the system you saw on Roni before,
 
 453
 00:29:59,680 --> 00:30:04,280
-A few electrodes are missing here, there is no electrode next to the eye, there is no electrode on the center
+A few electrodes are missing here: there is no electrode next to the eye, there is no electrode on the chin,
 
 454
 00:30:04,280 --> 00:30:08,580
-And it only has five electrodes, so the measurement is a bit smaller
+and it only has five electrodes, so the information is a bit more limited.
 
 455
 00:30:08,580 --> 00:30:15,180
@@ -1824,11 +1824,11 @@ And there is also an accelerometer on the head that monitors the movement
 
 457
 00:30:20,580 --> 00:30:27,180
-And the last sensor is Weaving, it is a sensor that sits under the nose and it is actually a pressure gauge
+And the last sensor is Withings, a sensor that sits under the mattress and is actually a kind of pressure pad;
 
 458
 00:30:27,180 --> 00:30:31,780
-Every time we enter the bed, it recognizes the movements on the pillow.
+every time someone gets into bed it detects it, and it detects the movements on the mattress.
 
 459
 00:30:31,860 --> 00:30:34,820
@@ -1836,7 +1836,7 @@ It's so sensitive, it's a bit like the BabySense,
 
 460
 00:30:34,900 --> 00:30:39,300
-exactly, which is a breathing material in babies.
+exactly, which is a monitor for apnea in babies.
 
 461
 00:30:39,380 --> 00:30:40,940
@@ -1844,15 +1844,15 @@ So the sensitivity here is amazing,
 
 462
 00:30:41,020 --> 00:30:43,340
-and you can really measure the pressure, the breathing,
+and you can really measure pulse and breathing
 
 463
 00:30:43,420 --> 00:30:46,580
-and things like that based on the pressure changes,
+and things like that from the pressure changes,
 
 464
 00:30:46,660 --> 00:30:53,790
-and it also gives us a half-spectrum value for the changes in the pressure.
+and it also gives us a semi-raw measure of the changes in pressure.
 
 465
 00:30:53,870 --> 00:30:55,790
@@ -1860,19 +1860,19 @@ The beauty of all these devices,
 
 466
 00:30:55,790 --> 00:30:59,590
-and we also added Sleep Diary, which is for parents,
+and we also added a sleep diary, which the parents filled in;
 
 467
 00:30:59,670 --> 00:31:04,870
-so that we can all access the data via a phone
+they all allow us to stream the data via a phone
 
 468
 00:31:04,950 --> 00:31:07,430
-that we also sent to the families with the device,
+that we also sent to the families
 
 469
 00:31:07,510 --> 00:31:10,750
-which was already organized with all the apps and everything we needed.
+together with the kit, which was already organized with all the apps and everything needed.
 
 470
 00:31:11,310 --> 00:31:14,430
@@ -1888,7 +1888,7 @@ and from there to the Simons Foundation server,
 
 473
 00:31:19,670 --> 00:31:22,670
-so we can filter the data collection,
+so we can monitor the data collection,
 
 474
 00:31:22,750 --> 00:31:24,950
@@ -1896,15 +1896,15 @@ we can make contact with families
 
 475
 00:31:24,950 --> 00:31:31,500
-as long as they don't have the necessary tools, or lack of data, or things like that.
+if they don't put the devices on properly, or data is missing, or things like that.
 
 476
 00:31:31,500 --> 00:31:35,400
-In addition to all of this, we asked them to fill in all the questions,
+In addition to all of this, we asked them to fill in the questionnaires,
 
 477
 00:31:35,400 --> 00:31:39,400
-like, all the standards, the standard framework that everyone has,
+like, the whole standard, the standard package that everyone has,
 
 478
 00:31:39,400 --> 00:31:44,140
@@ -1932,11 +1932,11 @@ This is out of 102 families.
 
 484
 00:32:14,060 --> 00:32:16,060
-More sales in the autism group.
+More males in the autism group.
 
 485
 00:32:16,060 --> 00:32:18,060
-Here we had a bit of a mess.
+Here we had a bit of a miss.
 
 486
 00:32:18,060 --> 00:32:25,060
@@ -1944,15 +1944,15 @@ We were sure that we were in control, but we found out that we looked at the wro
 
 487
 00:32:25,060 --> 00:32:28,060
-In the end, we have a gap between the number of sales and sales.
+In the end, we have a gap between the number of males and females.
 
 488
 00:32:28,820 --> 00:32:31,500
-But you see a very similar situation in the field of child care.
+But you see the age range is very similar.
 
 489
 00:32:32,420 --> 00:32:34,220
-Here you see the night shift.
+And here you see the total nights.
 
 490
 00:32:34,300 --> 00:32:38,300
@@ -1960,19 +1960,19 @@ So the first question in this whole story is whether such a thing can work at al
 
 491
 00:32:38,860 --> 00:32:44,100
-You send a bunch of sensors to a family that actually loves technology,
+You send a bunch of sensors to a family that is not necessarily a technology champion,
 
 492
 00:32:44,660 --> 00:32:47,860
-with children who may have all kinds of sensory sensations,
+with children who may have all kinds of sensory sensitivities,
 
 493
 00:32:47,940 --> 00:32:51,780
-and soon you'll see that many of the children with autism will have them,
+and soon you'll see that many of the children with autism really did,
 
 494
 00:32:51,780 --> 00:32:57,780
-And according to them, this is a very special dataset with an incredible amount of data
+and nevertheless, this is a very special dataset with a crazy amount of data
 
 495
 00:32:57,780 --> 00:33:03,780
@@ -1984,11 +1984,11 @@ there are no datasets that have been collected from so many devices simultaneous
 
 497
 00:33:07,780 --> 00:33:12,780
-in such a way that there are more than 1,900 nights with flexible data.
+in such a way that there are more than 1,900 nights with overlapping data.
 
 498
 00:33:12,780 --> 00:33:15,780
-And this flexible data is super interesting, you'll see why in a moment.
+And this overlapping data is super interesting, you'll see why in a moment.
 
 499
 00:33:15,780 --> 00:33:18,780
@@ -2000,15 +2000,15 @@ There are a lot of opportunities here, but first of all,
 
 501
 00:33:22,380 --> 00:33:27,380
-you can take a look at the list of the children who participated in the work.
+you can get a bit of an impression of the sample, the kind of children who participated in the work.
 
 502
 00:33:27,460 --> 00:33:33,060
-Here you can see the blue autists and their brothers in yellow.
+Here you see the autistic children in blue and their siblings in orange.
 
 503
 00:33:34,340 --> 00:33:38,580
-SRS is the Science of Heart Symptoms, Social Responsiveness Core.
+SRS is a measure of core symptoms, the Social Responsiveness Scale.
 
 504
 00:33:38,660 --> 00:33:43,380
@@ -2016,15 +2016,15 @@ You can see that as you expected, most of the children with autism,
 
 505
 00:33:43,460 --> 00:33:47,140
-the parents realized that they have very severe social media problems.
+the parents reported that they have very severe social communication problems.
 
 506
 00:33:47,140 --> 00:33:54,100
-Katov is 65 years old, and most of the children are the brothers of the low-income youth union.
+The cutoff is 65, and most of the siblings have low scores,
 
 507
 00:33:54,180 --> 00:33:58,580
-But you can see here how much it is possible to press on their heels,
+but you can see here a few exceptions, which one can wonder about,
 
 508
 00:33:58,900 --> 00:34:01,820
@@ -2032,7 +2032,7 @@ and it may be that they should be removed from some of the analyses.
 
 509
 00:34:02,900 --> 00:34:06,900
-Here it was repetitive behavior, once again, a very significant difference.
+Here it is repetitive behavior, once again a very significant difference.
 
 510
 00:34:07,540 --> 00:34:10,980
@@ -2044,7 +2044,7 @@ it is more difficult to behave on a daily basis, they are less self-sufficient,
 
 512
 00:34:13,940 --> 00:34:18,940
-The majority of the population is 100, and you can see that the older ones are above that.
+The population average is 100, and you can see that the siblings are at that average.
 
 513
 00:34:19,940 --> 00:34:25,940
@@ -2052,11 +2052,11 @@ You can see more irritability and hyperactivity in children with autism.
 
 514
 00:34:26,940 --> 00:34:28,940
-Very high sensitivity.
+Very high sensory sensitivity.
 
 515
 00:34:29,940 --> 00:34:34,940
-A lot of children with POSI with mild symptoms, in contrast to the general population.
+A lot of children, here in standard deviations, in contrast to the general population.
 
 516
 00:34:35,940 --> 00:34:37,940
@@ -2064,7 +2064,7 @@ Different behavioral problems.
 
 517
 00:34:38,940 --> 00:34:42,940
-And most importantly, sleep problems, in the case of CSHQ.
+And most importantly, sleep problems, on the CSHQ questionnaire.
 
 518
 00:34:43,940 --> 00:34:50,940
@@ -2072,11 +2072,11 @@ Here, at the first stage, what was important to us was to show that between the 
 
 519
 00:34:50,940 --> 00:34:54,940
-at least the parents, are the ones who have the most problems sleeping with the autistic.
+at least the parents report that there are more sleep problems in the autistic children.
 
 520
 00:34:54,940 --> 00:34:57,940
-This is what happened in this dataset.
+So this exists in this dataset.
 
 521
 00:34:57,940 --> 00:35:03,440
@@ -2092,7 +2092,7 @@ and we sometimes call it co-occurring conditions,
 
 524
 00:35:17,440 --> 00:35:22,440
-we call it all sorts of names, but the bottom line is that ADHD
+they call it all sorts of names, but the bottom line is that ADHD
 
 525
 00:35:22,440 --> 00:35:26,440
@@ -2100,7 +2100,7 @@ is the most common one here, it exists in more than half of autistic children
 
 526
 00:35:26,440 --> 00:35:29,440
-and in about a third of older people, and you can see here the values
+and in about a third of the siblings, and you can see here the values
 
 527
 00:35:29,440 --> 00:35:32,440
@@ -2108,31 +2108,31 @@ for anxiety and depression.
 
 528
 00:35:32,440 --> 00:35:36,440
-And when we think about problems that are not, problems that are not
+And when we think about sleep problems, sleep problems
 
 529
 00:35:36,440 --> 00:35:40,280
-are not only caused by autism, they can also...
+do not only stem from autism, they can certainly also...
 
 530
 00:35:40,360 --> 00:35:43,240
-There are many articles about sleep disorders in children with ADHD
+There are many articles about sleep problems in children with ADHD
 
 531
 00:35:43,320 --> 00:35:47,000
-and also anxiety and depression...
+and also how anxiety and depression...
 
 532
 00:35:47,080 --> 00:35:48,600
-Is this a question for parents?
+This is just a medical questionnaire
 
 533
 00:35:48,680 --> 00:35:54,680
-This is a medical question where parents are asked
+where parents were asked
 
 534
 00:35:54,760 --> 00:35:58,520
-if the child has a medical examination from a doctor
+if the child has a medical diagnosis from a doctor
 
 535
 00:35:58,600 --> 00:36:06,150
@@ -2144,11 +2144,11 @@ Okay, so here I'll show you the data that we work with.
 
 537
 00:36:12,150 --> 00:36:17,150
-Here we have, in the first results, we'll be breaking down
+Here we are in the preliminary results; shortly we will
 
 538
 00:36:17,150 --> 00:36:20,150
-some of the things that can be done with this data set.
+touch on a fraction of the things that can be done with this dataset.
 
 539
 00:36:20,150 --> 00:36:25,150
@@ -2168,19 +2168,19 @@ so what we have here is the beats per minute,
 
 543
 00:36:40,590 --> 00:36:45,390
-the beat from this light sensor that goes down there.
+the pulse from this light sensor
 
 544
 00:36:46,390 --> 00:36:49,070
-And to remind you that there is the general information,
+that blinks down there. And to remind you that there is the raw data,
 
 545
 00:36:49,150 --> 00:36:51,550
-we can add other things about the beat,
+you can extract all kinds of other things about the pulse,
 
 546
 00:36:51,630 --> 00:36:55,910
-like the variability of the beat and all sorts of measures
+like the pulse variability and all sorts of measures
 
 547
 00:36:55,990 --> 00:36:58,950
@@ -2188,11 +2188,11 @@ that... there are entire fields in psychology
 
 548
 00:36:58,950 --> 00:37:02,230
-where they look at how they are related to blood clots
+that look at how they are related to tantrums
 
 549
 00:37:02,310 --> 00:37:14,790
-and
+and regulation difficulties
 
 550
 00:37:14,870 --> 00:37:16,630
@@ -2200,7 +2200,7 @@ and all sorts of situations like that.
 
 551
 00:37:16,710 --> 00:37:18,630
-In the black you see the temperature of the skin.
+In purple you see the skin temperature.
 
 552
 00:37:18,710 --> 00:37:20,630
@@ -2208,7 +2208,7 @@ You see very clearly how during the night, during sleep,
 
 553
 00:37:20,710 --> 00:37:22,710
-the pressure drops and is very single throughout the night
+the pulse drops and is very uniform throughout the night,
 
 554
 00:37:22,790 --> 00:37:24,710
@@ -2220,7 +2220,7 @@ These are two things that are supposed to happen.
 
 556
 00:37:26,790 --> 00:37:31,790
-and in this specific case, even to identify the sleep on the side of these measurements
+So in this specific case you can even identify the sleep based on these measures,
 
 557
 00:37:31,790 --> 00:37:33,790
@@ -2244,7 +2244,7 @@ When this value is higher,
 
 562
 00:37:47,790 --> 00:37:51,790
-this is the value that is calculated per minute, I think, or 30 seconds.
+this is the value that is calculated per epoch, I think, or 30 seconds.
 
 563
 00:37:51,790 --> 00:37:55,790
@@ -2260,11 +2260,11 @@ although there are cases where we all move during the night,
 
 566
 00:38:03,790 --> 00:38:08,790
-and one of the challenges is how much we can identify wake-ups
+and one of the challenges is how well we can identify awakenings
 
 567
 00:38:08,790 --> 00:38:11,790
-accurately based on the movement speed,
+accurately based on movement,
 
 568
 00:38:11,790 --> 00:38:13,790
@@ -2284,31 +2284,31 @@ In order to help us with this issue, we have in this work,
 
 572
 00:38:27,790 --> 00:38:30,790
-another independent measure from the sensor that is under the chamber,
+another independent measure from the sensor that is under the mattress,
 
 573
 00:38:30,790 --> 00:38:32,790
-and we can separate them.
+and we can cross-check between them.
 
 574
 00:38:32,790 --> 00:38:38,790
-So what you see here in blue is the part that comes from the chamber.
+So what you see here in blue is the part that comes from the mattress.
 
 575
 00:38:38,790 --> 00:38:42,790
-Here you see that the test tube entered the chamber long before it was disassembled.
+Here you see that the participant got into bed long before falling asleep.
 
 576
 00:38:42,790 --> 00:38:46,790
-And it also came out of it, I think.
+And also got out of it, I think.
 
 577
 00:38:46,790 --> 00:38:48,790
-No, it didn't come out.
+No, not here they didn't.
 
 578
 00:38:48,790 --> 00:38:54,790
-Yes, it did. You can see that the blue line is gone, and the green line is rising.
+Yes, they did. You can see that the blue level disappears and the green level rises.
 
 579
 00:38:54,790 --> 00:38:59,790
@@ -2320,19 +2320,19 @@ You can see that there is a lot of movement here in this segment,
 
 581
 00:39:03,790 --> 00:39:08,790
-and you can also see that the sensor of the bed has stopped vibrating at all.
+and you can also see that the bed sensor stopped transmitting at all.
 
 582
 00:39:08,790 --> 00:39:11,790
-This means that there was no pressure on the bed. What happened? It went out.
+This means that there was no pressure on the mattress. What happened? They got out,
 
 583
 00:39:11,790 --> 00:39:13,790
-It went back and forth for two hours.
+went to brush their teeth.
 
 584
 00:39:13,790 --> 00:39:27,580
-And you're also right, part of the beauty of the dataset is that there's an opportunity to identify behaviors on a combination of sensors that don't exist in any other dataset.
+And right, part of the beauty of the dataset is that there's an opportunity to identify behaviors based on a combination of sensors,
 
 585
 00:39:27,580 --> 00:39:31,860
@@ -2340,15 +2340,15 @@ And that's part of the beauty of this story.
 
 586
 00:39:31,860 --> 00:39:41,860
-Next, we have all the data from the EEG, so you can see that we only have the information from the electrode
+In parallel there is all the data from the EEG, so you can see that we only have the information from the electrodes
 
 587
 00:39:41,860 --> 00:39:45,860
-from the moment the device was checked and until it was checked in the morning.
+from the moment the participant turned on the device until they turned it off in the morning.
 
 588
 00:39:45,860 --> 00:39:53,860
-Here you can see the spectral analysis of the intensity of the vibrations in different surfaces during the night.
+Here you can see a spectral analysis of the power of frequencies in different ranges during the night.
 
 589
 00:39:53,860 --> 00:40:00,860
@@ -2356,11 +2356,11 @@ Here you can see the cycles of the sleep. You remember that we had a lot of deep
 
 590
 00:40:00,860 --> 00:40:04,860
-And this is what you see here, the delta power, the high temperature,
+And this is what you see here, the delta power, the top curve,
 
 591
 00:40:04,860 --> 00:40:21,940
-these are the very
+these are the very slow waves that characterize very restorative sleep.
 
 592
 00:40:21,940 --> 00:40:31,940
@@ -2380,7 +2380,7 @@ you can take the classic algorithms from the world of actigraphy, of recognition
 
 596
 00:40:51,410 --> 00:40:54,410
-and sleep on a motion sensor,
+and sleep recognition based on movement,
 
 597
 00:40:54,410 --> 00:40:57,410
@@ -2388,7 +2388,7 @@ if you only rely on motion,
 
 598
 00:40:57,410 --> 00:41:00,410
-these are the warnings you are identifying.
+these are the awakenings you are identifying.
 
 599
 00:41:00,410 --> 00:41:03,410
@@ -2396,7 +2396,7 @@ We can use,
 
 600
 00:41:03,410 --> 00:41:05,410
-to filter the data to the EEG,
+to cross-check the information against the EEG,
 
 601
 00:41:05,410 --> 00:41:07,410
@@ -2412,15 +2412,15 @@ and see how to improve,
 
 604
 00:41:12,410 --> 00:41:15,410
-you can even go to a deeper level
+you can even apply deep learning here
 
 605
 00:41:15,410 --> 00:41:18,410
-and identify warnings
+and identify awakenings
 
 606
 00:41:18,410 --> 00:41:22,010
-about the ground truth of the EEG.
+based on the ground truth from the EEG.
 
 607
 00:41:25,880 --> 00:41:26,880
@@ -2428,11 +2428,11 @@ Okay.
 
 608
 00:41:27,320 --> 00:41:28,800
-So, in our interest,
+So, to our point,
 
 609
 00:41:29,680 --> 00:41:32,680
-after all this methodological confusion
+following all this methodological enthusiasm
 
 610
 00:41:32,760 --> 00:41:34,760
@@ -2444,11 +2444,11 @@ one question that comes to mind throughout the whole story
 
 612
 00:41:37,640 --> 00:41:39,560
-is how far do we have to go
+is to what extent there is agreement
 
 613
 00:41:39,640 --> 00:41:42,320
-between the measurements we get from the devices
+between the sleep measures we get from the devices
 
 614
 00:41:42,400 --> 00:41:44,240
@@ -2464,7 +2464,7 @@ was to look at...
 
 617
 00:41:48,840 --> 00:41:54,040
-We identified children who slept at least three nights, as needed,
+We isolated children who slept at least three nights properly,
 
 618
 00:41:54,240 --> 00:41:57,240
@@ -2548,7 +2548,7 @@ And you see that the situation is the worst during the night.
 
 638
 00:43:18,820 --> 00:43:21,820
-The devices themselves are not the most agreeable,
+Even the devices don't agree that much among themselves,
 
 639
 00:43:21,820 --> 00:43:23,820
