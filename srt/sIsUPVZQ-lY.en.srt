@@ -628,15 +628,15 @@ and on whether these things are good or not good. So the first thing is actually
 
 158
 00:15:06,480 --> 00:15:12,120
-This is what I developed with him. We know that in autism, we know that autism is not one thing, right?
+This is what I opened with. We know that in autism, we know that autism is not one thing, right?
 
 159
 00:15:12,120 --> 00:15:18,120
-We don't really understand the diversity that exists within autism, but even if we zoom in to these RRBs,
+We don't really understand the variability that exists within autism, but even if we zoom in to these RRBs,
 
 160
 00:15:18,120 --> 00:15:24,120
-to the criterion, to the second group of identifiers, there is also a lot of diversity.
+to the criterion, to the second group of characteristics, there too there is a lot of variability.
 
 161
 00:15:24,120 --> 00:15:36,120
@@ -648,23 +648,23 @@ and they are very, very good at it, because they focus only on this very specifi
 
 163
 00:15:47,120 --> 00:15:59,120
-It affects their daily life, but this thing really, really opens them doors, and allows them employment, and care, and all kinds of things that they are good at.
+It makes daily functioning harder for them at some level, but this thing really, really opens doors for them, and allows them employment, and enjoyment, and all kinds of good things.
 
 164
 00:15:59,120 --> 00:16:07,120
-So to say that this thing, of this person, is the same thing, or coincides, or enters into the same group of variables,
+So to say that this thing, of this person, is the same thing, or parallel, or enters into the same group of characteristics
 
 165
 00:16:07,120 --> 00:16:16,120
-like a 6-year-old girl, when she enters the school and the doors are locked, and they are too strong for her,
+as a 6-year-old girl, when she enters the school and the lights are on, and they are too strong for her,
 
 166
 00:16:16,120 --> 00:16:25,120
-she enters the door and hits her head on the wall, so we, perhaps, the DSM says, yes, yes, fine, it's the same thing,
+she goes into a corner and bangs her head on the wall: so we, supposedly, the DSM says, yes, yes, fine, it's the same measure,
 
 167
 00:16:25,120 --> 00:16:28,480
-Because it is the same thing, we are concerned about this thing because it is the father,
+like it's the same thing, we tick the V next to this thing,
 
 168
 00:16:28,560 --> 00:16:32,360
@@ -676,11 +676,11 @@ and the degree of repetitive behaviors and areas of interest at the same level.
 
 170
 00:16:37,480 --> 00:16:42,520
-Okay? So we understand the problem that exists in this second,
+So we understand the problem that exists within this variability,
 
 171
 00:16:42,600 --> 00:16:45,760
-and the second that does not come under expression in the thinking,
+and the variability that does not come to expression in the thinking,
 
 172
 00:16:45,840 --> 00:16:49,680
@@ -688,7 +688,7 @@ both clinical, I would say, and our research,
 
 173
 00:16:50,320 --> 00:16:54,680
-and this second is not only between people, it is also within children.
+and this variability is not only between people, it is also within children.
 
 174
 00:16:54,680 --> 00:17:02,180
@@ -704,7 +704,7 @@ So it's something that changes over time, it's something developmental.
 
 177
 00:17:12,180 --> 00:17:16,180
-It also changes at the very same point in time as the intercourse.
+It also changes at the very same point in time, depending on context.
 
 178
 00:17:16,180 --> 00:17:21,180
@@ -712,11 +712,11 @@ So an autistic person will not appear with the same behavior patterns at home
 
 179
 00:17:21,180 --> 00:17:26,580
-as they will appear with these things in the canyon, or at work, or in school,
+as they will appear with these things in the mall, or at work, or in school,
 
 180
 00:17:26,940 --> 00:17:29,740
-then also within that person there is a lot of diversity.
+so also within that same person there is a lot of variability.
 
 181
 00:17:31,020 --> 00:17:32,420
@@ -728,23 +728,23 @@ The first difficulty is actually heterogeneity,
 
 183
 00:17:35,460 --> 00:17:38,340
-again, the very non-legal,
+again, the very illogical heterogeneity,
 
 184
 00:17:38,700 --> 00:17:40,980
-which is included within the category,
+which is included within the supposedly
 
 185
 00:17:41,060 --> 00:17:45,700
-possibly one and only, of repetitive behaviors.
+one uniform category of repetitive behaviors.
 
 186
 00:17:47,220 --> 00:17:49,620
-Very, very related to this diversity
+Very, very related to this variability
 
 187
 00:17:49,620 --> 00:17:55,260
-is the inability of us to measure these behaviors.
+is our inability to measure these behaviors.
 
 188
 00:17:56,220 --> 00:17:58,100
@@ -760,7 +760,7 @@ so here there is really cool and important work,
 
 191
 00:18:03,460 --> 00:18:06,380
-that uses machine learning and video editing,
+that uses machine learning and video coding,
 
 192
 00:18:06,460 --> 00:18:07,980
@@ -772,7 +772,7 @@ I don't understand these works, really,
 
 194
 00:18:11,100 --> 00:18:13,380
-but if I understand them in an underground way,
+but if I understand them superficially,
 
 195
 00:18:13,460 --> 00:18:16,060
@@ -780,11 +780,11 @@ they capture part of these behaviors, right?
 
 196
 00:18:16,060 --> 00:18:26,500
-the motor skills related to, like, motoring as a hobby, so it's really important and definitely a step in the right direction,
+the motor ones related to, like, gross motor movement, so it's really important and definitely a step in the right direction,
 
 197
 00:18:26,500 --> 00:18:34,900
-but in the clinical world we have two options in how to learn these things. So first I assume, maybe it's not good that I assume,
+but in the clinical world we have two options for how to measure these things. So first I assume, maybe it's not good that I assume,
 
 198
 00:18:34,900 --> 00:18:45,300
@@ -792,59 +792,59 @@ but anyway, I assume that everyone here knows the ADOS, yes, which is like the g
 
 199
 00:18:45,300 --> 00:18:48,100
-which is based on a game, or social interaction,
+which is based on play, or social interaction,
 
 200
 00:18:48,180 --> 00:18:51,740
-it's half-naturalistic, half-constructed,
+it's half naturalistic, half structured,
 
 201
 00:18:51,820 --> 00:18:54,540
-and AIDS is a tool... I love AIDS very much,
+and the ADOS is a tool... I love the ADOS very much,
 
 202
 00:18:54,620 --> 00:18:58,180
-I think it's impossible without AIDS, both scientifically and clinically,
+I think it's impossible without the ADOS, both in research and clinically,
 
 203
 00:18:58,260 --> 00:19:02,940
-but AIDS is 90% criterion A, right?
+but the ADOS is ninety-something percent criterion A, right?
 
 204
 00:19:03,020 --> 00:19:08,500
-In the end, the claims we make and use in our studies
+In the end, the scores we record and use in our analyses
 
 205
 00:19:08,580 --> 00:19:12,020
-almost don't relate to the second criterion, right?
+almost don't refer to the second criterion, right?
 
 206
 00:19:12,020 --> 00:19:22,400
-That's one quote, right? At least more. And this one quote is number two. So we say, Arabiz, two.
+That's one score, right? More or less. And this one score is on number two. So we say, RRBs, two.
 
 207
 00:19:22,400 --> 00:19:29,400
-Great. It means something, it means something, but it doesn't tell me if it's this person, or this boy, who loves
+Great. It captures something, it captures something, but it doesn't tell me if it's this person, or this child, who likes
 
 208
 00:19:29,400 --> 00:19:34,400
-his grandfather, who loves to sit down and to deal with the really, really small parts of the pop-up toy,
+the pop-up toy, who likes to sit and deal with the really, really small parts of the pop-up toy
 
 209
 00:19:34,400 --> 00:19:39,400
-inside the house, or that it's a boy who went into the room and, like, once hit his head, like, in the street,
+within the ADOS, or whether it's a child who went into the room and, like, once banged his head, like, on the wall,
 
 210
 00:19:39,400 --> 00:19:45,900
-or the doorbell ringing again and again, and these are simply different things, one from the other.
+or slammed the door again and again, and these are simply different things, one from the other.
 
 211
 00:19:45,900 --> 00:19:50,400
-So we emphasize a lot of nuance here, and the same criticism that can always be made
+So we miss a lot of nuance here, and the same criticism that can always be made
 
 212
 00:19:50,400 --> 00:19:55,400
-about any assessment we make at the clinic or in the lab, because it is not guaranteed that it is representative.
+about any assessment we do at the clinic or in the lab, because it is not certain that it is representative.
 
 213
 00:19:55,400 --> 00:19:59,400
@@ -856,15 +856,15 @@ Second option, if we say that it is not representative, then who knows what real
 
 215
 00:20:05,400 --> 00:20:12,400
-family. A family that the child really knows, right? So let's ask the parents. Again, in my head there are young children
+family. A family that the child really knows, right? So let's ask the parents. Again, in my head there are young children,
 
 216
 00:20:12,400 --> 00:20:17,400
-between two, three, four years old, so let's ask the parents. And how do we ask the parents? In a way, we pass
+two, three, four years old, so let's ask the parents. And how do we ask the parents? In a structured way, we give
 
 217
 00:20:17,400 --> 00:20:24,400
-questions to them, and there are a few options of questions that do not hurt to ask the parents.
+them questionnaires, and there are a few options of questionnaires that do a pretty good job of asking the parents.
 
 218
 00:20:24,400 --> 00:20:32,400
@@ -872,11 +872,11 @@ Tell us in the two weeks, month, two months, the last three months, what did you
 
 219
 00:20:32,400 --> 00:20:41,400
-home, okay? And this is a tool, I always push this argument, it's just like a study of parents' divorce, it seems like it's really important.
+home, okay? And this is a tool, I always push this argument, a study of parent report only, it seems like it's really important.
 
 220
 00:20:41,400 --> 00:20:51,400
-Parents are our opening into the real world. Now, of course, so I think it's true, but of course there is a lot of bias in this divorce, right?
+Parents are our opening into the real world. Now, of course, so I think it's true, but of course there is a lot of bias in this report, right?
 
 221
 00:20:51,400 --> 00:21:00,400
@@ -884,7 +884,7 @@ Who are the parents? What is your mood? Did they eat breakfast now? Did they sle
 
 222
 00:21:00,400 --> 00:21:07,400
-of the parents, also the characteristics of the child and the behavior of the child. If the child got up in the morning and was very, very relaxed,
+the characteristics of the parents, also the characteristics of the child and the behavior of the child. If the child got up in the morning and was very, very calm,
 
 223
 00:21:07,400 --> 00:21:15,400
@@ -892,7 +892,7 @@ right? And it was very easy for the parents to get out of the house and take him
 
 224
 00:21:15,400 --> 00:21:21,400
-chances that he will talk. No, everything is fine, everything is fine. Although it does not exactly represent what happened in the last two months.
+chance that they will report: no, everything is fine, everything is fine. Although it does not necessarily represent what happened in the last two months.
 
 225
 00:21:21,400 --> 00:21:29,400
@@ -900,11 +900,11 @@ And of course the opposite, right? If the girl got up in the morning and said, I
 
 226
 00:21:29,400 --> 00:21:58,140
-the booster that I said I want, and it's not in the right direction, and it's not in the right angle, so of course I say, okay, I'll take like ten minutes to answer this question before I go to work, but wow, I'm really excited. Right? And it changes. It affects. So it's not that it's not right, or that it's not right, they're both right, but they both look from very, very different angles, and of course there's bias in each one of them.
+the booster seat that I said I want, and it's not in the right direction, and it's not at the right angle, so of course I'm a parent, okay, I'll take like ten minutes to fill in this questionnaire before I go to work, but wow, I'm really flooded. Right? And it changes. It affects. So it's not that it's not right, or that it's not right, they're both right, but they both look from very, very different angles, and of course there's bias in each one of them.
 
 227
 00:21:59,400 --> 00:22:07,900
-So this is the second difficulty. So the first difficulty is the second difficulty is our ability to measure these things in a way that really tells us something
+So this is the second difficulty. So the first difficulty is the variability, the second difficulty is our ability to measure these things in a way that really tells us something
 
 228
 00:22:07,900 --> 00:22:21,900
@@ -916,15 +916,15 @@ we know how to say that the behavior we put into this category is for the good o
 
 230
 00:22:34,900 --> 00:22:42,900
-Which opens up a lot of thoughts that are very abstract, and I think they are abstract from a good place.
+Which opens up a lot of thoughts that are very challenging, and I think they are challenging from a good place.
 
 231
 00:22:42,900 --> 00:22:49,900
-We really have to stop ourselves and think, second, just because something allows us to sign a V and identify this person as autistic,
+We really have to stop ourselves and think for a second: just because something allows us to tick a V and diagnose this person as autistic,
 
 232
 00:22:49,900 --> 00:22:59,900
-Is it automatically saying that the behavior, the symptom, the factor, must be something that we target in a support program?
+does it automatically mean that the behavior, the symptom, the characteristic must be something that we target in a support program?
 
 233
 00:22:59,900 --> 00:23:09,900
@@ -936,23 +936,23 @@ And here I refer us to the fourth criterion of the DSM.
 
 235
 00:23:13,900 --> 00:23:34,400
-So even the DSM, with all the criticism about the DSM, he tells us, if it doesn't hurt, then leave. Even at the level that he tells us, and I don't think it's a problem in the clinical business in the community, he tells us, if it doesn't hurt, don't go to the hospital. Right? But that's not what's happening.
+So even the DSM, with all the criticism about the DSM, it tells us, if it doesn't impair, then leave it. Even at the level that it tells us, and I don't think this is applied in clinical work in the community, it tells us, if it doesn't impair, don't diagnose. Right? But that's not what's happening.
 
 236
 00:23:34,400 --> 00:23:47,400
-Yes, of course, even in clinics, even in hospitals, we do of course think about it, but in the end we see a child, or a girl, who enters the unit,
+Yes, of course, even in clinics, even in the health funds, we do of course think about it, but in the end we see a child, or a girl, who enters the unit,
 
 237
 00:23:47,400 --> 00:23:56,400
-waving her hands and engaging in certain actions, and even if I don't know at this moment that there is also a V next to a D,
+flapping her hands and engaging with certain toys, and even if I don't know at this moment that there is also a V next to criterion D,
 
 238
 00:23:56,400 --> 00:24:03,080
-me, I know we're going to identify this girl, right? And maybe it's based on some kind of
+I know we're going to diagnose this girl, right? And maybe it's based on some kind of
 
 239
 00:24:03,160 --> 00:24:08,400
-assumption that such behavior must be followed at some level, but I will say that I'm not
+assumption that such behavior must make things hard at some level, but I will say that I'm not
 
 240
 00:24:08,480 --> 00:24:18,120
@@ -960,19 +960,19 @@ sure we take it seriously enough. So if we think about these people who are not
 
 241
 00:24:18,120 --> 00:24:27,960
-they are real people, they are GROK's inventions, everything we see here in a circle,
+real people, they are inventions of Grok, everything we see here, nearby,
 
 242
 00:24:28,040 --> 00:24:34,440
-and I'm aware that I only put awards, which is not good, but I'm like, I'm looking for myself,
+and I'm aware that I only put males, which is not good, but I'm, like, criticizing myself,
 
 243
 00:24:34,520 --> 00:24:39,960
-but each of the interactions we see in these very, very short clips
+but each of the behaviors we see in these very, very short clips
 
 244
 00:24:40,040 --> 00:24:45,320
-can be to the same extent adaptive or non-adaptive.
+can be to the same extent adaptive or maladaptive.
 
 245
 00:24:45,320 --> 00:24:52,280
@@ -984,7 +984,7 @@ use this very organized organization of, I don't know, these cubes, in order to 
 
 247
 00:24:58,400 --> 00:25:05,280
-to calculate, and in order to learn that one plus one is two. This person will just enjoy it,
+arithmetic, and in order to learn that one plus one is two. This person is simply enjoying it,
 
 248
 00:25:05,360 --> 00:25:10,960
@@ -1000,7 +1000,7 @@ Because it's already the fourth time this month that he is so happy that he mana
 
 251
 00:25:32,760 --> 00:25:40,840
-So we want to win, right? We want him to enjoy it, but we also want him to live his own life, right?
+So we want to balance, right? We want him to enjoy it, but we also want him to live an independent life, right?
 
 252
 00:25:40,840 --> 00:25:48,840
@@ -1016,7 +1016,7 @@ But he might be so, so busy with this thing that he forgets that he has to leave
 
 255
 00:26:03,840 --> 00:26:07,840
-Or forgets to go home to his cousin.
+Or forgets to go home to his partner.
 
 256
 00:26:07,840 --> 00:26:24,040
@@ -1024,11 +1024,11 @@ So the fact that it is good in one context does not necessarily mean that it is 
 
 257
 00:26:25,960 --> 00:26:33,140
-And if we go back to our question or to this very controversial reality, which is why this group of
+And if we go back to our question or to this very challenging reality of why this group of
 
 258
 00:26:33,140 --> 00:26:38,300
-and that the symptoms don't exist at all in the clinical world,
+characteristics and symptoms don't exist at all in the clinical world,
 
 259
 00:26:38,380 --> 00:26:40,140
@@ -1040,11 +1040,11 @@ Because we don't really know how to distinguish
 
 261
 00:26:45,300 --> 00:26:49,740
-between a symptom that is natural, that is adaptive,
+between a characteristic that is beneficial, that is adaptive,
 
 262
 00:26:50,100 --> 00:26:54,220
-and between a symptom or behavior that is maladaptive,
+and a characteristic or symptom or behavior that is maladaptive,
 
 263
 00:26:54,300 --> 00:26:57,140
@@ -1064,15 +1064,15 @@ until the end, so let's leave it for now. So to sum up this little part, we know
 
 267
 00:27:21,770 --> 00:27:29,770
-that these different behaviors, these different symptoms, these different behaviors,
+that repetitive behaviors, these characteristics, these symptoms, these behaviors,
 
 268
 00:27:29,770 --> 00:27:35,770
-they are different between people, they are different between relationships, they are different chronologically,
+are different between people, different between contexts, different chronologically;
 
 269
 00:27:35,770 --> 00:27:42,270
-we know that we don't know how to measure these things in a way that really violates reality,
+we know that we don't know how to measure these things in a way that really reflects reality,
 
 270
 00:27:42,270 --> 00:27:48,270
@@ -1096,11 +1096,11 @@ But here, it looks like it's dangerous to do that.
 
 275
 00:28:09,290 --> 00:28:13,130
-It's really to indicate a lot of behaviors
+It's really neglecting a lot of behaviors, characteristics
 
 276
 00:28:14,410 --> 00:28:18,730
-and symptoms that people with autism can, to that extent,
+and symptoms of autistic people that can, to the same extent,
 
 277
 00:28:18,810 --> 00:28:20,650
@@ -1112,11 +1112,11 @@ We might also miss the opportunity not only to support and integrate,
 
 279
 00:28:24,650 --> 00:28:26,970
-but also to strengthen and encourage.
+but also to strengthen and encourage,
 
 280
 00:28:27,050 --> 00:28:30,250
-Because we really don't know how to make this difference.
+because we really don't know how to make this distinction.
 
 281
 00:28:30,250 --> 00:28:36,410
@@ -1176,7 +1176,7 @@ we know that this process is a process of development, right?
 
 295
 00:29:28,010 --> 00:29:33,410
-So to think about a child in different contexts, to think about the fact that the child affects and is affected by,
+So to think about the child in different contexts, to think about the fact that the child affects and is affected by,
 
 296
 00:29:33,410 --> 00:29:37,450
