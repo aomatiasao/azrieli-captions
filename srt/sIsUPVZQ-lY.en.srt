@@ -8,7 +8,7 @@ So I will continue a little bit on what Ilan said.
 
 3
 00:00:08,000 --> 00:00:11,000
-I am a researcher at the Hebrew University, and because of being a researcher at the Hebrew University,
+I am a researcher at the Hebrew University, and proud to be a researcher at the Hebrew University,
 
 4
 00:00:11,000 --> 00:00:14,000
@@ -28,11 +28,11 @@ So this is a lecture on the research we are doing, but I assume you will hear
 
 8
 00:00:28,000 --> 00:00:36,300
-is very much in the perspective of all the clinical that is within me. I will also say that the lecture today
+is very much the perspective of all the clinical side that is within me. I will also say that today's lecture
 
 9
 00:00:36,300 --> 00:00:43,500
-will be, there are resources from our research, some that came out, some that are far from being released,
+has findings from our studies, some that came out, some that are far from being published,
 
 10
 00:00:43,500 --> 00:00:50,900
@@ -60,7 +60,7 @@ Nick said that if you are talking, you are talking,
 
 16
 00:01:13,600 --> 00:01:16,360
-so you need to take the microphone, which I think is with Michal.
+so you need to take the microphone, so that it comes out in the recording.
 
 17
 00:01:18,060 --> 00:01:20,140
@@ -80,19 +80,19 @@ When the whole focus of the lecture is actually on repetitive behaviors, the sec
 
 21
 00:01:36,700 --> 00:01:42,700
-So we'll start by not talking about what autism is, actually a little bit about what autism is, really,
+So we'll start by talking not about what autism is, actually a little bit about what autism is, really,
 
 22
 00:01:42,700 --> 00:01:50,700
-directly from a formal and also from a material point of view, we'll talk about the most significant difficulty in the field,
+both from a formal and also from a substantive point of view; we'll talk about perhaps the most significant difficulty in the field,
 
 23
 00:01:50,700 --> 00:01:53,700
-which is the difference that exists within our world.
+which is the variability that exists within our world.
 
 24
 00:01:53,700 --> 00:01:59,700
-We are talking about some kind of mechanism that has kept us as an institution for many, many years,
+We will talk about a mechanism that has held us as a lab for many, many years,
 
 25
 00:01:59,700 --> 00:02:04,700
@@ -100,7 +100,7 @@ and probably for many, many more years, which is a concept called family accommo
 
 26
 00:02:04,700 --> 00:02:11,700
-We enter it as some kind of way to try to understand and maybe do something with this change that I mentioned.
+We will get into it as a way to try to understand and maybe do something with this variability that I mentioned.
 
 27
 00:02:11,700 --> 00:02:15,700
@@ -108,27 +108,27 @@ And then, really, I will present a few studies that we are doing now,
 
 28
 00:02:15,700 --> 00:02:23,700
-that have just been released last year, and there is still a lot of work to do in these studies.
+that really got underway in the last year, and there is still a lot of work to do in these studies.
 
 29
 00:02:23,700 --> 00:02:30,700
-So before I start, my style is to remind my partners of the way, partners.
+So before I start, my custom is to mention my partners along the way,
 
 30
 00:02:30,700 --> 00:02:34,700
-So this is a picture of the exhibition just before, on the fifth day that passed,
+so this is a lab photo from just last Thursday,
 
 31
 00:02:34,700 --> 00:02:42,700
-like a party, like the end of the year, at home, and it is really important to remind all the students,
+like an end-of-year party at home, and it is really important to mention all the female students,
 
 32
 00:02:42,700 --> 00:02:48,700
-all the students, and there is also a student, I will say, in the work,
+and there is also a male student, I will say, in the lab,
 
 33
 00:02:49,700 --> 00:02:54,200
-because what I will present, because I am willing to take partial credit,
+because for what I will present, I am willing to take partial credit,
 
 34
 00:02:54,400 --> 00:02:58,200
@@ -148,19 +148,19 @@ and these are the main partners in the work that I will present today,
 
 38
 00:03:07,700 --> 00:03:15,700
-Elie Leibovitz-Pierre, Mor Nahum at Repui B'Yisuk in Hebrew, and Dr. Tamar, Tal, Tobi and Shir.
+Eli Leibovitz, Mor Nahum in occupational therapy at the Hebrew University, and the PhD students Tamar, Tal, Tovi and Shir.
 
 39
 00:03:15,700 --> 00:03:23,700
-So I really want to give credit, but also the criticism, I will continue with this statement until...
+So I really want to share the credit, but also the criticism. I will continue with this joke until...
 
 40
 00:03:23,700 --> 00:03:25,700
-I'm dead, I will continue with this statement, period.
+until I die, I will continue with this joke, period.
 
 41
 00:03:25,700 --> 00:03:28,700
-Because you know the jokes, right? They seem better with time.
+Like dad jokes, right? They get better with time.
 
 42
 00:03:28,700 --> 00:03:34,700
@@ -168,7 +168,7 @@ So the good part of the presentation, what you liked, is mine, what you didn't l
 
 43
 00:03:34,700 --> 00:03:43,700
-So let's really start with the difficulty in our field, the difficulty of Shoni.
+So let's really start with the difficulty in our field, the difficulty of variability.
 
 44
 00:03:43,700 --> 00:03:53,700
@@ -176,11 +176,11 @@ We know that within the DSM, we are opening the DSM-5, which will be updated som
 
 45
 00:03:53,700 --> 00:04:01,700
-And we see a category that looks really like one and neat and organized, but we know that it is very far from reality.
+And we see a category that looks really like one, uniform, neat and organized, but we know that it is very far from reality.
 
 46
 00:04:01,700 --> 00:04:08,700
-We know that within the category and also the one and only determination, we see people, children,
+We know that within the category and also the one uniform diagnosis, we see people, children,
 
 47
 00:04:08,700 --> 00:04:14,700
@@ -188,15 +188,15 @@ adults, with abilities that are very, very, very low.
 
 48
 00:04:14,700 --> 00:04:21,700
-So if we take IQ as an example, people with a very, very deep psychological and developmental disability,
+So if we take IQ as an example, people with a very, very profound intellectual developmental disability,
 
 49
 00:04:21,700 --> 00:04:27,700
-who do not understand that they are capable as creators, and they have the ability to communicate with their environment,
+who do not understand that they are capable beings and that they have the ability to communicate with their environment,
 
 50
 00:04:27,700 --> 00:04:36,200
-up to people with an IQ of 140 who are really, they study here at the university, they change the world in the world of high-tech and so on.
+up to people with an IQ of 140 who really are researchers here at the university, who change the world in the world of high-tech and so on.
 
 51
 00:04:36,200 --> 00:04:45,200
@@ -204,11 +204,11 @@ And the same in all these areas, and this is just an example: the same for senso
 
 52
 00:04:45,200 --> 00:04:53,700
-Which tells us that, like, it's fine, the DSM says one and only category, but this thing, without knowing the field at all, is not legal.
+Which tells us that, like, fine, the DSM says one uniform category, but this thing, even without knowing the field at all, is not logical.
 
 53
 00:04:53,700 --> 00:04:58,860
-Right? And we understand that it is true, because it is the letter, but it is fictitious.
+Right? And we understand that this is the title, but it is fictitious.
 
 54
 00:04:58,940 --> 00:05:03,860
@@ -224,15 +224,15 @@ In any case, if we look at, at least within the DSM, what turns a person into an
 
 57
 00:05:19,860 --> 00:05:27,260
-So when a child comes to the lab or the center and we ask whether to identify or not to identify, we have to prove a few things.
+So when a child comes to the lab or the center and we ask whether to diagnose or not to diagnose, we have to prove a few things.
 
 58
 00:05:27,260 --> 00:05:35,060
-The main thing we have to prove, I'm not renewing, I'm assuming no one here, but anyway, it looks like it's important to do the review,
+The main thing we have to prove, I'm not saying anything new to anyone here I assume, but it seems important to review,
 
 59
 00:05:35,060 --> 00:05:43,260
-is the lack of social media and interaction. And that's when we say autism, when we say someone is autistic, that's what we think, right?
+is the impairment in social communication and interaction. And that's when we say autism, when we say someone is autistic, that's what we think, right?
 
 60
 00:05:43,260 --> 00:05:51,260
@@ -248,7 +248,7 @@ Another thing we have in mind is sometimes this, right?
 
 63
 00:05:58,260 --> 00:06:06,260
-The handshakes that lead us to the second criterion, repetitive behaviors and other narrowed areas of interest.
+The hand flapping that leads us to the second criterion, repetitive behaviors and also restricted areas of interest.
 
 64
 00:06:06,260 --> 00:06:10,260
@@ -268,7 +268,7 @@ it's a bit like the heart of our story. The DSM tells us that it's not enough th
 
 68
 00:06:35,600 --> 00:06:39,360
-in a way that is consistent, or different, or not typical,
+in a way that is impaired, or different, or not typical,
 
 69
 00:06:39,440 --> 00:06:41,760
@@ -284,7 +284,7 @@ we have to go on to the fourth criterion, D,
 
 72
 00:06:47,720 --> 00:06:52,680
-it has to influence the daily function of these people.
+it has to impair the daily functioning of these people.
 
 73
 00:06:53,040 --> 00:06:55,600
@@ -296,7 +296,7 @@ because it's written in the DSM,
 
 75
 00:06:57,640 --> 00:06:59,640
-and again, we call it the DSM with a tendency,
+and again, we read the DSM with humility,
 
 76
 00:06:59,720 --> 00:07:03,080
@@ -332,11 +332,11 @@ regarding the second criterion in particular.
 
 84
 00:07:31,080 --> 00:07:37,080
-So let's look at this statement, which was published once a day, and since it was published, it has been published, I don't know,
+So let's look at this paper, which is cited about once a day; since it came out it has been cited, I don't know,
 
 85
 00:07:37,080 --> 00:07:46,080
-a hundred and something times, and this study, which I don't think I've ever met Nitzan, but which Nitzan led,
+a hundred and something times, and this study, I don't think I've ever met Nitzan, but which Nitzan led,
 
 86
 00:07:46,080 --> 00:07:53,080
@@ -344,43 +344,43 @@ with Ilan and the whole group, and with Michal, right, I see there's a star next
 
 87
 00:07:53,080 --> 00:08:06,080
-This is important. This very significant research said that when children are diagnosed before the age of two and a half years, we outside the academic research world, we can be
+This is important. This very significant research said that when children are diagnosed before the age of two and a half, we, outside the academic research world, can be
 
 88
 00:08:06,080 --> 00:08:19,080
-more optimistic that they will benefit more from prehistoric civilizations. Yes? Tell me if I'm saying something wrong. Yes? Okay. And we say this on the basis of the data
+more optimistic that they will benefit more from early interventions. Yes? Tell me if I'm saying something wrong. Yes? Okay. And we say this on the basis of data
 
 89
 00:08:19,080 --> 00:08:22,120
-who are really very, very strong in it, and very well-known,
+that are really very, very strong and very significant:
 
 90
 00:08:22,240 --> 00:08:28,120
-that we saw in ADOS a very significant decrease in the symptoms,
+we saw in ADOS a very significant decrease in the symptoms,
 
 91
 00:08:28,240 --> 00:08:32,280
-in the different ones related to the A criterion of ADSM.
+in the measures related to criterion A of the DSM.
 
 92
 00:08:32,400 --> 00:08:34,840
-So the social and media department
+So social and communication functioning
 
 93
 00:08:34,960 --> 00:08:39,880
-simply increased by 65%
+simply improved in about 65%
 
 94
 00:08:40,000 --> 00:08:42,160
-from children who were diagnosed before the age of two and a half years
+of the children who were diagnosed before the age of two and a half,
 
 95
 00:08:42,280 --> 00:08:45,640
-to 23% who were diagnosed after the age of two and a half years,
+compared with 23% of those who were diagnosed after the age of two and a half,
 
 96
 00:08:45,760 --> 00:08:48,760
-which is really a remarkable statement and very, very important.
+which is really an amazing statement and very, very important.
 
 97
 00:08:48,760 --> 00:08:53,360
@@ -388,7 +388,7 @@ But what happens when we look at the repetitive behaviors here?
 
 98
 00:08:53,440 --> 00:08:57,870
-We see that they have deteriorated.
+We see that they worsened.
 
 99
 00:08:57,950 --> 00:09:02,030
@@ -408,11 +408,11 @@ So if we think about real children in this story,
 
 103
 00:09:13,070 --> 00:09:17,990
-let's think of a child who was diagnosed two and a half years ago
+let's think of a child who was diagnosed before age two and a half
 
 104
 00:09:17,990 --> 00:09:22,790
-and is in a kindergarten, and we see improvement in the skills of class A,
+and is in a kindergarten, and we see improvement in the abilities of criterion A,
 
 105
 00:09:22,870 --> 00:09:24,990
@@ -420,15 +420,15 @@ his social skills.
 
 106
 00:09:25,070 --> 00:09:30,070
-So he learns more, to get into social interactions,
+So he learns more to get into social interactions,
 
 107
 00:09:30,150 --> 00:09:34,150
-to zoom, to respond, to be involved, to play,
+to initiate, to respond, to be involved, to play,
 
 108
 00:09:34,590 --> 00:09:37,990
-all kinds of things related to the world of class A,
+all kinds of things related to the world of criterion A,
 
 109
 00:09:38,070 --> 00:09:41,350
@@ -440,7 +440,7 @@ uses more repetitive movements,
 
 111
 00:09:44,870 --> 00:09:48,630
-maybe more complex cognitive processes.
+maybe more rigid cognitive processes.
 
 112
 00:09:48,710 --> 00:09:51,630
@@ -464,7 +464,7 @@ So what happens when we look at children who are in special education
 
 117
 00:10:07,910 --> 00:10:11,830
-instead of... not special education, comprehensive, expensive education,
+versus not special education: inclusive education,
 
 118
 00:10:11,830 --> 00:10:23,890
@@ -472,23 +472,23 @@ what this is called. And here we also saw that, actually we saw something a bit 
 
 119
 00:10:23,890 --> 00:10:32,150
-if it's comprehensive education or special education, we see an improvement in category A, right? We saw that children
+whether it's inclusive education or special education, we see an improvement in criterion A, right? We saw that children
 
 120
 00:10:32,150 --> 00:10:38,950
-also in social media and interaction have improved over time, and it doesn't matter what the framework is. So that puts a pretty problematic
+also in social communication and interaction have improved over time, and it doesn't matter what the setting is. So that puts a spotlight that is
 
 121
 00:10:38,950 --> 00:10:44,350
-quite problematic about the Ministry of Education and what we are doing in these frameworks, but again, now let's
+quite problematic on the Ministry of Education and what we are doing in these settings, but again, now let's
 
 122
 00:10:44,350 --> 00:10:51,750
-define our approach to Class B, and we see zero change. Zero. So nothing changes,
+turn our gaze to criterion B, and we see zero change. Zero. So nothing changes,
 
 123
 00:10:51,750 --> 00:10:57,750
-whether it's in special education, whether it's in regular, comprehensive, comprehensive education, nothing happens
+whether it's in special education, whether it's in regular, integrated, inclusive education, nothing happens
 
 124
 00:10:57,750 --> 00:11:06,950
@@ -536,7 +536,7 @@ how they are related to adaptive performance, to social performance, to cognitiv
 
 135
 00:12:05,310 --> 00:12:09,310
-to development, to development methods, we do not know the connection,
+to development, to developmental trajectories, we do not know the connection,
 
 136
 00:12:09,390 --> 00:12:15,590
@@ -548,11 +548,11 @@ and between these outcomes, which are ultimately what is important, right?
 
 138
 00:12:23,670 --> 00:12:25,870
-It's a bit exciting, I think.
+It's a bit worrying, I think.
 
 139
 00:12:25,870 --> 00:12:34,430
-And the result of this is that we have some kind of tool to support these women.
+And the result of this is that we have some kind of toolbox to support these people.
 
 140
 00:12:34,510 --> 00:12:37,430
@@ -568,27 +568,27 @@ except for my research, which is really very specific to young children,
 
 143
 00:12:44,510 --> 00:12:50,030
-but we have some kind of tool that we have, what we call,
+but we have some kind of toolbox, in which we have what we call
 
 144
 00:12:50,110 --> 00:12:55,070
-support for the autistic community, which is an empirical support.
+supports for the autistic community that are empirically supported:
 
 145
 00:12:55,070 --> 00:13:06,070
-we know that they work, yes, so there are all kinds of problems with this orgasm in any case, but in this orgasm there is almost no relation to the second criterion.
+we know that they work. Yes, so there are all kinds of problems with this toolbox in any case, but in this toolbox there is almost no reference to the second criterion.
 
 146
 00:13:06,070 --> 00:13:17,070
-Almost all the interventions, all the support, all the insults, everything we do to improve the quality of life of this population is based on criterion A.
+Almost all the interventions, all the supports, all the accommodations, everything we do to improve the quality of life of this population is based on criterion A.
 
 147
 00:13:17,070 --> 00:13:47,070
-And we are pretty far from criterion B, which is what it actually causes, it causes some kind of reality that we meet parents, in my world we meet parents of children, young or old, and we say, come on, we know how to help your child. But in fact, we only know how to focus on part of the advantages and disadvantages of this population, and we know how to allow the parents and the institutions to deal with everything
+And we pretty much ignore criterion B, which actually causes some kind of reality where we meet parents, in my world we meet parents of young children or toddlers, and we say, come on, we know how to help your child. But in fact, we only know how to focus on part of the characteristics and difficulties of this population, and we pretty much leave the parents and the systems to deal with everything
 
 148
 00:13:47,070 --> 00:14:00,240
-entered into the second scenario, because we have no sun. And the main challenge here, I will explain later why
+that goes into the second criterion, because we have no clue. And the main challenge here, I will explain later why
 
 149
 00:14:00,240 --> 00:14:07,240
@@ -596,7 +596,7 @@ this is the case, because it is very clear why this is the case, but the main ch
 
 150
 00:14:07,240 --> 00:14:14,240
-something in the world of support, on the other hand, we really really understand this thing, we understand
+something in the world of support, unless we really, really understand this thing,
 
 151
 00:14:14,240 --> 00:14:21,680
@@ -604,7 +604,7 @@ understand the meaning, the importance of this thing, what role it serves, how i
 
 152
 00:14:21,800 --> 00:14:27,040
-at a really manganese level, and to whom, and when, and so on.
+at a really mechanistic level, and for whom, and when, and so on.
 
 153
 00:14:27,200 --> 00:14:31,440
@@ -612,15 +612,15 @@ And these are things we don't know about repetitive behaviors.
 
 154
 00:14:32,520 --> 00:14:40,480
-I think it's possible to explain this, while explaining three or three questions,
+I think it's possible to explain this while explaining three
 
 155
 00:14:40,480 --> 00:14:50,480
-Three? I knew. Three really difficult questions about our ability to understand
+really difficult questions about our ability to understand
 
 156
 00:14:50,480 --> 00:14:58,480
-the repetitive behaviors that are less or more based on variability, on the language, on the measurement,
+the repetitive behaviors, which are more or less about variability, about measurement,
 
 157
 00:14:58,480 --> 00:15:06,480
