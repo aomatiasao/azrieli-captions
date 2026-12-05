@@ -1804,7 +1804,7 @@ because I started the very first studies because it was just then, it is the dif
 
 452
 00:45:30,550 --> 00:45:41,930
-This is the difficulty we started with. Commodation is also not one thing, we said, right? There are many forms of accommodation.
+This is the difficulty we started with. Accommodation is also not one thing, we said, right? There are many forms of accommodation.
 
 453
 00:45:41,930 --> 00:45:49,930
@@ -1816,7 +1816,7 @@ his own different relationships. So the chance that we will ever be able to say,
 
 455
 00:45:57,930 --> 00:46:02,530
-about relationships between children and autistic children is a failure, right?
+about accommodations of repetitive behaviors among autistic children is practically zero, right?
 
 456
 00:46:02,630 --> 00:46:06,930
@@ -1824,11 +1824,11 @@ So we understood at some point that we won't get there, because that's not the g
 
 457
 00:46:07,130 --> 00:46:09,930
-So something like space, the interaction I mentioned,
+So something like SPACE, the intervention I mentioned,
 
 458
 00:46:10,030 --> 00:46:14,130
-the interaction between parents, which helps parents understand
+an intervention delivered through parents, which helps parents understand
 
 459
 00:46:14,230 --> 00:46:17,730
@@ -1836,7 +1836,7 @@ what accommodation is and how accommodation can be stopped,
 
 460
 00:46:18,930 --> 00:46:21,530
-is irrelevant to our world.
+is not relevant to our world.
 
 461
 00:46:21,630 --> 00:46:24,930
@@ -1844,7 +1844,7 @@ There have never been any guidelines for all these families.
 
 462
 00:46:24,930 --> 00:46:36,370
-What was clear that we had to do was to start with some kind of measurement that more reflects or reflects the reality.
+What was clear that we had to do was to start with some form of measurement that better captures or reflects reality.
 
 463
 00:46:36,370 --> 00:46:43,170
@@ -1856,15 +1856,15 @@ And without measuring them in a way that allows me to understand on a subjective
 
 465
 00:46:49,890 --> 00:47:00,890
-This girl who is sitting with me in the room right now, this repetitive behavior, in her favor, with everything I know about her, is for the good of you.
+for this girl who is sitting with me in the room right now: this repetitive behavior, for her, with everything I know about her, is it for her good,
 
 466
 00:47:00,890 --> 00:47:06,890
-And it actually strengthens her daily function, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun, and it's fun.
+and actually strengthens her daily functioning, and is a response, and fun, and right?
 
 467
 00:47:06,890 --> 00:47:12,530
-There are people who might have a hard time with the fact that she is from Nefnefet Yadayim, but they managed, right?
+There are people who might have a hard time with the fact that she flaps her hands, but they managed, right?
 
 468
 00:47:12,530 --> 00:47:20,250
@@ -1876,7 +1876,7 @@ This specific girl. There will never be a group data that allows me to say this 
 
 470
 00:47:26,090 --> 00:47:32,090
-So it was clear that this was the first idea that put me in trouble because I'm not a person who is like,
+So it was clear that this was the first step, which put me in a problem because I'm not a person who is like,
 
 471
 00:47:32,090 --> 00:47:35,450
@@ -1888,7 +1888,7 @@ And if we manage to do this, then we can really think about some kind of interve
 
 473
 00:47:45,010 --> 00:47:52,050
-individually, subjectively, that we can help if we lose this child, but there is another repetitive behavior
+individually, subjectively, that can allow us to help. If we go back to this girl: but there is another repetitive behavior
 
 474
 00:47:52,170 --> 00:48:01,370
@@ -1900,15 +1900,15 @@ in the context of this repetitive behavior in certain contexts in order to help 
 
 476
 00:48:11,290 --> 00:48:23,990
-improve her ability to speak, which is better in short. So the first step, as I said, I can't do it alone, I couldn't do it alone.
+improve her regulation abilities, so that things are better for her, in short. So the first step, as I said, I can't do it alone, I couldn't do it alone.
 
 477
 00:48:23,990 --> 00:48:28,990
-I work with Prof. Morna Chum, who is a researcher at the Hebrew University of Israel,
+I work with Prof. Mor Nahum, who is a researcher in occupational therapy at our Hebrew University,
 
 478
 00:48:28,990 --> 00:48:35,990
-and she is an expert, and she does a lot of research, not on autism,
+and she is amazing, and she does a lot of research, not on autism,
 
 479
 00:48:35,990 --> 00:48:41,990
@@ -1920,23 +1920,23 @@ but she uses technology from all kinds of different directions,
 
 481
 00:48:47,990 --> 00:48:50,990
-but within her toolbox there is a approach called EMA,
+but within her toolbox there is an approach called EMA,
 
 482
 00:48:50,990 --> 00:48:59,990
-EMA is a rigid ecological measurement. And what is EMA? What is a rigid ecological assessment?
+EMA is ecological momentary assessment. And what is EMA? What is it? Momentary,
 
 483
 00:48:59,990 --> 00:49:07,990
-It's basically these pings that you get in the SMS once a day, twice a day, how do you feel now?
+ecological assessment. It's basically these pings that you get by SMS once a day, twice a day: how do you feel now?
 
 484
 00:49:07,990 --> 00:49:15,990
-So it's not like what your child did in the last two weeks, but what your child did now,
+So it's not what your child did in the last week, two weeks, two months, but what your child did
 
 485
 00:49:15,990 --> 00:49:27,990
-now, in the previous half of the day, like a hour ago now, and the idea is to develop some kind of approach, or to reach some kind of understanding of the
+now, in the previous half day that just passed, and the idea is to develop some kind of approach, to reach some kind of understanding of the
 
 486
 00:49:27,990 --> 00:49:35,990
@@ -1968,7 +1968,7 @@ just to see if it's possible,
 
 493
 00:50:18,310 --> 00:50:21,870
-because it's a population that's really limited and not active,
+because it's a population that's really overloaded and not available,
 
 494
 00:50:21,950 --> 00:50:24,630
@@ -1980,7 +1980,7 @@ but it allows something like that.
 
 496
 00:50:27,710 --> 00:50:30,590
-So we divide the activities into six parts,
+So we divide repetitive behaviors into six parts,
 
 497
 00:50:30,670 --> 00:50:32,790
@@ -1992,11 +1992,11 @@ We won't get into that now, because that's less the point.
 
 499
 00:50:35,590 --> 00:50:38,070
-And here we see stereotypical behavior,
+And here we see stereotypic behaviors,
 
 500
 00:50:38,990 --> 00:50:41,590
-stereotypical, compulsive and ritualistic behavior,
+stereotypic, compulsive and ritualistic,
 
 501
 00:50:41,670 --> 00:50:44,230
@@ -2024,11 +2024,11 @@ So in some of the things we see a lot of continuity, right?
 
 507
 00:51:04,470 --> 00:51:08,230
-So here there was something, not even in the day, right?
+So here there was something, not even in a day, right?
 
 508
 00:51:08,310 --> 00:51:14,230
-In the middle of the day there was something that led to stereotypical behavior,
+In that half day there was something that caused stereotypic behaviors,
 
 509
 00:51:14,310 --> 00:51:18,030
@@ -2044,11 +2044,11 @@ at least not in the period that we identified here, right?
 
 512
 00:51:25,390 --> 00:51:28,950
-On the other hand, this child, they're all over the place, right?
+On the other hand, this girl, they're all over the place, right?
 
 513
 00:51:29,030 --> 00:51:33,470
-One day yes, the other day no, less, more, they don't understand what's going on here.
+One day yes, one day no, more or less, we don't understand what's going on here.
 
 514
 00:51:33,470 --> 00:51:38,230
@@ -2068,11 +2068,11 @@ but it's something that is stable. It exists, it is stable, and it is significan
 
 518
 00:51:50,190 --> 00:51:54,110
-The point is that we take this data and combine it
+The point is that we take this data and cross it
 
 519
 00:51:54,190 --> 00:51:58,950
-with parallel graphs that describe the adaptive function
+with parallel graphs that describe the adaptive functioning
 
 520
 00:51:59,030 --> 00:52:01,430
@@ -2084,11 +2084,11 @@ and with the accommodations that the parents made at those points in time,
 
 522
 00:52:05,870 --> 00:52:24,750
-and it allows us to see, wait a minute, there are
+and it allows us to start to see, wait a minute, there are patterns,
 
 523
 00:52:24,750 --> 00:52:30,350
-these are relatively global groups, right? We know, maybe there were a lot of
+or there are no patterns. But these are relatively global groups, right? We know, maybe there were a lot of
 
 524
 00:52:30,430 --> 00:52:34,510
@@ -2100,11 +2100,11 @@ At different points in time. So there is a lot of data that is still missing fro
 
 526
 00:52:38,910 --> 00:52:42,070
-and of course what we don't find here is the connection, right?
+and of course what we don't find here is the context, right?
 
 527
 00:52:42,150 --> 00:52:45,670
-So we do ask a little about the connection, but really to understand for a second,
+So we do ask a little about the context, but really to understand for a second,
 
 528
 00:52:45,750 --> 00:52:48,950
@@ -2120,7 +2120,7 @@ So this is the starting point, but it's not enough. We take this and we turn it 
 
 531
 00:53:02,070 --> 00:53:09,070
-which is a name, I will say that it's a really nice name. SIMBA is actually a system that,
+which is a name, I will say that it's a really cute name. SIMBA is actually a structured protocol:
 
 532
 00:53:09,070 --> 00:53:16,070
@@ -2128,7 +2128,7 @@ SIMBA is a Systematic Identification of Maladaptive Behaviors in Autism.
 
 533
 00:53:16,070 --> 00:53:28,870
-It's basically a set to help us understand, for every child, whether their behavior is for their own good, or whether they are not for their own good.
+It's basically a protocol to help us understand, for every child, whether these repetitive behaviors are for their good, or whether they are not for their good.
 
 534
 00:53:28,870 --> 00:53:42,870
@@ -2136,7 +2136,7 @@ So it's actually divided into two parts, when the first part is this, the data t
 
 535
 00:53:42,870 --> 00:53:51,370
-is to sit with the parents after the weeks and say, come on, this is the data, really to give them the graphs that I showed you now,
+is to sit with the parents after the two weeks and say, come on, this is the data, really to give them the graphs that I showed you now,
 
 536
 00:53:51,370 --> 00:53:59,870
@@ -2148,11 +2148,11 @@ tell me more about your angle, about your behavior, about these accommodations, 
 
 538
 00:54:08,870 --> 00:54:16,310
-what was it, was it a bad day in the garden, someone came from outside that changed everything, etc. So it really gives us more
+what was it, was it a bad day in kindergarten, someone came from outside that changed everything, etc. So it really gives us more
 
 539
 00:54:16,310 --> 00:54:29,190
-the connection around these data points, and it allows us, in the pursuit, it allows us to say, okay, based on all the data
+of the context around these data points, and it allows us, hopefully, it allows us to say, okay, based on all the data
 
 540
 00:54:29,190 --> 00:54:35,570
@@ -2164,27 +2164,27 @@ subjectivity of these parents, let's try to agree on some kind of
 
 542
 00:54:42,390 --> 00:54:48,650
-one, really one, that around it you make a lot of accommodation, that in the end
+one repetitive behavior, really one, that around it you make a lot of accommodation, that in the end
 
 543
 00:54:48,650 --> 00:54:53,930
-this interaction is not good. It's not good for your child. We see, we understand
+of this interaction is not good. It's not good for your child. We see,
 
 544
 00:54:54,190 --> 00:55:00,230
-together with the parents why it's not good for them, and the moment there is this, then we
+but we understand, together with the parents, why it's not good for them, and the moment there is this, then we
 
 545
 00:55:00,230 --> 00:55:05,150
-can move on to what we call space for our babies, which is basically
+can move on to what we call 'SPACE for RRBs', which is basically
 
 546
 00:55:05,150 --> 00:55:09,750
-we take this protocol, and after a lot of trial and error,
+we took SPACE, this protocol, and after a lot of adaptation,
 
 547
 00:55:09,830 --> 00:55:13,270
-and the majority of the two students, Shir and Tal,
+mostly by two students, Shir and Tal,
 
 548
 00:55:13,350 --> 00:55:16,030
@@ -2208,15 +2208,15 @@ so now there is a protocol that is subjective,
 
 553
 00:55:30,830 --> 00:55:34,590
-based on this, we say,
+based on this. We say,
 
 554
 00:55:34,590 --> 00:55:40,750
-Okay, we are very, very poor, but we agree that this really has to be a target.
+okay, we are very, very modest, but we agree that this really has to be a target,
 
 555
 00:55:40,830 --> 00:55:45,150
-We want to change that, so let's go out of the way.
+we want to change that, so let's get started.
 
 556
 00:55:46,190 --> 00:55:48,030
@@ -2224,7 +2224,7 @@ And that's what we're doing now.
 
 557
 00:55:50,230 --> 00:55:52,790
-Space for RB is actually a collaborative protocol
+SPACE for RRBs is actually an intervention protocol
 
 558
 00:55:53,230 --> 00:55:59,230
@@ -2236,19 +2236,19 @@ It doesn't have to be online, but it is built to be online,
 
 560
 00:56:01,670 --> 00:56:10,070
-2026 anyway, with parents, like the original space, there is no connection of children, so we don't...
+because it's 2026 after all, with parents, like the original SPACE, there is no involvement of children, so we don't...
 
 561
 00:56:10,150 --> 00:56:14,790
-We do see the children, because some of them are from the lab, so they are also identified with us,
+We do see the children, because some of them are from the lab, so they are also assessed with us,
 
 562
 00:56:14,870 --> 00:56:20,550
-but we also, as I will explain later, there is a stream of this research that occurs in the community,
+but we also, as I will explain in a second, there is an arm of this research that takes place at ALUT and in the community,
 
 563
 00:56:20,630 --> 00:56:28,310
-we never see these children, and we, as part of the integration, we help the parents understand
+we never see these children, and we, as part of the intervention, help the parents understand
 
 564
 00:56:28,310 --> 00:56:31,990
@@ -2264,23 +2264,23 @@ And of course how to change, and to give other things instead.
 
 567
 00:56:43,190 --> 00:56:46,830
-So this is the integration protocol, and right now what's running is this.
+So this is the intervention protocol, and right now what's running is this.
 
 568
 00:56:46,910 --> 00:56:49,550
-Pay attention to the size of the competition.
+Pay attention to the size of the sample.
 
 569
 00:56:50,550 --> 00:56:56,230
-The demand was, maybe even more, 80,
+The aim was maybe an N of 80,
 
 570
 00:56:56,230 --> 00:56:59,670
-that in each cell it is an N of 40.
+so that in each arm there is an N of 40.
 
 571
 00:57:00,070 --> 00:57:04,190
-This is a randomized research that ran in the lab,
+This is a randomized controlled trial that runs in the lab,
 
 572
 00:57:04,430 --> 00:57:06,150
@@ -2296,39 +2296,39 @@ We took a picture, and it came out really nice and cool.
 
 575
 00:57:14,670 --> 00:57:17,950
-But it's supposed to be like 2020,
+But it's supposed to be, like, 20 and 20,
 
 576
 00:57:18,150 --> 00:57:20,950
-and here, also 2020, when we work with the LUT,
+and here also 20 and 20, when we work with ALUT,
 
 577
 00:57:21,190 --> 00:57:23,230
-they are really fascinating in a way.
+they are really amazing.
 
 578
 00:57:23,230 --> 00:57:31,990
-They made efforts and funds, and we gathered a group of volunteers in their gardens,
+They dedicated efforts and resources to it, and we trained a group of occupational therapists in their kindergartens,
 
 579
 00:57:32,070 --> 00:57:34,990
-and the organization gathers the families,
+and the organization recruits the families,
 
 580
 00:57:35,070 --> 00:57:37,990
-despite these children are specifically suited to this,
+these are children who are specifically suited to this,
 
 581
 00:57:38,070 --> 00:57:44,590
-and we give the guidance, I, Kiltal and Shir, give the guidance to the volunteers,
+and we give the guidance; I, Tal and Shir give the guidance to the occupational therapists,
 
 582
 00:57:44,670 --> 00:57:50,390
-who do not transmit the education to the parents in the gardens of Alut.
+who deliver the intervention to the parents in the kindergartens of ALUT.
 
 583
 00:57:50,390 --> 00:57:55,790
-So there, too, the goal is 2020, we hope for the best.
+So there, too, the goal is 20 and 20, we hope for the best.
 
 584
 00:57:56,550 --> 00:58:00,550
@@ -2344,31 +2344,31 @@ and I will briefly conclude on what we said.
 
 587
 00:58:06,270 --> 00:58:08,950
-So autism is apparently something complex.
+So this is apparently something complex.
 
 588
 00:58:09,310 --> 00:58:14,390
-It's another thing, with a lot of differences in every direction and level,
+It's another thing with a lot of variability in every direction and level,
 
 589
 00:58:14,390 --> 00:58:41,390
-And this is only about this group of individuals, the multidisciplinary behaviors, but I am very, it is not a matter of faith, we have data to show that accommodation can be a mechanism that will help us understand these multidisciplinary behaviors, and in the end, to act in order to help and improve the quality of life of autistic children and their families.
+And this is only about this group of characteristics, the repetitive behaviors, but I am very, it is not a matter of faith, we have data to show that accommodation can be a mechanism that will help us understand these repetitive behaviors, and in the end, to act in order to help and improve the quality of life of autistic children and their families.
 
 590
 00:58:41,390 --> 00:58:48,630
-And it seems that in the bottom row, I think that in the context of what I just said,
+And it seems that, bottom line, I think that in the context of what I just talked about,
 
 591
 00:58:48,750 --> 00:58:53,150
-but also as a field, we need to do a better job at it.
+but also in general as a field, we need to do a better job
 
 592
 00:58:53,270 --> 00:58:56,310
-In understanding children, they are not alone.
+at understanding that children never exist alone.
 
 593
 00:58:56,430 --> 00:59:00,150
-And if we think about trying to understand their motivation,
+And if we think about trying to understand their development,
 
 594
 00:59:00,270 --> 00:59:06,150
@@ -2392,7 +2392,7 @@ Hi. At the beginning of the lecture you also talked about
 
 599
 00:59:36,780 --> 00:59:39,820
-the different categories that children are in,
+the different settings that the children are in,
 
 600
 00:59:39,900 --> 00:59:42,580
@@ -2400,7 +2400,7 @@ whether it's appropriate education
 
 601
 00:59:42,660 --> 00:59:48,740
-or with a combination of the environment of a regular school.
+or with an aide, inclusion in the environment of a regular school.
 
 602
 00:59:48,740 --> 00:59:54,140
@@ -2412,31 +2412,31 @@ It's an amazing question. We don't know. We've collected data about it.
 
 604
 00:59:59,300 --> 01:00:03,380
-So the families that came to the lab, we also asked a question,
+So the families that came to the lab, we also passed on a questionnaire,
 
 605
 01:00:03,380 --> 01:00:07,180
-because we submitted the question to a question called Teacher Accommodation,
+a questionnaire called Teacher Accommodation,
 
 606
 01:00:07,180 --> 01:00:13,980
-and what we found is that they do a lot of accommodations,
+and what we found is that kindergarten teachers do a lot of accommodations,
 
 607
 01:00:13,980 --> 01:00:17,220
-in the same degree as parents, but it doesn't include anything.
+to the same degree as parents, but it didn't correlate with anything.
 
 608
 01:00:17,220 --> 01:00:24,720
-now it is not written with anything, I think because like every hour of the data was a survey of students or of the lab.
+Now, it didn't correlate with anything, I think, because all the other data was parent report or from the lab.
 
 609
 01:00:24,720 --> 01:00:30,720
-I assume that if we were passing a set of questions to the students, we would say that it is indeed written with something.
+I assume that if we were passing a set of questionnaires to the kindergarten teachers, we would say that it does correlate with something.
 
 610
 01:00:30,720 --> 01:00:36,720
-I will say, as people here at Heller know, it is a bit difficult to collect data from my educational staff,
+I will say, as people here in the room know, it is a bit difficult to collect data from educational staff,
 
 611
 01:00:36,720 --> 01:00:42,720
@@ -2448,19 +2448,19 @@ because it's my own criticism, right? Because I'm talking about the connection,
 
 613
 01:00:46,720 --> 01:00:49,720
-but I'm not talking about, like, educational frameworks.
+but I'm not talking about, like, educational frameworks. So you're absolutely right.
 
 614
 01:00:49,720 --> 01:00:56,930
-So you're absolutely right.
+Yes.
 
 615
 01:01:03,030 --> 01:01:06,030
-Well, thank you for the introduction.
+Well, thank you. I apologize for being late.
 
 616
 01:01:06,030 --> 01:01:09,030
-It was fascinating in the most part that I was.
+It was fascinating in most of the part that I attended.
 
 617
 01:01:09,030 --> 01:01:13,030
@@ -2480,7 +2480,7 @@ For example, I'm trying to think of a non-verbal child
 
 621
 01:01:28,030 --> 01:01:33,030
-who snores a lot or who does something else repetitively,
+who flaps a lot or who does something else repetitively,
 
 622
 01:01:33,030 --> 01:01:37,030
@@ -2492,7 +2492,7 @@ whether it is good accommodation or bad accommodation?
 
 624
 01:01:40,030 --> 01:01:56,030
-And if you can also say in two words what you have already decided that accommodation is less good than adaptive, what are you doing, what is the integration itself?
+And if you can also say in two words what you have already decided where accommodation is less good, about adaptive: what do you do, what is the intervention itself?
 
 625
 01:01:56,030 --> 01:02:02,030
@@ -2512,23 +2512,23 @@ But I would also say that most of the time we don't see accommodation there, rig
 
 629
 01:02:29,390 --> 01:02:44,390
-So that seems to me to be the answer to your first question, that there is no way to say if something is adaptive or not adaptive.
+So that seems to me to be the answer to your first question: I have no way to say if something is adaptive or not adaptive,
 
 630
 01:02:44,390 --> 01:02:52,390
-On the other hand, I use a measure that reflects reality, that I really understand what is happening at home and it is also better to understand what is happening outside the home, in the garden.
+unless I use a measure that reflects reality, so that I really understand what is happening at home and preferably also what is happening outside the home, in kindergarten,
 
 631
 01:02:52,390 --> 01:03:00,390
-And I understand all the connection around this behavior. If it's something that's good, if it's something that's
+and I understand all the context around this behavior. If it's something that's beneficial, if it's something that's regulating,
 
 632
 01:03:00,390 --> 01:03:06,390
-And of course it's not so clean, right? Because usually it will be something that is based on the price you pay for it.
+and of course it's not so clean, right? Because usually it will be something that does regulate, but also comes at a price.
 
 633
 01:03:06,390 --> 01:03:14,390
-So how do we know? So the system we built, and I'm very excited about it here, I hope it will work.
+So how do we know? So the system we built, and I'm very humble about it here, I hope it will work,
 
 634
 01:03:14,390 --> 01:03:32,390
@@ -2540,31 +2540,31 @@ The second question was?
 
 636
 01:03:35,390 --> 01:03:43,730
-Okay, so I'll give an example. We really, at the beginning of the journey, we were four children so far, I think.
+Okay, so I'll give an example. We are really at the beginning of the journey, we've had four children so far, I think.
 
 637
 01:03:43,730 --> 01:03:49,730
-And I don't transmit culture either. Shir and Tal transmit, and others too.
+And I also don't deliver the intervention. Shir and Tal deliver it, and others too.
 
 638
 01:03:49,730 --> 01:03:57,730
-But let's take something sensory, right? Because the interaction is not, we stop the accommodation.
+But let's take something sensory, right? Because the intervention is not just that we stop the accommodation,
 
 639
 01:03:57,730 --> 01:04:01,730
-Because it's not the interaction. It's part of the interaction.
+because that's not the intervention; it's part of the intervention.
 
 640
 01:04:01,730 --> 01:04:07,130
-But let's say something sensory, which we thought a lot about, and Tali too, from Rapa B'Yisuk,
+But let's say something sensory, which we thought a lot about, and Tali too, an occupational therapist,
 
 641
 01:04:07,130 --> 01:04:10,730
-who put a lot of importance into all this speech.
+who brought a very important voice to this whole discussion.
 
 642
 01:04:10,730 --> 01:04:16,230
-So, sensory is something that doesn't exist in OCD, like in this whole world.
+So, sensory is something that doesn't really exist in OCD, that whole world,
 
 643
 01:04:16,230 --> 01:04:22,730
@@ -2576,11 +2576,11 @@ his daily routine.
 
 645
 01:04:25,730 --> 01:04:36,730
-So if a family is prevented from going out to a restaurant, to the park, to the community, to the synagogue, to the mosque, whatever it will be.
+So if a family avoids going out to a restaurant, to the park, to the community, to the synagogue, to the mosque, whatever it will be,
 
 646
 01:04:36,730 --> 01:04:44,730
-Because the child does not suffer the anger, he just does not suffer, and he said, I will not go out, I will stay at home, in the room, whatever it will be.
+because the child can't stand the noise, he just can't stand it, and he said, I'm not going out, I'm staying at home, in the room, whatever it will be.
 
 647
 01:04:44,730 --> 01:04:52,730
@@ -2588,7 +2588,7 @@ So we do want to teach the parents how to go out, so to stop the accommodation o
 
 648
 01:04:52,730 --> 01:04:59,730
-but we will also help them to bring it to the child, we really work with them on how you will sit one day and say
+but we will also help them to mediate it to the child, we really work with them on how you will sit one day and say
 
 649
 01:04:59,730 --> 01:05:04,730
@@ -2620,7 +2620,7 @@ Thank you for the questions.
 
 656
 01:05:47,840 --> 01:05:52,840
-I've forgotten about you. First of all, this is an amazing proposal, thank you.
+Did I miss you? First of all, this is an amazing lecture, thank you.
 
 657
 01:05:52,840 --> 01:05:53,840
@@ -2628,19 +2628,19 @@ Thank you.
 
 658
 01:05:55,840 --> 01:06:00,840
-Maybe you've missed it, but the perspective of the parents, how do you position them?
+Maybe I missed it, but the perspective of the parents, how do you quantify it?
 
 659
 01:06:00,840 --> 01:06:04,840
-Are they questions, or are they purely questions?
+Is it questionnaires, or purely questionnaires?
 
 660
 01:06:04,840 --> 01:06:07,840
-So all of this is the perspective of the parents, right?
+So all of this is the perspective of the parents,
 
 661
 01:06:07,840 --> 01:06:10,840
-We don't have an objective view of the child or the girl.
+we don't have an objective measurement of the child.
 
 662
 01:06:10,840 --> 01:06:12,840
@@ -2664,15 +2664,15 @@ the integration for families who were in some lab. We build something that hopef
 
 667
 01:06:40,840 --> 01:06:52,840
-And for young adults, the idea that there was some, not just, yes, this is a good question, which is also very relevant to your work, right?
+And for young children, I wish there were, yes, this is a good question, which is also very relevant to your work, right?
 
 668
 01:06:52,840 --> 01:07:00,840
-Because it is logical that there will be some technology that can be implemented at home, or in the garden, or like, right, in the neighborhood,
+Because it is logical that there will be some technology that can be implemented at home, or in kindergarten, or like, right, in the community,
 
 669
 01:07:00,840 --> 01:07:08,840
-that will somehow establish the function, the behavior, both of the parent and the child, and then it can be based on it.
+that will somehow quantify the function, the behavior, both of the parent and the child, and then it can be relied on.
 
 670
 01:07:08,840 --> 01:07:13,440
